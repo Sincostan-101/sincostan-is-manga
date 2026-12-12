@@ -19,6 +19,12 @@ for (const d of data){
 }
 const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference'))+';'+read('client.js'))
 const constants={html,seed:data,images:json('assets'),sales:json('listings').concat(json('expansion').sales)}
+;((data,sales,market)=>{const ids=new Set(data.map(x=>x.id))
+ for(const key of Object.keys(market.corrections))if(!ids.has(key))throw Error('Unknown edition '+key)
+ for(const d of data)Object.assign(d,market.corrections[d.id]||{})
+ for(const q of sales)if(market.unconfirmed.includes(q.url))q.status='Chưa xác nhận lại'
+ for(const q of market.quotes){if(q.record&&!ids.has(q.record)||!q.record&&!q.lot||!q.url.startsWith('https://'))throw Error(q.url);sales.push(q)}
+})(data,constants.sales,json('market'))
 constants.images.vinland1=jackets.get('0000029270')
 constants.images.berserk1=data[0].cover
 constants.images.vagabond1=jackets.get('0000007491')
