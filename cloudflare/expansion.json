@@ -765,10 +765,12 @@
    "url": "https://arafo-tsuhan.com/package.html",
    "ref": 10008,
    "kind": "Booklet",
-   "note": "Kèm Blu-ray đợt đầu · Tập phim 1–6. Mã của hộp.",
+   "note": "Kèm Blu-ray đợt đầu · Tập phim 1–6. Mã của hộp. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "KAXA-8961",
-   "id": "Around 40 Otoko no Isekai Tsuuhan|JP|Booklet|In|KAXA-8961|"
+   "id": "Around 40 Otoko no Isekai Tsuuhan|JP|Booklet|In|KAXA-8961|",
+   "cover": "https://arafo-tsuhan.com/images/package/001/j_002.jpg",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Around 40 Otoko no Isekai Tsuuhan",
@@ -782,10 +784,12 @@
    "url": "https://arafo-tsuhan.com/package.html",
    "ref": 10008,
    "kind": "Booklet",
-   "note": "Kèm Blu-ray đợt đầu · Tập phim 7–12. Mã của hộp.",
+   "note": "Kèm Blu-ray đợt đầu · Tập phim 7–12. Mã của hộp. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "KAXA-8962",
-   "id": "Around 40 Otoko no Isekai Tsuuhan|JP|Booklet|In|KAXA-8962|"
+   "id": "Around 40 Otoko no Isekai Tsuuhan|JP|Booklet|In|KAXA-8962|",
+   "cover": "https://arafo-tsuhan.com/images/package/002/j_002.jpg",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2008,7 +2012,9 @@
    "kind": "Combo",
    "note": "Trọn bộ 14 tập thường. Kiểm tra lần in khi mua.",
    "format": "In",
-   "id": "Dungeon Meshi|VN|Combo|In|Mỹ Vị Hầm Ngục · Combo tập 1–14|"
+   "id": "Dungeon Meshi|VN|Combo|In|Mỹ Vị Hầm Ngục · Combo tập 1–14|",
+   "cover": "https://product.hstatic.net/200000287623/product/myvihamnguc_14_thuong__aea46de7f6ce4fd1bb04044c61f56815_master.jpg",
+   "caption": "Combo · IPM"
   },
   {
    "series": "Dungeon Meshi",
@@ -2151,8 +2157,9 @@
    "note": "14 tập, poster và hộp hình rương Mimic.",
    "format": "In",
    "variant": "",
-   "caption": "",
-   "id": "Dungeon Meshi|US|Box set|In|9798855413786|"
+   "caption": "Hộp · Yen Press",
+   "id": "Dungeon Meshi|US|Box set|In|9798855413786|",
+   "cover": "https://images.yenpress.com/imgs/9798855413786.jpg?w=285&h=422&type=books&s=dd304b768b116fe862fe6d3194cf0575"
   },
   {
    "series": "Dungeon Meshi",
@@ -2256,10 +2263,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 11230,
    "kind": "Booklet",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16941",
-   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16941|"
+   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16941|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/1-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2273,10 +2282,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 0,
    "kind": "Tư liệu sản xuất",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16941",
-   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16941|"
+   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16941|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/1-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2290,10 +2301,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 11230,
    "kind": "Booklet",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16942",
-   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16942|"
+   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16942|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/2-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2307,10 +2320,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 0,
    "kind": "Tư liệu sản xuất",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16942",
-   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16942|"
+   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16942|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/2-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2324,10 +2339,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 11230,
    "kind": "Booklet",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16943",
-   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16943|"
+   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16943|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/3-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2341,10 +2358,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 0,
    "kind": "Tư liệu sản xuất",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16943",
-   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16943|"
+   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16943|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/3-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2358,10 +2377,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 11230,
    "kind": "Booklet",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Có manga mới của Ryoko Kui. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16944",
-   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16944|"
+   "id": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16944|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/4-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
@@ -2375,10 +2396,12 @@
    "url": "https://delicious-in-dungeon.com/bddvd.html",
    "ref": 0,
    "kind": "Tư liệu sản xuất",
-   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard.",
+   "note": "Kèm Blu-ray / DVD đợt đầu. Mã của hộp. Tư liệu thiết kế hoặc storyboard. Ảnh bao bì đĩa chứa sách, chưa xác minh bìa riêng.",
    "format": "In",
    "code": "ZMAZ-16944",
-   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16944|"
+   "id": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16944|",
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/4-jkt.webp",
+   "caption": "Bao bì đĩa · tham khảo"
   },
   {
    "series": "Dungeon Meshi",
