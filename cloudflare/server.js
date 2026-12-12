@@ -1,4 +1,4 @@
-const mal={'Berserk':2,'Vinland Saga':642,'Vagabond':656}
+const mal={'Berserk':2,'Vinland Saga':642,'Vagabond':656,...{"Cheat Fuyo Majutsushi":"追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。","Around 40 Otoko no Isekai Tsuuhan":"アラフォー男の異世界通販生活","Dungeon Meshi":"ダンジョン飯"}}
 const asJSON=x=>Response.json(x,{headers:{'Cache-Control':'no-store'}})
 const today=()=>new Date(Date.now()+25200000).toISOString().slice(0,10)
 async function remote(url){
@@ -48,8 +48,15 @@ try{
  const nums=[...new Set(state.catalog.filter(x=>x.series===id&&x.market==='JP'&&x.isbn).map(x=>String(x.isbn).replace(/-/g,'')))]
  await Promise.all([ (async()=>{
  try{
- const a=(await remote('https://api.jikan.moe/v4/manga/'+mal[id]+'/full')).data
- if(a.title.toLowerCase()!==id.toLowerCase())throw Error('Tên không khớp')
+ const jp=typeof mal[id]==='string'?mal[id]:''
+ let key=mal[id]
+ if(jp){
+ const found=(await remote('https://api.jikan.moe/v4/manga?type=manga&q='+encodeURIComponent(jp)+'&limit=10')).data
+ key=found.find(x=>x.type==='Manga'&&x.title_japanese?.startsWith(jp))?.mal_id
+ if(!key)throw Error('Chưa khớp tên Nhật')
+ }
+ const a=(await remote('https://api.jikan.moe/v4/manga/'+key+'/full')).data
+ if(jp?!a.title_japanese?.startsWith(jp):a.title.toLowerCase()!==id.toLowerCase())throw Error('Tên không khớp')
  snap.meta={status:a.status,chapters:a.chapters,volumes:a.volumes,url:a.url,related:a.relations,at:now}
  snap.jikan='Đã kiểm tra'
  if(old.meta&&['status','chapters','volumes'].some(k=>old.meta[k]!==snap.meta[k]))notes.push('Dữ liệu MyAnimeList thay đổi')
