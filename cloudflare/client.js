@@ -1,0 +1,455 @@
+
+const $=s=>document.getElementById(s), esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),icon=(n,z=18)=>`<svg width="${z}" height="${z}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${({price:'M3 4H13L22 13L13 22L3 12ZM8 8H8.1V8.1H8Z',home:'M3 10L12 3L21 10V21H15V14H9V21H3Z',calendar:'M3 6Q3 4 5 4H19Q21 4 21 6V21H3ZM7 2V6M17 2V6M3 10H21M7 14H9M14 14H16M7 17H9',collection:'M4 4V20M9 4V20M14 5L20 20',history:'M3 11A9 9 0 1 1 5 18M3 4V11H10M12 7V12L16 14',search:'M17 10A7 7 0 1 1 3 10A7 7 0 1 1 17 10M15 15L21 21',filter:'M3 7H8M12 7H21M3 17H13M17 17H21M12 7A2 2 0 1 1 8 7A2 2 0 1 1 12 7M17 17A2 2 0 1 1 13 17A2 2 0 1 1 17 17',add:'M12 5V19M5 12H19',yes:'M4 12L10 18L20 6',save:'M6 3H18V21L12 17L6 21Z',close:'M5 5L19 19M5 19L19 5'})[n]}"/></svg>`
+let info={
+'Berserk':['ベルセルク','Kentaro Miura',1989,'Young Animal','Đang sáng tác · Studio Gaga vẽ tiếp dưới sự giám sát của Kouji Mori','Kỳ ảo đen tối, phiêu lưu','Cuộc hành trình của Guts sau khi gia nhập Đội Chim Ưng và gặp Griffith.','Beruseruku Berserk kiếm sĩ đen hắc kiếm sĩ 三浦建太郎','https://www.hakusensha.co.jp/information/63802/',[
+['Berserk (1997)','07/10/1997 · 25 tập · OLM · Thời đại Hoàng Kim','https://myanimelist.net/anime/33'],
+['Golden Age Arc I, II, III','04/02/2012, 23/06/2012, 01/02/2013 · 3 phim · Studio 4°C · Thời đại Hoàng Kim','https://berserk-me.com/story/intro.html'],
+['Berserk (2016)','01/07/2016 · 12 tập · GEMBA, Millepensee · Phán quyết','https://myanimelist.net/anime/32379'],
+['Berserk (2017)','07/04/2017 · 12 tập · GEMBA, Millepensee · Đế quốc Thiên Niên Kỷ','https://myanimelist.net/anime/34055'],
+['Memorial Edition','02/10/2022 · 13 tập · Studio 4°C · Dựng lại từ bộ ba phim','https://berserk-me.com/']]],
+'Vinland Saga':['ヴィンランド・サガ','Makoto Yukimura',2005,'Weekly Shōnen Magazine, sau đó là Afternoon','Hoàn thành · 220 chương','Lịch sử, phiêu lưu','Từ những trận chiến thời Viking, Thorfinn đi tìm một miền đất nơi con người có thể sống trong hòa bình.','vinrando saga vs 幸村誠 chiến binh hải tặc','https://afternoon.kodansha.co.jp/c/vinlandsaga/',[
+['Vinland Saga · Mùa 1','08/07/2019 · 24 tập · WIT Studio · Thời niên thiếu của Thorfinn','https://myanimelist.net/anime/37521'],
+['Vinland Saga · Mùa 2','10/01/2023 · 24 tập · MAPPA · Nông trại của Ketil','https://vinlandsaga.jp/'],
+['Phim ngắn mùa 2','6.5 và 12.5 · Nội dung bổ sung · Cần xác minh lịch chiếu','https://vinlandsaga.jp/movie/']]],
+'Vagabond':['バガボンド','Takehiko Inoue',1998,'Morning','Tạm ngừng · Chưa rõ ngày trở lại','Lịch sử, võ thuật','Hành trình của Miyamoto Musashi, phóng tác từ tiểu thuyết Musashi của Eiji Yoshikawa.','Bagabondo lãng khách Musashi vagabond 井上雄彦 宮本武蔵','https://morning.kodansha.co.jp/c/vagabond.html',[]]}
+let names=Object.keys(info),markets={JP:'Nhật Bản',US:'Mỹ',UK:'Anh',VN:'Việt Nam'},lang=m=>m==='JP'?'Nhật':m==='VN'?'Việt':'Anh',nav={home:'Trang chủ',calendar:'Lịch phát hành',collection:'Bộ sưu tập',price:'Tổng giá',history:'Xem thay đổi'},groups=['Tất cả','Chương mới','Tập mới','Sắp phát hành','Mở đặt trước','Tin chính thức'],tabs=['Tổng quan','Manga','Anime','Ấn phẩm Nhật','Ấn phẩm Anh','Ấn phẩm Việt','Lịch phát hành','Nguồn','Tổng giá','Đối chiếu'],states=['Đã có','Muốn mua','Đang tìm']
+let mode='home',name='',tab=0,group=0,f={},filters=false,limit=10,data={},S={},all=[],today='',timer
+const date=d=>d?d.slice(0,10).split('-').reverse().join('/'):'Chưa rõ',time=t=>new Date(t).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'}),link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`,unique=a=>[...new Set(a)],normalize=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').replace(/[\s.-]/g,''),idx=d=>all.indexOf(d),isbn=d=>String(d.isbn||'').replace(/-/g,''),sale=d=>d.kind==='Gáy DMP'?[]:S.sales.filter(x=>x.isbn===isbn(d)&&d.market===x.market),active=x=>x.status==='Đang bán'&&today<=new Date(Date.parse(x.checked)+7*86400000).toISOString().slice(0,10),future=d=>d.date>today,status=d=>d.unverified?'Cần xác minh':!d.date?'Chưa rõ ngày':future(d)?d.preorder?groups[4]:'Đã công bố':d.format?'Đã phát hành':'Đã đăng'
+function binding(n,d){
+let k=n.split(' ')[0].toLowerCase()
+if(!d?.format)return [[data.images[k+1]].filter(Boolean),'']
+let ref=d.kind==='Gáy DMP', label=ref?'Bìa Mỹ · chưa rõ gáy':d.caption||''
+if(ref)d=all.find(x=>x.series===n&&x.market==='US'&&x.kind==='Bản thường'&&+x.vol===+d.vol)||d
+let s=isbn(d), urls=[d.cover]
+if(d.kind==='Bìa biến thể')return [urls.filter(Boolean),label]
+if(s&&/^97[89]\d{10}$/.test(s)){
+let m=s.slice(3,12),ch=(11-[...m].reduce((a,v,i)=>a+v*(10-i),0)%11)%11,ten=m+(ch===10?'X':ch)
+urls.push(data.images[s])
+if(d.market==='JP')urls.push('https://tshop.r10s.jp/book/cabinet/'+s.slice(-4)+'/'+s+'_1_2.jpg')
+else if(n==='Vagabond')urls.push('https://dw9to29mmj727.cloudfront.net/products/'+ten+'.jpg')
+else urls.push('https://images.penguinrandomhouse.com/cover/700jpg/'+s,'https://images1.penguinrandomhouse.com/cover/'+s,'https://cdn2.penguin.com.au/covers/original/'+s+'.jpg')
+if(s.startsWith('978'))urls.push('https://m.media-amazon.com/images/P/'+ten+'.'+(d.market==='JP'?'09':'01')+'.L.jpg')
+urls.push('https://covers.openlibrary.org/b/isbn/'+s+'-M.jpg?default=false')
+}
+return [Array.from(new Set(urls.filter(Boolean))),label]
+}
+function jacketCheck(img,ok){
+let p=img.parentNode
+if(!ok||img.naturalWidth<45||img.naturalHeight<60||img.src.includes("noimage")){
+let q=JSON.parse(img.dataset.more)
+if(q.length){img.src=q.shift();img.dataset.more=JSON.stringify(q);return}
+img.remove();p.dataset.state='missing';p.title='Chưa có bìa xác minh được';p.querySelector('span').textContent='Chưa có bìa'
+}else{
+p.dataset.state=p.querySelector('em')?'ref':'ok';p.querySelector('span').hidden=true
+}
+if(p.closest('#jackets'))countJackets()
+}
+function thumb(n,d,big=false,eager=false){
+let [urls,cap]=binding(n,d),url=urls.shift(),title=esc(d?.title||n)
+return `<div class="thumb ${n==='Berserk'?'B':n.slice(0,2)} ${big?'big':''}" data-state="${url?'wait':'missing'}" title="${esc(cap||d?.title||n)}"><span style="font:600 11px/1.4 system-ui;padding:4px;text-align:center">${url?'Đang tải…':'Chưa có bìa'}</span>${url?`<img loading="${eager?'eager':'lazy'}" decoding="async" referrerpolicy="no-referrer" data-more="${esc(JSON.stringify(urls))}" src="${esc(url)}" alt="${title}" onerror="jacketCheck(this,false)" onload="jacketCheck(this,true)">${cap?`<em style="position:absolute;bottom:0;text-align:center;background:#17191de6;color:white;font:600 10px/1.3 system-ui;padding:3px;width:100%">${esc(cap)}</em>`:''}`:''}</div>`
+}
+function countJackets(){if(!$('jfilter'))return;
+let a=[...document.querySelectorAll('#jackets .thumb')], stats={ok:0,ref:0,missing:0,wait:0},f=$('jfilter').value
+for(let p of a){let s=p.dataset.state;stats[s]++;p.parentNode.style.display=f&&s!==f?'none':''}
+$('jcount').textContent=a.length+' mục · '+stats.ok+' ảnh bìa tải được · '+stats.ref+' ảnh tham khảo · '+stats.missing+' thiếu ảnh · '+stats.wait+' đang tải'
+}
+function gallery(){
+let a=all.filter(d=>d.format&&(!name||d.series===name)).sort((a,b)=>a.series.localeCompare(b.series)||a.market.localeCompare(b.market)||a.kind.localeCompare(b.kind)||a.vol-b.vol)
+setTimeout(countJackets,0)
+return `<button class="text" onclick="go('home')">← Trang chủ</button><h2>Thư viện bìa</h2><div class="actions">${['',...names].map(n=>`<button class="btn" onclick="go('gallery','${n}')">${n||'Tất cả'}</button>`).join('')}<select id="jfilter" aria-label="Lọc ảnh" onchange="countJackets()"><option value="">Mọi trạng thái</option><option value="missing">Thiếu ảnh</option><option value="ref">Ảnh tham khảo</option><option value="ok">Có ảnh bìa</option></select></div><p id="jcount"></p><p>Chọn một cuốn để xem nguồn. Ảnh tra theo ISBN có thể khác lần in. Với bản DMP, ảnh bản Mỹ cùng tập chỉ dùng để đối chiếu tranh bìa.</p><div class="volumes" id="jackets">${a.map(d=>`<button class="volume" onclick="openItem(${idx(d)})">${thumb(d.series,d,false,true)}<b>${esc(d.title)}</b><small>${d.market} · ${esc(d.kind)}</small></button>`).join('')}</div>`
+}
+function toast(t){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,5500)}
+async function load(){
+try{data=await(await fetch('/api')).json();S=data.state;all=S.catalog;today=data.today;render();if(data.error)toast(data.error)}catch(e){$('app').innerHTML='<button onclick="load()">Tải lại danh mục</button>';console.error(e)}
+}
+async function action(act,id,value){
+try{let r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({act,id,value})});if(!r.ok)throw Error();let a=await r.json();await load();toast(a.message||'Đã lưu thay đổi')}catch{toast('Chưa lưu được. Vui lòng thử lại.')}
+}
+function go(m,n='',t=0){resetBooks();mode=m;name=n;tab=t;excluded.clear();group=0;limit=10;f={};filters=m==='calendar';$('suggest').hidden=true;$('query').value='';$('modal').close();render();window.scrollTo(0,0)}
+function search(){
+let q=normalize($('query').value),a=names.filter(n=>normalize(n+' '+info[n].slice(0,3).join(' ')+' '+info[n][7]).includes(q)),b=q?all.filter(d=>normalize([d.title,d.code,d.isbn,d.kind,d.note,d.publisher,reference.find(x=>x.id===referenceId(d))?.title].join(' ')).includes(q)):[]
+$('suggest').innerHTML=a.map(n=>`<button class="suggestion" onclick="go('profile','${n}')">${thumb(n)}<div>${n} · ${info[n][0]}<small>${info[n][1]} · ${info[n][2]}</small></div></button>`).join('')+sets(b).slice(0,12).map(v=>v.length>1?`<button class="suggestion" onclick="showLine(${idx(v[0])})">${esc(groupLabel(v[0]))} · ${v[0].market} · ${v.length} tập</button>`:`<button class="suggestion" onclick="openItem(${idx(v[0])})">${esc(v[0].title)} · ${v[0].market} · ${v[0].format||v[0].kind}</button>`).join('')||'Chưa tìm thấy trong 3 bộ đã lập chỉ mục.'
+$('suggest').hidden=false
+}
+$('lens').innerHTML=icon('search',23)
+$('query').oninput=$('query').onfocus=search
+$('query').onkeydown=e=>{if(e.key==='Enter')$('suggest').querySelector('button')?.click();if(e.key==='Escape')$('suggest').hidden=true}
+document.onclick=e=>{if(!e.target.closest('.search'))$('suggest').hidden=true}
+document.onkeydown=e=>{if(e.key==='/'&&!$('modal').open&&e.target.tagName!=='INPUT'){e.preventDefault();($('bookQuery')||$('query')).focus()}}
+$('quick').innerHTML=names.map(n=>`<button onclick="go('profile','${n}')">${n}</button>`).join('')
+function follow(n,long=false){let yes=S['f'+n];return `<button class="${long?'btn':'square'} ${yes?'yes':''}" title="${yes?'Bỏ theo dõi':'Theo dõi bộ truyện'} ${n}" onclick="action('follow','${n}',${!yes})">${icon(yes?'yes':'add')}${long?yes?'Đang theo dõi':'Theo dõi bộ truyện':''}</button>`}
+function shelf(a){return a.map(n=>`<div class="row">${thumb(n)}<div class="copy"><button onclick="go('profile','${n}')">${n}</button><small>${info[n][1]}</small></div>${follow(n)}</div>`).join('')}
+function row(d){
+let i=idx(d),n=d.series
+return `<div class="row">${thumb(n,d)}<div class="copy"><button onclick="openItem(${i})">${esc(d.format?d.title:n+' · '+d.title)}</button><small>${d.kind} ${d.format?'· '+d.format:''} · ${markets[d.market]} · Tiếng ${lang(d.market)}</small><small>${link(d.url,d.publisher)}${S['s'+d.id]?' · '+S['s'+d.id]:''}</small></div><div class="when"><span class="badge ${future(d)?'pre':''}">${status(d)}</span><small>${date(d.date)}</small></div>${d.format?`<button class="square ${S['s'+d.id]?'yes':''}" onclick="openItem(${i})" title="Lưu vào bộ sưu tập">${icon(S['s'+d.id]?'yes':'save')}</button>`:''}</div>`
+}
+function switcher(list,sel,fn){return `<div class="tabs">${list.map((x,i)=>`<button class="${sel===i?'on':''}" onclick="${fn}(${i})">${x}</button>`).join('')}</div>`}
+function setGroup(i){group=i;limit=10;render()}
+function select(k,t,a){return `<select aria-label="${t}" onchange="f['${k}']=this.value;limit=10;render()"><option value="">${t}</option>${a.map(v=>`<option ${f[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select>`}
+function controls(){return `<div class="filters">${name?'':select('series','Bộ truyện',names)}${select('language','Ngôn ngữ',['Nhật','Anh','Việt'])}${select('country','Thị trường',Object.values(markets))}${select('publisher','Nhà xuất bản',unique(all.map(d=>d.publisher).filter(Boolean)))}${select('kind','Loại ấn phẩm',unique(all.map(d=>d.kind)))}${select('state','Trạng thái',unique(all.map(status)))}<input type="date" aria-label="Ngày phát hành" value="${f.date||''}" onchange="f.date=this.value;render()">${select('watch','Theo dõi',['Đang theo dõi'])}${mode==='collection'?select('save','Sưu tầm',states):''}<button class="text" onclick="f={};render()">Xóa lọc</button></div>`}
+function filtered(a){return a.filter(d=>Object.entries(f).every(([k,v])=>!v||({...d,language:lang(d.market),country:markets[d.market],state:status(d),watch:S['f'+d.series]?'Đang theo dõi':'',save:S['s'+d.id]})[k]===v))}
+
+function groupKey(d){
+ if(!d.format)return d.id
+ let line=d.kind
+ if(d.kind==='Booklet'&&d.series==='Vinland Saga')line+=d.title.includes('SEASON 2')?' · Mùa 2':' · Mùa 1'
+ else if(!d.vol&&!['My Best Remix','Young Animal Remix','Kodansha Platinum Comics','Ngoại truyện','Bessatsu Berserk','Sách kèm đĩa','Young Animal đặc san'].includes(line))return d.id
+ return [d.series,d.market,d.publisher,line].join('|')
+}
+function volumes(a){
+ return a.slice().sort((x,y)=>x.vol&&y.vol?x.vol-y.vol:(x.title.match(/Remix (\d+)/)?.[1]||0)-(y.title.match(/Remix (\d+)/)?.[1]||0)||(x.date||'').localeCompare(y.date||'')||x.title.localeCompare(y.title,'ja',{numeric:true}))
+}
+function sets(a){return Object.values(Object.groupBy(a,groupKey)).map(volumes)}
+function groupLabel(d){return d.series+' · '+(d.kind==='Ngoại truyện'&&d.series==='Vinland Saga'?'Ngoại truyện Ylva':d.kind==='Booklet'?groupKey(d).split('|').at(-1):d.kind)}
+function cards(v){
+ return `<div class="volumes">${v.map((x,j)=>`<button class="volume" title="${esc(x.title)}" onclick="openItem(${idx(x)})">${thumb(x.series,x)}<b>${x.vol?'Tập '+x.vol:esc(x.title)}</b><small>${S['s'+x.id]||status(x)}</small><small>${priceText(x)}</small></button>`).join('')}</div>`
+}
+function groupedRow(v){
+ let d=v[0],owned=v.filter(x=>S['s'+x.id]==='Đã có').length,uncertain=v.filter(x=>x.unverified).length,soon=v.filter(future).length
+ if(!d.format||v.length===1&&!d.vol)return row(d)
+ return `<details class="edition"><summary>${thumb(d.series,d)}<div class="copy"><b>${esc(groupLabel(d))}</b><small>${markets[d.market]} · ${esc(d.publisher)} · ${moneyHTML(sumCost(v).label,sumCost(v).by)}${sumCost(v).known<v.length&&sumCost(v).known?` (${sumCost(v).known}/${v.length} có giá)`:""}</small><small>${[owned?owned+' đã có':'',soon?soon+' sắp ra':'',uncertain?uncertain+' cần xác minh':''].filter(Boolean).join(' · ')}</small></div><span class="badge">${v.length} tập</span><i></i></summary>${cards(v)}</details>`
+}
+function catalogue(a,paged=false){
+ if(!a.length)return '<p class="empty">Chưa tìm thấy mục phù hợp.</p>'
+ let items=sets(a).sort((v,w)=>Number(!!w[0].vol)-Number(!!v[0].vol)||w.length-v.length)
+ return `<div class="summaryCount">${items.length} ấn phẩm · ${a.length} cuốn trong danh mục</div>`+items.slice(0,paged?limit:items.length).map(groupedRow).join('')+(paged&&items.length>limit?'<button class="btn" onclick="limit+=25;render()">Xem thêm ấn phẩm</button>':'')
+}
+function showLine(i){
+ const d=all[i],v=volumes(all.filter(x=>groupKey(x)===groupKey(d)))
+ $('suggest').hidden=true
+ $('modal').innerHTML=`<div class="line"><h3>${esc(groupLabel(d))} · ${v.length} tập</h3><button aria-label="Đóng" onclick="$('modal').close()">${icon('close')}</button></div><small>${esc(d.publisher)} · ${markets[d.market]}</small>${cards(v)}`
+ $('modal').showModal();$('modal').scrollTop=0
+}
+if(document.addEventListener)document.addEventListener('pointerdown',e=>{
+ if(e.button!==0||!e.isPrimary||matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ const fx=document.createElement('span')
+ fx.className='clickInk'
+ fx.style.left=e.clientX+'px';fx.style.top=e.clientY+'px'
+ const host=document.querySelector('dialog[open]')||document.body
+ host.append(fx)
+ fx.addEventListener('animationend',()=>fx.remove(),{once:true})
+ setTimeout(()=>fx.remove(),650)
+},{capture:true,passive:true})
+
+function list(a,feed=false){
+a=filtered(a).filter(d=>!feed||d.date?.length===10&&!d.unverified).filter(d=>!feed||[true,d.kind===groups[1],d.format&&!future(d),future(d),future(d)&&d.preorder,d.kind===groups[5]][group])
+a.sort((x,y)=>!x.date||!y.date?Number(!!y.date)-Number(!!x.date):future(x)!==future(y)?future(x)?-1:1:future(x)?x.date.localeCompare(y.date):y.date.localeCompare(x.date))
+if(!feed)return catalogue(a,true)
+if(mode==='home'&&group===0&&!Object.values(f).some(Boolean)){
+ let rows=Object.values(Object.groupBy(a,groupKey))
+ return rows.slice(0,limit).map(items=>{
+ let x=items[0],line=all.filter(y=>groupKey(y)===groupKey(x))
+ if(line.length===1)return row(x)
+ return `<details class="edition"><summary>${thumb(x.series,x)}<div class="copy"><b>${esc(groupLabel(x))}</b><small>${markets[x.market]} · Tiếng ${lang(x.market)} · ${esc(x.publisher)}</small><small>${x.vol?'Tập '+x.vol:esc(x.title)} · ${status(x)} · ${date(x.date)}</small></div><span class="badge">${line.length} tập</span><i></i></summary>${cards(volumes(line))}</details>`
+ }).join('')+(rows.length>limit?'<button class="btn" onclick="limit+=25;render()">Xem thêm</button>':'')||'<p class="empty">Chưa tìm thấy mục phù hợp.</p>'
+}
+return a.length?a.slice(0,limit).map(row).join('')+(a.length>limit?`<button class="btn" onclick="limit+=25;render()">Xem thêm (${a.length-limit})</button>`:''):'<p class="empty">Chưa tìm thấy mục phù hợp.</p>'
+}
+function feed(a){return `<section class="feed"><div class="line"><h2>${mode==='home'?'Mới cập nhật':'Lịch phát hành'}</h2><button class="btn" onclick="filters=!filters;render()">${icon('filter')}Bộ lọc ${Object.values(f).filter(Boolean).length||''}</button></div>${switcher(groups,group,'setGroup')}${filters?controls():''}${list(a,true)}</section>`}
+function openItem(i){
+$('suggest').hidden=true
+let d=all[i],n=d.series,offers=sale(d),b=S['r'+n]?.books?.[isbn(d)]?.date
+let ad=x=>`<p>${link(x.url,x.title)} · Giá rao ${priceText(x)}<small>${x.condition} · ${x.status} · ${date(x.checked)}</small></p>`
+let other=all.filter(x=>x!==d&&x.series===n&&((d.vol&&covers(x).some(v=>covers(d).includes(v)))||(d.isbn&&d.isbn===x.isbn)))
+$('modal').innerHTML=`<div class="line"><button class="text" onclick="go('profile','${n}')">${n} · ${info[n][0]}</button><button aria-label="Đóng" onclick="$('modal').close()">${icon('close')}</button></div><div class="profile">${thumb(n,d,true)}<div><h3>${esc(d.title)}</h3><small>${d.kind} · ${markets[d.market]} · Tiếng ${lang(d.market)}</small><small>${status(d)} · ${date(d.date)}</small>${link(d.url,d.publisher)}${d.artSource?' · '+link(d.artSource,'Đối chiếu bìa'):d.cover?' · '+link(d.cover,'Ảnh nguồn'):''}</div></div>${d.format?`<div class="detail">${d.unverified?'<b>Cần xác minh · Chưa tính vào tổng tập</b>':''}<p>${d.format} · ${d.isbn?'ISBN '+d.isbn+(d.code?' · Mã '+d.code:''):d.code||'Chưa rõ mã'}</p>${esc(d.note).replace(/USD 18\.99/g,()=>priceText({price:"USD 18.99"}))}${d.market==="VN"?vietnam(n):""}${d.source2?link(d.source2,' · Nguồn bổ sung'):''}<p>Giá bìa / niêm yết · ${priceText(d)}<small>Kiểm tra 12/12/2026 · Tồn kho NXB chưa xác minh</small></p>${comparison(d)}${d.secondaryUrl?link(d.secondaryUrl,'Đối chiếu nguồn thứ hai'):''}${b&&b!==d.date.replaceAll('-','')?`<p>openBD ghi ${esc(b)}. Ưu tiên ngày trên trang nhà xuất bản.</p>`:''}<label>Bộ sưu tập<select onchange="$('modal').close();action('save',all[${i}].id,this.value)">${['',...states].map(x=>`<option value="${x}" ${S['s'+d.id]===x?'selected':''}>${x||'Chưa lưu'}</option>`).join('')}</select></label><hr><small>Đối chiếu theo ISBN. Cần kiểm tra ảnh gáy khi nhiều biến thể dùng chung mã.</small><b>Tin rao đồ cũ · ${offers.filter(active).length} đang bán</b>${offers.filter(active).map(ad).join('')||'<small>Chưa có tin còn hiệu lực được xác minh.</small>'}${offers.some(x=>!active(x))?`<details><summary>Hết hiệu lực hoặc quá 7 ngày chưa kiểm tra</summary>${offers.filter(x=>!active(x)).map(ad).join('')}</details>`:''}${other.length?`<details><summary>Các bản cùng nội dung hoặc ISBN</summary>${other.map(row).join('')}</details>`:''}</div>`:''}`
+$('modal').showModal();$('modal').scrollTop=0
+}
+
+function covers(d){
+if(!d.vol||d.kind==='Truyện kỳ Mỹ')return []
+let size=['Deluxe','VIZBIG','Definitive Edition'].includes(d.kind)?3:d.series==='Vinland Saga'&&lang(d.market)==='Anh'?2:1
+return Array.from({length:size},(_,i)=>(d.vol-1)*size+i+1).filter(v=>v<=(d.series==='Vinland Saga'?29:d.series==='Berserk'&&size===3?41:99))
+}
+function manga(a){
+let books=a.filter(d=>d.vol),by=Object.groupBy(books,d=>[d.market,d.kind,d.format].join(' · '))
+return `<h3>Lịch sử xuất bản</h3><p class="muted">Chọn một dòng để xem cả các bản cũ. Chỉ ghi ngừng in khi có nguồn xác nhận.</p>${bookList()}<details class="more"><summary>Thống kê theo dòng ấn bản</summary><p class="muted">Tính theo số cuốn của từng dòng. Bản đang đặt trước nằm trong số đã công bố chưa ra mắt. Loại các đầu mối cần xác minh.</p><div class="scroll"><table><tr><th>Dòng</th><th>Đã ra</th><th>Đã công bố, chưa ra</th><th>Đặt trước</th></tr>${Object.entries(by).map(([k,v])=>`<tr><td>${k}</td>${[x=>!future(x),future,x=>future(x)&&x.preorder].map(fn=>`<td>${unique(v.filter(x=>!x.unverified&&x.date&&fn(x)).map(x=>x.vol)).length}</td>`).join('')}</tr>`).join('')}</table></div>
+</details><details class="more"><summary>Đối chiếu theo tập Nhật</summary><small>Quy đổi bản gộp theo thứ tự tập, có thể chênh lệch phụ lục. Dấu — chỉ phần chưa có dữ liệu.</small><div class="scroll"><table><tr><th>Tập</th><th>Nhật</th><th>Anh</th><th>Việt</th></tr>${Array.from({length:Math.max(...books.filter(x=>x.market==='JP').map(x=>x.vol))},(_,i)=>`<tr><td>${i+1}</td>${['Nhật','Anh','Việt'].map(l=>`<td>${books.filter(x=>lang(x.market)===l&&covers(x).includes(i+1)).map(x=>`<button onclick="openItem(${idx(x)})">${x.market} · ${x.kind} ${x.vol}${x.unverified?' (?)':''}</button>`).join('')||'—'}</td>`).join('')}</tr>`).join('')}</table></div></details>`
+}
+function setTab(i){resetBooks();tab=i;excluded.clear();group=0;limit=10;filters=false;f={};render();document.querySelector('.sections [aria-expanded=true]')?.scrollIntoView({block:'nearest',inline:'center'})}
+function source(a){
+let r=S['r'+name]||{},m=r.meta
+return `<h3>Đã rà soát</h3><p>Danh mục gốc · 12/12/2026. Lần thử cập nhật API gần nhất · ${r.at?time(r.at):'Chưa chạy'}.</p>${['JP','US','UK','VN'].map(k=>{let b=a.filter(x=>x.market===k);return `<details><summary>${markets[k]} · ${sets(b.filter(x=>x.format)).length} ấn phẩm</summary>${unique(b.map(x=>new URL(x.url).hostname)).join(', ')}<p>${unique(b.map(x=>x.kind)).join(', ')||'Chưa tìm thấy · '+link('https://inori.live/manga','Inori')}</p>${b.map(x=>`<p>${link(x.url,x.title)} ${x.unverified?' · Cần xác minh':''} ${x.secondaryUrl?link(x.secondaryUrl,'Đối chiếu'):''}</p>`).join('')}</details>`}).join('')}
+<p>Jikan / MyAnimeList · ${esc(r.jikan||'Chưa chạy')}. openBD · ${esc(r.open||'Chưa chạy')}.</p>${m?`<p>${link(m.url,'MyAnimeList')} · ${time(m.at)} · ${esc(m.status)} · ${m.chapters??'Chưa rõ số'} chương · ${m.volumes??'Chưa rõ số'} tập</p>${m.related.map(x=>`<p>${esc(x.relation)} · ${x.entry.map(y=>link(y.url,y.name)).join(', ')}</p>`).join('')}`:''}
+<p>Ưu tiên nhà xuất bản khi ngày khác cơ sở dữ liệu. Đối chiếu trong chi tiết mỗi cuốn.</p>
+<p>Chưa kiểm tra được nguồn tự động cho tin tạp chí, giá, tồn kho và chợ cũ. Tin AbeBooks được ghi nhận thủ công. Chưa kết nối NDL, BookWalker, Amazon, Rakuten, Animate, Mercari, Mandarake, Suruga-ya, Yahoo! Auctions, WorldCat, eBay, Fahasa, Tiki, Shopee và Chợ Tốt.</p>
+<p>Còn thiếu dữ liệu về các thị trường Anh ngữ khác, tái bản, bìa biến thể, sách tặng, box set, sự kiện và ấn bản ngừng in. “Chưa tìm thấy” không xác nhận rằng tác phẩm chưa từng được xuất bản.</p>`
+}
+
+const fileRates={JPY:172,USD:26400,GBP:35000,VND:1}
+const profileNotes={
+ 'Berserk':{
+  facts:'43 tập Nhật • Tập 43 ra ngày 29/08/2025 • Lịch đăng không đều',
+  team:'Kentaro Miura sáng tác và minh họa đến tập 41. Từ tập 42, Studio Gaga phụ trách phần vẽ dưới sự giám sát của Kouji Mori. Hakusensha đăng truyện trên Young Animal.',
+  genre:'Kỳ ảo đen tối, hành động, phiêu lưu',
+  circulation:'Theo thông cáo ngày 03/03/2026, có 70 triệu bản lưu hành trên toàn thế giới. Riêng bản Anh đã vượt 10 triệu bản. Đây là số bản lưu hành, không phải doanh thu.',
+  source:'https://prtimes.jp/main/html/rd/p/000002273.000046848.html',credit:'Thông cáo của Hakusensha',
+  anime:'Kenpū Denki Berserk (1997), ba phim Golden Age (2012–2013), hai mùa truyền hình (2016–2017) và Memorial Edition (2022).',
+  collect:'Nếu chỉ muốn đọc đủ nội dung, bản lẻ tiếng Anh đã tới tập 43. Deluxe 14 dừng ở tập 41 và kèm guidebook. Mua thêm tập lẻ 42–43 giúp tránh mua trùng phần đầu. Các bản đặc biệt và bìa thay thế phù hợp khi muốn sưu tầm biến thể.',
+  caveat:'Bảng tính gồm cả Giganto Maxia, một truyện độc lập của Miura. Giá các phụ trương bán lại và số booklet kèm đĩa vẫn có phần ước tính.'},
+ 'Vinland Saga':{
+  facts:'Hoàn thành • 220 chương • 29 tập Nhật',
+  team:'Makoto Yukimura viết và vẽ. Bộ truyện khởi đăng năm 2005 trên Weekly Shōnen Magazine rồi chuyển sang Monthly Afternoon. Chương cuối đăng ngày 25/07/2025, tập cuối ra ngày 22/09/2025.',
+  genre:'Lịch sử, hành động, chính kịch, phiêu lưu',
+  circulation:'Trang anime công bố mốc hơn 7 triệu bản lưu hành. Đây là mốc lịch sử, chưa cập nhật theo lần in cuối.',
+  source:'https://vinlandsaga.jp/original/',credit:'Trang nguyên tác của anime',
+  anime:'WIT Studio thực hiện mùa 1 năm 2019. MAPPA thực hiện mùa 2 năm 2023. Mỗi mùa gồm 24 tập, ngoài ra còn có phim ngắn bổ sung.',
+  collect:'Bản Afternoon KC gồm đủ 29 tập. Hai tập Shōnen Magazine năm 2005 là dòng in trước, không phải phần tiếp theo. Bản tiếng Anh bìa cứng gộp thành 15 cuốn. Deluxe gộp theo nhóm ba tập và vẫn đang được phát hành.',
+  caveat:'Bộ chính đã kết thúc. Khi đối chiếu sách ăn theo, cần phân biệt Staff Book, Animation Works và các booklet của từng mùa.'},
+ 'Vagabond':{
+  facts:'Tạm ngừng từ năm 2015 • 37 tập Nhật • Chưa có lịch trở lại được xác nhận',
+  team:'Takehiko Inoue viết và vẽ từ năm 1998 cho tạp chí Morning. Câu chuyện dựa trên tiểu thuyết Miyamoto Musashi của Eiji Yoshikawa.',
+  genre:'Lịch sử, võ thuật, chính kịch • Độc giả seinen',
+  circulation:'Hơn 82 triệu bản in toàn cầu theo số liệu công bố năm 2015. Chưa dùng con số này làm tổng hiện tại.',
+  source:'https://www.crunchyroll.com/pl/news/latest/2015/1/29/takehiko-inoues-vagabond-manga-returns-after-one-year-hiatus',credit:'Crunchyroll News · 2015',
+  anime:'Chưa tìm thấy anime chính thức chuyển thể trực tiếp từ manga của Inoue. Các phim khác về Miyamoto Musashi không mặc nhiên là chuyển thể của Vagabond.',
+  collect:'VIZBIG 1–12 tương ứng các tập Nhật 1–36. Để đọc tới hết phần đã đóng tập, cần thêm tập lẻ 37. Dòng Definitive Edition là một cách đóng quyển khác. Sumi tập trung vào tranh mực, Water tập trung vào tranh màu.',
+  caveat:'Bản Lãng Khách được nhắc trong nguồn Việt chưa trọn bộ. Giá tập lẻ đời đầu và artbook tiếng Anh trong dự toán là ước tính, chưa phản ánh tình trạng từng cuốn.'}
+}
+const codeRef={'9784757206472':84,'9784592144809':85,'9784592731382':88,'9784592731528':88,'9784592731696':88,'9784592161011':89,'9784904835777':91,'9784904835784':91,'9784592731573':92,'9784592105039':94,'9781506707068':97,'9781506709390':98,'9784065163849':184,'9784063646726':194,'9784063646733':195,'9781421520575':199,'9781421520582':199}
+function referenceId(d){
+ if(!d.format)return 0
+ if(d.code==='WO6128')return 101
+ if(codeRef[d.isbn])return codeRef[d.isbn]
+ let k=d.kind,j=d.market==='JP'
+ if(d.market==='VN')return d.series==='Berserk'?100:200
+ if(d.series==='Berserk'){
+ if(k==='Bản đặc biệt')return 40+d.vol
+ if(k==='Bản thường')return j?80:95
+ if(k==='Cùng tác giả')return j?87:99
+ if(d.title.includes('THE ARTWORK OF BERSERK'))return 86
+ return ({'Young Animal Remix':90,'My Best Remix':93,'Deluxe':96,'Bessatsu Berserk':102,'Sách nhân vật':103,'Young Animal đặc san':104,'Sách kèm đĩa':105})[k]||0
+ }
+ if(d.series==='Vinland Saga')return k==='Bản thường'?(j?183:189):({'Kodansha Comics':185,'Ngoại truyện':186,'Staff Book':187,'Kodansha Platinum Comics':188,'Deluxe':190,'Booklet':192})[k]||0
+ return k==='Bản thường'?(j?193:198):({'VIZBIG':196,'Definitive Edition':197})[k]||0
+}
+const fileVnd=r=>Math.round(r.count*r.amount*fileRates[r.currency])
+const vndText=x=>Math.round(x).toLocaleString('vi-VN')+' ₫'
+const refSum=rows=>rows.reduce((s,r)=>s+fileVnd(r),0)
+const sourcePrice=(amt,cur)=>amt.toLocaleString('vi-VN',{maximumFractionDigits:2})+' '+cur
+function refPrice(r){
+ let unitLabel=r.basis==='Giá cả dòng'?'trọn dòng':r.basis||'mục'
+ return !r.count?'Chưa tính chi phí':(r.count>1?r.count+' × ':'')+sourcePrice(r.amount,r.currency)+' '+unitLabel+(r.gbp?' · Anh quốc '+r.gbp+' GBP/tập':'')
+}
+function budgetSnapshot(n){
+ const rows=reference.filter(x=>!n||x.series===n)
+ return `<div class="snapshot"><small>Dự toán ngày 10/12/2026 · ${rows.length} dòng đối chiếu</small><h2>${vndText(refSum(rows))}</h2><div class="parts">${['Nhật','Anh','Việt'].map(l=>`<div><small>Bản ${l}</small><b>${vndText(refSum(rows.filter(x=>x.language===l)))}</b></div>`).join('')}</div><small>Tỷ giá cố định trong bảng tính · 1 JPY = 172 ₫ · 1 USD = 26.400 ₫ · 1 GBP = 35.000 ₫. Giá Anh quốc chỉ để so sánh. Dự toán có cả giá ước tính và giá sách cũ, chưa tính vận chuyển hay thuế nhập khẩu.</small></div>`
+}
+function guide(n){
+ let x=profileNotes[n]
+ return `<b>${x.facts}</b><details class="guide"><summary>Hồ sơ tác phẩm</summary><p>${x.team}</p><p>${x.genre}</p><h4>Lượng phát hành</h4><p>${x.circulation} ${link(x.source,x.credit)}</p><h4>Anime</h4><p>${x.anime}</p><h4>Gợi ý sưu tầm</h4><p>${x.collect}</p><p class="muted">${x.caveat}</p><button class="btn solid" onclick="setTab(9)">Đối chiếu ấn phẩm và chi phí</button></details>`
+}
+function refEntry(r){
+ const matches=all.filter(x=>referenceId(x)===r.id)
+ let amounts=sumCost(matches.filter(x=>x.market!=='UK'))
+ return `<details class="refentry"><summary><div class="copy"><b>${esc(r.title)}</b><small>${esc(r.publisher)} · ${esc(r.status)}</small></div><div class="costright"><b>${vndText(fileVnd(r))}</b><small>${esc(r.confidence)}</small></div></summary>
+ <div class="refbody"><b>Dự toán gốc</b><p>${esc(refPrice(r))}</p>${r.note?`<p>${esc(r.note)}</p>`:''}
+ ${r.delta?`<p class="delta">${esc(r.delta)}</p>`:''}
+ ${matches.length?`<b>Đối chiếu với danh mục</b><small>${matches.length} mục liên quan · ${moneyHTML(amounts.label,amounts.by)}${amounts.known?' theo giá có sẵn':''}. Bấm từng cuốn để xem nguồn.</small>${cards(volumes(matches))}`:'<p>Chưa tìm thấy bản in có nguồn xác nhận.</p>'}</div></details>`
+}
+function audit(n){
+ let a=reference.filter(r=>r.series===n)
+ return `<h3>Đối chiếu ấn phẩm · ${n}</h3><p>Chọn từng dòng để xem số lượng, đơn giá, tình trạng trong tài liệu và nguồn của từng cuốn. Mức độ xác minh ở cột phải là đánh giá trong bảng tính ngày 10/12/2026.</p>${budgetSnapshot(n)}
+ <p class="muted">Bản đối chiếu giữ nguyên số liệu gốc để kiểm tra. Nút VNĐ dùng tỷ giá hiện tại cho giá trong danh mục. Hai phần không cộng vào nhau.</p>
+ ${['Nhật','Anh','Việt'].map(l=>{let a1=a.filter(r=>r.language===l);return `<div class="refheading"><h3>Bản ${l}</h3><b>${vndText(refSum(a1))}</b></div>${a1.map(refEntry).join('')}`}).join('')}
+ <details class="more"><summary>Các mục ngoài bảng chi phí</summary>${catalogue(all.filter(d=>d.format&&d.series===n&&!referenceId(d)))}</details>`
+}
+function comparison(d){
+ const r=reference.find(x=>x.id===referenceId(d))
+ if(!r)return ''
+ return `<details class="itemcompare"><summary>Đối chiếu dự toán ngày 10/12/2026</summary><p>${esc(r.title)}</p><p>${esc(refPrice(r))} · ${esc(r.confidence)}</p><small>${esc(r.status)} · Tổng cả dòng ${vndText(fileVnd(r))}</small>${r.delta?`<p>${esc(r.delta)}</p>`:''}</details>`
+}
+
+let queryBooks='', bookKind='', bookMarket='',bookOrder='',folded=false,bookLimit=10
+function resetBooks(){queryBooks=bookKind=bookMarket=bookOrder='';bookLimit=10;folded=false}
+function profileNav(){
+ return '<div class="sections">'+tabs.map((t,i)=>`<button aria-controls="panel" aria-expanded="${i===tab&&!folded}" onclick="if(tab===${i})togglePanel();else setTab(${i})">${t}<i></i></button>`).join('')+'</div>'
+}
+function togglePanel(){
+ folded=!folded
+ $('panel').hidden=folded
+ document.querySelectorAll('.sections button')[tab].setAttribute('aria-expanded',String(!folded))
+}
+function bookSource(){
+ return all.filter(d=>d.series===name&&d.format&&(tab===0?!d.vol:tab===1||lang(d.market)===['Nhật','Anh','Việt'][tab-3]))
+}
+function bookList(){
+ const a=bookSource()
+ const options=(arr,v)=>unique(arr).filter(Boolean).sort((a,b)=>a.localeCompare(b,'vi')).map(x=>`<option ${x===v?'selected':''}>${esc(x)}</option>`).join('')
+ return `<div class="filters bookTools"><label>${icon('search')}<input type="search" id="bookQuery" placeholder="Tên, số tập, ISBN, NXB…" aria-label="Tìm ấn phẩm" value="${esc(queryBooks)}" oninput="queryBooks=this.value;updateBooks()"></label>
+ <select aria-label="Loại ấn phẩm" onchange="bookKind=this.value;updateBooks()"><option value="">Mọi loại</option>${options(a.map(d=>d.kind),bookKind)}</select>
+ ${unique(a.map(d=>d.market)).length>1?`<select aria-label="Thị trường" onchange="bookMarket=this.value;updateBooks()"><option value="">Mọi thị trường</option>${options(a.map(d=>markets[d.market]),bookMarket)}</select>`:''}
+ <select aria-label="Sắp xếp" onchange="bookOrder=this.value;updateBooks()"><option value="">Theo bộ</option><option value="new" ${bookOrder==='new'?'selected':''}>Mới nhất</option><option value="az" ${bookOrder==='az'?'selected':''}>Tên A–Z</option></select>
+ <button class="text" onclick="resetBooks();render()">Xóa lọc</button></div><div id="bookResults">${bookResults()}</div>`
+}
+function updateBooks(){bookLimit=10;$('bookResults').innerHTML=bookResults()}
+function bookResults(){
+ const q=normalize(queryBooks),num=q.match(/^(?:tap|vol|#)?0*(\d{1,3})$/)
+ let a=bookSource().filter(d=>(!bookKind||bookKind===d.kind)&&(!bookMarket||bookMarket===markets[d.market])&&
+ (num?Number(d.vol)===Number(num[1]):normalize([d.title,d.kind,d.publisher,d.isbn,d.code,d.vol?'Tập '+d.vol:'',markets[d.market],S['s'+d.id],status(d)].join(' ')).includes(q)))
+ if(!a.length)return '<p class="empty">Không tìm thấy ấn phẩm phù hợp. Thử đổi từ khóa hoặc xóa bộ lọc.</p>'
+ let v=sets(a).sort((x,y)=>Number(!!y[0].vol)-Number(!!x[0].vol)||y.length-x.length)
+ const newest=x=>x.map(d=>d.date||'').sort().at(-1)
+ if(bookOrder==='new')v.sort((x,y)=>newest(y).localeCompare(newest(x)))
+ if(bookOrder==='az')v.sort((x,y)=>groupLabel(x[0]).localeCompare(groupLabel(y[0]),'vi',{numeric:true}))
+ return `<div class="summaryCount" role="status">${a.length} cuốn · ${v.length} nhóm</div>`+v.slice(0,bookLimit).map(x=>x.length===1?row(x[0]):groupedRow(x)).join('')+(v.length>bookLimit?`<button class="btn pad" onclick="bookLimit+=10;$('bookResults').innerHTML=bookResults()">Xem thêm (${v.length-bookLimit})</button>`:'')
+}
+
+function profile(){
+let n=name,[jp,author,year,mag,st,genre,bio,,url,films]=info[n],a=all.filter(x=>x.series===n),r=S['r'+n],b=a.filter(d=>d.format&&lang(d.market)===['Nhật','Anh','Việt'][tab-3])
+return `<button class="text" onclick="go('home')">Trang chủ</button> / ${n}<div class="profile">${thumb(n,null,true)}<div><h2>${n} · ${jp}</h2><p>${author} · ${year} · ${mag}</p><div class="actions">${follow(n,true)}<button class="btn" onclick="go('gallery','${n}')">Thư viện bìa</button><button class="btn" onclick="setTab(9)">Đối chiếu chi phí</button><button class="btn" onclick="this.disabled=true;this.textContent='Đang kiểm tra…';action('refresh','${n}')">${icon('history')}Cập nhật bộ này</button></div></div></div>${profileNav()}<div class="detail box" id="panel" ${folded?"hidden":""}>${tab===0?`<p>${bio}</p>${guide(n)}<p>Tên Nhật · ${jp} · Tên Anh · ${n}<br>Tên Việt chính thức · Chưa tìm thấy</p>${link(url,mag)} ${n==='Vinland Saga'?link('https://www.crunchyroll.com/hi/news/latest/2025/6/21/vinland-saga-manga-end-chapter-220-makoto-yukimura',' · Chương 220'):r?.meta?.chapters?' · '+r.meta.chapters+' chương theo MyAnimeList':' · Chưa xác minh tổng số chương'}<hr><h3>Tác phẩm và sách liên quan</h3>${bookList()}`:tab===1?manga(a):tab===2?`<h3>Chuyển thể anime</h3>${films.map(([t,v,u])=>`<div class="row"><div>${link(u,t)}<p>${v}</p></div></div>`).join('')||'<p>Chưa tìm thấy bản chuyển thể anime chính thức.</p>'}<small>Phạm vi chuyển thể là ước tính. Danh sách OVA, ONA và tập đặc biệt còn cần đối chiếu.</small>`:tab===6?feed(a):tab===7?source(a)+vietnam(n):tab===8?referenceBudget(n)+costPanel(n):tab===9?audit(n):tab===5&&!b.length?`${vietnam(n)}<p>${link('https://inori.live/manga','Inori')} chưa xác định bản quyền. Chưa kiểm tra được đầy đủ danh mục các nhà xuất bản Việt Nam.</p>`:bookList()+(tab===5?vietnam(n):'')}</div>`
+}
+function csv(){
+let records=filtered(all.filter(x=>x.format&&S['s'+x.id]))
+let a=[['Tác phẩm','Tên','Tập','Thị trường','Dòng','Dạng','ISBN / mã','Ngày','Trạng thái','Giá gốc','Quy đổi VNĐ','Tỷ giá cập nhật','Nguồn'],...records.map(x=>[x.series,x.title,x.vol,x.market,x.kind,x.format,x.isbn||x.code,x.date,S['s'+x.id],x.price||'',unit(x)?Math.round(unit(x).cents*rates[unit(x).cur]/100):'',custom?'Tự nhập':time(fx.day),x.url])]
+let el=document.createElement('a');el.href=URL.createObjectURL(new Blob(['\uFEFF'+a.map(r=>r.map(x=>'"'+String(x??'').replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));el.download='sincostan-is-manga.csv';el.click();setTimeout(()=>URL.revokeObjectURL(el.href),5000)
+}
+async function periodic(){
+if(!S.catalog||document.hidden)return
+for(let n of names.filter(n=>S['f'+n]||n==='Berserk').sort((x,y)=>Number(!!S['f'+y])-Number(!!S['f'+x]))){
+if(!S['r'+n]?.at||Date.now()-Date.parse(S['r'+n].at)>86400000){
+try{await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({act:'refresh',id:n})})}catch{}
+}
+}
+}
+if(typeof window.setInterval==='function'){window.setInterval(periodic,3600000);setTimeout(periodic,5000)}
+
+let costSeries='Berserk',costMarket='',scope='',includeTentative=true,includeFuture=true,excluded=new Set(),rates={}
+
+const pref=(k,f)=>{try{return JSON.parse(localStorage.getItem('sim-'+k))??f}catch{return f}}
+function remember(k,v){try{localStorage.setItem('sim-'+k,JSON.stringify(v))}catch{}}
+const initialFX={day:1797033752000,USD:26085.884254,JPY:26085.884254/161.324358,GBP:26085.884254/.77391}
+let fx=pref('auto',initialFX),custom=pref('manual',null),dong=pref('dong',false),dark=pref('dark',false),fxWarning=''
+const validFX=x=>x&&['USD','JPY','GBP'].every(k=>Number.isFinite(x[k])&&x[k]>0)
+if(!validFX(fx)||fx.day<initialFX.day)fx=initialFX
+if(!validFX(custom))custom=null
+rates=custom||fx
+function applyPrefs(){
+ if(!document.documentElement)return
+ document.documentElement.classList.toggle('night',dark)
+ document.documentElement.classList.toggle('dong',dong)
+ $('night').setAttribute('aria-pressed',String(dark))
+ $('night').title=dark?'Chuyển sang ban ngày':'Chuyển sang ban đêm'
+ $('night').setAttribute('aria-label',$('night').title)
+ $('night').innerHTML=dark?'<svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"><circle cx="12" cy="12" r="4"/><path d="M12 2V5M12 19V22M2 12H5M19 12H22M5 5L7 7M17 17L19 19M5 19L7 17M17 7L19 5"/></svg>':'<svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M21 14A9 9 0 0 1 10 3A9 9 0 1 0 21 14Z"/></svg>'
+ $('currency').textContent=dong?'VNĐ ✓':'VNĐ'
+ $('currency').title=dong?'Hiện giá gốc':'Đổi toàn bộ giá sang VNĐ'
+ $('currency').setAttribute('aria-pressed',String(dong))
+ $('fxNote').innerHTML=`${custom?'Tỷ giá tự nhập':'Tỷ giá tham khảo · '+time(fx.day)} · ${link('https://www.exchangerate-api.com','Rates By Exchange Rate API')} ${esc(fxWarning)}`
+}
+function toggleNight(){dark=!dark;remember('dark',dark);applyPrefs()}
+function toggleMoney(){dong=!dong;remember('dong',dong);applyPrefs()}
+function changeRates(next){
+ custom=next;remember('manual',next);rates=next||fx
+ if(next){dong=true;remember('dong',true)}
+ applyPrefs();render()
+}
+function applyManual(e){
+ e.preventDefault()
+ const values=Object.fromEntries(['JPY','USD','GBP'].map(k=>[k,$('rate'+k).valueAsNumber]))
+ if(!validFX(values))return toast('Hãy nhập đủ ba tỷ giá lớn hơn 0.')
+ changeRates(values);toast('Đã áp dụng tỷ giá cho toàn trang')
+}
+async function syncFx(){
+ if(!document.documentElement||Date.now()-fx.day<86400000||Date.now()-pref('lastCheck',0)<3600000)return
+ remember('lastCheck',Date.now())
+ try{
+ const res=await fetch('https://open.er-api.com/v6/latest/USD',{signal:AbortSignal.timeout(7500),referrerPolicy:'no-referrer'})
+ const j=await res.json(),r=j.rates,next={day:j.time_last_update_unix*1000,USD:r.VND,JPY:r.VND/r.JPY,GBP:r.VND/r.GBP}
+ if(!res.ok||j.base_code!=='USD'||!validFX(next)||!(next.day>=fx.day))throw Error()
+ fx=next;remember('auto',next)
+ if(!custom){rates=fx;refreshMoney()}
+ }catch{fxWarning='· Chưa tải được tỷ giá mới, đang dùng bản đã lưu.'}
+ applyPrefs()
+}
+function refreshMoney(){
+ for(const el of document.querySelectorAll('[data-amounts]'))el.textContent=asVnd(JSON.parse(el.dataset.amounts))
+}
+function moneyHTML(original,by){
+ if(!Object.keys(by).length)return esc(original)
+ return `<span class="nativePrice">${esc(original)}</span><span class="converted" title="${esc(original)}" data-amounts="${esc(JSON.stringify(by))}">${asVnd(by)}</span>`
+}
+function priceText(d){
+ if(!d.price)return 'Chưa có giá'
+ const value=unit(d)
+ if(!value)return esc(d.price)
+ return moneyHTML(d.price.replace(' (trước thuế)',''),{[value.cur]:value.cents})+(d.price.includes('trước thuế')?' (trước thuế)':'')
+}
+function ratePanel(){
+ return `<details class="fxPanel"><summary>Tỷ giá VNĐ · ${custom?'Tự nhập':date(new Date(fx.day).toISOString())}</summary><form onsubmit="applyManual(event)"><div class="filters">${['JPY','USD','GBP'].map(k=>`<label>1 ${k} = <input id="rate${k}" required type="number" step="any" min="0.000001" value="${+rates[k].toFixed(6)}"> ₫</label>`).join('')}</div><div class="actions"><button class="btn solid">Áp dụng toàn trang</button><button type="button" class="btn" onclick="changeRates(null)">Dùng tỷ giá tự động</button></div></form><small>Tổng được làm tròn sau khi quy đổi. ${link('https://www.exchangerate-api.com','Rates By Exchange Rate API')} · ${esc(fxWarning)}</small></details>`
+}
+function vietnam(n){
+ return `<section class="viet"><h3>Thông tin bản in cũ tại Việt Nam</h3>${n==='Vagabond'?`<p>${link('https://xuanlocshop.wordpress.com/danh-sach-truyen/page/56/','Xuanlocshop')} ghi bộ Lãng Khách Musashi 30 tập, giá rao cũ 210.000 ₫ cho cả bộ. ${link('https://thuvienlulu.wordpress.com/2015/11/15/danhsach/2/','Thư viện LuLu')} ghi 32 tập. Có thể hai nơi lưu số tập khác nhau. Chưa có ảnh trang bản quyền để kết luận.</p><small>Không rõ ngày rao và tình trạng hàng. Không tính vào giá bìa hoặc danh sách đang bán.</small>`:n==='Berserk'?`<p>${link('https://thuvienlulu.wordpress.com/2015/11/15/danhsach/2/','LuLu')} ghi Kiếm sĩ đen ở mốc 29 tập. ${link('https://f.gvn.co/threads/berserk-da-duoc-xb-o-vn-d.492202/','Thảo luận GVN')} nhắc tới Thanh Hóa và A.M. Chưa xác minh được giá hoặc tổng số tập của bản in này.</p>`:'<p>Chưa tìm thấy tin có bằng chứng về bản in tiếng Việt. Sách nhập khẩu được ghi theo ngôn ngữ xuất bản.</p>'}<small>Rà soát ngày 12/12/2026 · Chưa tìm thấy tin phù hợp trong các kết quả công khai từ Chợ Tốt và Oreka. Chưa kiểm tra được bài đăng trong nhóm Facebook.</small></section>`
+}
+applyPrefs()
+syncFx()
+
+function unit(d){
+ const cur=d.price?.match(/JPY|USD|GBP|VND/)?.[0],num=d.price?.replaceAll(',','').match(/\d+(?:\.\d+)?/)?.[0]
+ return cur&&num?{cur,cents:Math.round(Number(num)*100)}:null
+}
+function sumCost(a){
+ let by={},known=0
+ for(let d of a){let p=unit(d);if(!p)continue;known++;by[p.cur]=(by[p.cur]||0)+p.cents}
+ let label=Object.entries(by).map(([k,v])=>(v/100).toLocaleString('vi-VN',{maximumFractionDigits:2})+' '+k).join(' + ')||'Chưa có giá'
+ return {by,known,label}
+}
+function dedup(a){
+ const us=new Set(a.filter(x=>x.market==='US'&&x.isbn).map(x=>isbn(x)+x.kind))
+ return a.filter(x=>x.market!=='UK'||!us.has(isbn(x)+x.kind))
+}
+function budgetBooks(n){
+ return all.filter(d=>d.format&&(!n||d.series===n)&&(!costMarket||d.market===costMarket)&&(!scope||(scope==='Thiếu'?S['s'+d.id]!=='Đã có':scope==='Chính'?d.kind==='Bản thường':S['s'+d.id]===scope))&&(includeTentative||!d.unverified)&&(includeFuture||!future(d)))
+}
+function asVnd(by){
+ let keys=Object.keys(by)
+ return keys.length&&keys.every(k=>k==='VND'||rates[k]>0)?'≈ '+Math.round(keys.reduce((t,k)=>t+by[k]*(k==='VND'?1:rates[k])/100,0)).toLocaleString('vi-VN')+' ₫':''
+}
+function changeBudget(){excluded.clear();render()}
+function costPanel(n){
+ let a=budgetBooks(n),lines=sets(a),selected=a.filter(d=>!excluded.has(groupKey(d))),books=dedup(selected),total=sumCost(books)
+ return `<div class="filters">
+ <select aria-label="Thị trường tính giá" onchange="costMarket=this.value;changeBudget()"><option value="">Mọi thị trường</option>${Object.entries(markets).map(([k,v])=>`<option value="${k}" ${costMarket===k?'selected':''}>${v}</option>`).join('')}</select>
+ <select aria-label="Phạm vi tính giá" onchange="scope=this.value;changeBudget()">${Object.entries({'':'Mọi ấn phẩm','Chính':'Chỉ bản thường','Thiếu':'Chưa sở hữu','Đã có':'Đã có','Muốn mua':'Muốn mua','Đang tìm':'Đang tìm'}).map(([k,v])=>`<option value="${k}" ${scope===k?'selected':''}>${v}</option>`).join('')}</select>
+ <label><input type="checkbox" ${includeFuture?'checked':''} onchange="includeFuture=this.checked;changeBudget()"> Tính cả tập sắp ra</label>
+ <label><input type="checkbox" ${includeTentative?'checked':''} onchange="includeTentative=this.checked;changeBudget()"> Tính cả mục cần xác minh</label></div>
+ <section class="money"><small>${esc(n||'Cả ba bộ')} · ${books.length-total.known?'Tạm tính theo giá đã biết':'Tổng giá niêm yết'}</small>
+ <h2>${moneyHTML(total.label,total.by)}</h2><button class="text" onclick="toggleMoney()">Chuyển giá gốc / VNĐ</button>
+ <p>${total.known}/${books.length} cuốn có giá · ${books.length-total.known} chưa có giá · ${books.filter(d=>unit(d)&&d.unverified).length} giá cần xác minh</p>
+ <small>Giá ghi nhận ngày 12/12/2026. Không cộng tin rao, phí vận chuyển hoặc thuế bổ sung.${selected.length>books.length?' Đã loại '+(selected.length-books.length)+' bản trùng ISBN giữa Anh và Mỹ, ưu tiên giá Mỹ.':''}${books.some(d=>d.price?.includes('trước thuế'))?' Có giá trước thuế.':''}</small>
+ ${ratePanel()}</section>
+ <div class="line pad"><h3>${lines.length} ấn phẩm</h3><div class="actions"><button class="text" onclick="changeBudget()">Chọn hết</button><button class="text" onclick="excluded=new Set(budgetBooks('${n}').map(groupKey));render()">Bỏ chọn hết</button></div></div>
+ ${lines.map(v=>{
+ let d=v[0],k=groupKey(d),sum=sumCost(v),yes=!excluded.has(k)
+ return `<div class="costrow"><input type="checkbox" aria-label="Tính ${esc(d.title)}" ${yes?'checked':''} onchange="excluded[this.checked?'delete':'add'](groupKey(all[${idx(d)}]));render()"><div class="copy"><button onclick="${v.length>1?'showLine':'openItem'}(${idx(d)})">${esc(v.length>1?groupLabel(d):d.title)}</button><small>${markets[d.market]} · ${d.publisher} · ${v.length} ${v.length===1&&!d.vol?'cuốn':'tập'}</small></div><div class="costright"><b>${moneyHTML(sum.label,sum.by)}</b><small>${sum.known}/${v.length} có giá${yes&&v.every(x=>!books.includes(x))?' · Đã loại trùng':''}</small></div></div>`
+ }).join('')||'<p class="empty">Chưa có ấn phẩm phù hợp.</p>'}`
+}
+function referenceBudget(n){
+return '<details class="more"><summary>So sánh với dự toán ngày 10/12/2026 · '+vndText(refSum(reference.filter(x=>!n||x.series===n)))+'</summary>'+budgetSnapshot(n)+'<div class="actions">'+(n?[n]:names).map(x=>`<button class="btn" onclick="go('profile','${x}',9)">Đối chiếu ${x}</button>`).join('')+'</div></details>'
+}
+function pricePage(){
+ return `<h2>Tổng giá ấn phẩm</h2>${switcher([...names,'Tất cả'],costSeries?names.indexOf(costSeries):3,'chooseSeries')}<section class="box detail">${referenceBudget(costSeries)}${costPanel(costSeries)}</section>`
+}
+function chooseSeries(i){costSeries=names[i]||'';changeBudget()}
+
+function render(){
+$('hero').hidden=mode!=='home'
+$('nav').innerHTML=Object.entries(nav).map(([k,v])=>`<button onclick="go('${k}')" class="${mode===k?'on':''}">${icon(k)}${v}</button>`).join('')
+let watched=names.filter(n=>S['f'+n])
+$('app').innerHTML=mode==='gallery'?gallery():mode==='home'?`<div class="grid">${feed(all)}<aside><div class="box"><h3>${icon('collection',21)}Bộ truyện</h3>${shelf(names)}<button class="text" onclick="go('gallery')">Thư viện bìa</button></div><div class="box"><h3>${icon('history',21)}Thay đổi gần đây</h3><p class="pad">${esc(data.history[0]?.note||'Đã đối chiếu 44 dòng chi phí, bổ sung 26 mục và cập nhật hồ sơ cả 3 bộ.')}</p><button class="text" onclick="go('history')">Xem thay đổi</button></div></aside></div>`:mode==='price'?pricePage():mode==='profile'?profile():mode==='calendar'?feed(all):mode==='collection'?`<div class="grid"><section><div class="line"><h2>Bộ sưu tập</h2><button class="btn solid" onclick="csv()">Xuất CSV</button></div>${controls()}${list(all.filter(x=>S['s'+x.id]))}</section><aside class="box"><h3>Đang theo dõi</h3>${shelf(watched)||'<p class="pad">Nhấn dấu + cạnh bộ truyện để theo dõi.</p>'}</aside></div>`:`<h2>Xem thay đổi</h2><div class="box detail"><h3>12/12/2026 · Đối chiếu 44 dòng chi phí</h3><p>Thêm 24 mục cho Berserk và 2 mục cho Vinland Saga. Bổ sung dự toán bản Lãng Khách 32 tập, giữ riêng mức giá rao cũ của bộ 30 tập.</p><div class="actions">${names.map(n=>`<button class="btn" onclick="go('profile','${n}',9)">${n}</button>`).join('')}</div></div>${data.history.map(x=>`<div class="row"><div><b>${esc(x.series)}</b> · ${time(x.at)}<p>${esc(x.note)}</p></div></div>`).join('')}<div class="pad"><b>12/12/2026 · Danh mục sau đối chiếu</b>${names.map(n=>`<details><summary>${n} · ${sets(all.filter(d=>d.series===n&&d.format)).length} ấn phẩm</summary>${catalogue(all.filter(d=>d.series===n&&d.format))}${all.filter(d=>d.series===n&&!d.format).map(row).join('')}</details>`).join('')}</div>`
+}
+load()
+
+function fitTitle(){
+ const span=document.querySelector('#hero h1 span')
+ if(!span?.offsetWidth)return
+ const range=document.createRange()
+ range.selectNodeContents(span)
+ span.style.transform='none'
+ const width=range.getBoundingClientRect().width
+ if(width)span.style.transform='scaleX('+span.offsetWidth/width+')'
+}
+if(window.addEventListener){
+ window.addEventListener('resize',fitTitle)
+ document.fonts.ready.then(fitTitle)
+ new ResizeObserver(fitTitle).observe(document.querySelector('#hero h1'))
+}

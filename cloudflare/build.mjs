@@ -1,0 +1,29 @@
+import fs from 'node:fs'
+const read=p=>fs.readFileSync(p,'utf8').replace(/^\uFEFF/,'')
+const json=p=>JSON.parse(read(p+'.json'))
+const data=[...json('jp'),...json('jpExtra'),...json('enExtra'),...json('en'),...json('vn'),...json('news'),...json('supplement')].filter(x=>!x.format||x.format==='In')
+const jackets=new Map(read('covers.txt').trim().split(/\s+/).map(p=>[p.split('/')[0],'https://dvs-cover.kodansha.co.jp/'+p]))
+for(const d of data.filter(x=>x.series==='Vinland Saga'||x.series==='Vagabond'&&x.market==='JP')){
+ const cover=jackets.get(d.url.split('/').pop())
+ if(cover)d.cover=cover
+ if(d.market==='US'&&d.isbn&&!d.cover)d.cover='https://images.penguinrandomhouse.com/cover/700jpg/'+d.isbn
+}
+const art=json('jackets')
+const keys=new Set()
+for (const d of data){
+ if(!['Berserk','Vinland Saga','Vagabond'].includes(d.series)||!d.url)throw Error(JSON.stringify(d))
+ d.id=[d.series,d.market,d.kind,d.format,d.isbn||d.code||d.title,d.variant].join('|')
+ if(keys.has(d.id))throw Error(d.id)
+ Object.assign(d,art[d.id]||{})
+ keys.add(d.id)
+}
+const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference'))+';'+read('client.js'))
+const constants={html,seed:data,images:json('assets'),sales:json('listings')}
+constants.images.vinland1=jackets.get('0000029270')
+constants.images.berserk1=data[0].cover
+constants.images.vagabond1=jackets.get('0000007491')
+fs.mkdirSync('dist/server',{recursive:true})
+fs.writeFileSync('dist/server/index.js','const {html,seed,images,sales}='+JSON.stringify(constants)+';\n'+read('server.js'))
+console.log(data.length,'records')
+
+
