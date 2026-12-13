@@ -708,8 +708,70 @@
    "priceSource": "https://shadow-garden.jp/1st/goods/bddvd/",
    "priceNote": "Giá niêm yết cả gói; không tính riêng sách kèm.",
    "note": "Bản in đầu có booklet và tập bản vẽ gốc (原画集); ghi một gói theo mã hãng."
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "UK",
+   "kind": "Boxset Blu-ray",
+   "title": "The Eminence in Shadow Season 1 · Collector’s Edition Blu-ray",
+   "publisher": "Anime Limited",
+   "code": "ATL-EMINENCE-S1-CE",
+   "date": "2024-12-16",
+   "url": "https://www.alltheanime.com/products/eminence-in-shadow-season-1-collectors-edition",
+   "note": "Box ba Blu-ray với booklet 48 trang; bản tiêu chuẩn không có booklet này. Mã định danh nội bộ; chưa xác minh barcode.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "79.99 GBP",
+   "priceSource": "https://www.alltheanime.com/products/eminence-in-shadow-season-1-collectors-edition",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "US",
+   "kind": "Boxset Blu-ray",
+   "title": "The Eminence in Shadow Season 1 · Premium Blu-ray Box Set",
+   "publisher": "Sentai Filmworks",
+   "code": "816726021379",
+   "date": "2025-09-23",
+   "url": "https://www.sentaifilmworks.com/products/816726021379-the-eminence-in-shadow-season-1-premium-box-set-blu-ray",
+   "note": "Hộp premium có sách mùa 1 128 trang, storyboard 120 trang và tập key animation 112 trang. Giá chỉ tính một lần theo cả hộp. Bản Blu-ray thường không có các sách này.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "179.98 USD",
+   "priceSource": "https://www.sentaifilmworks.com/products/816726021379-the-eminence-in-shadow-season-1-premium-box-set-blu-ray",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "US",
+   "kind": "Boxset Blu-ray",
+   "title": "The Eminence in Shadow Season 2 · Premium Blu-ray Box Set",
+   "publisher": "Sentai Filmworks",
+   "code": "816726024479",
+   "date": "2026-03-03",
+   "url": "https://www.sentaifilmworks.com/products/816726024479-the-eminence-in-shadow-season-2-premium-box-set-blu-ray",
+   "note": "Hộp premium có sách mùa 2 96 trang, tập storyboard và key animation 112 trang và sách truyện ngắn gốc 48 trang. Giá chỉ tính một lần theo cả hộp. Bản Blu-ray thường không có các sách này.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "179.98 USD",
+   "priceSource": "https://www.sentaifilmworks.com/products/816726024479-the-eminence-in-shadow-season-2-premium-box-set-blu-ray",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
   }
  ],
  "sales": [],
- "audit": []
+ "audit": [
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.alltheanime.com/products/eminence-in-shadow-season-1-collectors-edition",
+    "https://www.sentaifilmworks.com/products/816726021379-the-eminence-in-shadow-season-1-premium-box-set-blu-ray",
+    "https://www.sentaifilmworks.com/products/816726024479-the-eminence-in-shadow-season-2-premium-box-set-blu-ray"
+   ],
+   "gaps": "Đã xác nhận 1 hộp Anime Limited tại Anh và 2 hộp Sentai Mỹ có sách giấy. Không tính booklet trong hộp như mặt hàng riêng, không suy diễn ảnh."
+  }
+ ]
 }

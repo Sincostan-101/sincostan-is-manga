@@ -1,6 +1,17 @@
 {
  "series": "Re:Zero",
- "patches": [],
+ "patches": [
+  {
+   "series": "Re:Zero",
+   "market": "VN",
+   "code": "8935250702881",
+   "price": "95000 VND",
+   "priceSource": "https://www.fahasa.com/re-zero-bat-dau-lai-o-the-gioi-khac-4.html",
+   "priceType": "catalog",
+   "priceNote": "Giá niêm yết của Fahasa cho đúng mã hàng tập 4.",
+   "recordId": "Re:Zero|VN|Light novel|In|8935250702881|"
+  }
+ ],
  "additions": [
   {
    "series": "Re:Zero",
@@ -1907,8 +1918,122 @@
    "code": "8935250705127",
    "date": "2021",
    "note": "Ấn bản 418 trang; chưa có mã riêng để tách nhãn đặc biệt khỏi cùng sản phẩm."
+  },
+  {
+   "series": "Re:Zero",
+   "market": "UK",
+   "kind": "Boxset Blu-ray",
+   "title": "Re:Zero Season 1 Part 1 · Collector’s Edition Blu-ray",
+   "publisher": "Anime Limited",
+   "code": "ATL-REZERO-S1P1-CE",
+   "date": "2018-06-25",
+   "url": "https://www.alltheanime.com/products/re-zero-part-1-blu-ray-collectors",
+   "note": "Tập sách bìa cứng 52 trang trong gói. Trang sản phẩm ghi 25/06, bài giới thiệu trước khi bán có ghi 26/06. Mã định danh nội bộ; chưa xác minh barcode.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "59.99 GBP",
+   "priceSource": "https://www.alltheanime.com/products/re-zero-part-1-blu-ray-collectors",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "Re:Zero",
+   "market": "UK",
+   "kind": "Boxset Blu-ray",
+   "title": "Re:Zero Season 1 Part 2 · Collector’s Edition Blu-ray",
+   "publisher": "Anime Limited",
+   "code": "ATL-REZERO-S1P2-CE",
+   "date": "2019-05-20",
+   "url": "https://www.alltheanime.com/products/re-zero-part-2-blu-ray-collectors-edition",
+   "note": "Tập sách bìa cứng 52 trang. Bản có hộp trang trí bổ sung bán trên AllTheAnime/Zavvi chưa thấy mã thương mại riêng nên không tính lại. Mã định danh nội bộ; chưa xác minh barcode.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "59.99 GBP",
+   "priceSource": "https://www.alltheanime.com/products/re-zero-part-2-blu-ray-collectors-edition",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "Re:Zero",
+   "market": "UK",
+   "kind": "Boxset Blu-ray",
+   "title": "Re:Zero Season 1 · Complete Collection Blu-ray",
+   "publisher": "Anime Limited",
+   "code": "ATL-REZERO-S1-CE",
+   "date": "2021-02-15",
+   "url": "https://www.alltheanime.com/products/re-zero-season-1-blu-ray-complete-collection",
+   "note": "Gói đủ mùa với booklet 28 trang; khác sách 52 trang của hai phần riêng. Mã định danh nội bộ; chưa xác minh barcode.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "59.99 GBP",
+   "priceSource": "https://www.alltheanime.com/products/re-zero-season-1-blu-ray-complete-collection",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "Re:Zero",
+   "market": "UK",
+   "kind": "Boxset Blu-ray",
+   "title": "Re:Zero Season 2 Part 1 · Collector’s Edition Blu-ray + Soundtrack CD + Art Box",
+   "publisher": "Anime Limited",
+   "code": "ATL-REZERO-S2P1-CE-ARTBOX",
+   "date": "2024-11-18",
+   "url": "https://www.alltheanime.com/products/re-zero-season-2-part-1-blu-ray-collectors-edition-w-exclusive-art-box",
+   "note": "Tập sách minh họa 52 trang, poster A3 và hộp lưu trữ độc quyền của Anime Limited. Mã định danh nội bộ; chưa xác minh barcode.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "74.99 GBP",
+   "priceSource": "https://www.alltheanime.com/products/re-zero-season-2-part-1-blu-ray-collectors-edition-w-exclusive-art-box",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "Re:Zero",
+   "market": "UK",
+   "kind": "Boxset Blu-ray",
+   "title": "Re:Zero Season 2 Part 2 · Collector’s Edition Blu-ray + Soundtrack CD",
+   "publisher": "Anime Limited",
+   "code": "ATL-REZERO-S2P2-CE",
+   "date": "2024-12-09",
+   "url": "https://www.alltheanime.com/products/re-zero-season-2-part-2-blu-ray-collectors-edition",
+   "note": "Tập sách minh họa 52 trang khác của phần 2; không tính riêng CD và sách. Mã định danh nội bộ; chưa xác minh barcode.",
+   "noCover": true,
+   "noFallback": true,
+   "price": "74.99 GBP",
+   "priceSource": "https://www.alltheanime.com/products/re-zero-season-2-part-2-blu-ray-collectors-edition",
+   "priceNote": "Giá niêm yết do hãng công bố cho cả gói, không phải giá bán lại.",
+   "priceType": "catalog"
+  },
+  {
+   "series": "Re:Zero",
+   "market": "JP",
+   "kind": "Tiểu thuyết · Quà toàn bộ đĩa",
+   "title": "Re：IFから始める異世界生活",
+   "code": "2K37635",
+   "publisher": "Showgate / KADOKAWA",
+   "url": "https://re-zero-anime.jp/bddvd/",
+   "date": "2017-05-25",
+   "noFallback": true,
+   "noCover": true,
+   "note": "Tiểu thuyết giấy 290 trang, quà gửi sau khi đổi phiếu của trọn bộ đĩa mùa 1. Ngày và mã kho (không phải ISBN) ghi theo danh mục Suruga: https://www.suruga-ya.jp/product/detail/2K37635. Không có giá bán lẻ gốc xác minh; không tính như đĩa riêng."
   }
  ],
  "sales": [],
- "audit": []
+ "audit": [
+  {
+   "series": "Re:Zero",
+   "date": "14/12/2026",
+   "checked": [
+    "https://re-zero-anime.jp/bddvd/",
+    "https://www.suruga-ya.jp/product/detail/2K37635",
+    "https://www.fahasa.com/re-zero-bat-dau-lai-o-the-gioi-khac-4.html",
+    "https://www.alltheanime.com/products/re-zero-part-1-blu-ray-collectors",
+    "https://www.alltheanime.com/products/re-zero-part-2-blu-ray-collectors-edition",
+    "https://www.alltheanime.com/products/re-zero-season-1-blu-ray-complete-collection",
+    "https://www.alltheanime.com/products/re-zero-season-2-part-1-blu-ray-collectors-edition-w-exclusive-art-box",
+    "https://www.alltheanime.com/products/re-zero-season-2-part-2-blu-ray-collectors-edition"
+   ],
+   "gaps": "Năm hộp Anh xác nhận có sách in. Tiểu thuyết giấy Re:IF là quà gửi riêng, không gán giá bán lẻ. Fahasa khớp đúng mã tập 4 tiếng Việt; giá ¥ không dùng cho bản Việt."
+  }
+ ]
 }
