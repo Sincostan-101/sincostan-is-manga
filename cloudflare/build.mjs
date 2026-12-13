@@ -58,7 +58,284 @@ eva.seed=eva.seed.filter(d=>d!==script)
 eva.seed.push(...rt.seed)
 eva.sales.push(...rt.sales)
 for(const d of eva.seed){if(d.series!=='Neon Genesis Evangelion'||!d.url||!d.id||keys.has(d.id))throw Error(d.id);keys.add(d.id);data.push(d)}
-const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';'+read('client.js'))
+const vampire={
+ "series": "Chanto Suenai Kyuuketsuki-chan",
+ "info": [
+  "ちゃんと吸えない吸血鬼ちゃん",
+  "Kyosuke Nishiki · 二式恭介",
+  2021,
+  "Monthly Dragon Age",
+  "Hoàn thành · 9 tập",
+  "Hài, học đường, lãng mạn, siêu nhiên",
+  "Luna Ishikawa là ma cà rồng nổi tiếng ở trường nhưng lại vụng về khi hút máu. Khi phát hiện bí mật ấy, Tatsuta Ootori tình nguyện giúp cô luyện tập.",
+  "Li’l Miss Vampire Can’t Suck Right Li'l Miss Vampire Can't Suck Right Vampires chan Can't Suck Properly Vampire-chan Can't Suck Properly Chanto Suenai Kyūketsuki-chan Chanto Suenai Kyuuketsuki chan Ma cà rồng",
+  "https://dragonage-comic.com/product/kyuuketuki/",
+  [
+   [
+    "Anime truyền hình",
+    "12/10–28/12/2025 · 12 tập · feel. · Nếu đọc tiếp, có thể thử từ chương 36, tập 4 (ước tính, thứ tự chuyển thể có thay đổi).",
+    "https://www.kyuketsuki-chan.com/onair/"
+   ],
+   [
+    "Hộp đĩa kèm truyện",
+    "27/02/2026 · Blu-ray hoặc DVD, mỗi hộp gồm 12 tập và truyện vẽ riêng.",
+    "https://www.kyuketsuki-chan.com/bd/"
+   ]
+  ]
+ ],
+ "profile": {
+  "en": "Li’l Miss Vampire Can’t Suck Right",
+  "vn": "Chưa tìm thấy bản in tiếng Việt được NXB xác nhận.",
+  "chap": "Đã kết thúc ở tập 9. Chưa xác nhận tổng số chương từ NXB.",
+  "genre": "Hài, học đường, lãng mạn, siêu nhiên",
+  "circulation": "Chưa xác minh",
+  "source": "https://dragonage-comic.com/product/kyuuketuki/",
+  "credit": "Dragon Age · Tra cứu 9 tập",
+  "anime": "12/10–28/12/2025 · 12 tập · feel. · Nếu đọc tiếp, có thể thử từ chương 36, tập 4 (ước tính, thứ tự chuyển thể có thay đổi).",
+  "collect": "Nhật · 9 tập B6. Yen Press · 3 tập đã ra, tập 4 dự kiến 27/04/2027. Hai hộp đĩa cùng nội dung chính, chọn theo định dạng.",
+  "caveat": "Đã rà soát 13/12/2026 · Nhật, Anh, Mỹ, Việt Nam. Ảnh tra theo ISBN chỉ để tham khảo. Chưa xác minh đầy đủ phụ trương, tái bản, biến thể nhà sách và tình trạng tin cũ."
+ },
+ "books": [
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 1",
+   "vol": 1,
+   "date": "2021-10-08",
+   "isbn": "9784040743141",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322107000743/",
+   "note": "Dragon Comics Age · B6 · 164 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 2",
+   "vol": 2,
+   "date": "2022-03-09",
+   "isbn": "9784040744643",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322111000707/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 3",
+   "vol": 3,
+   "date": "2022-09-09",
+   "isbn": "9784040746715",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322205000395/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 4",
+   "vol": 4,
+   "date": "2023-04-07",
+   "isbn": "9784040749389",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322212000712/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 5",
+   "vol": 5,
+   "date": "2023-10-06",
+   "isbn": "9784040751719",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322306000831/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 6",
+   "vol": 6,
+   "date": "2024-05-09",
+   "isbn": "9784040754413",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322401000425/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 7",
+   "vol": 7,
+   "date": "2024-10-09",
+   "isbn": "9784040756455",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322407000277/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 8",
+   "vol": 8,
+   "date": "2025-04-09",
+   "isbn": "9784040758688",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322412000058/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Bản thường",
+   "title": "ちゃんと吸えない吸血鬼ちゃん 9",
+   "vol": 9,
+   "date": "2025-10-09",
+   "isbn": "9784040761220",
+   "price": "792 JPY",
+   "url": "https://www.kadokawa.co.jp/product/322506000621/",
+   "note": "Dragon Comics Age · B6 · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "US",
+   "publisher": "Yen Press",
+   "kind": "Bản thường",
+   "title": "Li’l Miss Vampire Can’t Suck Right, Vol. 1",
+   "vol": 1,
+   "date": "2025-07-22",
+   "isbn": "9798855409666",
+   "price": "USD 13.00",
+   "url": "https://yenpress.com/titles/9798855409666-li-l-miss-vampire-can-t-suck-right-vol-1",
+   "note": "Bìa mềm · 5 × 7,5 inch · 164 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "US",
+   "publisher": "Yen Press",
+   "kind": "Bản thường",
+   "title": "Li’l Miss Vampire Can’t Suck Right, Vol. 2",
+   "vol": 2,
+   "date": "2026-01-20",
+   "isbn": "9798855409680",
+   "price": "USD 13.00",
+   "url": "https://yenpress.com/titles/9798855409680-li-l-miss-vampire-can-t-suck-right-vol-2",
+   "note": "Bìa mềm · 5 × 7,5 inch · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "US",
+   "publisher": "Yen Press",
+   "kind": "Bản thường",
+   "title": "Li’l Miss Vampire Can’t Suck Right, Vol. 3",
+   "vol": 3,
+   "date": "2026-07-28",
+   "isbn": "9798855409703",
+   "price": "USD 13.00",
+   "url": "https://yenpress.com/titles/9798855409703-li-l-miss-vampire-can-t-suck-right-vol-3",
+   "note": "Bìa mềm · 5 × 7,5 inch · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": false
+  },
+  {
+   "market": "US",
+   "publisher": "Yen Press",
+   "kind": "Bản thường",
+   "title": "Li’l Miss Vampire Can’t Suck Right, Vol. 4",
+   "vol": 4,
+   "date": "2027-04-27",
+   "isbn": "9798855409727",
+   "price": "USD 13.00",
+   "url": "https://yenpress.com/titles/9798855409727-li-l-miss-vampire-can-t-suck-right-vol-4",
+   "note": "Bìa mềm · 5 × 7,5 inch · 162 trang.",
+   "caption": "Ảnh tham khảo theo ISBN",
+   "preorder": true
+  },
+  {
+   "market": "JP",
+   "publisher": "TVアニメ公式",
+   "kind": "Boxset Blu-ray",
+   "title": "ちゃんと吸えない吸血鬼ちゃん Blu-ray BOX",
+   "date": "2026-02-27",
+   "code": "KWXA-3468",
+   "cover": "https://www.kyuketsuki-chan.com/assets/img/bd/bluray/bd_box.jpg",
+   "caption": "Ảnh hộp Blu-ray chính thức",
+   "url": "https://www.kyuketsuki-chan.com/bd/",
+   "source2": "https://www.oricon.co.jp/prof/34386/products/1555099/1/",
+   "bundleName": "KWXA-3468",
+   "bundleSource": "https://www.kyuketsuki-chan.com/bd/",
+   "bundlePrice": "33000 JPY",
+   "price": "",
+   "note": "Trọn 12 tập và truyện vẽ riêng kèm hộp. Ảnh hộp Blu-ray từ trang anime."
+  },
+  {
+   "market": "JP",
+   "publisher": "TVアニメ公式",
+   "kind": "Boxset DVD",
+   "title": "ちゃんと吸えない吸血鬼ちゃん DVD BOX",
+   "date": "2026-02-27",
+   "code": "KWBA-3469",
+   "url": "https://www.kyuketsuki-chan.com/bd/",
+   "source2": "https://www.animate-onlineshop.jp/pd/3292272/",
+   "bundleName": "KWBA-3469",
+   "bundleSource": "https://www.kyuketsuki-chan.com/bd/",
+   "bundlePrice": "31900 JPY",
+   "price": "",
+   "note": "Trọn 12 tập và truyện vẽ riêng kèm hộp. Chưa xác minh bìa hộp."
+  }
+ ],
+ "sale": {
+  "series": "Chanto Suenai Kyuuketsuki-chan",
+  "market": "JP",
+  "lot": "Trọn bộ Nhật 1–9",
+  "type": "rao",
+  "price": "3900 JPY",
+  "checked": "2026-12-13",
+  "title": "Mercari",
+  "url": "https://jp.mercari.com/item/m70254777052",
+  "condition": "Sách cũ, có tập ố hoặc gấp nhẹ. Đã gồm vận chuyển nội địa.",
+  "status": "Chưa xác nhận lại"
+ }
+}
+for(const item of vampire.books){
+ const d={series:vampire.series,format:'In',ref:0,...item}
+ d.id=[d.series,d.market,d.kind,d.format,d.isbn||d.code,''].join('|')
+ if(keys.has(d.id)||!d.url)throw Error(d.id)
+ data.push(d)
+ keys.add(d.id)
+}
+eva.sales.push(vampire.sale)
+const client=read('client.js')
+ .replace('let names=Object.keys(info)',()=> 'info['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.info)+';\nlet names=Object.keys(info)')
+ .replace('Object.assign(profileNotes,',()=> 'profileNotes['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.profile)+';\nObject.assign(profileNotes,')
+const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';'+client)
 const constants={html,seed:data,images:json('assets'),sales:json('listings').concat(json('expansion').sales)}
 ;((data,sales,market)=>{const ids=new Set(data.map(x=>x.id))
  for(const key of Object.keys(market.corrections))if(!ids.has(key))throw Error('Unknown edition '+key)
@@ -84,7 +361,7 @@ constants.images.vinland1=jackets.get('0000029270')
 constants.images.berserk1=data[0].cover
 constants.images.vagabond1=jackets.get('0000007491')
 fs.mkdirSync('dist/server',{recursive:true})
-fs.writeFileSync('dist/server/index.js','const {html,seed,images,sales}='+JSON.stringify(constants)+';\n'+read('server.js'))
+fs.writeFileSync('dist/server/index.js','const {html,seed,images,sales}='+JSON.stringify(constants)+';\n'+read('server.js').replace('const mal={',()=> 'const mal={'+JSON.stringify(vampire.series)+':'+JSON.stringify(vampire.info[0])+','))
 console.log(data.length,'records')
 
 
