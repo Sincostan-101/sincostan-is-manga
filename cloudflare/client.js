@@ -77,7 +77,7 @@ try{data=await(await fetch('/api')).json();S=data.state;all=S.catalog;today=data
 async function action(act,id,value){
 try{let r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({act,id,value})});if(!r.ok)throw Error();let a=await r.json();await load();toast(a.message||'Đã lưu thay đổi')}catch{toast('Chưa lưu được. Vui lòng thử lại.')}
 }
-function go(m,n='',t=0){const changed=m!==mode||n!==name||tab!==t||layer;saveView();layer=null;resetBooks();mode=m;name=n;tab=t;excluded.clear();group=0;limit=10;f={};filters=m==='calendar';$('suggest').hidden=true;$('query').value='';$('modal').close();render();window.scrollTo(0,0);if(changed)pushView();else saveView()}
+function go(m,n='',t=0){const changed=m!==mode||n!==name||tab!==t||layer;saveView();layer=null;resetBooks();mode=m;name=n;tab=t;excluded.clear();group=0;limit=10;f={};filters=m==='calendar';$('suggest').hidden=true;$('query').value='';$('modal').close();render();window.scrollTo(0,0);if(m==='profile')waveInfo();if(changed)pushView();else saveView()}
 function search(){
 let q=normalize($('query').value),a=names.filter(n=>normalize(n+' '+info[n].slice(0,3).join(' ')+' '+info[n][7]).includes(q)),b=q?all.filter(d=>normalize([d.title,d.code,d.isbn,d.kind,d.note,d.publisher,reference.find(x=>x.id===referenceId(d))?.title].join(' ')).includes(q)):[]
 $('suggest').innerHTML=(/retake|リテイク|kimigabuchi|きみまる/.test(q)?'<button class="suggestion" onclick="goRetake()">Evangelion RE-TAKE · Tất cả ấn bản</button>':'')+a.map(n=>`<button class="suggestion" onclick="go('profile','${n}')">${thumb(n)}<div>${n} · ${info[n][0]}<small>${info[n][1]} · ${info[n][2]}</small></div></button>`).join('')+sets(b).slice(0,12).map(v=>v.length>1?`<button class="suggestion" onclick="showLine(${idx(v[0])})">${esc(groupLabel(v[0]))} · ${v[0].market} · ${v.length} tập</button>`:`<button class="suggestion" onclick="openItem(${idx(v[0])})">${esc(v[0].title)} · ${v[0].market} · ${v[0].format||v[0].kind}</button>`).join('')||'Chưa tìm thấy trong danh mục.'
@@ -86,8 +86,8 @@ $('suggest').hidden=false
 $('lens').innerHTML=icon('search',23)
 $('query').oninput=$('query').onfocus=search
 $('query').onkeydown=e=>{if(e.key==='Enter')$('suggest').querySelector('button')?.click();if(e.key==='Escape')$('suggest').hidden=true}
-document.onclick=e=>{if(!e.target.closest('.search'))$('suggest').hidden=true}
-document.onkeydown=e=>{if(e.key==='/'&&!$('modal').open&&e.target.tagName!=='INPUT'){e.preventDefault();($('bookQuery')||$('query')).focus()}}
+document.onclick=e=>{if(!e.target.closest('#finder'))$('suggest').hidden=true}
+document.onkeydown=e=>{if(e.key==='/'&&!$('modal').open&&e.target.tagName!=='INPUT'){e.preventDefault();if($('bookQuery')&&!folded)$('bookQuery').focus();else{window.scrollTo(0,0);setFinder(true)}}}
 $('quick')?.remove?.()
 function follow(n,long=false){let yes=S['f'+n];return `<button class="${long?'btn':'square'} ${yes?'yes':''}" title="${yes?'Bỏ theo dõi':'Theo dõi bộ truyện'} ${n}" onclick="action('follow','${n}',${!yes})">${icon(yes?'yes':'add')}${long?yes?'Đang theo dõi':'Theo dõi bộ truyện':''}</button>`}
 function shelf(a){return a.map(n=>`<div class="row">${thumb(n)}<div class="copy"><button onclick="go('profile','${n}')">${n}</button><small>${info[n][1]}</small></div>${follow(n)}</div>`).join('')}
@@ -179,7 +179,7 @@ let books=a.filter(d=>d.vol&&(!profileNotes[d.series]?.en||covers(d).length)),by
 return `<h3>Lịch sử xuất bản</h3><p class="muted">Chọn một dòng để xem cả các bản cũ. Chỉ ghi ngừng in khi có nguồn xác nhận.</p>${bookList()}<details class="more"><summary>Thống kê theo dòng ấn bản</summary><p class="muted">Tính theo số cuốn của từng dòng. Bản đang đặt trước nằm trong số đã công bố chưa ra mắt. Loại các đầu mối cần xác minh.</p><div class="scroll"><table><tr><th>Dòng</th><th>Đã ra</th><th>Đã công bố, chưa ra</th><th>Đặt trước</th></tr>${Object.entries(by).map(([k,v])=>`<tr><td>${k}</td>${[x=>!future(x),future,x=>future(x)&&x.preorder].map(fn=>`<td>${unique(v.filter(x=>!x.unverified&&(x.date||x.released)&&fn(x)).map(x=>x.vol)).length}</td>`).join('')}</tr>`).join('')}</table></div>
 </details><details class="more"><summary>Đối chiếu theo tập Nhật</summary><small>Quy đổi bản gộp theo thứ tự tập, có thể chênh lệch phụ lục. Dấu — chỉ phần chưa có dữ liệu.</small><div class="scroll"><table><tr><th>Tập</th><th>Nhật</th><th>Anh</th><th>Việt</th></tr>${Array.from({length:Math.max(...books.filter(x=>x.market==='JP').map(x=>x.vol))},(_,i)=>`<tr><td>${i+1}</td>${['Nhật','Anh','Việt'].map(l=>`<td>${books.filter(x=>lang(x.market)===l&&covers(x).includes(i+1)).map(x=>`<button onclick="openItem(${idx(x)})">${x.market} · ${x.kind} ${x.vol}${x.unverified?' (?)':''}</button>`).join('')||'—'}</td>`).join('')}</tr>`).join('')}</table></div></details>`
 }
-function setTab(i){if(i===tab)return;saveView();resetBooks();tab=i;excluded.clear();group=0;limit=10;filters=false;f={};render();pushView();document.querySelector('.sections [aria-expanded=true]')?.scrollIntoView({block:'nearest',inline:'center'})}
+function setTab(i){if(i===tab)return;saveView();resetBooks();tab=i;excluded.clear();group=0;limit=10;filters=false;f={};render();waveInfo();pushView();document.querySelector('.sections [aria-expanded=true]')?.scrollIntoView({block:'nearest',inline:'center'})}
 function source(a){
 let r=S['r'+name]||{},m=r.meta
 return `<h3>Đã rà soát</h3>${profileNotes[name]?.en?esc(profileNotes[name].caveat):""}<p>Danh mục gốc · ${name==="Neon Genesis Evangelion"?"13":"12"}/12/2026. Lần thử cập nhật API gần nhất · ${r.at?time(r.at):'Chưa chạy'}.</p>${['JP','US','UK','VN'].map(k=>{let b=a.filter(x=>x.market===k);return `<details><summary>${markets[k]} · ${sets(b.filter(x=>x.format)).length} ấn phẩm</summary>${unique(b.map(x=>new URL(x.url).hostname)).join(', ')}<p>${unique(b.map(x=>x.kind)).join(', ')||'Chưa tìm thấy · '+link('https://inori.live/manga','Inori')}</p>${b.map(x=>`<p>${link(x.url,x.title)} ${x.unverified?' · Cần xác minh':''} ${x.secondaryUrl?link(x.secondaryUrl,'Đối chiếu'):''}</p>`).join('')}</details>`}).join('')}
@@ -283,6 +283,7 @@ function profileNav(){
 function togglePanel(){
  folded=!folded
  $('panel').hidden=folded
+ if(!folded)waveInfo()
  document.querySelectorAll('.sections button')[tab].setAttribute('aria-expanded',String(!folded))
 }
 function bookSource(){
@@ -488,7 +489,7 @@ function pricePage(){
 function chooseSeries(i){costSeries=names[i]||'';changeBudget()}
 
 function render(){
-$('hero').hidden=mode!=='home'
+setFinder(false)
 $('nav').innerHTML=Object.entries(nav).map(([k,v])=>`<button onclick="go('${k}')" class="${mode===k?'on':''}">${icon(k)}${v}</button>`).join('')
 let watched=names.filter(n=>S['f'+n])
 $('app').innerHTML=mode==='retake'?rtView():mode==='gallery'?gallery():mode==='home'?`<div class="grid">${feed(all)}<aside><div class="box"><h3>${icon('collection',21)}Bộ truyện</h3>${shelf(names)}<div class="pad">${resaleLink("")}</div><button class="text" onclick="go('gallery')">Thư viện bìa</button></div><div class="box"><h3>${icon('history',21)}Thay đổi gần đây</h3><p class="pad">${esc(data.history[0]?.note||'Đã cập nhật 7 bộ, gồm 356 mục in của Neon Genesis Evangelion.')}</p><button class="text" onclick="go('history')">Xem thay đổi</button></div></aside></div>`:mode==='resale'?resale():mode==='price'?pricePage():mode==='profile'?profile():mode==='calendar'?feed(all):mode==='collection'?`<div class="grid"><section><div class="line"><h2>Bộ sưu tập</h2><button class="btn solid" onclick="csv()">Xuất CSV</button></div>${controls()}${list(all.filter(x=>S['s'+x.id]))}</section><aside class="box"><h3>Đang theo dõi</h3>${shelf(watched)||'<p class="pad">Nhấn dấu + cạnh bộ truyện để theo dõi.</p>'}</aside></div>`:`<h2>Xem thay đổi</h2><div class="box detail"><button class="btn" onclick="goRetake()">RE-TAKE · 15 mục sách và tư liệu</button><h3>13/12/2026 · Đối chiếu giá 7 bộ</h3><p>Thêm 58 giá bìa hoặc niêm yết, 44 tin thị trường và giá hộp cho 17 phụ phẩm. Giá rao, tin đã bán và giá hộp không cộng vào tổng sách.</p><h3>13/12/2026 · Neon Genesis Evangelion</h3><p>Evangelion · 341 mục in, gồm 82 số truyện kỳ VIZ. Đã bổ sung 27 số và chuyển EVA-EXTRA 05 sang video.</p><h3>12/12/2026 · Giá sách cũ của 6 bộ</h3><p>Đối chiếu lại giá niêm yết và tách tin từng cuốn, giá theo lô và lịch sử giao dịch.</p>${resaleLink("")}<h3>12/12/2026 · Ba bộ mới</h3><p>Cheat Fuyo, Around 40 và Dungeon Meshi · 138 mục sách, 6 mốc lịch, 14 giá bán IPM. Đã khớp 24 dòng dự toán sau khi gộp mô tả trùng. Phạm vi này chưa bao quát toàn thị trường.</p><h3>12/12/2026 · Đối chiếu 44 dòng chi phí</h3><p>Thêm 24 mục cho Berserk và 2 mục cho Vinland Saga. Bổ sung dự toán bản Lãng Khách 32 tập, giữ riêng mức giá rao cũ của bộ 30 tập.</p><div class="actions">${names.map(n=>`<button class="btn" onclick="go('profile','${n}',9)">${n.startsWith('Around 40')?'Around 40':n}</button>`).join('')}</div></div>${data.history.map(x=>`<div class="row"><div><b>${esc(x.series)}</b> · ${time(x.at)}<p>${esc(x.note)}</p></div></div>`).join('')}<div class="pad"><b>13/12/2026 · Danh mục sau đối chiếu</b>${names.map(n=>`<details><summary>${n} · ${sets(all.filter(d=>d.series===n&&d.format)).length} ấn phẩm</summary>${catalogue(all.filter(d=>d.series===n&&d.format))}${all.filter(d=>d.series===n&&!d.format).map(row).join('')}</details>`).join('')}</div>`
@@ -516,6 +517,7 @@ function restoreView(s){
   $('query').value=s.query
   $('suggest').hidden=true
   render()
+  if(mode==='profile'&&!layer)waveInfo()
   window.scrollTo({top:s.y,behavior:'instant'})
   if(layer){
    const i=all.findIndex(d=>d.id===layer.id)
@@ -524,6 +526,7 @@ function restoreView(s){
  }finally{restoring=false}
 }
 function rememberBook(i,line){
+ setFinder(false)
  if(restoring)return
  saveView()
  layer={id:all[i].id,line}
@@ -553,21 +556,62 @@ function drawCatalog(){
 load()
 
 
-function fitTitle(){
- const span=document.querySelector('#hero h1 span')
- if(!span?.offsetWidth)return
- const range=document.createRange()
- range.selectNodeContents(span)
- span.style.transform='none'
- const width=range.getBoundingClientRect().width
- if(width)span.style.transform='scaleX('+span.offsetWidth/width+')'
+function setFinder(open,focusBack=false){
+ const box=$('finderBox'),btn=$('finderBtn')
+ if(!box)return
+ box.hidden=!open
+ btn.setAttribute('aria-expanded',String(open))
+ if(open){
+  const left=Math.min(btn.getBoundingClientRect().left,window.innerWidth-box.offsetWidth-18)
+  box.style.left=Math.max(16,left)-btn.getBoundingClientRect().left+'px'
+  $('query').focus()
+ }else{
+  $('suggest').hidden=true
+  if(focusBack)btn.focus()
+ }
 }
-if(window.addEventListener){
- window.addEventListener('resize',fitTitle)
- document.fonts.ready.then(fitTitle)
- new ResizeObserver(fitTitle).observe(document.querySelector('#hero h1'))
+function setupFinder(){
+ const brand=document.querySelector('header .brand')
+ if(!brand)return
+ const holder=document.createElement('div'),box=document.querySelector('#hero .search')
+ holder.id='finder'
+ holder.innerHTML='<button id="finderBtn" type="button" title="Tìm kiếm (/)" aria-label="Tìm kiếm" aria-controls="finderBox" aria-expanded="false">'+icon('search',21)+'</button>'
+ brand.after(holder)
+ box.id='finderBox'
+ box.hidden=true
+ holder.append(box)
+ $('hero').remove()
+ const style=document.createElement('style')
+ style.textContent=`
+ #finder{position:relative;flex:none;z-index:30;margin-left:clamp(-18px,-1vw,-6px)}
+ #finderBtn{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;border:1px solid var(--edge,#dedbd7);color:inherit;background:transparent}
+ #finderBtn:hover,#finderBtn[aria-expanded=true]{color:var(--warm,#c63829);background:var(--soft,#fff1ed)}
+ #finderBox[hidden]{display:none}
+ #finderBox{position:absolute;top:calc(100% + 10px);width:min(500px,calc(100vw - 36px));height:52px;box-sizing:border-box;box-shadow:0 10px 28px #0002}
+ #finderBox input{min-width:0;font:inherit}
+ #finderBox #suggest{max-height:min(410px,65vh)}
+ `
+ document.head.append(style)
+ $('finderBtn').onclick=()=>setFinder(box.hidden)
+ document.addEventListener('click',e=>{if(!box.hidden&&!holder.contains(e.target))setFinder(false)})
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)setFinder(false,true)})
+ holder.addEventListener('focusout',e=>{if(e.relatedTarget&&!holder.contains(e.relatedTarget))setFinder(false)})
 }
-
+function waveInfo(){
+ if(!window.matchMedia||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ const panel=$('panel')
+ if(!panel||panel.hidden)return
+ const items=[...panel.children].flatMap(el=>el.id==='bookResults'?[...el.children]:[el])
+ items.slice(0,20).forEach((el,i)=>{
+  const sway=i%2===0?-5:5
+  el.animate([
+   {opacity:0,transform:'translate('+sway+'px,-13px)'},
+   {opacity:1,transform:'translate('+(-sway*.35)+'px,2px)',offset:.72},
+   {opacity:1,transform:'translate(0,0)'}
+  ],{duration:390,delay:Math.min(i,12)*44,easing:'cubic-bezier(.22,.67,.24,1)',fill:'backwards'})
+ })
+}
+setupFinder()
 function goRetake(){go('retake','Neon Genesis Evangelion')}
 function rtView(){
  const books=all.filter(d=>d.rtIndex!=null).sort((a,b)=>a.rtIndex-b.rtIndex)
