@@ -75,3 +75,10 @@ header .bar{width:calc(100% - clamp(28px,3.6vw,64px));justify-content:space-betw
 @media(max-width:420px){header .brand{font-size:17px;gap:4px}header .brand svg{width:27px}header .prefs button{font-size:13px}}
 
 #quick{display:flex;flex-wrap:wrap;gap:6px}#quick button{margin:0}.profile>div,.row .copy{min-width:0;overflow-wrap:anywhere}.profile h2,.btn,.volume{overflow-wrap:anywhere}@media(max-width:650px){#quick{gap:3px}#quick button{font-size:12px}.profile h2{font-size:19px}.actions{flex-wrap:wrap}}
+@media (min-width: 901px) {
+ #hero:before{inset:0 0 0 25%;background-position:center,50% 24%;mask-image:linear-gradient(90deg,transparent 0%,#000 43%,#000 100%)}
+ #hero .intro{width:min(490px,44%);padding:42px 0}
+ #hero #quick{gap:7px 6px}
+ #hero #quick button{font-size:14px;padding:5px 10px}
+ #hero .search{position:relative;z-index:3}
+}

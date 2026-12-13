@@ -29,7 +29,7 @@ assert.equal((await request()).state.fBerserk,true)
 await request({act:'follow',id:'Berserk',value:false})
 import vm from 'node:vm'
 const elements={}
-const ctx=vm.createContext({reference:JSON.parse(readFileSync("reference.json","utf8")),console,setTimeout,clearTimeout,URL,fetch:()=>Promise.resolve({json:request}),window:{scrollTo(){}},document:{getElementById(id){return elements[id]??={close(){},showModal(){}}},querySelector(){return null}}})
+const ctx=vm.createContext({reference:JSON.parse(readFileSync("reference.json","utf8")).concat(JSON.parse(readFileSync("evangelion.json")).reference),console,setTimeout,clearTimeout,URL,fetch:()=>Promise.resolve({json:request}),window:{location:{hash:""},scrollTo(){}},document:{getElementById(id){return elements[id]??={setAttribute(){},close(){},showModal(){}}},querySelector(){return null}}})
 vm.runInContext(readFileSync('client.js','utf8'),ctx)
 await new Promise(res=>setTimeout(res,50))
 assert(elements.app.innerHTML.includes('Mới cập nhật'))
@@ -51,3 +51,11 @@ check("setTab(3);bookKind='Bản thường';bookMarket='Nhật Bản';updateBook
 assert(elements.bookResults.innerHTML.includes('43 cuốn'))
 console.log('Search, filters, toggle OK')
 }
+
+const eva = state.catalog.filter(d => d.series === 'Neon Genesis Evangelion')
+assert(eva.length >= 345)
+assert(new Set(state.catalog.map(d=>d.id)).size === state.catalog.length)
+await request({act:'follow',id:eva[0].series,value:true})
+assert.equal((await request()).state['f'+eva[0].series],true)
+await request({act:'save',id:eva[0].id,value:'Muốn mua'})
+assert.equal((await request()).state['s'+eva[0].id],'Muốn mua')

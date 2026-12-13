@@ -1,4 +1,4 @@
-const mal={'Berserk':2,'Vinland Saga':642,'Vagabond':656,...{"Cheat Fuyo Majutsushi":"追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。","Around 40 Otoko no Isekai Tsuuhan":"アラフォー男の異世界通販生活","Dungeon Meshi":"ダンジョン飯"}}
+const mal={'Neon Genesis Evangelion':'新世紀エヴァンゲリオン','Berserk':2,'Vinland Saga':642,'Vagabond':656,...{"Cheat Fuyo Majutsushi":"追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。","Around 40 Otoko no Isekai Tsuuhan":"アラフォー男の異世界通販生活","Dungeon Meshi":"ダンジョン飯"}}
 const asJSON=x=>Response.json(x,{headers:{'Cache-Control':'no-store'}})
 const today=()=>new Date(Date.now()+25200000).toISOString().slice(0,10)
 async function remote(url){
