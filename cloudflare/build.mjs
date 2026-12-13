@@ -17,7 +17,9 @@ for (const d of data){
  Object.assign(d,art[d.id]||{})
  keys.add(d.id)
 }
-const eva=json('evangelion')
+const eva=json('evangelion'), rt=json('retake')
+eva.seed.push(...rt.seed)
+eva.sales.push(...rt.sales)
 for(const d of eva.seed){if(d.series!=='Neon Genesis Evangelion'||!d.url||!d.id||keys.has(d.id))throw Error(d.id);keys.add(d.id);data.push(d)}
 const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';'+read('client.js'))
 const constants={html,seed:data,images:json('assets'),sales:json('listings').concat(json('expansion').sales)}
