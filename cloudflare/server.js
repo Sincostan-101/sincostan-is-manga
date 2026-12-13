@@ -33,6 +33,9 @@ try{
   sql('CREATE TABLE IF NOT EXISTS changes (id INTEGER PRIMARY KEY AUTOINCREMENT, at TEXT NOT NULL, series TEXT NOT NULL, note TEXT NOT NULL, data TEXT NOT NULL)')
  ])
  for(const row of (await sql('SELECT * FROM records').all()).results) state[row.id]=JSON.parse(row.value)
+ for(const d of seed)if(d.legacyId && !Object.hasOwn(state,'s'+d.id) && state['s'+d.legacyId]){
+  state['s'+d.id]=state['s'+d.legacyId]
+ }
  state.catalog=seed
  state.sales=sales
  if(req.method==='POST'){
