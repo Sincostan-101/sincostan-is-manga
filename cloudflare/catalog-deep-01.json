@@ -429,6 +429,34 @@
    "priceSource": "https://books.rakuten.co.jp/rb/18923629/",
    "priceNote": "Giá cả số tạp chí in, đã thuế.",
    "note": "Khổ A4 biến thể · Phỏng vấn 米内山陽子, phụ trách kịch bản tổng thể của anime チー付与. Số tháng 1/2027 đã phát hành ngày 10/12/2026. Không phải chương manga."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Shufu to Seikatsu Sha",
+   "kind": "Tạp chí anime · PASH!",
+   "code": "4912074151266",
+   "date": "2026-11-10",
+   "title": "PASH! 2026年12月号 · チー付与",
+   "url": "https://www.pashplus.jp/blog/500710/",
+   "price": "1500 JPY",
+   "priceSource": "https://www.yodobashi.com/product/100000009004311046/",
+   "priceNote": "Giá bán lẻ ghi nhận tại Yodobashi, gồm thuế.",
+   "note": "Khổ A4. Phỏng vấn 青山吉能 (vai マーガレット・エルス) về anime チー付与, không phải chương manga. Xem bìa A3! tại trang của nhà xuất bản."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Tạp chí anime · Newtype · Bìa giới hạn Animate",
+   "code": "4912100291164",
+   "date": "2026-10-09",
+   "title": "月刊ニュータイプ 2026年11月号 · アニメイト限定版 · チー付与",
+   "url": "https://www.animate-onlineshop.jp/pd/3609955/",
+   "price": "999 JPY",
+   "priceSource": "https://www.animate-onlineshop.jp/pd/3609955/",
+   "priceNote": "Giá bán lẻ ghi nhận của bản Animate, gồm thuế; chưa xác minh tồn kho hiện tại.",
+   "note": "Bìa 文豪ストレイドッグス do 春河35 vẽ. Bài đối thoại 山下大輝 và Lynn giống bản thường theo WebNewtype; chỉ tính đây là biến thể bìa."
   }
  ],
  "sales": [
@@ -531,9 +559,13 @@
     "https://www.animate-onlineshop.jp/pn/pd/3570552/",
     "https://www.animate-onlineshop.jp/pn/pd/3609955/",
     "https://www.pashplus.jp/blog/505467/",
-    "https://books.rakuten.co.jp/rb/18923629/"
+    "https://books.rakuten.co.jp/rb/18923629/",
+    "https://www.pashplus.jp/blog/500710/",
+    "https://www.yodobashi.com/product/100000009004311046/",
+    "https://www.animate-onlineshop.jp/pd/3609955/",
+    "https://webnewtype.com/news/press/entry-49058.html"
    ],
-   "gaps": "Đến 13/12/2026: đã khớp 22/22 tập manga và 2/2 light novel Nhật đã phát hành với Kodansha. Tập 23 (07/01/2027) và hộp SHBR-0835 kèm sách (24/03/2027) là lịch dự kiến. Tập 1–3 có bìa gốc, đai phủ toàn bìa và thiết kế hiện hành, không phải 6 tập mới. Chưa có ảnh đúng đai tập 2, 3 hoặc bìa tập 23; giá bìa cũ cần đối chiếu. Đã rà 64/64 mục lục 月刊少年マガジン từ số 10/2021 đến 01/2027, xác nhận đăng khách mời ở số 11/2026. Không cộng các kỳ Magazine R vì khi truyện ra mắt đây đã là tạp chí điện tử. K MANGA xác nhận bản Anh đọc trực tuyến; chưa xác nhận bản in Anh, Việt hay toàn bộ phụ trương, quà nhà sách. Anime: Shochiku đăng giới thiệu tập 11 ngày 13/12 (thông báo trước khi chiếu); không phải một ấn phẩm in. Ngoài số tạp chí có manga đăng khách mời, đã xác nhận 5 số in có bài về anime: PASH! 11/2026, 01/2027 và Newtype 11/2026, 12/2026, 01/2027. Không tính các bài này là chương manga. Newtype Animate 11/2026 (JAN 4912100291164) vẫn là đầu mối bìa khác, chưa xác nhận bằng ảnh mục lục bản in. Giá chợ cũ lưu riêng theo cả lô."
+   "gaps": "Đến 13/12/2026: đã khớp 22/22 tập manga và 2/2 light novel Nhật đã phát hành với Kodansha. Tập 23 (07/01/2027) và hộp SHBR-0835 kèm sách (24/03/2027) là lịch dự kiến. Tập 1–3 có bìa gốc, đai phủ toàn bìa và thiết kế hiện hành, không phải 6 tập mới. Chưa có ảnh đúng đai tập 2, 3 hoặc bìa tập 23; giá bìa cũ cần đối chiếu. Đã rà 64/64 mục lục 月刊少年マガジン từ số 10/2021 đến 01/2027, xác nhận đăng khách mời ở số 11/2026. Không cộng các kỳ Magazine R vì khi truyện ra mắt đây đã là tạp chí điện tử. K MANGA xác nhận bản Anh đọc trực tuyến; chưa xác nhận bản in Anh, Việt hay toàn bộ phụ trương, quà nhà sách. Anime: Shochiku đăng giới thiệu tập 11 ngày 13/12 (thông báo trước khi chiếu); không phải một ấn phẩm in. Ngoài số có manga đăng khách mời, đã xác nhận 6 số tạp chí in có bài về anime: PASH! 11/2026, 12/2026, 01/2027 và Newtype 11/2026, 12/2026, 01/2027. Newtype 11/2026 còn có bìa giới hạn Animate, cùng nội dung, không tính là số khác. Không tính các bài này là chương manga. Giá chợ cũ lưu riêng theo cả lô."
   }
  ],
  "series": "Cheat Fuyo Majutsushi"
