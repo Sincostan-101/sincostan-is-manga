@@ -368,6 +368,816 @@
    "artSource": "https://afternoon.kodansha.co.jp/afternoon/2025/07.html",
    "caption": "Bìa số Monthly Afternoon; hình trên bìa có thể là tác phẩm khác trong cùng số báo.",
    "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2025-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2013-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201307.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2013/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2013-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2013-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201308.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2013/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2013-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2013-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201309.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2013/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2013-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2013-10",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201310.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2013/10.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2013-10|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2013-11",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201311.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2013/11.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2013-11|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2013-12",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201312.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2013/12.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2013-12|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-01",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201401.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/01.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-01|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201402.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-03",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201403.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/03.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-03|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-05",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201405.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/05.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-05|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201406.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/06.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201407.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201408.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201409.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-10",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201410.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/10.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-10|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-11",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201411.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/11.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-11|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2014-12",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201412.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2014/12.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2014-12|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-01",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201501.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/01.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-01|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201502.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-03",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201503.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/03.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-03|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-04",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201504.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/04.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-04|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-05",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201505.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/05.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-05|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201506.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/06.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201507.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201508.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2015-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201509.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2015/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2015-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201602.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-03",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201603.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/03.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-03|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-04",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201604.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/04.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-04|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-05",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201605.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/05.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-05|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201606.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/06.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201607.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-10",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201610.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/10.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-10|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2016-11",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201611.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2016/11.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2016-11|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201702.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-03",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201703.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/03.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-03|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201706.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/06.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201708.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201709.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-11",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201711.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/11.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-11|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2017-12",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201712.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2017/12.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2017-12|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-01",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201801.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/01.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-01|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201802.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-04",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201804.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/04.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-04|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-05",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201805.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/05.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-05|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201806.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/06.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201807.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201808.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201809.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-10",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201810.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/10.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-10|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-11",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201811.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/11.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-11|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2018-12",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201812.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2018/12.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2018-12|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-01",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201901.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/01.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-01|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201902.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-04",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201904.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/04.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-04|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-05",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201905.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/05.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-05|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/201907.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_201908.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_201909.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-10",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_201910.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/10.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-10|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-11",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_201911.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/11.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-11|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2019-12",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_201912.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2019/12.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2019-12|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-01",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202001.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/01.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-01|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202002.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/2.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-03",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202003.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/3.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-03|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-04",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202004.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/4.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-04|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202006.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/6.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202007.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/7.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202008.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/8.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202009.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/9.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-09|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-10",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202010.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/10.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-10|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2020-12",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202012.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2020/12.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2020-12|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-01",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/afternoon_202101.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/01.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-01|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-02",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202102.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/02.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-02|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-03",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202103.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/03.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-03|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-04",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202104.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/04.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-04|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-05",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202105.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/05.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-05|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-06",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202106.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/06.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-06|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-07",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202107.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/07.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-07|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-08",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202108.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/08.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-08|"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "kind": "Tạp chí · Afternoon",
+   "code": "AFTERNOON-2021-09",
+   "cover": "https://afternoon.kodansha.co.jp/content/images/_magazine/afternoon/2021/afternoon_202109.jpg",
+   "artSource": "https://afternoon.kodansha.co.jp/afternoon/2021/09.html",
+   "caption": "Bìa đúng số Monthly Afternoon; ảnh có thể quảng bá tác phẩm khác trong số báo.",
+   "recordId": "Vinland Saga|JP|Tạp chí · Afternoon|In|AFTERNOON-2021-09|"
   }
  ],
  "additions": [
@@ -3071,7 +3881,7 @@
     "https://mediaarts-db.artmuseums.go.jp/id/M535699",
     "https://mediaarts-db.artmuseums.go.jp/id/M535698"
    ],
-   "gaps": "Ấn bản Mỹ tập thường 15 và Deluxe 9 đã có; chưa thấy công bố Deluxe 10. Sáu hộp Blu-ray được đếm theo hộp; DVD tương ứng được ghi rõ mã/giá nhưng không cộng thành sách khác. Chưa chốt toàn bộ phụ bản và lượng giao dịch cũ. Đã đối chiếu 16 số Weekly Shōnen Magazine 2005 thư mục xác nhận in truyện; ngày trên bìa được ghi riêng. Đã xác nhận số in Afternoon chứa chương cuối; chưa kiểm hết các số Afternoon trung gian, bìa hoặc giá cũ. Đã đối chiếu 206 số Monthly Afternoon và 16 số Weekly Shōnen Magazine đăng truyện theo ghi chú Kodansha. 129 số Monthly có ngày bán và ảnh nguồn từ NXB, 22 có giá gốc niêm yết trên trang số báo (số cuối đã có giá đối chiếu trước đó); 77 số sớm không suy ra ngày hoặc giá. Không dùng ảnh chưa kiểm hoặc cộng chương độc lập Evening 2004. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn. Đã xem và khớp 30 bìa số tạp chí từ 2022–2025 theo tháng in trên bìa; các URL ảnh khác vẫn chờ kiểm trực quan."
+   "gaps": "Ấn bản Mỹ tập thường 15 và Deluxe 9 đã có; chưa thấy công bố Deluxe 10. Sáu hộp Blu-ray được đếm theo hộp; DVD tương ứng được ghi rõ mã/giá nhưng không cộng thành sách khác. Chưa chốt toàn bộ phụ bản và lượng giao dịch cũ. Đã đối chiếu 16 số Weekly Shōnen Magazine 2005 thư mục xác nhận in truyện; ngày trên bìa được ghi riêng. Đã xác nhận số in Afternoon chứa chương cuối; chưa kiểm hết các số Afternoon trung gian, bìa hoặc giá cũ. Đã đối chiếu 206 số Monthly Afternoon và 16 số Weekly Shōnen Magazine đăng truyện theo ghi chú Kodansha. 129 số Monthly có ngày bán và ảnh nguồn từ NXB, 22 có giá gốc niêm yết trên trang số báo (số cuối đã có giá đối chiếu trước đó); 77 số sớm không suy ra ngày hoặc giá. Không dùng ảnh chưa kiểm hoặc cộng chương độc lập Evening 2004. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn. Đã xem và khớp 30 bìa số tạp chí từ 2022–2025 theo tháng in trên bìa; các URL ảnh khác vẫn chờ kiểm trực quan. Đợt kế tiếp kiểm thêm 81 bìa số 2013–2021 theo ảnh NXB; loại 3 ảnh chưa phù hợp để hiển thị và không chọn bìa số khác thay thế."
   }
  ]
 }
