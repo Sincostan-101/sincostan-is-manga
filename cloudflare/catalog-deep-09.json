@@ -35,6 +35,35 @@
    "bundlePrice": "16500 JPY",
    "bundleSource": "https://shop.toei-video.co.jp/products/bszd08271?variant=42829120372820",
    "note": "Hộp Blu-ray kèm booklet và tập 設定資料集 下巻 ở đợt đầu. Sách là thành phần hộp, không tính thêm đơn vị mua. JAN 4988101218875; đối chiếu hàng cũ đủ phụ kiện: https://www.suruga-ya.jp/product/detail/428067590"
+  },
+  {
+   "series": "Love After World Domination",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "月刊少年マガジン 2019年11月号 · Kỳ mở đầu",
+   "publisher": "Kodansha",
+   "code": "4910047771190",
+   "date": "2019-10-04",
+   "price": "579 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/16057118/",
+   "priceNote": "Giá niêm yết của số tạp chí in.",
+   "url": "https://books.rakuten.co.jp/rb/16057118/",
+   "note": "Bản tạp chí giấy, JAN 4910047771190. Tập truyện 1 của NXB xác nhận chương đầu đăng số tháng 11: https://www.kodansha.co.jp/comic/products/0000335693",
+   "noCover": true,
+   "noFallback": true
+  },
+  {
+   "series": "Love After World Domination",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "月刊少年マガジン 2022年12月号 · Kỳ cuối",
+   "publisher": "Kodansha",
+   "code": "GKM-2022-12",
+   "date": "2022-11-05",
+   "url": "https://gmaga.co/getsumaga/2022/12.html",
+   "note": "Trang chính thức ghi chương cuối. Bản giấy trong lưu trữ Fujisan: https://www.fujisan.co.jp/product/744/b/list/?limit=45&page=2 ; chưa xác nhận giá gáy giấy, không dùng giá ebook.",
+   "noCover": true,
+   "noFallback": true
   }
  ],
  "audit": [

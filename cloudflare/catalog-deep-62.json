@@ -1,6 +1,22 @@
 {
  "series": "Hinamatsuri",
- "patches": [],
+ "patches": [
+  {
+   "series": "Hinamatsuri",
+   "market": "UK",
+   "recordId": "Hinamatsuri|UK|Boxset Blu-ray|In|Zavvi-13553695|",
+   "verifyCanonical": true,
+   "canonicalUrl": "https://www.alltheanime.com/products/hinamatsuri-complete-series-collectors-edition-blu-ray",
+   "noteAppend": "EAN hộp: 5022366969147. Đã xác minh danh mục All The Anime; cùng hộp với mã nhà bán lẻ lưu trước đó. Giữ mã cũ để không mất trạng thái sưu tầm.",
+   "unholdCover": true,
+   "cover": "https://cdn.shopify.com/s/files/1/0283/4240/products/hinamatsuri-the-complete-series-limited-edition-12-blu-ray.jpg?v=1676909077",
+   "artSource": "https://www.alltheanime.com/products/hinamatsuri-complete-series-collectors-edition-blu-ray",
+   "caption": "Ảnh cả hộp và các thành phần đóng gói.",
+   "bundlePrice": "64.99 GBP",
+   "bundleSource": "https://www.alltheanime.com/products/hinamatsuri-complete-series-collectors-edition-blu-ray",
+   "bundleName": "Hinamatsuri Complete Series Collector’s Edition"
+  }
+ ],
  "additions": [
   {
    "series": "Hinamatsuri",
@@ -233,6 +249,70 @@
    "note": "Hộp giới hạn UK, 2 đĩa đủ 12 tập; kèm booklet in 32 trang theo ảnh mở hộp thực tế (thông tin đặt trước từng ghi 40 trang) và 6 art cards. Mã Zavvi 13553695, không phải ISBN. Không áp dụng cho bản Standard hay Essentials.",
    "noCover": true,
    "noFallback": true
+  },
+  {
+   "series": "Hinamatsuri",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "Fellows! 2009-DECEMBER, Vol. 8 · One-shot",
+   "publisher": "KADOKAWA / Enterbrain",
+   "isbn": "9784047262027",
+   "date": "2009-12-16",
+   "price": "748 JPY",
+   "priceSource": "https://www.kadokawa.co.jp/product/200901000424/",
+   "priceNote": "Giá niêm yết của số tạp chí in.",
+   "url": "https://www.kadokawa.co.jp/product/200901000424/",
+   "note": "Bản one-shot đầu của Masao Ohtake trước khi có kỳ đăng chính; ngày phát hành hồ sơ sách 16/12/2009, tách mốc chuẩn theo NXB khỏi ngày bán thực địa chưa đối chiếu.",
+   "noCover": true,
+   "noFallback": true
+  },
+  {
+   "series": "Hinamatsuri",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "Fellows! 2010-JUNE, Vol. 11B · Kỳ mở đầu",
+   "publisher": "KADOKAWA / Enterbrain",
+   "isbn": "9784047265844",
+   "date": "2010-06-15",
+   "price": "418 JPY",
+   "priceSource": "https://www.kadokawa.co.jp/product/201003000436/",
+   "priceNote": "Giá niêm yết của số tạp chí in.",
+   "url": "https://www.kadokawa.co.jp/product/201003000436/",
+   "note": "Kỳ bắt đầu đăng chính thức. Đối chiếu tác giả, số 11B và tài liệu thư mục; không gộp với one-shot ở số 8.",
+   "noCover": true,
+   "noFallback": true
+  },
+  {
+   "series": "Hinamatsuri",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "Harta 2020-APRIL, Vol. 73 · Chương 56 trang",
+   "publisher": "KADOKAWA",
+   "isbn": "9784047361201",
+   "date": "2020-04-15",
+   "price": "748 JPY",
+   "priceSource": "https://www.kadokawa.co.jp/product/322001000882/",
+   "priceNote": "Giá niêm yết của số tạp chí in.",
+   "url": "https://www.kadokawa.co.jp/product/322001000882/",
+   "note": "Chương tham gia lễ hội âm nhạc dài 56 trang; sách B5 mang ISBN in.",
+   "noCover": true,
+   "noFallback": true
+  },
+  {
+   "series": "Hinamatsuri",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "Harta 2020-JULY, Vol. 76 · Kỳ cuối",
+   "publisher": "KADOKAWA",
+   "isbn": "9784047361232",
+   "date": "2020-07-15",
+   "price": "748 JPY",
+   "priceSource": "https://www.kadokawa.co.jp/product/322001000885/",
+   "priceNote": "Giá niêm yết của số tạp chí in.",
+   "url": "https://www.kadokawa.co.jp/product/322001000885/",
+   "note": "Số hoàn tất phần đăng tạp chí; không nhầm với xuất bản tập 19 tháng 8.",
+   "noCover": true,
+   "noFallback": true
   }
  ],
  "audit": [
@@ -242,19 +322,11 @@
    "checked": [
     "https://www.onepeacebooks.com/jt/Hinamatsuri.html",
     "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/",
-    "https://hina-matsuri.net/products/"
+    "https://www.kadokawa.co.jp/product/200901000424/",
+    "https://www.kadokawa.co.jp/product/322001000885/",
+    "https://www.alltheanime.com/products/hinamatsuri-complete-series-collectors-edition-blu-ray"
    ],
-   "gaps": "Khớp dòng manga 19 tập tiếng Anh với One Peace Books. Đối chiếu hộp anime có sách theo thị trường; cùng sách kèm DVD và Blu-ray không phải hai đầu sách độc lập. Chưa xác minh bản Việt hay đầy đủ quà tiệm và lần in."
+   "gaps": "Khớp dòng manga 19 tập tiếng Anh với One Peace Books. Đối chiếu hộp anime có sách theo thị trường; cùng sách kèm DVD và Blu-ray không phải hai đầu sách độc lập. Chưa xác minh bản Việt hay đầy đủ quà tiệm và lần in. 19 tập giấy Nhật và 19 tập giấy Hoa Kỳ; giá USD theo One Peace. Đã so các mốc one-shot, kỳ đầu, kỳ cuối, 12 gói đĩa Nhật đợt đầu và hộp UK Collector’s có sách 32 trang. Bản UK Standard và US Essentials không cộng khi chưa có tài liệu in đủ điều kiện. Chưa xác minh toàn bộ số tạp chí giữa kỳ, lần in lại và bản in Việt Nam."
   }
  ],
  "sales": []

@@ -1,6 +1,16 @@
 {
  "series": "School Babysitters",
- "patches": [],
+ "patches": [
+  {
+   "series": "School Babysitters",
+   "market": "JP",
+   "isbn": "9784592220954",
+   "correctDate": "2024-03-05",
+   "canonicalUrl": "https://www.hakusensha.co.jp/comicslist/70080/",
+   "verifyCanonical": true,
+   "recordId": "School Babysitters|JP|Bản thường|In|9784592220954|"
+  }
+ ],
  "additions": [
   {
    "series": "School Babysitters",
@@ -679,6 +689,35 @@
    "priceSource": "https://www.nxbtre.com.vn/sach/anh-chang-bao-mau-25-158344.html",
    "priceNote": "Giá bìa niêm yết của dòng in tiếng Việt; không phải giá giao dịch hiện tại.",
    "note": "Thư Trúc dịch.  Đối chiếu: https://lichtruyen.com/nxb/nxb-tre/page/11/ và https://hikaru.vn/products/anh-chang-bao-mau-tap-25"
+  },
+  {
+   "series": "School Babysitters",
+   "market": "JP",
+   "kind": "Tạp chí",
+   "title": "LaLa DX 2011年3月号 · Chương đặc biệt",
+   "publisher": "Hakusensha",
+   "code": "Fujisan-601405",
+   "date": "2011-02-10",
+   "url": "https://www.fujisan.co.jp/product/3279/b/601405/",
+   "note": "Số tạp chí in có chương đặc biệt của Hari Tokeino; không nhầm với dòng LaLa thường.",
+   "noCover": true,
+   "noFallback": true
+  },
+  {
+   "series": "School Babysitters",
+   "market": "JP",
+   "kind": "Tạp chí kèm sách",
+   "title": "LaLa 2026年10月号 · LaLa 50周年 Anniversary Book 青",
+   "publisher": "Hakusensha",
+   "code": "LALA-2026-10",
+   "date": "2026-08-24",
+   "price": "650 JPY",
+   "priceSource": "https://prtimes.jp/main/html/rd/p/000002435.000046848.html",
+   "priceNote": "Giá cả số tạp chí và sách kèm theo nhà xuất bản.",
+   "url": "https://prtimes.jp/main/html/rd/p/000002435.000046848.html",
+   "note": "Tạp chí có chương School Babysitters và cuốn kỷ niệm bìa xanh có Hari Tokeino đóng góp. Một gói tạp chí kèm sách. Bản Animate thêm bản sao tranh B5, không phải một sách khác.",
+   "noCover": true,
+   "noFallback": true
   }
  ],
  "audit": [
