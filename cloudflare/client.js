@@ -46,6 +46,7 @@ urls.push('https://covers.openlibrary.org/b/isbn/'+s+'-M.jpg?default=false')
 }
 return [Array.from(new Set(urls.filter(Boolean))),label]
 }
+let jacketCountTimer
 function jacketCheck(img,ok){
 let p=img.parentNode
 if(!ok||img.naturalWidth<45||img.naturalHeight<60||img.src.includes("noimage")){
@@ -55,7 +56,7 @@ img.remove();p.dataset.state='missing';p.title='Chưa có bìa xác minh đượ
 }else{
 p.dataset.state=p.querySelector('em')?'ref':'ok';p.querySelector('span').hidden=true
 }
-if(p.closest('#jackets'))countJackets()
+if(p.closest('#jackets')&&!jacketCountTimer)jacketCountTimer=setTimeout(()=>{jacketCountTimer=null;countJackets()},60)
 }
 function thumb(n,d,big=false,eager=false){
 if(d?.rtIndex!=null&&!d.cover)return '<div class="thumb" style="display:grid;place-content:center;text-align:center;background:#24252b;color:#ffaf90;font-size:10px">RE-TAKE<br>'+esc(['1','2','3','0','4','After','1.5','改 1','改 2','改 3','','','','TAKEN…','読本'][d.rtIndex])+'</div>'
@@ -64,13 +65,13 @@ return `<div class="thumb ${n==='Berserk'?'B':n.slice(0,2)} ${big?'big':''}" dat
 }
 function countJackets(){if(!$('jfilter'))return;
 let a=[...document.querySelectorAll('#jackets .thumb')], stats={ok:0,ref:0,missing:0,wait:0},f=$('jfilter').value
-for(let p of a){let s=p.dataset.state;stats[s]++;p.parentNode.style.display=f&&s!==f?'none':''}
-$('jcount').textContent=a.length+' mục · '+stats.ok+' ảnh bìa tải được · '+stats.ref+' ảnh tham khảo · '+stats.missing+' thiếu ảnh · '+stats.wait+' đang tải'
+for(let p of a){let s=p.dataset.state;stats[s]++;p.parentNode.style.display=f&&s!==f&&!(s==='wait'&&(f==='ok'&&!p.querySelector('em')||f==='ref'&&p.querySelector('em')))?'none':''}
+$('jcount').textContent=a.length+' mục · '+stats.ok+' ảnh bìa tải được · '+stats.ref+' ảnh tham khảo · '+stats.missing+' thiếu ảnh · '+stats.wait+(a.length>400?' chưa kiểm tra tải':' đang tải')
 }
 function gallery(){
 let a=all.filter(d=>d.format&&(!name||d.series===name)).sort((a,b)=>a.series.localeCompare(b.series)||a.market.localeCompare(b.market)||a.kind.localeCompare(b.kind)||a.vol-b.vol)
 setTimeout(countJackets,0)
-return `<button class="text" onclick="go('home')">← Trang chủ</button><h2>Thư viện bìa</h2><div class="actions">${['',...names].map(n=>`<button class="btn" onclick="go('gallery','${n}')">${n||'Tất cả'}</button>`).join('')}<select id="jfilter" aria-label="Lọc ảnh" onchange="countJackets()"><option value="">Mọi trạng thái</option><option value="missing">Thiếu ảnh</option><option value="ref">Ảnh tham khảo</option><option value="ok">Có ảnh bìa</option></select></div><p id="jcount"></p><p>Chọn một cuốn để xem nguồn. Ảnh tra theo ISBN có thể khác lần in. Với bản DMP, ảnh bản Mỹ cùng tập chỉ dùng để đối chiếu tranh bìa.</p><div class="volumes" id="jackets">${a.map(d=>`<button class="volume" onclick="openItem(${idx(d)})">${thumb(d.series,d,false,true)}<b>${esc(d.title)}</b><small>${d.market} · ${esc(d.kind)}</small></button>`).join('')}</div>`
+return `<button class="text" onclick="go('home')">← Trang chủ</button><h2>Thư viện bìa</h2><div class="actions">${['',...names].map(n=>`<button class="btn" onclick="go('gallery','${n}')">${n||'Tất cả'}</button>`).join('')}<select id="jfilter" aria-label="Lọc ảnh" onchange="countJackets()"><option value="">Mọi trạng thái</option><option value="missing">Thiếu ảnh</option><option value="ref">Ảnh tham khảo</option><option value="ok">Có ảnh bìa</option></select></div><p id="jcount"></p><p>Chọn một cuốn để xem nguồn. Ảnh tra theo ISBN có thể khác lần in. Với bản DMP, ảnh bản Mỹ cùng tập chỉ dùng để đối chiếu tranh bìa.</p><div class="volumes" id="jackets">${a.map(d=>`<button class="volume" onclick="openItem(${idx(d)})">${thumb(d.series,d,false,a.length<=400)}<b>${esc(d.title)}</b><small>${d.market} · ${esc(d.kind)}</small></button>`).join('')}</div>`
 }
 function toast(t){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,5500)}
 async function load(){
@@ -184,7 +185,7 @@ return `<h3>Lịch sử xuất bản</h3><p class="muted">Chọn một dòng đ�
 function setTab(i){if(i===tab)return;saveView();resetBooks();tab=i;excluded.clear();group=0;limit=10;filters=false;f={};render();waveInfo();pushView();document.querySelector('.sections [aria-expanded=true]')?.scrollIntoView({block:'nearest',inline:'center'})}
 function source(a){
 let r=S['r'+name]||{},m=r.meta
-return `<h3>Đã rà soát</h3>${profileNotes[name]?.en?esc(profileNotes[name].caveat):""}<p>Danh mục gốc · ${["Neon Genesis Evangelion","Grand Blue","Slam Dunk","Chainsaw Man","Chanto Suenai Kyuuketsuki-chan"].includes(name)?"13":"12"}/12/2026. Lần thử cập nhật API gần nhất · ${r.at?time(r.at):'Chưa chạy'}.</p>${['JP','US','UK','VN'].map(k=>{let b=a.filter(x=>x.market===k);return `<details><summary>${markets[k]} · ${sets(b.filter(x=>x.format)).length} ấn phẩm</summary>${unique(b.map(x=>new URL(x.url).hostname)).join(', ')}<p>${unique(b.map(x=>x.kind)).join(', ')||'Chưa tìm thấy · '+link('https://inori.live/manga','Inori')}</p>${b.map(x=>`<p>${link(x.url,x.title)} ${x.unverified?' · Cần xác minh':''} ${x.secondaryUrl?link(x.secondaryUrl,'Đối chiếu'):''}</p>`).join('')}</details>`}).join('')}
+return `<h3>Đã rà soát</h3>${profileNotes[name]?.en?esc(profileNotes[name].caveat):""}<p>Danh mục gốc · ${(newSeries.has(name)||["Neon Genesis Evangelion","Chanto Suenai Kyuuketsuki-chan"].includes(name))?"13":"12"}/12/2026. Lần thử cập nhật API gần nhất · ${r.at?time(r.at):'Chưa chạy'}.</p>${['JP','US','UK','VN'].map(k=>{let b=a.filter(x=>x.market===k);return `<details><summary>${markets[k]} · ${sets(b.filter(x=>x.format)).length} ấn phẩm</summary>${unique(b.map(x=>new URL(x.url).hostname)).join(', ')}<p>${unique(b.map(x=>x.kind)).join(', ')||'Chưa tìm thấy · '+link('https://inori.live/manga','Inori')}</p>${b.map(x=>`<p>${link(x.url,x.title)} ${x.unverified?' · Cần xác minh':''} ${x.secondaryUrl?link(x.secondaryUrl,'Đối chiếu'):''}</p>`).join('')}</details>`}).join('')}
 <p>Jikan / MyAnimeList · ${esc(r.jikan||'Chưa chạy')}. openBD · ${esc(r.open||'Chưa chạy')}.</p>${m?`<p>${link(m.url,'MyAnimeList')} · ${time(m.at)} · ${esc(m.status)} · ${m.chapters??'Chưa rõ số'} chương · ${m.volumes??'Chưa rõ số'} tập</p>${m.related.map(x=>`<p>${esc(x.relation)} · ${x.entry.map(y=>link(y.url,y.name)).join(', ')}</p>`).join('')}`:''}
 <p>Ưu tiên nhà xuất bản khi ngày khác cơ sở dữ liệu. Đối chiếu trong chi tiết mỗi cuốn.</p>
 <p>Chưa kiểm tra được nguồn tự động cho tin tạp chí, giá, tồn kho và chợ cũ. Tin AbeBooks được ghi nhận thủ công. Chưa kết nối NDL, BookWalker, Amazon, Rakuten, Animate, Mercari, Mandarake, Suruga-ya, Yahoo! Auctions, WorldCat, eBay, Fahasa, Tiki, Shopee và Chợ Tốt.</p>
