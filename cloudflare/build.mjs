@@ -336,7 +336,7 @@ eva.sales.push(vampire.sale)
 const additions=json('manga-collections').concat(...fs.readdirSync('.')
  .filter(x=>/^manga-drive-batch[1-6]\.json$/.test(x)).sort().map(x=>JSON.parse(read(x))))
 const slam=additions.find(p=>p.series==='Slam Dunk')
-if(slam)slam.profile.vn='Việt Nam: TVM Comics phát hành từ 2009. Đợt tái bản lần 1 (2013–2014): TVM Comics phát hành, NXB Hải Phòng xuất bản. Tách với đợt 2009–2010 ghi Thông tấn / Hải Phòng và bản Deluxe 24 tập của NXB Kim Đồng.'
+if(slam)slam.profile.vn='Việt Nam: 37 tập NXB Trẻ được xác minh ở cấp gáy; 11 tập có hồ sơ thư mục riêng. TVM Comics phát hành từ 2009; tái bản lần 1 (2013–2014) do NXB Hải Phòng xuất bản. Tách các dòng cũ với Deluxe 24 tập của NXB Kim Đồng. Giá bìa lịch sử không tính vào giá niêm yết hiện hành.'
 const extraInfo=Object.fromEntries(additions.map(p=>[p.series,p.info]))
 const extraProfiles=Object.fromEntries(additions.map(p=>[p.series,p.profile]))
 const inline=x=>JSON.stringify(x).replace(/</g,'\\u003c')
@@ -354,6 +354,13 @@ for(const p of additions){
    d.kind='TVM Comics / NXB Hải Phòng · tái bản lần 1 (2013–2014)'
    d.publisher='NXB Hải Phòng · TVM Comics phát hành'
    if(d.vol===31)d.secondaryUrl='https://bookbuy.vn/truyen-tranh/slam-dunk-tap-31-p35336.html'
+  }
+  if(d.series==='Slam Dunk'&&d.market==='VN'&&/^s\d+$/.test(d.code||'')&&
+     /^(Bản 2009–2010 · Thông tấn \/ Hải Phòng|TVM Comics \/ NXB Hải Phòng · tái bản lần 1 \(2013–2014\))$/.test(d.kind)&&
+     /^https:\/\/nlv\.gov\.vn\//.test(d.url||'')&&/\bGiá lịch sử/i.test(d.note||'')&&
+     /^\d+ VND$/.test(d.price||'')&&!d.bundlePrice&&!d.comparisonPrice){
+   d.comparisonPrice={basis:'historical',price:d.price,source:d.url,note:'Giá bìa lịch sử theo Thư viện Quốc gia, không phải giá mua hiện tại.'}
+   delete d.price
   }
   if(keys.has(d.id)||!d.url?.startsWith('https://')||d.cover&&!d.cover.startsWith('https://')||d.bundlePrice&&d.price)throw Error(d.id)
   data.push(d)
@@ -425,8 +432,20 @@ for(const q of deepSales){
  }
 }
 const qualityChanges=applyCatalogQuality(data,quality)
+// Preserve the labelled historical cover observation without treating it as a current cost.
+let migratedHistorical=0
+for(const d of data){
+ const source=d.priceSource||d.url
+ if(!d.price||d.bundlePrice||d.comparisonPrice||!source?.startsWith('https://'))continue
+ if(!/^Giá (?:bìa )?lịch sử(?=$|[\s;,.])/i.test(d.priceNote||'')&&!/(?:^|[.!?] )Giá (?:bìa )?lịch sử(?=$|[\s;,.])/i.test(d.note||''))continue
+ if(!/^\d+(?:,\d{3})*(?:\.\d{1,2})? (?:JPY|USD|GBP|VND)(?: \(trước thuế\))?$/.test(d.price))continue
+ d.comparisonPrice={basis:'historical',price:d.price,source,note:d.priceNote||'Giá bìa tại kỳ phát hành, không phải giá mua hiện tại.'}
+ delete d.price
+ delete d.priceSource
+ migratedHistorical++
+}
 const nearbyEstimates=priceFromNeighbors(data)
-console.log('Catalog quality',JSON.stringify({...qualityChanges,nearbyEstimates,titles:Object.keys(evidence).length,withDirectCover:data.filter(d=>d.cover).length,withExactPrice:data.filter(d=>d.price||d.bundlePrice).length,withComparisonPrice:data.filter(d=>d.comparisonPrice).length}))
+console.log('Catalog quality',JSON.stringify({...qualityChanges,nearbyEstimates,migratedHistorical,titles:Object.keys(evidence).length,withDirectCover:data.filter(d=>d.cover).length,withExactPrice:data.filter(d=>d.price||d.bundlePrice).length,withComparisonPrice:data.filter(d=>d.comparisonPrice).length}))
 constants.images.vinland1=jackets.get('0000029270')
 constants.images.berserk1=data[0].cover
 constants.images.vagabond1=jackets.get('0000007491')

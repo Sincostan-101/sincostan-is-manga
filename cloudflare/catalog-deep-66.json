@@ -543,7 +543,6 @@
    "title": "Anh Chàng Bảo Mẫu · Tập 17",
    "publisher": "NXB Trẻ",
    "vol": 17,
-   "noCover": true,
    "noFallback": true,
    "date": "2021-09-13",
    "code": "NLV-s498443",
@@ -551,7 +550,10 @@
    "price": "20000 VND",
    "priceSource": "https://www.nxbtre.com.vn/sach/anh-chang-bao-mau-17-145973.html",
    "priceNote": "Giá bìa niêm yết của dòng in tiếng Việt; không phải giá giao dịch hiện tại.",
-   "note": "Thư Trúc dịch. NXB chưa ghi ISBN; SKU cửa hàng không đủ xác nhận là ISBN. Đối chiếu: https://lichtruyen.com/nxb/nxb-tre/page/26/ và https://hikaru.vn/products/anh-chang-bao-mau-tap-17"
+   "note": "Thư Trúc dịch. NXB chưa ghi ISBN; SKU cửa hàng không đủ xác nhận là ISBN. Đối chiếu: https://lichtruyen.com/nxb/nxb-tre/page/26/ và https://hikaru.vn/products/anh-chang-bao-mau-tap-17",
+   "cover": "https://www.nxbtre.com.vn/Images/Book/nxbtre_thumb_08102021_021001.jpg",
+   "artSource": "https://www.nxbtre.com.vn/sach/anh-chang-bao-mau-17-145973.html",
+   "caption": "Ảnh bìa mang đúng số 17 và dấu NXB Trẻ."
   },
   {
    "series": "School Babysitters",
