@@ -112,6 +112,10 @@ export function applyCatalogQuality(data, payload){
   if(https(x.canonicalUrl)&&https(x.removeCoverIfEquals)&&d.cover===x.removeCoverIfEquals){
    delete d.cover;delete d.artSource;delete d.caption;d.noFallback=true
   }
+  if(https(x.canonicalUrl)&&x.containedIn){
+   const parent=data.find(p=>p.id===x.containedIn&&p.id!==d.id&&p.series===d.series&&p.market===d.market&&p.code===d.code&&p.bundlePrice)
+   if(parent){d.containedIn=parent.id;delete d.bundlePrice;delete d.bundleSource;delete d.bundleName;delete d.price;delete d.priceSource;delete d.comparisonPrice;delete d.cover;delete d.artSource;d.noFallback=true}
+  }
   const wasHeld=d.noCover===true
   if(wasHeld&&x.unholdCover===true&&https(x.artSource)&&https(x.cover))delete d.noCover
   if(coverInto(d,x))changed.covers++

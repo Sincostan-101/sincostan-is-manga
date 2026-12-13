@@ -37,6 +37,15 @@ await new Promise(res=>setTimeout(res,50))
 assert(elements.app.innerHTML.includes('Mới cập nhật'))
 vm.runInContext("for(let n of names){for(let t=0;t<10;t++)go('profile',n,t)};for(let k in nav)go(k);for(let i=0;i<all.length;i++)openItem(i);",ctx)
 console.log(vm.runInContext("names.map(n=>[n,refSum(reference.filter(x=>x.series===n)),reference.filter(r=>r.count&&r.series===n&&!all.some(d=>referenceId(d)===r.id)).map(r=>r.id)])",ctx))
+{
+ const hidden=state.catalog.filter(d=>d.series==='Dungeon Meshi'&&d.containedIn)
+ assert.equal(hidden.length,4)
+ for(const d of hidden){
+  const p=state.catalog.find(x=>x.id===d.containedIn)
+  assert(p?.bundlePrice&&!d.price&&!d.bundlePrice&&!d.cover)
+  assert.equal(vm.runInContext('all.some(d=>d.id==='+JSON.stringify(d.id)+')',ctx),false)
+ }
+}
 console.log('SQLite and render tests passed')
 for(const p of JSON.parse(readFileSync('manga-collections.json','utf8'))){
  const rows=state.catalog.filter(d=>d.series===p.series)

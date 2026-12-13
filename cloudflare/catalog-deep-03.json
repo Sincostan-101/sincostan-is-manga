@@ -1,0 +1,175 @@
+{
+ "series": "Dungeon Meshi",
+ "patches": [
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16941|",
+   "correctKind": "Boxset Blu-ray · Kèm sách",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "correctTitle": "ダンジョン飯 Blu-ray BOX 1 · Bản đầu kèm sách",
+   "correctNote": "Hộp Blu-ray mã ZMAZ-16941: booklet manga mới của Ryoko Kui và sách storyboard. Giá cho nguyên hộp; không tách sách kèm thành mục mua riêng.",
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundleName": "Blu-ray ZMAZ-16941"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16941|",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "containedIn": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16941|"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16942|",
+   "correctKind": "Boxset Blu-ray · Kèm sách",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "correctTitle": "ダンジョン飯 Blu-ray BOX 2 · Bản đầu kèm sách",
+   "correctNote": "Hộp Blu-ray mã ZMAZ-16942: booklet manga mới và tập tư liệu thiết kế; có hộp đựng toàn bộ. Giá cho nguyên hộp; không tách sách kèm thành mục mua riêng.",
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundleName": "Blu-ray ZMAZ-16942"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16942|",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "containedIn": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16942|"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16943|",
+   "correctKind": "Boxset Blu-ray · Kèm sách",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "correctTitle": "ダンジョン飯 Blu-ray BOX 3 · Bản đầu kèm sách",
+   "correctNote": "Hộp Blu-ray mã ZMAZ-16943: booklet manga mới và tập tư liệu thiết kế. Giá cho nguyên hộp; không tách sách kèm thành mục mua riêng.",
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundleName": "Blu-ray ZMAZ-16943"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16943|",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "containedIn": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16943|"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16944|",
+   "correctKind": "Boxset Blu-ray · Kèm sách",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "correctTitle": "ダンジョン飯 Blu-ray BOX 4 · Bản đầu kèm sách",
+   "correctNote": "Hộp Blu-ray mã ZMAZ-16944: booklet manga mới và tập storyboard/bản vẽ. Giá cho nguyên hộp; không tách sách kèm thành mục mua riêng.",
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundleName": "Blu-ray ZMAZ-16944"
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "recordId": "Dungeon Meshi|JP|Tư liệu sản xuất|In|ZMAZ-16944|",
+   "canonicalUrl": "https://delicious-in-dungeon.com/bddvd.html",
+   "containedIn": "Dungeon Meshi|JP|Booklet|In|ZMAZ-16944|"
+  }
+ ],
+ "additions": [
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Boxset DVD · Kèm sách",
+   "title": "ダンジョン飯 DVD BOX 1 · Bản đầu kèm sách",
+   "code": "ZMSZ-16951",
+   "vol": 1,
+   "date": "2024-04-24",
+   "url": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundlePrice": "17600 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "noFallback": true,
+   "note": "Booklet manga mới của ryoko kui và sách storyboard như hộp Blu-ray tương ứng; giá nguyên hộp DVD, không tính là sách riêng."
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Boxset DVD · Kèm sách",
+   "title": "ダンジョン飯 DVD BOX 2 · Bản đầu kèm sách",
+   "code": "ZMSZ-16952",
+   "vol": 2,
+   "date": "2024-05-29",
+   "url": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundlePrice": "17600 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "noFallback": true,
+   "note": "Booklet manga mới và tập tư liệu thiết kế; có hộp đựng toàn bộ như hộp Blu-ray tương ứng; giá nguyên hộp DVD, không tính là sách riêng."
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Boxset DVD · Kèm sách",
+   "title": "ダンジョン飯 DVD BOX 3 · Bản đầu kèm sách",
+   "code": "ZMSZ-16953",
+   "vol": 3,
+   "date": "2024-06-26",
+   "url": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundlePrice": "17600 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "noFallback": true,
+   "note": "Booklet manga mới và tập tư liệu thiết kế như hộp Blu-ray tương ứng; giá nguyên hộp DVD, không tính là sách riêng."
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Boxset DVD · Kèm sách",
+   "title": "ダンジョン飯 DVD BOX 4 · Bản đầu kèm sách",
+   "code": "ZMSZ-16954",
+   "vol": 4,
+   "date": "2024-07-24",
+   "url": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundlePrice": "17600 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "noFallback": true,
+   "note": "Booklet manga mới và tập storyboard/bản vẽ như hộp Blu-ray tương ứng; giá nguyên hộp DVD, không tính là sách riêng."
+  },
+  {
+   "series": "Dungeon Meshi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Boxset Blu-ray · Số lượng giới hạn",
+   "title": "ダンジョン飯 Blu-ray BOX 1 · Bản giới hạn kèm mô hình Marcille",
+   "code": "ZMAZ-16931",
+   "vol": 1,
+   "date": "2024-04-24",
+   "url": "https://delicious-in-dungeon.com/bddvd.html",
+   "bundlePrice": "42900 JPY",
+   "bundleSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "noFallback": true,
+   "cover": "https://delicious-in-dungeon.com/assets/bddvd/1-t.webp",
+   "artSource": "https://delicious-in-dungeon.com/bddvd.html",
+   "caption": "Ảnh toàn bộ hộp giới hạn, một mục duy nhất.",
+   "note": "Kèm mô hình Marcille 1/7, booklet có manga mới và storyboard. Cùng hai ấn phẩm giấy với hộp đầu thường; giá nguyên hộp giới hạn."
+  }
+ ],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Dungeon Meshi",
+   "date": "14/12/2026",
+   "checked": [
+    "https://delicious-in-dungeon.com/bddvd.html",
+    "https://yenpress.com/series/delicious-in-dungeon",
+    "https://store.kadokawa.co.jp/shop/e/edngnbook/",
+    "https://delicious-in-dungeon.com/theater.html"
+   ],
+   "gaps": "Đối chiếu hộp anime Nhật: mỗi mã hộp một mục, một ảnh bao bì và một giá nếu đã xác minh. Booklet, manga vẽ thêm và storyboard vẫn được mô tả bên trong hộp; không tạo thêm thẻ hoặc giá. Không xem đồ tặng phi sách là ấn phẩm in. Bìa DVD riêng và các vật phẩm rạp, chợ cũ hoặc biến thể khác tiếp tục xác minh."
+  }
+ ]
+}

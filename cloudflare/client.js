@@ -77,7 +77,7 @@ return `<button class="text" onclick="go('home')">← Trang chủ</button><h2>Th
 }
 function toast(t){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,5500)}
 async function load(){
-try{data=await(await fetch('/api')).json();S=data.state;all=S.catalog;today=data.today;drawCatalog();if(data.error)toast(data.error)}catch(e){$('app').innerHTML='<button onclick="load()">Tải lại danh mục</button>';console.error(e)}
+try{data=await(await fetch('/api')).json();S=data.state;all=S.catalog.filter(d=>!d.containedIn);for(const d of S.catalog){if(d.containedIn&&!Object.hasOwn(S,'s'+d.containedIn)&&S['s'+d.id])S['s'+d.containedIn]=S['s'+d.id]}today=data.today;drawCatalog();if(data.error)toast(data.error)}catch(e){$('app').innerHTML='<button onclick="load()">Tải lại danh mục</button>';console.error(e)}
 }
 async function action(act,id,value){
 try{let r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({act,id,value})});if(!r.ok)throw Error();let a=await r.json();await load();toast(a.message||'Đã lưu thay đổi')}catch{toast('Chưa lưu được. Vui lòng thử lại.')}

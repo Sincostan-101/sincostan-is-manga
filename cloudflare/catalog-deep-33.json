@@ -201,6 +201,75 @@
    "note": "Hộp Blu-ray Hoa Kỳ kèm series production booklet và CD; ngày 22/12 theo trang Aniplex hiện hành (khác bài báo thứ cấp ngày 21/12).",
    "preorder": true,
    "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "JP",
+   "kind": "Bản đặc biệt · Kèm DVD",
+   "title": "かぐや様は告らせたい 第22巻 アニメDVD同梱版",
+   "publisher": "Shueisha",
+   "isbn": "9784089084014",
+   "vol": 22,
+   "date": "2021-05-19",
+   "url": "https://www.hanmoto.com/bd/isbn/9784089084014",
+   "price": "4598 JPY",
+   "priceSource": "https://www.hanmoto.com/bd/isbn/9784089084014",
+   "note": "Tập 22 in kèm DVD chứa 3 OVA; khác ISBN bản thường. Ảnh bìa gói sách và DVD theo dữ liệu NXB.",
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "JP",
+   "kind": "Fanbook",
+   "title": "かぐや様は告らせたい 公式ファンブック ～天才たちの恋愛戦術～",
+   "publisher": "Shueisha",
+   "isbn": "9784088911946",
+   "date": "2019-01-18",
+   "url": "https://www.hanmoto.com/bd/isbn/9784088911946",
+   "price": "880 JPY",
+   "priceSource": "https://www.hanmoto.com/bd/isbn/9784088911946",
+   "note": "Fanbook thứ nhất, không trùng Last Official Fanbook đã có.",
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "JP",
+   "kind": "Tiểu thuyết · Jump J Books",
+   "title": "かぐや様は告らせたい 小説版 ～秀知院学園七不思議～",
+   "publisher": "Shueisha",
+   "isbn": "9784087034462",
+   "date": "2018-09-19",
+   "url": "https://j-books.shueisha.co.jp/books/kaguyasamahakokurasetai_shutiingakuen.html",
+   "price": "780 JPY (trước thuế)",
+   "priceSource": "https://j-books.shueisha.co.jp/books/kaguyasamahakokurasetai_shutiingakuen.html",
+   "note": "Tiểu thuyết ngoại truyện in, không phải chuyển thể hai phim.",
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "JP",
+   "kind": "Tiểu thuyết · Jump J Books",
+   "title": "かぐや様は告らせたい 小説版 ～天才たちの恋愛人狼戦～",
+   "publisher": "Shueisha",
+   "isbn": "9784087035414",
+   "date": "2023-11-17",
+   "url": "https://j-books.shueisha.co.jp/books/kaguyasamahakokurasetai_tensaitatinorenaijinrousen.html",
+   "price": "968 JPY",
+   "priceSource": "https://j-books.shueisha.co.jp/books/kaguyasamahakokurasetai_tensaitatinorenaijinrousen.html",
+   "note": "Tiểu thuyết ngoại truyện in của Yōyama Jūichirō.",
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "JP",
+   "kind": "Tiểu thuyết phim · Orange Bunko",
+   "title": "映画ノベライズ かぐや様は告らせたい ～天才たちの恋愛頭脳戦～ ファイナル",
+   "publisher": "Shueisha",
+   "isbn": "9784086804035",
+   "date": "2021-08-20",
+   "url": "https://orangebunko.shueisha.co.jp/book/4086804034",
+   "note": "Bản Orange Bunko, ISBN-10 4086804034 khớp ISBN-13; khác bản thiếu nhi Mirai Bunko đã có, không gộp chúng.",
+   "noFallback": true
   }
  ]
 }
