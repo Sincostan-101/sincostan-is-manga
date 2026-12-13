@@ -426,5 +426,55 @@
  "Berserk|JP|Young Animal Remix|In|9784592841869|": {
   "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/wg12397.jpg.webp",
   "artSource": "https://www.suruga-ya.jp/product/detail/WG12397"
+ },
+ "Cheat Fuyo Majutsushi|JP|Booklet|In|SHBR-0835|": {
+  "cover": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/wordpress/wp-content/uploads/ch_sugatami_r-1-1280x1280.jpg",
+  "artSource": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/blu-ray/bdbox",
+  "caption": "Ảnh tham khảo · Toàn bộ hộp SHBR-0835 và phụ kiện, chưa có bìa booklet riêng"
+ },
+ "Dungeon Meshi|VN|Bản đặc biệt|In|Mỹ Vị Hầm Ngục · Tập 11 · Bản đặc biệt|": {
+  "cover": "https://cdn1.fahasa.com/media/catalog/product/z/4/z4737152014761_02f89ece6746c8c3a2b9ea381e9dd822.jpg",
+  "artSource": "https://www.fahasa.com/my-vi-ham-nguc-tap-11-ban-dac-biet-tang-kem-card-nhan-vat-card-mon-an-bia-hai-mat.html",
+  "caption": "Ảnh tham khảo · Bản đặc biệt kèm quà, Fahasa"
+ },
+ "Dungeon Meshi|VN|Bản đặc biệt|In|Mỹ Vị Hầm Ngục · Tập 12 · Bản đặc biệt|": {
+  "cover": "https://cdn1.fahasa.com/media/catalog/product/1/6/161123-5.jpg",
+  "artSource": "https://www.fahasa.com/my-vi-ham-nguc-tap-12-ban-dac-biet-tang-kem-set-3-sticker-ham-nguc-bia-hai-mat.html",
+  "caption": "Ảnh tham khảo · Bản đặc biệt kèm quà, Fahasa"
+ },
+ "Dungeon Meshi|JP|Artbook|In|TV Animation Delicious in Dungeon Memorial Illustration Book|": {
+  "cover": "https://i.ebayimg.com/images/g/xTIAAOSwOHNnLuDs/s-l1600.webp",
+  "artSource": "https://www.ebay.com/itm/405338874532",
+  "caption": "Ảnh tham khảo · Sách TRIGGER trên eBay"
+ },
+ "Dungeon Meshi|JP|Booklet|In|ダンジョン飯 · Quà tặng rạp tuần đầu|": {
+  "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/185280967.jpg.webp",
+  "artSource": "https://www.suruga-ya.jp/product/detail/185280967",
+  "caption": "Ảnh tham khảo · Suruga-ya 185280967"
+ },
+ "Dungeon Meshi|JP|Phụ trương Harta|In|Daydream Hour 1 · Harta Vol. 37|": {
+  "cover": "https://img.lashinbang.com/product_68b92afbe3a73.jpg",
+  "artSource": "https://shop.lashinbang.com/products/detail/7087725",
+  "caption": "Ảnh tham khảo · Daydream Hour 1 · Lashinbang"
+ },
+ "Dungeon Meshi|JP|Phụ trương Harta|In|Daydream Hour 2 · Harta Vol. 41|": {
+  "cover": "https://cdn-ak.f.st-hatena.com/images/fotolife/j/jojocomic2325/20200603/20200603101914.jpg",
+  "artSource": "https://jojocomic2325.hatenablog.com/entry/2020/06/03/205257",
+  "caption": "Ảnh tham khảo · Chụp chung phụ trương 1 và 2 của Harta 37 và 41"
+ },
+ "Dungeon Meshi|JP|Phụ trương Harta|In|Daydream Hour 3 · Harta Vol. 74|": {
+  "cover": "https://static.zerochan.net/Dungeon.Meshi.1024.4578751.webp",
+  "artSource": "https://www.zerochan.net/4578751",
+  "caption": "Ảnh tham khảo · Daydream Hour 3 · Zerochan"
+ },
+ "Dungeon Meshi|JP|Phụ trương Harta|In|Daydream Hour 4 · Harta Vol. 81|": {
+  "cover": "https://happycomic.jp/upload/images/natalie_news/4/416/416386_L.jpg",
+  "artSource": "https://happycomic.jp/web/news.php/noheader?id=416386",
+  "caption": "Ảnh tham khảo · Daydream Hour 4 · Comic Natalie qua HAPPY!"
+ },
+ "Dungeon Meshi|JP|Phụ trương Harta|In|Daydream Hour 5 · Harta Vol. 96|": {
+  "cover": "https://static.zerochan.net/Dungeon.Meshi.1024.4578752.webp",
+  "artSource": "https://www.zerochan.net/4578752",
+  "caption": "Ảnh tham khảo · Daydream Hour 5 · Zerochan"
  }
 }
