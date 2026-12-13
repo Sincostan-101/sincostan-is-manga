@@ -1,6 +1,556 @@
 {
  "series": "My Hero Academia",
- "patches": [],
+ "patches": [
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Cẩm nang trò chơi",
+   "cover": "https://img.hanmoto.com/bd/img/9784087798340_600.jpg?lastupdated=2026-02-13T17%3A19%3A04%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784087798340",
+   "isbn": "9784087798340",
+   "recordId": "My Hero Academia|JP|Cẩm nang trò chơi|In|9784087798340|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Smash!!",
+   "cover": "https://img.hanmoto.com/bd/img/9784088806679_600.jpg?lastupdated=2016-03-31T16%3A02%3A25%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088806679",
+   "isbn": "9784088806679",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Smash!!|In|9784088806679|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Smash!!",
+   "cover": "https://img.hanmoto.com/bd/img/9784088808642_600.jpg?lastupdated=2016-11-01T16%3A02%3A21%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088808642",
+   "isbn": "9784088808642",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Smash!!|In|9784088808642|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Smash!!",
+   "cover": "https://img.hanmoto.com/bd/img/9784088811161_600.jpg?lastupdated=2017-05-19T16%3A20%3A29%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088811161",
+   "isbn": "9784088811161",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Smash!!|In|9784088811161|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Smash!!",
+   "cover": "https://img.hanmoto.com/bd/img/9784088811574_600.jpg?lastupdated=2017-08-31T16%3A20%3A20%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088811574",
+   "isbn": "9784088811574",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Smash!!|In|9784088811574|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Smash!!",
+   "cover": "https://img.hanmoto.com/bd/img/9784088811734_600.jpg?lastupdated=2017-10-31T16%3A21%3A58%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088811734",
+   "isbn": "9784088811734",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Smash!!|In|9784088811734|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088822495_600.jpg?lastupdated=2024-03-11T10%3A09%3A49%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088822495",
+   "isbn": "9784088822495",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088822495|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088825915_600.jpg?lastupdated=2021-04-02T16%3A57%3A46%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088825915",
+   "isbn": "9784088825915",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088825915|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088828756_600.jpg?lastupdated=2022-01-29T16%3A07%3A01%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088828756",
+   "isbn": "9784088828756",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088828756|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088832623_600.jpg?lastupdated=2022-09-28T16%3A10%3A31%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088832623",
+   "isbn": "9784088832623",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088832623|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088836263_600.jpg?lastupdated=2024-01-24T00%3A40%3A14%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088836263",
+   "isbn": "9784088836263",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088836263|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088838281_600.jpg?lastupdated=2024-03-29T16%3A08%3A59%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088838281",
+   "isbn": "9784088838281",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088838281|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088842998_600.jpg?lastupdated=2024-11-27T17%3A24%3A44%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088842998",
+   "isbn": "9784088842998",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088842998|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Team-Up Missions",
+   "cover": "https://img.hanmoto.com/bd/img/9784088844589_600.jpg?lastupdated=2025-04-25T17%3A25%3A31%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088844589",
+   "isbn": "9784088844589",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Team-Up Missions|In|9784088844589|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088810935_600.jpg?lastupdated=2017-03-31T16%3A03%3A52%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088810935",
+   "isbn": "9784088810935",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088810935|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088812496_600.jpg?lastupdated=2017-08-31T16%3A20%3A39%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088812496",
+   "isbn": "9784088812496",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088812496|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088813356_600.jpg?lastupdated=2018-01-31T16%3A20%3A45%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088813356",
+   "isbn": "9784088813356",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088813356|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088814285_600.jpg?lastupdated=2018-04-03T16%3A40%3A53%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088814285",
+   "isbn": "9784088814285",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088814285|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088815473_600.jpg?lastupdated=2018-08-31T17%3A10%3A25%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088815473",
+   "isbn": "9784088815473",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088815473|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088817392_600.jpg?lastupdated=2019-01-31T16%3A09%3A23%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088817392",
+   "isbn": "9784088817392",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088817392|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088818399_600.jpg?lastupdated=2019-08-01T16%3A16%3A08%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088818399",
+   "isbn": "9784088818399",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088818399|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088820903_600.jpg?lastupdated=2019-11-30T16%3A18%3A38%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088820903",
+   "isbn": "9784088820903",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088820903|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088822402_600.jpg?lastupdated=2024-03-11T10%3A13%3A03%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088822402",
+   "isbn": "9784088822402",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088822402|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088823959_600.jpg?lastupdated=2020-09-03T16%3A38%3A09%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088823959",
+   "isbn": "9784088823959",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088823959|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088824840_600.jpg?lastupdated=2020-12-26T16%3A41%3A57%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088824840",
+   "isbn": "9784088824840",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088824840|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088826103_600.jpg?lastupdated=2021-04-01T17%3A03%3A32%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088826103",
+   "isbn": "9784088826103",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088826103|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088827476_600.jpg?lastupdated=2021-10-01T16%3A11%3A12%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088827476",
+   "isbn": "9784088827476",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088827476|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088828596_600.jpg?lastupdated=2022-04-30T16%3A06%3A08%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088828596",
+   "isbn": "9784088828596",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088828596|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://img.hanmoto.com/bd/img/9784088831770_600.jpg?lastupdated=2022-06-28T16%3A11%3A05%2B09%3A00",
+   "artSource": "https://www.hanmoto.com/bd/isbn/9784088831770",
+   "isbn": "9784088831770",
+   "recordId": "My Hero Academia|JP|Ngoại truyện · Vigilantes|In|9784088831770|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_03.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_03.html",
+   "isbn": "9784087034431",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết · School Briefs|In|9784087034431|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_05.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_05.html",
+   "isbn": "9784087035001",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết · School Briefs|In|9784087035001|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết phim",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_herosrising.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_herosrising.html",
+   "isbn": "9784087034912",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết phim|In|9784087034912|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_04.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_04.html",
+   "isbn": "9784087034752",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết · School Briefs|In|9784087034752|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_02.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_02.html",
+   "isbn": "9784087034134",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết · School Briefs|In|9784087034134|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết phim",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_yourenext.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_yourenext.html",
+   "isbn": "9784087035483",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết phim|In|9784087035483|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết phim",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_themovie.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_themovie.html",
+   "isbn": "9784087034585",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết phim|In|9784087034585|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết phim",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_heroesmission.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_heroesmission.html",
+   "isbn": "9784087035131",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết phim|In|9784087035131|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "JP",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_01.jpg",
+   "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_01.html",
+   "isbn": "9784087033915",
+   "recordId": "My Hero Academia|JP|Tiểu thuyết · School Briefs|In|9784087033915|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/1-6d82911b04404836a8b6baaacca4730c-31a7f019-624d-467b-ab9e-1ea8f67f92a1.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=172054599",
+   "isbn": "9786042273763",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042273763|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/2-805b294eee6a4be7889ec159169f695a-01e2364e-1f05-4c68-85f9-b9c83e17257a.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143762",
+   "isbn": "9786042273770",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042273770|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/3-7a5b4d31895f49238112c727e58433b9-a211bb3e-93af-4310-beb0-62c8e456fd69.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143763",
+   "isbn": "9786042273787",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042273787|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/4-bda69267b24043d49eda64ebebda1f76-805df93f-0e8c-4cd7-93bf-d4fe3ab578f1.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143764",
+   "isbn": "9786042273794",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042273794|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/5-c8791a7d94bc4e7491fcc87c27f626bc-e1ce8b93-5b69-45ba-8f11-8f091eea5794.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143765",
+   "isbn": "9786042280075",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042280075|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/6-87ebf5c9f2374ffa85ff9a9c654a2ee9-aa5132a0-820f-4585-9598-93615ed65098.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143766",
+   "isbn": "9786042284240",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042284240|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/7-0a8b388795ec451698653e651d526128-6fd6a612-558e-47bf-952a-892178323bc9.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143767",
+   "isbn": "9786042284257",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042284257|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/8-06c99a55c95d4782b2191c60ae9630b9-472a29cd-fe8e-4998-8a6f-75fba6c513bb.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143768",
+   "isbn": "9786042284264",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042284264|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/9-dcb4b938bd88465399e6690fba020363-2ed2c9ee-5386-4263-a269-dc1e14aa6c95.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143769",
+   "isbn": "9786042284271",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042284271|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/10-bookmark-3f9420b8efe540c489ec303861b7dee4-83f2f5cb-e9fa-4d15-8ba2-fb77ed03b84c.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143770",
+   "isbn": "9786042388696",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042388696|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/11-bookmark-11be96737d3749768d6a18bf2f08e4f5-54d9095f-cdc2-44de-bc67-f6abaea96135.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143771",
+   "isbn": "9786042388702",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042388702|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/12-bookmark-6686f6eafbce42dca7fc31fab54267d6-1d82061a-ea69-4507-9d8c-b6cacf459ff7.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143772",
+   "isbn": "9786042388719",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042388719|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/13-bookmark-44d4122bccc34baa9e5294076bca25c5-895babc2-e88c-41d0-b74f-ae0ed0d7cbd4.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143773",
+   "isbn": "9786042388726",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|9786042388726|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/14-bookmark-5ebf528764244c7683a8b2ee1c53f42b-a0cd6eb6-a85b-48a1-9583-f48fd5886052.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143774",
+   "code": "5252215660014",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|5252215660014|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "VN",
+   "kind": "Ngoại truyện · Vigilantes",
+   "cover": "https://bizweb.dktcdn.net/100/576/749/products/15-bookmark-bcea402d4dd44d418bd7ca76f7e532c7-78031c74-1113-4839-9141-8013962dc128.jpg?v=1765038466853",
+   "artSource": "https://nxbkimdong.com.vn/tap-le-hoc-vien-sieu-anh-hung-vigilantes?variant=179143775",
+   "code": "5252215660015",
+   "recordId": "My Hero Academia|VN|Ngoại truyện · Vigilantes|In|5252215660015|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974704866.jpg",
+   "artSource": "https://www.viz.com/manga-books/novel/my-hero-academia-school-briefs-volume-1-0/product/5884/paperback",
+   "isbn": "9781974704866",
+   "recordId": "My Hero Academia|US|Tiểu thuyết · School Briefs|In|9781974704866|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1421582716.jpg",
+   "artSource": "https://www.viz.com/manga-books/novel/my-hero-academia-school-briefs-volume-2-0/product/5958/paperback",
+   "isbn": "9781421582719",
+   "recordId": "My Hero Academia|US|Tiểu thuyết · School Briefs|In|9781421582719|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974713318.jpg",
+   "artSource": "https://www.viz.com/manga-books/novel/my-hero-academia-school-briefs-volume-4-0/product/6213/paperback",
+   "isbn": "9781974713318",
+   "recordId": "My Hero Academia|US|Tiểu thuyết · School Briefs|In|9781974713318|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974703770.jpg",
+   "artSource": "https://www.viz.com/manga-books/novel/my-hero-academia-school-briefs-volume-3-0/product/6070/paperback",
+   "isbn": "9781974703777",
+   "recordId": "My Hero Academia|US|Tiểu thuyết · School Briefs|In|9781974703777|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Tiểu thuyết · School Briefs",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974724077.jpg",
+   "artSource": "https://www.viz.com/manga-books/novel/my-hero-academia-school-briefs-volume-5-0/product/6835/paperback",
+   "isbn": "9781974724079",
+   "recordId": "My Hero Academia|US|Tiểu thuyết · School Briefs|In|9781974724079|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Sách hướng dẫn vẽ",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974740366.jpg",
+   "artSource": "https://www.viz.com/manga-books/activity-book/my-hero-academia-the-official-easy-illustration-guide/product/7606",
+   "isbn": "9781974740369",
+   "recordId": "My Hero Academia|US|Sách hướng dẫn vẽ|In|9781974740369|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Box set",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974769348.jpg",
+   "artSource": "https://www.viz.com/manga-books/manga/my-hero-academia-box-set-2/product/9072",
+   "isbn": "9781974769346",
+   "recordId": "My Hero Academia|US|Box set|In|9781974769346|"
+  },
+  {
+   "series": "My Hero Academia",
+   "market": "US",
+   "kind": "Artbook",
+   "cover": "https://dw9to29mmj727.cloudfront.net/products/1974768848.png",
+   "artSource": "https://www.viz.com/manga-books/art-book/my-hero-academia-ultra-artworks/product/9013",
+   "isbn": "9781974768844",
+   "recordId": "My Hero Academia|US|Artbook|In|9781974768844|"
+  }
+ ],
  "additions": [
   {
    "series": "My Hero Academia",

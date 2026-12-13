@@ -1,6 +1,133 @@
 {
  "series": "Ashita no Joe",
- "patches": [],
+ "patches": [
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "Artbook · Hộp tranh in",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000033447/fk6TK9NvQ0YI2uWKVHbU2L6VkPakDZqPZgWSIcdJ.jpg",
+   "artSource": "https://www.kodansha.co.jp/book/products/0000033447",
+   "isbn": "9784063301595",
+   "recordId": "Ashita no Joe|JP|Artbook · Hộp tranh in|In|9784063301595|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "Sách hướng dẫn",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000185790/p3RxPhGoKebKYSn9u9SFtFAizwJcNZYOVb5RSF6S.jpg",
+   "artSource": "https://www.kodansha.co.jp/book/products/0000185790",
+   "isbn": "9784062160223",
+   "recordId": "Ashita no Joe|JP|Sách hướng dẫn|In|9784062160223|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "Sách du khảo chính thức",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000382519/yDELHQDZxmBsqTODNN3rhP02ISDQgaRe8sm4Ky6t.jpg",
+   "artSource": "https://www.kodansha.co.jp/book/products/0000382519",
+   "isbn": "9784065336205",
+   "recordId": "Ashita no Joe|JP|Sách du khảo chính thức|In|9784065336205|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "Box set · Bunko",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000050274/2x8lGBwaHKZJh6Y4TdeGtDlgg3YUxTkqCWYg0ZFh.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000050274",
+   "isbn": "9784069348679",
+   "recordId": "Ashita no Joe|JP|Box set · Bunko|In|9784069348679|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "Tuyển tập · Kỷ niệm 50 năm",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000044255/A86l3ZrNBtWOKOSHPE6rw1ojnODkFwpRp8sHRTZZ.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000044255",
+   "isbn": "9784063754971",
+   "recordId": "Ashita no Joe|JP|Tuyển tập · Kỷ niệm 50 năm|In|9784063754971|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KC Deluxe · Phục khắc",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000031341/bb8PrYlBGF8Gyy7pqLIhH8kN7zD28I1mqDA2EM64.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000031341",
+   "isbn": "9784063193718",
+   "recordId": "Ashita no Joe|JP|KC Deluxe · Phục khắc|In|9784063193718|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KC Deluxe · Phục khắc",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000031342/b6JUeOVioWPWywM692LGxsoGIE0OPL7847mXVkr8.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000031342",
+   "isbn": "9784063193725",
+   "recordId": "Ashita no Joe|JP|KC Deluxe · Phục khắc|In|9784063193725|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KC Deluxe · Phục khắc",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000031343/phSTSaeFxF2zIFOnm3N8mPsYb4Nav7GCC102SQrD.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000031343",
+   "isbn": "9784063193732",
+   "recordId": "Ashita no Joe|JP|KC Deluxe · Phục khắc|In|9784063193732|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KC Deluxe · Phục khắc",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000031344/sdgFnEl1jGcBqVl9obnFZdmTyVUiOopIhjYaVdNY.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000031344",
+   "isbn": "9784063193749",
+   "recordId": "Ashita no Joe|JP|KC Deluxe · Phục khắc|In|9784063193749|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KPC · Encore 2011",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000044126/C8VI5Nynl7JJQbH245VoxBj0KWMOeFtxEPcUSgjj.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000044126",
+   "isbn": "9784063747805",
+   "recordId": "Ashita no Joe|JP|KPC · Encore 2011|In|9784063747805|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KPC · Encore 2011",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000044127/JeGOjVMm8PAtekCyb4FeUr3CM4CI7fuFwhNmf14w.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000044127",
+   "isbn": "9784063747812",
+   "recordId": "Ashita no Joe|JP|KPC · Encore 2011|In|9784063747812|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KPC · Encore 2011",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000044128/cgPu1Ilv2e1wIR5HLkrWoGkIxBRx2ocYXzqwFQmg.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000044128",
+   "isbn": "9784063747829",
+   "recordId": "Ashita no Joe|JP|KPC · Encore 2011|In|9784063747829|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KPC · Encore 2011",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000044129/wrfPGpBtXXk1KTUuBh9yOiLnM9trsaw0sNWn1urJ.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000044129",
+   "isbn": "9784063747836",
+   "recordId": "Ashita no Joe|JP|KPC · Encore 2011|In|9784063747836|"
+  },
+  {
+   "series": "Ashita no Joe",
+   "market": "JP",
+   "kind": "KPC · Encore 2011",
+   "cover": "https://dvs-cover.kodansha.co.jp/0000044130/bl8BvfIUljgbxE21yCwQTKlx3N4nmozI509CY2pp.jpg",
+   "artSource": "https://www.kodansha.co.jp/comic/products/0000044130",
+   "isbn": "9784063747843",
+   "recordId": "Ashita no Joe|JP|KPC · Encore 2011|In|9784063747843|"
+  }
+ ],
  "additions": [
   {
    "series": "Ashita no Joe",

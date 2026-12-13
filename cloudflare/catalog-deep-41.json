@@ -1,6 +1,43 @@
 {
  "series": "Crows Zero",
- "patches": [],
+ "patches": [
+  {
+   "series": "Crows Zero",
+   "market": "JP",
+   "kind": "Boxset DVD · Phim",
+   "cover": "https://happinet-p.com/jp3/img_special/0801-1/BIBJ-7571.jpg",
+   "artSource": "https://happinet-p.com/jp3/special/0801-1.html",
+   "code": "BIBJ-7571",
+   "recordId": "Crows Zero|JP|Boxset DVD · Phim|In|BIBJ-7571|"
+  },
+  {
+   "series": "Crows Zero",
+   "market": "JP",
+   "kind": "Boxset DVD · Phim",
+   "cover": "https://happinet-p.com/jp3/img_special/0801-1/BIBJ-9600.jpg",
+   "artSource": "https://happinet-p.com/jp3/special/0801-1.html",
+   "code": "BIBJ-9600",
+   "recordId": "Crows Zero|JP|Boxset DVD · Phim|In|BIBJ-9600|"
+  },
+  {
+   "series": "Crows Zero",
+   "market": "JP",
+   "kind": "Sách chương trình chiếu phim",
+   "cover": "https://img17.shop-pro.jp/PA01269/134/product/134238344.jpg",
+   "artSource": "https://www.tanabeshoten.net/?pid=134238344",
+   "code": "CROWSZERO1-TOHO-PROGRAM",
+   "recordId": "Crows Zero|JP|Sách chương trình chiếu phim|In|CROWSZERO1-TOHO-PROGRAM|"
+  },
+  {
+   "series": "Crows Zero",
+   "market": "JP",
+   "kind": "Sách chương trình chiếu phim",
+   "cover": "https://img17.shop-pro.jp/PA01269/134/product/184809023.jpg",
+   "artSource": "https://www.tanabeshoten.net/?pid=184809023",
+   "code": "CROWSZERO2-TOHO-PROGRAM",
+   "recordId": "Crows Zero|JP|Sách chương trình chiếu phim|In|CROWSZERO2-TOHO-PROGRAM|"
+  }
+ ],
  "additions": [
   {
    "series": "Crows Zero",

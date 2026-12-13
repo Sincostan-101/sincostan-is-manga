@@ -1,6 +1,277 @@
 {
  "series": "One Punch Man",
- "patches": [],
+ "patches": [
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_1/bd_1_jk_2.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_1.php",
+   "code": "BCXA-1038",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCXA-1038|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_1/bd_1_jk_2.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_1.php",
+   "code": "BCBA-4720",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCBA-4720|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bdbox/bdbox_jk_h4.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bdbox.php",
+   "code": "BCXA-1419",
+   "caption": "Mặt hộp Blu-ray chính hãng.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa|In|BCXA-1419|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_3/bd_3_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_3.php",
+   "code": "BCXA-1040",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCXA-1040|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_3/bd_3_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_3.php",
+   "code": "BCBA-4722",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCBA-4722|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_2/bd_2_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_2.php",
+   "code": "BCXA-1039",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCXA-1039|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_2/bd_2_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_2.php",
+   "code": "BCBA-4721",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCBA-4721|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_4/bd_4_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_4.php",
+   "code": "BCXA-1041",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCXA-1041|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_4/bd_4_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_4.php",
+   "code": "BCBA-4723",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCBA-4723|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_1/season2_1_jk3.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_1.php",
+   "code": "BCXA-1461",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCXA-1461|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_1/season2_1_jk3.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_1.php",
+   "code": "BCBA-4961",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCBA-4961|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_6/bd_6_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_6.php",
+   "code": "BCXA-1043",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCXA-1043|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 1",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/bd_6/bd_6_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/bd_6.php",
+   "code": "BCBA-4725",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 1|In|BCBA-4725|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_2/season2_2_jk.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_2.php",
+   "code": "BCXA-1462",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCXA-1462|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_2/season2_2_jk.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_2.php",
+   "code": "BCBA-4962",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCBA-4962|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_3/season2_3_jk.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_3.php",
+   "code": "BCXA-1463",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCXA-1463|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_3/season2_3_jk.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_3.php",
+   "code": "BCBA-4963",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCBA-4963|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_4/season2_4_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_4.php",
+   "code": "BCXA-1464",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCXA-1464|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_4/season2_4_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_4.php",
+   "code": "BCBA-4964",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCBA-4964|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_5/season2_5_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_5.php",
+   "code": "BCXA-1465",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCXA-1465|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_5/season2_5_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_5.php",
+   "code": "BCBA-4965",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCBA-4965|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_6/season2_6_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_6.php",
+   "code": "BCXA-1466",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCXA-1466|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 2",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season2_6/season2_6_jk.png?2",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season2_6.php",
+   "code": "BCBA-4966",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 2|In|BCBA-4966|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 3",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season3_1/season3_1_jk_2.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season3_1.php",
+   "code": "BCXA-1915",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 3|In|BCXA-1915|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 3",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season3_1/season3_1_jk_2.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season3_1.php",
+   "code": "BCBA-5234",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 3|In|BCBA-5234|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 3",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season3_2/season3_2_jk.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season3_2.php",
+   "code": "BCXA-1916",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 3|In|BCXA-1916|"
+  },
+  {
+   "series": "One Punch Man",
+   "market": "JP",
+   "kind": "Box set · Sách kèm đĩa · Season 3",
+   "cover": "https://onepunchman-anime.net/goods/bd/img/season3_2/season3_2_jk.png",
+   "artSource": "https://onepunchman-anime.net/goods/bd/season3_2.php",
+   "code": "BCBA-5235",
+   "caption": "Ảnh jacket quảng bá chính thức hiển thị chung trên trang Blu-ray & DVD; không phải mặt booklet.",
+   "recordId": "One Punch Man|JP|Box set · Sách kèm đĩa · Season 3|In|BCBA-5235|"
+  }
+ ],
  "additions": [
   {
    "series": "One Punch Man",
