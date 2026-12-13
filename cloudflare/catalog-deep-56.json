@@ -1,0 +1,18 @@
+{
+ "series": "Golden Kamuy",
+ "patches": [],
+ "additions": [],
+ "audit": [
+  {
+   "series": "Golden Kamuy",
+   "date": "14/12/2026",
+   "checked": [
+    "https://thegioimanga.vn/series/golden-kamuy/",
+    "https://www.viz.com/golden-kamuy",
+    "https://ppdvn.gov.vn/"
+   ],
+   "gaps": "Read-only search by Golden Kamuy, Kamuy Hoàng Kim, author Satoru Noda and Japanese title in license registries, publishers, retailer/books and used leads did not locate a licensed Vietnamese-language physical book. Vietnamese captions or fan translation are not print editions. Do not create a fictitious zero-ISBN edition."
+  }
+ ],
+ "sales": []
+}

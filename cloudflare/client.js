@@ -393,7 +393,7 @@ function moneyHTML(original,by){
  return `<span class="nativePrice">${esc(original)}</span><span class="converted" title="${esc(original)}" data-amounts="${esc(JSON.stringify(by))}">${asVnd(by)}</span>`
 }
 function comparisonPriceText(q){
- const label={estimate:'Ước tính',reprint:'Giá tái bản đối chiếu',market:'Giá thị trường tham khảo',catalog:'Giá đối chiếu'}[q.basis]||'Giá tham khảo'
+ const label={estimate:'Ước tính',reprint:'Giá tái bản đối chiếu',market:'Giá thị trường tham khảo',historical:'Giá bìa lịch sử',catalog:'Giá đối chiếu'}[q.basis]||'Giá tham khảo'
  return label+' · '+priceText({price:q.price})
 }
 function comparisonPriceDetail(d){

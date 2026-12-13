@@ -15,8 +15,8 @@ function priceInto(d,x){
  const estimate=!x.price&&x.priceEstimate,raw=x.price||x.priceEstimate
  const p=amount(raw)
  if(!p||p.number<=0||p.currency!==currencies[d.market]||!https(x.priceSource))return null;
- const note=text(x.priceNote),kind=estimate?'estimate':(['estimate','reprint','market','catalog'].includes(x.priceType)?x.priceType:priceNoteKind(note,x.priceSource))
- if(kind==='estimate'||kind==='market'||kind==='reprint'){
+ const note=text(x.priceNote),kind=estimate?'estimate':(['estimate','reprint','market','catalog','historical'].includes(x.priceType)?x.priceType:priceNoteKind(note,x.priceSource))
+ if(kind==='estimate'||kind==='market'||kind==='reprint'||kind==='historical'){
   if(d.comparisonPrice?.price===raw&&d.comparisonPrice?.source===x.priceSource)return null;
   d.comparisonPrice={price:text(raw),source:x.priceSource,note,basis:kind}
   return kind
@@ -41,7 +41,7 @@ function coverInto(d,x){
  return true
 }
 export function applyCatalogQuality(data, payload){
- const changed={added:0,covers:0,exact:0,estimate:0,reprint:0,market:0,unmatched:0,held:0,isbnCorrected:0,labelsCorrected:0}
+ const changed={added:0,covers:0,exact:0,estimate:0,reprint:0,market:0,historical:0,priceCorrected:0,unmatched:0,held:0,isbnCorrected:0,labelsCorrected:0}
  const index=new Map(),ids=new Set(data.map(d=>d.id)),series=new Set(data.map(d=>d.series))
  const signature=(n,m,k)=>JSON.stringify([n,m,compact(k)])
  function put(d){for(const k of new Set([d.isbn,d.code].filter(Boolean))){
@@ -116,6 +116,14 @@ export function applyCatalogQuality(data, payload){
   if(packet&&packet.currency===currencies[d.market]&&https(x.bundleSource||x.canonicalUrl)&&/boxset|box set|hộp/i.test(d.kind)){
    d.bundlePrice=text(x.bundlePrice);d.bundleSource=x.bundleSource||x.canonicalUrl;d.bundleName=text(x.bundleName)||d.code||d.title
    delete d.price;delete d.priceSource
+  }
+  if(x.replacePrice&&d.price===x.oldPriceMustEqual&&!d.bundlePrice&&https(x.canonicalUrl)&&https(x.priceSource)){
+   const replacement=amount(x.replacePrice)
+   if(replacement&&replacement.number>0&&replacement.currency===currencies[d.market]){
+    d.price=text(x.replacePrice);d.priceSource=x.priceSource
+    if(text(x.priceNote))d.priceNote=text(x.priceNote)
+    changed.priceCorrected++
+   }
   }
   const kind=packet&&d.bundlePrice?'exact':x.fallbackOnly&&(d.price||d.bundlePrice||d.comparisonPrice)?null:priceInto(d,x)
   if(kind)changed[kind]++

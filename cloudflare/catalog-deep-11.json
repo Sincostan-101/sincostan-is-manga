@@ -1,0 +1,92 @@
+{
+ "series": "Neon Genesis Evangelion",
+ "patches": [],
+ "additions": [
+  {
+   "series": "Neon Genesis Evangelion",
+   "market": "US",
+   "publisher": "GKIDS",
+   "kind": "Boxset · Kèm sách",
+   "title": "Neon Genesis Evangelion – Ultimate Edition Blu-ray",
+   "code": "700721182299",
+   "date": "2021-12-08",
+   "url": "https://store.gkids.com/pages/neon-genesis-evangelion",
+   "bundlePrice": "349.99 USD",
+   "bundleSource": "https://store.gkids.com/pages/neon-genesis-evangelion",
+   "noFallback": true,
+   "note": "Hộp Region A kèm sách 156 trang; giá niêm yết chính thức cho cả hộp, đặt trước 274,99 USD. Ngày công bố 08/12/2021; GKIDS ghi nhận việc giao chính hộp này có thể bị lùi sang tháng 01/2022."
+  },
+  {
+   "series": "Neon Genesis Evangelion",
+   "market": "US",
+   "publisher": "GKIDS · Shout! Factory",
+   "kind": "Boxset · Kèm sách",
+   "title": "Neon Genesis Evangelion – Collector’s Edition Blu-ray",
+   "code": "826663220094",
+   "date": "2021-12-08",
+   "url": "https://store.gkids.com/pages/neon-genesis-evangelion",
+   "noFallback": true,
+   "note": "Hộp Region A, 11 đĩa, kèm sách 40 trang chọn lọc từ sách 156 trang của Ultimate. Ngày dự kiến theo đợt bán của hãng. Chưa lưu giá bìa chỉ từ nguồn sưu tầm thứ cấp."
+  },
+  {
+   "series": "Neon Genesis Evangelion",
+   "market": "UK",
+   "publisher": "Anime Limited",
+   "kind": "Boxset · Kèm sách",
+   "title": "Neon Genesis Evangelion – Ultimate Edition Blu-ray (UK Region B)",
+   "code": "ANIMELIMITED-EVA-ULTIMATE-2021",
+   "date": "2021-12-06",
+   "url": "https://evangelion.alltheanime.com/series/",
+   "bundlePrice": "299.99 GBP",
+   "bundleSource": "https://evangelion.alltheanime.com/series/",
+   "noFallback": true,
+   "note": "Hộp Region B cho Anh/Ireland, kèm sách 156 trang. Cùng số trang với sách Mỹ; không khẳng định phần in là một nội dung mới. Giá niêm yết cả hộp; đặt trước 199,99 GBP. 06/12 là đợt đầu; lượng bổ sung gửi cuối tháng 01/2022. Mã nội bộ khi chưa xác minh EAN."
+  },
+  {
+   "series": "Neon Genesis Evangelion",
+   "market": "US",
+   "publisher": "GKIDS · Shout! Studios",
+   "kind": "Boxset · Kèm sách",
+   "title": "EVANGELION:3.0+1.11 THRICE UPON A TIME – Collector’s Edition (US 4K/Blu-ray)",
+   "code": "826663241204",
+   "date": "2023-10-17",
+   "url": "https://store.gkids.com/collections/limited-edition/products/evangelion-3-0-1-11-thrice-upon-a-time-collectors-edition",
+   "bundlePrice": "79.98 USD",
+   "bundleSource": "https://store.gkids.com/collections/limited-edition/products/evangelion-3-0-1-11-thrice-upon-a-time-collectors-edition",
+   "noFallback": true,
+   "note": "Kèm sách in 28 trang. Giá cả hộp. Không nhầm với SteelBook, bản Blu-ray tiêu chuẩn hoặc hộp giới hạn 4K Nhật."
+  },
+  {
+   "series": "Neon Genesis Evangelion",
+   "market": "US",
+   "publisher": "VIZ Media",
+   "kind": "Artbook",
+   "title": "Evangelion Illustrations 2007–2017",
+   "isbn": "9781974707034",
+   "date": "2019-06-11",
+   "url": "https://www.viz.com/manga-books/art-book/neon-genesis-evangelion/product/5943",
+   "price": "34.99 USD",
+   "priceSource": "https://www.viz.com/manga-books/art-book/neon-genesis-evangelion/product/5943",
+   "noFallback": true,
+   "note": "176 trang, khổ 10⅛ × 13⅛ inch; tranh của khara. Không phải Der Mond."
+  }
+ ],
+ "audit": [
+  {
+   "series": "Neon Genesis Evangelion",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.viz.com/manga-books/art-book/neon-genesis-evangelion/product/5943",
+    "https://www.viz.com/manga-books/manga/neon-genesis-evangelion-3-in-1-edition/all",
+    "https://sevenseasentertainment.com/series/neon-genesis-evangelion-anima-light-novel/",
+    "https://store.gkids.com/pages/neon-genesis-evangelion",
+    "https://evangelion.alltheanime.com/series/",
+    "https://store.gkids.com/collections/limited-edition/products/evangelion-3-0-1-11-thrice-upon-a-time-collectors-edition",
+    "https://svenge.evamonkey.com/evasite/usgkidsbd/usgkidsbd.htm",
+    "https://imusic.com/movies/0826663241204/evangelion-3-0-1-11-thrice-once-upon-a-time-2023-evangelion-3-0-1-11-thrice-once-upon-a-time-4k-ultra-hd"
+   ],
+   "gaps": "5/5 omnibus VIZ và 5/5 ANIMA Seven Seas đã có. Artbook VIZ 2007–2017 là ISBN mới còn thiếu; chưa dùng bìa khi chưa nghiệm thu. Tách hộp Ultimate, Collector’s (Mỹ), Ultimate Region B và Thrice 4K Mỹ theo hộp phát hành kèm sách, không đếm riêng booklet hoặc art card. Hộp kỷ niệm Nhật 2027 đã có. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn."
+  }
+ ],
+ "sales": []
+}

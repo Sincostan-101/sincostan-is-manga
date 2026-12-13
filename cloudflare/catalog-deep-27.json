@@ -1,0 +1,186 @@
+{
+ "series": "Frieren",
+ "patches": [
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|5262217380013|",
+   "correctDate": "2026-04-24",
+   "canonicalUrl": "https://nxbkimdong.com.vn/tap-le-frieren-phap-su-tien-tang?variantId=199237027",
+   "dateSource": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-4-2026",
+   "correctIsbn": "9786042412568",
+   "isbnSource": "https://nhanvan.vn/products/frieren-phap-su-tien-tang-tap-13",
+   "noteAppend": "Mã 5262217380013 là SKU; ISBN 9786042412568 được Nhân Văn và Hikaru ghi cho bản thường. Postcard kèm khung theo đợt bán."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380001|",
+   "canonicalUrl": "https://hikaru.vn/products/frieren-phap-su-tien-tang-tap-1",
+   "firstPublication": "2024-01-12",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 12/01/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380002|",
+   "canonicalUrl": "https://hikaru.vn/products/frieren-phap-su-tien-tang-tap-2",
+   "firstPublication": "2024-02-26",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 26/02/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380003|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-3-2024",
+   "firstPublication": "2024-03-11",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 11/03/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380004|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-3-2024",
+   "firstPublication": "2024-03-25",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 25/03/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380005|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-4-2024",
+   "firstPublication": "2024-04-08",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 08/04/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380006|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-4-2024",
+   "firstPublication": "2024-04-22",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 22/04/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380007|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-5-2024",
+   "firstPublication": "2024-05-06",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 06/05/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380008|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-5-2024",
+   "firstPublication": "2024-05-20",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 20/05/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380009|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-06-2024",
+   "firstPublication": "2024-06-03",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 03/06/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380010|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-06-2024",
+   "firstPublication": "2024-06-17",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 17/06/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380011|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-7-2024",
+   "firstPublication": "2024-07-01",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 01/07/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "recordId": "Frieren|VN|Bản thường|In|6262217380012|",
+   "canonicalUrl": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-8-2024",
+   "firstPublication": "2024-08-12",
+   "noteAppend": "Bản thường ra mắt tại Việt Nam ngày 12/08/2024. Mốc ra mắt này không phải ngày in lại của SKU 2026."
+  }
+ ],
+ "additions": [
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "publisher": "NXB Kim Đồng",
+   "kind": "Bản đặc biệt",
+   "title": "Frieren – Pháp sư tiễn táng – Tập 12 (Bản đặc biệt)",
+   "vol": 12,
+   "code": "8935352614037",
+   "price": "110000 VND",
+   "date": "2024-08-12",
+   "url": "https://www.fahasa.com/catalog/product/view/id/584612/s/frieren-phap-su-tien-tang-tap-12-ban-dac-biet-tang-kem-tieu-thuyet-bia-cung/",
+   "cover": "https://cdn1.fahasa.com/media/catalog/product/f/r/frieren-phap-su-tien-tang_ban-dac-biet_qua-tang-kem_tap-12.jpg",
+   "artSource": "https://www.fahasa.com/catalog/product/view/id/584612/s/frieren-phap-su-tien-tang-tap-12-ban-dac-biet-tang-kem-tieu-thuyet-bia-cung/",
+   "dateSource": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-8-2024",
+   "priceSource": "https://nxbkimdong.myharavan.com/blogs/lich-phat-hanh-sach-dinh-ky/lich-phat-hanh-sach-dinh-ki-thang-8-2024",
+   "note": "Kèm truyện ngắn bìa cứng Kèn Lệnh; không phải ấn phẩm bán rời. Mã EAN, không phải ISBN. Lịch NXB ghi 12/08; một mẫu trang Hikaru hiển thị 09/09, không dùng ngày của cửa hàng thay ngày NXB.",
+   "includedPrintedWork": {
+    "title": "Kèn Lệnh",
+    "originalTitle": "奏送",
+    "proof": "https://cdn1.fahasa.com/media/catalog/product/f/r/frieren-phap-su-tien-tang_ban-dac-biet_qua-tang-kem_tap-12.jpg",
+    "jpPublisherReference": "https://www.shogakukan.co.jp/books/09943140",
+    "notSoldSeparately": true
+   }
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "publisher": "NXB Kim Đồng",
+   "kind": "Bản đặc biệt",
+   "title": "Frieren – Pháp sư tiễn táng – Tập 13 (Bản đặc biệt)",
+   "vol": 13,
+   "isbn": "9786042412575",
+   "price": "55000 VND",
+   "date": "2026-04-24",
+   "url": "https://www.fahasa.com/frieren-phap-su-tien-tang-tap-13-ban-dac-biet-tang-kem-bia-ao-pvc-slipcase-illustration-book-bia-cung.html",
+   "cover": "https://cdn1.fahasa.com/media/catalog/product/f/r/frieren_phap-su-tien-tang_tap-13_ban-dac-biet_bia_qua-tang.jpg",
+   "artSource": "https://www.fahasa.com/frieren-phap-su-tien-tang-tap-13-ban-dac-biet-tang-kem-bia-ao-pvc-slipcase-illustration-book-bia-cung.html",
+   "dateSource": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-4-2026",
+   "priceSource": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-4-2026",
+   "note": "Gói chính thức gồm manga, bìa áo PVC, slipcase và Illustration Book bìa cứng. Giá bìa 55.000 đồng được cả NXB và FAHASA xác nhận; không phải giá chợ cũ."
+  },
+  {
+   "series": "Frieren",
+   "market": "VN",
+   "publisher": "NXB Kim Đồng",
+   "kind": "Artbook",
+   "title": "Frieren: Beyond Journey’s End Art Works – Tuyển tập tranh Frieren – Pháp sư tiễn táng Vol. 1",
+   "vol": 1,
+   "isbn": "9786042258555",
+   "price": "150000 VND",
+   "date": "2025-07-07",
+   "url": "https://hikaru.vn/products/frieren-beyond-journey-s-end-art-works-tuyen-tap-tranh-frieren-phap-su-tien-tang-tap-1",
+   "dateSource": "https://nhanvan.vn/blogs/lich-phat-hanh/lich-phat-hanh-sach-thang-7-2025",
+   "priceSource": "https://nhanvan.vn/blogs/lich-phat-hanh/lich-phat-hanh-sach-thang-7-2025",
+   "note": "128 trang. Quyển độc lập, gồm tranh màu tập 1–11, hình đăng ngoài truyện và mục hỏi đáp với họa sĩ. FAHASA có bản cửa hàng kèm thêm poster, cùng ISBN, không đếm thành ấn bản giấy khác.",
+   "cover": "https://cdn.hstatic.net/products/1000376556/artbook_frieren_bia_obi_88642dde347a4d5bb195e4a5843c814c_grande.jpg",
+   "artSource": "https://hikaru.vn/products/frieren-beyond-journey-s-end-art-works-tuyen-tap-tranh-frieren-phap-su-tien-tang-tap-1"
+  }
+ ],
+ "audit": [
+  {
+   "series": "Frieren",
+   "date": "14/12/2026",
+   "checked": [
+    "https://nxbkimdong.com.vn/tap-le-frieren-phap-su-tien-tang.js",
+    "https://www.fahasa.com/catalog/product/view/id/584612/s/frieren-phap-su-tien-tang-tap-12-ban-dac-biet-tang-kem-tieu-thuyet-bia-cung/",
+    "https://www.fahasa.com/frieren-phap-su-tien-tang-tap-13-ban-dac-biet-tang-kem-bia-ao-pvc-slipcase-illustration-book-bia-cung.html",
+    "https://hikaru.vn/products/frieren-beyond-journey-s-end-art-works-tuyen-tap-tranh-frieren-phap-su-tien-tang-tap-1"
+   ],
+   "gaps": "Ba sản phẩm Việt còn thiếu: tập 12 và 13 bản đặc biệt và artbook riêng tập 1. Hai cuốn phụ bản được ghi trong cấu hình của gói đặc biệt, không ngầm tính như hàng bán rời. Có lịch phát hành lần đầu cho các tập 1–12, tách về mặt dữ liệu khỏi SKU tái bản 2026. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn."
+  }
+ ],
+ "sales": []
+}

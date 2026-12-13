@@ -1,0 +1,48 @@
+{
+ "series": "Yowayowa Sensei",
+ "patches": [],
+ "additions": [
+  {
+   "series": "Yowayowa Sensei",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Bản thường",
+   "title": "よわよわ先生 20",
+   "isbn": "9784065462256",
+   "date": "2026-12-16",
+   "url": "https://books.rakuten.co.jp/rb/18896698/",
+   "preorder": true,
+   "noFallback": true,
+   "price": "825 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/18896698/",
+   "noCover": true
+  },
+  {
+   "series": "Yowayowa Sensei",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Bản thường",
+   "title": "よわよわ先生 21",
+   "isbn": "9784065469026",
+   "date": "2027-02-17",
+   "url": "https://www.yodobashi.com/product/100000009004324826/",
+   "preorder": true,
+   "noFallback": true,
+   "price": "825 JPY",
+   "priceSource": "https://www.yodobashi.com/product/100000009004324826/",
+   "noCover": true
+  }
+ ],
+ "audit": [
+  {
+   "series": "Yowayowa Sensei",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.kodansha.co.jp/titles/1000044193",
+    "https://shop.comiczin.jp/products/detail.php?product_id=10044265"
+   ],
+   "gaps": "Tập in 20 và 21 mới là lịch dự kiến, không đếm là đã phát hành. Giữ thẻ chữ khi ảnh không phù hợp hoặc chưa xác minh."
+  }
+ ],
+ "sales": []
+}
