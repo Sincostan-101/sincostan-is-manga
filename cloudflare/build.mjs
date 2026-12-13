@@ -332,7 +332,10 @@ for(const item of vampire.books){
  keys.add(d.id)
 }
 eva.sales.push(vampire.sale)
-const additions=json('manga-collections')
+const additions=json('manga-collections').concat(...fs.readdirSync('.')
+ .filter(x=>/^manga-drive-batch[1-6]\.json$/.test(x)).sort().map(x=>JSON.parse(read(x))))
+const slam=additions.find(p=>p.series==='Slam Dunk')
+if(slam)slam.profile.vn='Việt Nam: TVM Comics phát hành từ 2009. Đợt tái bản lần 1 (2013–2014): TVM Comics phát hành, NXB Hải Phòng xuất bản. Tách với đợt 2009–2010 ghi Thông tấn / Hải Phòng và bản Deluxe 24 tập của NXB Kim Đồng.'
 const extraInfo=Object.fromEntries(additions.map(p=>[p.series,p.info]))
 const extraProfiles=Object.fromEntries(additions.map(p=>[p.series,p.profile]))
 const inline=x=>JSON.stringify(x).replace(/</g,'\\u003c')
@@ -345,6 +348,12 @@ for(const p of additions){
   const validIsbn=!d.isbn||(/^978\d{10}$|^979\d{10}$/.test(d.isbn)&&[...d.isbn].reduce((s,x,i)=>s+Number(x)*(i%2?3:1),0)%10===0)
   if(!validIsbn||!d.isbn&&!d.code)throw Error('Invalid ISBN/code '+d.title)
   d.id=[d.series,d.market,d.kind,d.format,d.isbn||d.code,d.variant||''].join('|')
+  // Preserve the original ID so existing collecting states and sale references remain linked.
+  if(d.series==='Slam Dunk'&&d.market==='VN'&&d.kind==='Tái bản lần 1 · Hải Phòng'){
+   d.kind='TVM Comics / NXB Hải Phòng · tái bản lần 1 (2013–2014)'
+   d.publisher='NXB Hải Phòng · TVM Comics phát hành'
+   if(d.vol===31)d.secondaryUrl='https://bookbuy.vn/truyen-tranh/slam-dunk-tap-31-p35336.html'
+  }
   if(keys.has(d.id)||!d.url?.startsWith('https://')||d.cover&&!d.cover.startsWith('https://')||d.bundlePrice&&d.price)throw Error(d.id)
   data.push(d)
   entries++
@@ -357,6 +366,7 @@ for(const p of additions){
  reviews[p.series]={editions:entries}
 }
 const client=read('client.js')
+ .replace(/^const newSeries=new Set\([^\n]*\)$/m,()=> 'const newSeries=new Set('+inline(Object.keys(extraInfo))+')')
  .replace('let names=Object.keys(info)',()=> 'info['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.info)+';\nObject.assign(info,'+inline(extraInfo)+');\nlet names=Object.keys(info)')
  .replace('Object.assign(profileNotes,',()=> 'profileNotes['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.profile)+';\nObject.assign(profileNotes,'+inline(extraProfiles)+');\nObject.assign(profileNotes,')
 const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';'+client)
