@@ -60,6 +60,14 @@
    "correctKind": "Boxset Blu-ray · Kèm sách",
    "correctTitle": "ヴィンランド・サガ Blu-ray BOX S2 · 下巻 · Kèm sách",
    "correctNote": "Blu-ray VPXY-72035, giá 36.300 JPY gồm thuế. DVD VPBY-14186 giá 33.000 JPY gồm thuế, cùng booklet. Ảnh cả hộp, không phải bìa riêng của booklet. Không cộng hai giá thành hai cuốn."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "US",
+   "isbn": "9781646519866",
+   "canonicalUrl": "https://www.penguinrandomhouse.com/books/772275/vinland-saga-deluxe-9-by-makoto-yukimura/",
+   "removeCoverIfEquals": "https://images1.penguinrandomhouse.com/cover/9781646519866",
+   "noteAppend": "Đã bỏ ảnh mẫu mặc định nhà phân phối; chưa có bìa tập 9 được xác minh."
   }
  ],
  "additions": [

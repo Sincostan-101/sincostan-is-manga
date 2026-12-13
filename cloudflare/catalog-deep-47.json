@@ -1,0 +1,27 @@
+{
+ "series": "Nana",
+ "patches": [
+  {
+   "series": "Nana",
+   "market": "US",
+   "isbn": "9781974765560",
+   "canonicalUrl": "https://www.simonandschuster.com/books/Nana-25th-Anniversary-Edition-Vol-6/Ai-Yazawa/Nana-25th-Anniversary-Edition/9781974765560",
+   "verifyCanonical": true,
+   "correctDate": "2027-01-12",
+   "correctPreorder": true,
+   "noteAppend": "Lịch mới của nhà phân phối là 12/01/2027; chưa coi là đã phát hành."
+  }
+ ],
+ "audit": [
+  {
+   "series": "Nana",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.simonandschuster.com/books/Nana-25th-Anniversary-Edition-Vol-6/Ai-Yazawa/Nana-25th-Anniversary-Edition/9781974765560"
+   ],
+   "gaps": "Đã sửa lịch và trạng thái tập 6 bản 25th Anniversary Mỹ; chưa khẳng định toàn bộ dòng hay các biến thể khác. Tập 6 bản Anniversary dự kiến 12/01/2027. Tập 8 vẫn có lịch tạm từ nhà phân phối; không dùng ảnh mẫu mặc định, không tuyên bố đã phát hành."
+  }
+ ],
+ "sales": [],
+ "additions": []
+}

@@ -31,6 +31,78 @@
    "price": "825 JPY",
    "priceSource": "https://www.yodobashi.com/product/100000009004324826/",
    "noCover": true
+  },
+  {
+   "series": "Yowayowa Sensei",
+   "market": "JP",
+   "title": "よわよわ先生 Blu-ray 上巻 フィギュア付き特装版",
+   "kind": "Boxset Blu-ray · Kèm booklet",
+   "date": "2026-11-11",
+   "publisher": "Nikkatsu / Happinet",
+   "url": "https://happinet-p.com/jp3/releases/HPXN-691",
+   "sku": "HPXN-691",
+   "artHold": true,
+   "secondary": "https://www.yowayowasensei-anime.com/bluray.html",
+   "note": "Tập trên, bản đặc biệt thêm mô hình; chung booklet bản HPXN-692. First press có booklet in manga mới do Kamio Fukuchi vẽ; không bán lẻ. Không đếm thêm booklet thành một ấn bản độc lập. Nguồn đối chiếu: https://www.yowayowasensei-anime.com/bluray.html",
+   "code": "HPXN-691",
+   "noFallback": true,
+   "noCover": true,
+   "bundlePrice": "42350 JPY",
+   "bundleSource": "https://happinet-p.com/jp3/releases/HPXN-691"
+  },
+  {
+   "series": "Yowayowa Sensei",
+   "market": "JP",
+   "title": "よわよわ先生 Blu-ray 上巻",
+   "kind": "Boxset Blu-ray · Kèm booklet",
+   "date": "2026-11-11",
+   "publisher": "Nikkatsu / Happinet",
+   "url": "https://happinet-p.com/jp3/releases/HPXN-692",
+   "sku": "HPXN-692",
+   "artHold": true,
+   "secondary": "https://www.yowayowasensei-anime.com/bluray.html",
+   "note": "Tập trên, chung booklet bản HPXN-691. First press có booklet in manga mới do Kamio Fukuchi vẽ; không bán lẻ. Không đếm thêm booklet thành một ấn bản độc lập. Nguồn đối chiếu: https://www.yowayowasensei-anime.com/bluray.html",
+   "code": "HPXN-692",
+   "noFallback": true,
+   "noCover": true,
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://happinet-p.com/jp3/releases/HPXN-692"
+  },
+  {
+   "series": "Yowayowa Sensei",
+   "market": "JP",
+   "title": "よわよわ先生 Blu-ray 下巻",
+   "kind": "Boxset Blu-ray · Kèm booklet",
+   "date": "2026-12-02",
+   "publisher": "Nikkatsu / Happinet",
+   "url": "https://happinet-p.com/jp3/releases/HPXN-693",
+   "sku": "HPXN-693",
+   "artHold": true,
+   "secondary": "https://www.yowayowasensei-anime.com/bluray.html",
+   "note": "Tập dưới có booklet riêng. First press có booklet in manga mới do Kamio Fukuchi vẽ; không bán lẻ. Không đếm thêm booklet thành một ấn bản độc lập. Nguồn đối chiếu: https://www.yowayowasensei-anime.com/bluray.html",
+   "code": "HPXN-693",
+   "noFallback": true,
+   "noCover": true,
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://happinet-p.com/jp3/releases/HPXN-693"
+  },
+  {
+   "series": "Yowayowa Sensei",
+   "market": "JP",
+   "title": "週刊少年マガジン 2022 No.51 · よわよわ先生",
+   "kind": "Tạp chí · Số mở đầu",
+   "date": "2022-11-16",
+   "price": "340 JPY",
+   "publisher": "Kodansha",
+   "url": "https://pocket.shonenmagazine.com/article/entry/yowayowa_20221116",
+   "jan": "4910206551120",
+   "secondary": "https://www.suruga-ya.jp/product/detail/ZNAWO58708",
+   "artHold": true,
+   "note": "Ngày in trên bìa 2022-11-30, ngày bán thật 2022-11-16. Giá 340 JPY là giá bìa, không phải giá mua lại 300 JPY từ Suruga-ya. Nguồn đối chiếu: https://www.suruga-ya.jp/product/detail/ZNAWO58708",
+   "code": "4910206551120",
+   "noFallback": true,
+   "noCover": true,
+   "priceSource": "https://pocket.shonenmagazine.com/article/entry/yowayowa_20221116"
   }
  ],
  "audit": [
@@ -39,9 +111,15 @@
    "date": "14/12/2026",
    "checked": [
     "https://www.kodansha.co.jp/titles/1000044193",
-    "https://shop.comiczin.jp/products/detail.php?product_id=10044265"
+    "https://shop.comiczin.jp/products/detail.php?product_id=10044265",
+    "https://books.rakuten.co.jp/rb/18896698/",
+    "https://www.yodobashi.com/product/100000009004324826/",
+    "https://happinet-p.com/jp3/releases/HPXN-691",
+    "https://happinet-p.com/jp3/releases/HPXN-692",
+    "https://happinet-p.com/jp3/releases/HPXN-693",
+    "https://pocket.shonenmagazine.com/article/entry/yowayowa_20221116"
    ],
-   "gaps": "Tập in 20 và 21 mới là lịch dự kiến, không đếm là đã phát hành. Giữ thẻ chữ khi ảnh không phù hợp hoặc chưa xác minh."
+   "gaps": "Tập in 20 và 21 mới là lịch dự kiến, không đếm là đã phát hành. Giữ thẻ chữ khi ảnh không phù hợp hoặc chưa xác minh. Nhật: tập 1–19 đã có; 20–21 đặt trước. Đối chiếu các hộp phim có booklet in, giữ ảnh chưa đủ xác minh. Chưa chứng minh ấn bản giấy Anh/Việt và các số tạp chí cũ."
   }
  ],
  "sales": []

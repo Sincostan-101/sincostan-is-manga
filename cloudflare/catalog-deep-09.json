@@ -1,0 +1,54 @@
+{
+ "series": "Love After World Domination",
+ "patches": [],
+ "additions": [
+  {
+   "series": "Love After World Domination",
+   "market": "JP",
+   "kind": "Boxset Blu-ray",
+   "title": "恋は世界征服のあとで · Blu-ray BOX Thượng · 1–6",
+   "publisher": "Toei Video",
+   "code": "BSZD-08270",
+   "vol": 1,
+   "date": "2022-07-13",
+   "url": "https://shop.toei-video.co.jp/products/bszd08270?variant=42829120405588",
+   "noCover": true,
+   "noFallback": true,
+   "bundleName": "BSZD-08270",
+   "bundlePrice": "16500 JPY",
+   "bundleSource": "https://shop.toei-video.co.jp/products/bszd08270?variant=42829120405588",
+   "note": "Hộp Blu-ray kèm booklet và tập 設定資料集 上巻 ở đợt đầu. Sách là thành phần hộp, không tính thêm đơn vị mua. JAN 4988101218868; đối chiếu hàng cũ đủ phụ kiện: https://www.suruga-ya.jp/product/detail/428067589"
+  },
+  {
+   "series": "Love After World Domination",
+   "market": "JP",
+   "kind": "Boxset Blu-ray",
+   "title": "恋は世界征服のあとで · Blu-ray BOX Hạ · 7–12",
+   "publisher": "Toei Video",
+   "code": "BSZD-08271",
+   "vol": 2,
+   "date": "2022-08-03",
+   "url": "https://shop.toei-video.co.jp/products/bszd08271?variant=42829120372820",
+   "noCover": true,
+   "noFallback": true,
+   "bundleName": "BSZD-08271",
+   "bundlePrice": "16500 JPY",
+   "bundleSource": "https://shop.toei-video.co.jp/products/bszd08271?variant=42829120372820",
+   "note": "Hộp Blu-ray kèm booklet và tập 設定資料集 下巻 ở đợt đầu. Sách là thành phần hộp, không tính thêm đơn vị mua. JAN 4988101218875; đối chiếu hàng cũ đủ phụ kiện: https://www.suruga-ya.jp/product/detail/428067590"
+  }
+ ],
+ "audit": [
+  {
+   "series": "Love After World Domination",
+   "date": "13/12/2026",
+   "gaps": "Sáu tập manga Nhật; Kodansha USA là bản điện tử. Đã đối chiếu hai hộp Blu-ray Nhật kèm booklet và sách thiết lập ở đợt đầu. Chưa xác minh sách in tiếng Việt hoặc bản manga in Anh/Mỹ; bonus thiết lập đính kèm bản 5 điện tử không phải ấn phẩm giấy.",
+   "checked": [
+    "https://www.kodansha.co.jp/comic/products/0000371645",
+    "https://kodansha.us/series/love-after-world-domination/",
+    "https://shop.toei-video.co.jp/products/bszd08270?variant=42829120405588",
+    "https://shop.toei-video.co.jp/products/bszd08271?variant=42829120372820"
+   ]
+  }
+ ],
+ "sales": []
+}

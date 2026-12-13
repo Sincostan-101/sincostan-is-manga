@@ -1,0 +1,54 @@
+{
+ "series": "Mashle",
+ "patches": [],
+ "audit": [
+  {
+   "series": "Mashle",
+   "market": "US",
+   "confirmedBounded": "VIZ main print #1–18 present; no distinct licensed English manga reissue found in VIZ title entries. 2 missing physically bundled booklets in US Aniplex.",
+   "checked": [
+    "https://mashleanime.com/bluray/01.html",
+    "https://mashleanime.com/bluray/2nd.html"
+   ],
+   "date": "14/12/2026",
+   "gaps": "Đối chiếu đủ 18 tập lẻ bản in VIZ. Bổ sung hai hộp Mỹ của Aniplex có sách in. Chưa chốt biến thể ngoài danh mục này."
+  }
+ ],
+ "sales": [],
+ "additions": [
+  {
+   "series": "Mashle",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "MASHLE: MAGIC AND MUSCLES Season 1 Complete Blu-ray Box",
+   "code": "850055839731",
+   "vol": 1,
+   "date": "2024-06-11",
+   "url": "https://mashleanime.com/bluray/01.html",
+   "bundlePrice": "134.98 USD",
+   "bundleSource": "https://mashleanime.com/bluray/01.html",
+   "bundleName": "MASHLE: MAGIC AND MUSCLES Season 1 Complete Blu-ray Box",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ gồm tập phim 1–12, booklet in, soundtrack CD, sticker và coaster.",
+   "preorder": false,
+   "noFallback": true
+  },
+  {
+   "series": "Mashle",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "MASHLE: MAGIC AND MUSCLES: The Divine Visionary Candidate Exam Arc Complete Blu-ray Box",
+   "code": "850064892291",
+   "vol": 2,
+   "date": "2025-01-21",
+   "url": "https://mashleanime.com/bluray/2nd.html",
+   "bundlePrice": "134.98 USD",
+   "bundleSource": "https://mashleanime.com/bluray/2nd.html",
+   "bundleName": "MASHLE: MAGIC AND MUSCLES: The Divine Visionary Candidate Exam Arc Complete Blu-ray Box",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ gồm tập phim 13–24, booklet in, soundtrack CD và sticker.",
+   "preorder": false,
+   "noFallback": true
+  }
+ ]
+}

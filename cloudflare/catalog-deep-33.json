@@ -1,0 +1,206 @@
+{
+ "series": "Kaguya-sama",
+ "patches": [
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974700493",
+   "kind": "Bản thường",
+   "correctDate": "2018-09-04",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-4-0/product/5627/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974700509",
+   "kind": "Bản thường",
+   "correctDate": "2018-11-06",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-5-0/product/5716/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974704408",
+   "kind": "Bản thường",
+   "correctDate": "2019-05-07",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-8-0/product/5896/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974705092",
+   "kind": "Bản thường",
+   "correctDate": "2019-07-02",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-9-0/product/5950/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974706631",
+   "kind": "Bản thường",
+   "correctDate": "2019-09-03",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-10-0/product/6019/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974709571",
+   "kind": "Bản thường",
+   "correctDate": "2020-01-07",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-12-0/product/6139/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974710713",
+   "kind": "Bản thường",
+   "correctDate": "2020-03-03",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-13-0/product/6207/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974714728",
+   "kind": "Bản thường",
+   "correctDate": "2020-05-05",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-14-0/product/6262/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974714735",
+   "kind": "Bản thường",
+   "correctDate": "2020-07-07",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-15-0/product/6329/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974707799",
+   "kind": "Bản thường",
+   "correctDate": "2019-11-05",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-11-0/product/6089/paperback"
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "isbn": "9781974736324",
+   "kind": "Bản thường",
+   "correctDate": "2023-04-04",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-25-0/product/7408/paperback"
+  }
+ ],
+ "audit": [
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "confirmedBounded": "28/28 standard VIZ paperbacks present; filled 11 exact absent dates. 5 new Aniplex US boxsets with physical booklets; S1 Japanese audio, English subs rather than English dub.",
+   "checked": [
+    "https://kaguyasama-anime.com/1st/bd/",
+    "https://kaguyasama-anime.com/2nd/bd/",
+    "https://kaguyasama-anime.com/3rd/bd/",
+    "https://kaguyasama-anime.com/bd/",
+    "https://kaguyasama-anime.com/blu-ray/",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-4-0/product/5627/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-5-0/product/5716/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-8-0/product/5896/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-9-0/product/5950/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-10-0/product/6019/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-12-0/product/6139/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-13-0/product/6207/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-14-0/product/6262/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-15-0/product/6329/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-11-0/product/6089/paperback",
+    "https://www.viz.com/manga-books/manga/kaguya-sama-love-is-war-volume-25-0/product/7408/paperback"
+   ],
+   "date": "14/12/2026",
+   "gaps": "Đã đối chiếu 28 tập lẻ VIZ và bổ sung các ngày còn trống. Năm hộp Aniplex Mỹ có booklet in; mùa đầu tiếng Nhật, phụ đề Anh."
+  }
+ ],
+ "sales": [],
+ "additions": [
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "Kaguya-sama: Love Is War Complete Blu-ray Set",
+   "code": "816546022303",
+   "vol": 1,
+   "date": "2020-02-18",
+   "url": "https://kaguyasama-anime.com/1st/bd/",
+   "bundlePrice": "124.98 USD",
+   "bundleSource": "https://kaguyasama-anime.com/1st/bd/",
+   "bundleName": "Kaguya-sama: Love Is War Complete Blu-ray Set",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ của mùa 1, kèm booklet in về nhân vật và thiết kế cảnh. Âm thanh Nhật, phụ đề Anh.",
+   "preorder": false,
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "Kaguya-sama: Love Is War? Season 2 Complete Blu-ray Set",
+   "code": "816546028299",
+   "vol": 2,
+   "date": "2023-06-20",
+   "url": "https://kaguyasama-anime.com/2nd/bd/",
+   "bundlePrice": "124.98 USD",
+   "bundleSource": "https://kaguyasama-anime.com/2nd/bd/",
+   "bundleName": "Kaguya-sama: Love Is War? Season 2 Complete Blu-ray Set",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ của mùa 2, kèm booklet in về nhân vật và thiết kế cảnh.",
+   "preorder": false,
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "Kaguya-sama: Love Is War – Ultra Romantic Complete Blu-ray Set",
+   "code": "816546028282",
+   "vol": 3,
+   "date": "2023-06-20",
+   "url": "https://kaguyasama-anime.com/3rd/bd/",
+   "bundlePrice": "124.98 USD",
+   "bundleSource": "https://kaguyasama-anime.com/3rd/bd/",
+   "bundleName": "Kaguya-sama: Love Is War – Ultra Romantic Complete Blu-ray Set",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ của mùa 3, kèm booklet in về nhân vật và thiết kế cảnh.",
+   "preorder": false,
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "Kaguya-sama: Love Is War – The First Kiss That Never Ends Complete Blu-ray Set",
+   "code": "850053662997",
+   "date": "2023-12-19",
+   "url": "https://kaguyasama-anime.com/bd/",
+   "bundlePrice": "41.74 USD",
+   "bundleSource": "https://kaguyasama-anime.com/bd/",
+   "bundleName": "Kaguya-sama: Love Is War – The First Kiss That Never Ends Complete Blu-ray Set",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ có 4 phần anime, CD soundtrack và booklet in. Giá là giá bán do Aniplex công bố, không phải MSRP.",
+   "preorder": false,
+   "noFallback": true
+  },
+  {
+   "series": "Kaguya-sama",
+   "market": "US",
+   "kind": "Boxset Blu-ray · Kèm sách in",
+   "title": "Kaguya-sama: Love Is War – Stairway to Adulthood Complete Blu-ray Set",
+   "code": "850077050954",
+   "date": "2026-12-22",
+   "url": "https://kaguyasama-anime.com/blu-ray/",
+   "bundlePrice": "57.98 USD",
+   "bundleSource": "https://kaguyasama-anime.com/blu-ray/",
+   "bundleName": "Kaguya-sama: Love Is War – Stairway to Adulthood Complete Blu-ray Set",
+   "publisher": "Aniplex of America",
+   "note": "Hộp Blu-ray Hoa Kỳ kèm series production booklet và CD; ngày 22/12 theo trang Aniplex hiện hành (khác bài báo thứ cấp ngày 21/12).",
+   "preorder": true,
+   "noFallback": true
+  }
+ ]
+}

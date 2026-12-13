@@ -1,0 +1,158 @@
+{
+ "series": "Shangri-La Frontier",
+ "patches": [
+  {
+   "series": "Shangri-La Frontier",
+   "market": "VN",
+   "recordId": "Shangri-La Frontier|VN|Bản thường|In|5262218840026|",
+   "correctDate": "2026-11-16",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-11-2026?view=amp",
+   "noteAppend": "40.000 VND đã đúng. Giữ URL biến thể hiện tại."
+  }
+ ],
+ "audit": [
+  {
+   "series": "Shangri-La Frontier",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.yodobashi.com/product/100000009004322782/",
+    "https://www.penguinrandomhouse.com/books/845099/shangri-la-frontier-25-by-story-by-katarina-manga-by-ryosuke-fuji/",
+    "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5102",
+    "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5103",
+    "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5198",
+    "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5199"
+   ],
+   "gaps": "Tách tập thường, Expansion Pass #29, hộp anime kèm sách và bản Mỹ in #25 khỏi mã ebook. Chưa xác minh tạp chí đăng toàn bộ truyện hoặc bản đặc biệt Việt."
+  }
+ ],
+ "sales": [],
+ "additions": [
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "title": "シャングリラ・フロンティア 第29巻 エキスパンションパス",
+   "kind": "Bản đặc biệt",
+   "date": "2027-01-15",
+   "price": "1529 JPY",
+   "publisher": "Kodansha",
+   "url": "https://www.yodobashi.com/product/100000009004322782/",
+   "isbn": "9784065465431",
+   "vol": 29,
+   "preorder": true,
+   "secondary": "https://sinkan.net/isbn/9784065465431",
+   "note": "Bản Expansion Pass, khác ISBN bản thường 9784065465424 đã có. Chưa xác nhận tên nội dung booklet hoặc bìa cuối. Nguồn đối chiếu: https://sinkan.net/isbn/9784065465431",
+   "noFallback": true,
+   "priceSource": "https://www.yodobashi.com/product/100000009004322782/"
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "US",
+   "title": "Shangri-La Frontier 25",
+   "kind": "Bản thường",
+   "date": "2027-08-24",
+   "price": "12.99 USD",
+   "publisher": "Kodansha Comics",
+   "url": "https://www.penguinrandomhouse.com/books/845099/shangri-la-frontier-25-by-story-by-katarina-manga-by-ryosuke-fuji/",
+   "isbn": "9798900741215",
+   "vol": 25,
+   "preorder": true,
+   "note": "Paperback; không dùng digital ISBN 9798898301101 hoặc bìa digital để thay thế.",
+   "noFallback": true,
+   "priceSource": "https://www.penguinrandomhouse.com/books/845099/shangri-la-frontier-25-by-story-by-katarina-manga-by-ryosuke-fuji/"
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "title": "シャングリラ・フロンティア Vol.1 完全生産限定版",
+   "kind": "Boxset Blu-ray · Kèm sách",
+   "date": "2024-03-27",
+   "publisher": "Aniplex",
+   "url": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5102",
+   "sku": "ANZX-17121",
+   "dvd": {
+    "sku": "ANZB-17121",
+    "price": "28600 JPY"
+   },
+   "note": "Special booklet. Cùng sách ở biến thể DVD, không thêm dòng riêng cho sách.",
+   "vol": 1,
+   "code": "ANZX-17121",
+   "noFallback": true,
+   "bundlePrice": "30800 JPY",
+   "bundleSource": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5102"
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "title": "シャングリラ・フロンティア Vol.2 完全生産限定版",
+   "kind": "Boxset Blu-ray · Kèm sách",
+   "date": "2024-06-26",
+   "publisher": "Aniplex",
+   "url": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5103",
+   "sku": "ANZX-17124",
+   "dvd": {
+    "sku": "ANZB-17124",
+    "price": "28600 JPY"
+   },
+   "note": "Special booklet và tiểu thuyết mới của Katarina そして彼らはここに来る (56 trang nội dung). Cùng sách ở biến thể DVD, không thêm dòng riêng cho sách.",
+   "vol": 2,
+   "code": "ANZX-17124",
+   "noFallback": true,
+   "bundlePrice": "30800 JPY",
+   "bundleSource": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5103"
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "title": "シャングリラ・フロンティア Vol.3 完全生産限定版",
+   "kind": "Boxset Blu-ray · Kèm sách",
+   "date": "2025-03-26",
+   "publisher": "Aniplex",
+   "url": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5198",
+   "sku": "ANZX-17127",
+   "dvd": {
+    "sku": "ANZB-17127",
+    "price": "28600 JPY"
+   },
+   "note": "Special booklet gồm tư liệu thiết kế và phỏng vấn; CD drama không tính là sách. Cùng sách ở biến thể DVD, không thêm dòng riêng cho sách.",
+   "vol": 3,
+   "code": "ANZX-17127",
+   "noFallback": true,
+   "bundlePrice": "30800 JPY",
+   "bundleSource": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5198"
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "title": "シャングリラ・フロンティア Vol.4 完全生産限定版",
+   "kind": "Boxset Blu-ray · Kèm sách",
+   "date": "2025-06-25",
+   "publisher": "Aniplex",
+   "url": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5199",
+   "sku": "ANZX-17130",
+   "dvd": {
+    "sku": "ANZB-17130",
+    "price": "28600 JPY"
+   },
+   "note": "Special booklet và tiểu thuyết mới của Katarina. Cùng sách ở biến thể DVD, không thêm dòng riêng cho sách.",
+   "vol": 4,
+   "code": "ANZX-17130",
+   "noFallback": true,
+   "bundlePrice": "30800 JPY",
+   "bundleSource": "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5199"
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "title": "週刊少年マガジン 2020 No.33 · シャングリラ・フロンティア",
+   "kind": "Tạp chí · Số mở đầu",
+   "date": "2020-07-15",
+   "price": "",
+   "publisher": "Kodansha",
+   "url": "https://comic-days.com/magazine/10834108156750788029",
+   "secondary": "https://www.fujisan.co.jp/product/1132/b/list/?limit=30&ncp=1&page=11",
+   "note": "Số bìa đề 2020-07-29; Fujisan chứng minh có bản giấy. Chưa chốt giá bìa và JAN. Nguồn giấy/giá: https://www.fujisan.co.jp/product/1132/b/list/?limit=30&ncp=1&page=11. Mã nội bộ phân biệt số báo, không phải JAN.",
+   "code": "WSM-2020-33",
+   "noFallback": true
+  }
+ ]
+}

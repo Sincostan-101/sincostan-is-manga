@@ -100,6 +100,7 @@ export function applyCatalogQuality(data, payload){
      if(!String(d.note||'').includes(oldDate))d.note=[d.note,oldDate].filter(Boolean).join(' · ')
     }
     d.date=x.correctDate
+    if(typeof x.correctPreorder==='boolean')d.preorder=x.correctPreorder
    }
   }
   if(https(x.canonicalUrl)&&text(x.correctNote))d.note=text(x.correctNote)
@@ -107,6 +108,9 @@ export function applyCatalogQuality(data, payload){
    d.kind=text(x.correctKind);d.url=x.canonicalUrl
    if(x.correctTitle)d.title=text(x.correctTitle)
    changed.labelsCorrected++
+  }
+  if(https(x.canonicalUrl)&&https(x.removeCoverIfEquals)&&d.cover===x.removeCoverIfEquals){
+   delete d.cover;delete d.artSource;delete d.caption;d.noFallback=true
   }
   const wasHeld=d.noCover===true
   if(wasHeld&&x.unholdCover===true&&https(x.artSource)&&https(x.cover))delete d.noCover
