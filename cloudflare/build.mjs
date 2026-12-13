@@ -332,9 +332,33 @@ for(const item of vampire.books){
  keys.add(d.id)
 }
 eva.sales.push(vampire.sale)
+const additions=json('manga-collections')
+const extraInfo=Object.fromEntries(additions.map(p=>[p.series,p.info]))
+const extraProfiles=Object.fromEntries(additions.map(p=>[p.series,p.profile]))
+const inline=x=>JSON.stringify(x).replace(/</g,'\\u003c')
+const reviews={}
+for(const p of additions){
+ if(reviews[p.series]||!p.info?.[0]||!p.profile?.caveat||!p.books.length)throw Error('Invalid collection '+p.series)
+ let entries=0
+ for(const item of p.books){
+  const d={series:p.series,format:'In',ref:0,...item}
+  const validIsbn=!d.isbn||(/^978\d{10}$|^979\d{10}$/.test(d.isbn)&&[...d.isbn].reduce((s,x,i)=>s+Number(x)*(i%2?3:1),0)%10===0)
+  if(!validIsbn||!d.isbn&&!d.code)throw Error('Invalid ISBN/code '+d.title)
+  d.id=[d.series,d.market,d.kind,d.format,d.isbn||d.code,d.variant||''].join('|')
+  if(keys.has(d.id)||!d.url?.startsWith('https://')||d.cover&&!d.cover.startsWith('https://')||d.bundlePrice&&d.price)throw Error(d.id)
+  data.push(d)
+  entries++
+  keys.add(d.id)
+ }
+ for(const item of p.sales||[]){
+  if(!item.url?.startsWith('https://')||!item.lot&&!keys.has(item.record)||!item.price)throw Error('Invalid price '+item.url)
+  eva.sales.push({...item,series:p.series})
+ }
+ reviews[p.series]={editions:entries}
+}
 const client=read('client.js')
- .replace('let names=Object.keys(info)',()=> 'info['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.info)+';\nlet names=Object.keys(info)')
- .replace('Object.assign(profileNotes,',()=> 'profileNotes['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.profile)+';\nObject.assign(profileNotes,')
+ .replace('let names=Object.keys(info)',()=> 'info['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.info)+';\nObject.assign(info,'+inline(extraInfo)+');\nlet names=Object.keys(info)')
+ .replace('Object.assign(profileNotes,',()=> 'profileNotes['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.profile)+';\nObject.assign(profileNotes,'+inline(extraProfiles)+');\nObject.assign(profileNotes,')
 const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';'+client)
 const constants={html,seed:data,images:json('assets'),sales:json('listings').concat(json('expansion').sales)}
 ;((data,sales,market)=>{const ids=new Set(data.map(x=>x.id))
@@ -361,7 +385,7 @@ constants.images.vinland1=jackets.get('0000029270')
 constants.images.berserk1=data[0].cover
 constants.images.vagabond1=jackets.get('0000007491')
 fs.mkdirSync('dist/server',{recursive:true})
-fs.writeFileSync('dist/server/index.js','const {html,seed,images,sales}='+JSON.stringify(constants)+';\n'+read('server.js').replace('const mal={',()=> 'const mal={'+JSON.stringify(vampire.series)+':'+JSON.stringify(vampire.info[0])+','))
-console.log(data.length,'records')
+fs.writeFileSync('dist/server/index.js','const {html,seed,images,sales}='+JSON.stringify(constants)+';\n'+read('server.js').replace('const mal={',()=> 'const mal={'+JSON.stringify(vampire.series)+':'+JSON.stringify(vampire.info[0])+','+Object.entries(extraInfo).map(([k,v])=>JSON.stringify(k)+':'+JSON.stringify(v[0])+',').join('')))
+console.log(data.length,'records',reviews)
 
 

@@ -13,7 +13,9 @@ for(const path of ['/','/api']){
  assert.equal((await worker.fetch(req,{DB,OWNER_PASSWORD})).status,401)
  assert.equal((await worker.fetch(new Request(req,{headers:{authorization:'Basic invalid'}}),{DB,OWNER_PASSWORD})).status,401)
 }
-assert.equal((await worker.fetch(new Request('https://localhost/',{headers:{authorization:auth}}),{DB,OWNER_PASSWORD})).status,200)
+const page = await worker.fetch(new Request('https://localhost/',{headers:{authorization:auth}}),{DB,OWNER_PASSWORD})
+assert.equal(page.status,200)
+const builtClient = (await page.text()).match(/<script>([\s\S]+)<\/script>/)[1]
 console.log('Private page and API tests passed')
 
 const request=(body)=>worker.fetch(new Request('http://localhost/api',body?{method:'POST',headers:{authorization:auth,'Content-Type':'application/json'},body:JSON.stringify(body)}:{headers:{authorization:auth}}),{DB,OWNER_PASSWORD}).then(x=>x.json())
@@ -29,16 +31,31 @@ assert.equal((await request()).state.fBerserk,true)
 await request({act:'follow',id:'Berserk',value:false})
 import vm from 'node:vm'
 const elements={}
-const ctx=vm.createContext({reference:JSON.parse(readFileSync("reference.json","utf8")).concat(JSON.parse(readFileSync("evangelion.json")).reference),console,setTimeout,clearTimeout,URL,fetch:()=>Promise.resolve({json:request}),window:{location:{hash:""},scrollTo(){}},document:{getElementById(id){return elements[id]??={setAttribute(){},close(){},showModal(){}}},querySelector(){return null}}})
-vm.runInContext(readFileSync('client.js','utf8'),ctx)
+const ctx=vm.createContext({reference:JSON.parse(readFileSync("reference.json","utf8")).concat(JSON.parse(readFileSync("evangelion.json")).reference),console,setTimeout,clearTimeout,URL,fetch:()=>Promise.resolve({json:request}),window:{location:{hash:""},scrollTo(){}},document:{getElementById(id){return elements[id]??={setAttribute(){},close(){},showModal(){}}},querySelector(){return null},querySelectorAll(){return []}}})
+vm.runInContext(builtClient,ctx)
 await new Promise(res=>setTimeout(res,50))
 assert(elements.app.innerHTML.includes('Mới cập nhật'))
 vm.runInContext("for(let n of names){for(let t=0;t<10;t++)go('profile',n,t)};for(let k in nav)go(k);for(let i=0;i<all.length;i++)openItem(i);",ctx)
 console.log(vm.runInContext("names.map(n=>[n,refSum(reference.filter(x=>x.series===n)),reference.filter(r=>r.count&&r.series===n&&!all.some(d=>referenceId(d)===r.id)).map(r=>r.id)])",ctx))
 console.log('SQLite and render tests passed')
+for(const p of JSON.parse(readFileSync('manga-collections.json','utf8'))){
+ const rows=state.catalog.filter(d=>d.series===p.series)
+ assert.equal(rows.length,p.books.length)
+ ctx.selectedSeries=p.series
+ vm.runInContext("go('profile',selectedSeries,0)",ctx)
+ assert(elements.app.innerHTML.includes(p.series))
+ vm.runInContext("go('profile',selectedSeries,9)",ctx)
+ assert(elements.app.innerHTML.includes('Đối chiếu ấn phẩm'))
+ vm.runInContext("go('gallery',selectedSeries)",ctx)
+ assert(elements.app.innerHTML.includes('Thư viện bìa'))
+ assert(rows.every(d=>!d.noCover||!d.cover))
+ await request({act:'follow',id:p.series,value:true})
+ assert.equal((await request()).state['f'+p.series],true)
+ await request({act:'follow',id:p.series,value:false})
+}
 documentTest()
 function documentTest(){
-ctx.document.querySelectorAll=()=>Array.from({length:10},()=>({setAttribute(){}}))
+ctx.document.querySelectorAll=s=>s==='#jackets .thumb'?[]:Array.from({length:10},()=>({setAttribute(){}}))
 const check=s=>vm.runInContext(s,ctx)
 check("go('profile','Berserk',1)")
 assert(elements.app.innerHTML.includes('id="panel"'))
