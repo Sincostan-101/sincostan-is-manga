@@ -59,3 +59,16 @@ await request({act:'follow',id:eva[0].series,value:true})
 assert.equal((await request()).state['f'+eva[0].series],true)
 await request({act:'save',id:eva[0].id,value:'Muốn mua'})
 assert.equal((await request()).state['s'+eva[0].id],'Muốn mua')
+
+const fresh = (await request()).state
+const review=JSON.parse(readFileSync("price-audit.json"))
+for(const q of review.quotes)assert(fresh.sales.some(s=>s.url===q.url&&s.price===q.price&&s.record===q.record))
+for(const b of fresh.catalog.filter(d=>d.bundlePrice))assert(!b.price)
+assert(fresh.sales.some(q=>q.record?.includes('9781595823212')&&q.price==='782882 VND'))
+assert(fresh.sales.some(q=>q.record?.includes('Part One · Special')&&q.price==='69.96 USD'))
+console.log('Prices by series')
+for(const series of new Set(fresh.catalog.map(d=>d.series))){
+ const rows=fresh.catalog.filter(d=>d.series===series&&d.format)
+ const missing=rows.filter(d=>!d.price&&!fresh.sales.some(q=>q.type&&q.record===d.id))
+ console.log(series,rows.length,missing.length,missing.filter(d=>d.bundlePrice).length)
+}

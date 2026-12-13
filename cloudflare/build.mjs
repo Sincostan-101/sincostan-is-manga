@@ -30,6 +30,17 @@ const constants={html,seed:data,images:json('assets'),sales:json('listings').con
 constants.sales.push(...eva.sales)
 for(const sale of constants.sales)if(sale.record&&!keys.has(sale.record))throw Error(sale.record)
 Object.assign(constants.images,eva.images)
+const audit=json('price-audit')
+for(const [key,change] of Object.entries(audit.fix)){
+ const book=data.find(d=>d.id===key)
+ if(!book)throw Error('Unknown price record '+key)
+ if(change.price && book.price)continue
+ Object.assign(book,change)
+}
+for(const q of audit.quotes){
+ if(!q.url.startsWith('https://') || !q.price || !(q.lot || keys.has(q.record)))throw Error(q.url)
+ if(!constants.sales.some(s=>s.record===q.record&&s.url===q.url))constants.sales.push(q)
+}
 constants.images.vinland1=jackets.get('0000029270')
 constants.images.berserk1=data[0].cover
 constants.images.vagabond1=jackets.get('0000007491')
