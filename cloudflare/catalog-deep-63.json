@@ -247,6 +247,24 @@
    "noFallback": true,
    "cover": "https://img.fujisan.co.jp/images/products/backnumbers/714956_l.jpg",
    "artSource": "https://www.fujisan.co.jp/product/1281680991/b/714956/"
+  },
+  {
+   "series": "Hanamaru Kindergarten",
+   "market": "JP",
+   "kind": "Artbook anime · Visual mook",
+   "title": "はなまる幼稚園 あにめあるばむ",
+   "publisher": "Style / Asuka Shinsha",
+   "isbn": "9784864100250",
+   "date": "2010-07-21",
+   "url": "https://king-cr.jp/special/hanamaru/news.html",
+   "price": "1333 JPY (trước thuế)",
+   "priceType": "historical",
+   "priceSource": "https://king-cr.jp/special/hanamaru/news.html",
+   "priceNote": "Giá bìa ban đầu theo thông báo chính thức 2010, trước thuế; không thay bằng giá chợ cũ.",
+   "cover": "https://www.netoff.co.jp/ebimage/cmdty/0011161697.jpg",
+   "artSource": "https://www.netoff.co.jp/detail/0011161697/",
+   "noFallback": true,
+   "note": "Visual mook 88 trang, thuộc ANIMESTYLE SELECTION, khác fanbook manga 7.5. Ngày theo trang chính thức; NetOff ghi mốc dữ liệu 01/07, Suruga ghi 29/07 và giá tham chiếu 1.466 JPY. Không dùng các ngày nhà bán thay thông báo chính thức."
   }
  ],
  "audit": [
@@ -274,10 +292,27 @@
     "https://www.cdjapan.co.jp/product/KIBA-1756",
     "https://www.cdjapan.co.jp/product/KIXA-34",
     "https://www.cdjapan.co.jp/product/KIBA-1757",
-    "https://magazine.jp.square-enix.com/top/comics/detail/9784757528659/"
+    "https://magazine.jp.square-enix.com/top/comics/detail/9784757528659/",
+    "https://king-cr.jp/special/hanamaru/news.html",
+    "https://www.netoff.co.jp/detail/0011161697/",
+    "https://www.suruga-ya.jp/product/detail/185026424",
+    "https://sam.or.jp/library/1_2025.pdf#page=76"
    ],
-   "gaps": "11 tập chính và fanbook 7.5 đã có. Bổ sung 6 booklet manga qua 12 cấu hình đĩa, một tập giao thoa và số tạp chí kết truyện xác minh. 11 bản tin in 園だより có phân phối nhưng hình thức tờ rơi chưa xác nhận là sách/manga; không nhập chung. Chưa rà từng số tạp chí và nội dung các bản tin. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn."
+   "gaps": "11 tập chính và fanbook 7.5 đã có. Bổ sung 6 booklet manga qua 12 cấu hình đĩa, một tập giao thoa và số tạp chí kết truyện xác minh. 11 bản tin in 園だより có phân phối nhưng hình thức tờ rơi chưa xác nhận là sách/manga; không nhập chung. Chưa rà từng số tạp chí và nội dung các bản tin. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn. Đối chiếu anime album 88 trang với tư liệu chính thức, thư viện và ISBN bản giấy. Giá phát hành trước thuế tách giá chợ cũ và các ngày nhà bán ghi khác nhau."
   }
  ],
- "sales": []
+ "sales": [
+  {
+   "series": "Hanamaru Kindergarten",
+   "market": "JP",
+   "title": "NetOff",
+   "lot": "Hanamaru anime album · một cuốn cũ",
+   "url": "https://www.netoff.co.jp/detail/0011161697/",
+   "checked": "2026-12-14",
+   "price": "220 JPY",
+   "type": "rao",
+   "status": "Giá rao trên trang khi kiểm tra; tồn kho có thể thay đổi",
+   "condition": "Sách cũ đúng ISBN 9784864100250. Không phải giá bìa hay giao dịch đã thanh toán."
+  }
+ ]
 }

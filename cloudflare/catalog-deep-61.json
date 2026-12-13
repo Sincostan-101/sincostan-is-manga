@@ -20,9 +20,11 @@
     "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5102",
     "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5103",
     "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5198",
-    "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5199"
+    "https://www.aniplex.co.jp/lineup/shangrilafrontier/products/detail/?id=5199",
+    "https://books.jtbpublishing.co.jp/book/60001-20249151580-000/",
+    "https://books.rakuten.co.jp/rb/17998124/"
    ],
-   "gaps": "Tách tập thường, Expansion Pass #29, hộp anime kèm sách và bản Mỹ in #25 khỏi mã ebook. Chưa xác minh tạp chí đăng toàn bộ truyện hoặc bản đặc biệt Việt."
+   "gaps": "Tách tập thường, Expansion Pass #29, hộp anime kèm sách và bản Mỹ in #25 khỏi mã ebook. Chưa xác minh tạp chí đăng toàn bộ truyện hoặc bản đặc biệt Việt. Đối chiếu thêm mook giấy của JTB, giá bìa và ảnh đúng ISBN; không đếm lại bản điện tử."
   }
  ],
  "sales": [],
@@ -153,6 +155,24 @@
    "note": "Số bìa đề 2020-07-29; Fujisan chứng minh có bản giấy. Chưa chốt giá bìa và JAN. Nguồn giấy/giá: https://www.fujisan.co.jp/product/1132/b/list/?limit=30&ncp=1&page=11. Mã nội bộ phân biệt số báo, không phải JAN.",
    "code": "WSM-2020-33",
    "noFallback": true
+  },
+  {
+   "series": "Shangri-La Frontier",
+   "market": "JP",
+   "kind": "Cẩm nang · Mook",
+   "title": "るるぶ シャングリラ・フロンティア",
+   "publisher": "JTB Publishing",
+   "isbn": "9784533160073",
+   "date": "2024-09-28",
+   "url": "https://books.jtbpublishing.co.jp/book/60001-20249151580-000/",
+   "price": "1375 JPY",
+   "priceType": "catalog",
+   "priceSource": "https://books.jtbpublishing.co.jp/book/60001-20249151580-000/",
+   "priceNote": "Giá niêm yết đã gồm thuế của bản giấy đúng ISBN; không lấy giá ebook.",
+   "cover": "https://tabitane-book.s3.amazonaws.com/image/60001/60001-20249151580-000/cover-paper/p-cover-M.jpg",
+   "artSource": "https://books.jtbpublishing.co.jp/book/60001-20249151580-000/",
+   "noFallback": true,
+   "note": "Mook 88 trang về thế giới truyện và anime, kèm tem dán riêng. Có bản điện tử bán riêng, không tính thêm vào sách in."
   }
  ]
 }
