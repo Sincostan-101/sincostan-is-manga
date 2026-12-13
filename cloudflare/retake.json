@@ -13,7 +13,7 @@
    "format": "In",
    "id": "Neon Genesis Evangelion|JP|RE-TAKE|In|1|",
    "price": "",
-   "note": "Dōjinshi Nhật · ngoài chính truyện. Kimimaru (きみまる). Mở đầu, thường ghi RE-TAKE không kèm số. 18+.",
+   "note": "Dōjinshi Nhật · ngoài chính truyện. Kimimaru (きみまる). Mở đầu, thường ghi RE-TAKE không kèm số. 18+. Bộ đầy đủ gồm 7 quyển, tính cả 1.5 ở mục phụ bản.",
    "url": "https://www.suruga-ya.jp/product/detail/ZHOA5761",
    "spans": [],
    "released": true,
@@ -40,7 +40,10 @@
    "released": true,
    "unverified": false,
    "retake": 0,
-   "rtIndex": 1
+   "rtIndex": 1,
+   "cover": "https://i.ebayimg.com/images/g/LIIAAOSwAata9QVC/s-l140.webp",
+   "artSource": "https://www.ebay.com/itm/372302793792",
+   "caption": "Ảnh sản phẩm · eBay"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -61,7 +64,10 @@
    "released": true,
    "unverified": false,
    "retake": 0,
-   "rtIndex": 2
+   "rtIndex": 2,
+   "cover": "https://i.ebayimg.com/images/g/328AAOSwNSZa9QX6/s-l140.webp",
+   "artSource": "https://www.ebay.com/itm/292558815807",
+   "caption": "Ảnh sản phẩm · eBay"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -82,7 +88,10 @@
    "released": true,
    "unverified": false,
    "retake": 0,
-   "rtIndex": 3
+   "rtIndex": 3,
+   "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoa7823.jpg.webp",
+   "artSource": "https://www.suruga-ya.jp/product/detail/ZHOA7823",
+   "caption": "Ảnh sản phẩm · Suruga-ya"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -103,7 +112,10 @@
    "released": true,
    "unverified": false,
    "retake": 0,
-   "rtIndex": 4
+   "rtIndex": 4,
+   "cover": "https://i.ebayimg.com/images/g/rSAAAOSws5pZJ6Z7/s-l140.webp",
+   "artSource": "https://www.ebay.com/itm/371962207652",
+   "caption": "Ảnh sản phẩm · eBay"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -124,7 +136,10 @@
    "released": true,
    "unverified": false,
    "retake": 0,
-   "rtIndex": 5
+   "rtIndex": 5,
+   "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoa11939.jpg.webp",
+   "artSource": "https://www.suruga-ya.jp/product/detail/ZHOA11939",
+   "caption": "Ảnh sản phẩm · Suruga-ya"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -139,13 +154,16 @@
    "format": "In",
    "id": "Neon Genesis Evangelion|JP|RE-TAKE|In|1.5|",
    "price": "",
-   "note": "Dōjinshi Nhật · ngoài chính truyện. Kimimaru (きみまる). Phụ bản riêng, ngoài sáu cuốn chính. 18+.",
+   "note": "Phụ bản in riêng 36 trang. Toranoana tính cả tập 1.5 trong bộ đầy đủ 7 quyển. 18+.",
    "url": "https://www.suruga-ya.jp/product/detail/ZHOA12317",
    "spans": [],
    "released": true,
    "unverified": false,
    "retake": 1,
-   "rtIndex": 6
+   "rtIndex": 6,
+   "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoa12317.jpg.webp",
+   "artSource": "https://www.suruga-ya.jp/product/detail/ZHOA12317",
+   "caption": "Ảnh sản phẩm · Suruga-ya"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -166,7 +184,10 @@
    "released": true,
    "unverified": false,
    "retake": 2,
-   "rtIndex": 7
+   "rtIndex": 7,
+   "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoa82873.jpg.webp",
+   "artSource": "https://www.suruga-ya.jp/product/detail/ZHOA82873",
+   "caption": "Ảnh sản phẩm · Suruga-ya"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -175,19 +196,23 @@
    "kind": "RE-TAKE · Kai 18+",
    "title": "RE-TAKE 改2 · Kai 2",
    "vol": 2,
-   "date": "2018",
+   "date": "2018-08-12",
    "code": "",
    "isbn": "",
    "format": "In",
    "id": "Neon Genesis Evangelion|JP|RE-TAKE|In|改2 · Kai 2|",
-   "price": "",
-   "note": "Dōjinshi Nhật · ngoài chính truyện. Kimimaru (きみまる). Mốc C94 · chưa chốt ngày. Hai kết quả Toranoana ghi 1.100 và 2.750 JPY, chưa rõ khác biệt lần in. 18+.",
-   "url": "https://jp.mercari.com/item/m72089263256",
+   "price": "1100 JPY",
+   "note": "Dōjinshi Nhật · Studio KIMIGABUCHI · Comiket 94, ngày 3. B5, 40 trang. Toranoana ghi 1.100 JPY cho mã 040030649848. 18+.",
+   "url": "https://ec.toranoana.jp/tora_r/ec/item/040030649848/",
    "spans": [],
    "released": true,
-   "unverified": true,
+   "unverified": false,
    "retake": 2,
-   "rtIndex": 8
+   "rtIndex": 8,
+   "cover": "https://ecdnimg.toranoana.jp/ec/img/04/0030/64/98/040030649848-1p.jpg",
+   "artSource": "https://ec.toranoana.jp/tora_r/ec/item/040030649848/",
+   "caption": "Ảnh sản phẩm · Toranoana",
+   "priceSource": "https://ec.toranoana.jp/tora_r/ec/item/040030649848/"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -209,7 +234,10 @@
    "unverified": false,
    "retake": 2,
    "rtIndex": 9,
-   "priceSource": "https://ec.toranoana.jp/tora_r/ec/item/040030951894/"
+   "priceSource": "https://ec.toranoana.jp/tora_r/ec/item/040030951894/",
+   "cover": "https://ecdnimg.toranoana.jp/ec/img/04/0030/95/18/040030951894-1p.jpg",
+   "artSource": "https://ec.toranoana.jp/tora_r/ec/item/040030951894/",
+   "caption": "Ảnh sản phẩm · Toranoana"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -232,7 +260,7 @@
    "retake": 3,
    "rtIndex": 10,
    "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhore3949.jpg.webp",
-   "caption": "Ảnh tham khảo theo mã Suruga-ya",
+   "caption": "Ảnh sản phẩm · Suruga-ya",
    "artSource": "https://www.suruga-ya.jp/product/detail/ZHORE3949"
   },
   {
@@ -256,7 +284,7 @@
    "retake": 3,
    "rtIndex": 11,
    "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhore4585.jpg.webp",
-   "caption": "Ảnh tham khảo theo mã Suruga-ya",
+   "caption": "Ảnh sản phẩm · Suruga-ya",
    "artSource": "https://www.suruga-ya.jp/product/detail/ZHORE4585"
   },
   {
@@ -280,7 +308,7 @@
    "retake": 3,
    "rtIndex": 12,
    "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhore5103.jpg.webp",
-   "caption": "Ảnh tham khảo theo mã Suruga-ya",
+   "caption": "Ảnh sản phẩm · Suruga-ya",
    "artSource": "https://www.suruga-ya.jp/product/detail/ZHORE5103"
   },
   {
@@ -302,7 +330,10 @@
    "released": true,
    "unverified": false,
    "retake": 4,
-   "rtIndex": 13
+   "rtIndex": 13,
+   "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoa30662.jpg.webp",
+   "artSource": "https://www.suruga-ya.jp/product/detail/ZHOA30662",
+   "caption": "Ảnh sản phẩm · Suruga-ya"
   },
   {
    "series": "Neon Genesis Evangelion",
@@ -323,7 +354,10 @@
    "released": true,
    "unverified": true,
    "retake": 4,
-   "rtIndex": 14
+   "rtIndex": 14,
+   "cover": "https://www.mandarake.co.jp/information/2010/08/04/21sby01/p7.jpg",
+   "artSource": "https://www.mandarake.co.jp/information/2010/08/04/21sby01/index.html",
+   "caption": "Ảnh sản phẩm · Mandarake"
   }
  ],
  "sales": [
@@ -634,6 +668,7 @@
   "https://manga.fandom.com/wiki/Neon_Genesis_Evangelion_RE-TAKE",
   "https://www.mandarake.co.jp/information/2010/08/04/21sby01/index.html",
   "https://jp.mercari.com/item/m72089263256",
-  "https://auctions.yahoo.co.jp/jp/auction/d1131083423"
+  "https://auctions.yahoo.co.jp/jp/auction/d1131083423",
+  "https://ec.toranoana.jp/tora_rd/digi/item/042000011755/"
  ]
 }
