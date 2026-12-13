@@ -1,0 +1,142 @@
+{
+ "series": "Bleach",
+ "additions": [
+  {
+   "series": "Bleach",
+   "market": "US",
+   "publisher": "VIZ Media",
+   "kind": "Artbook",
+   "vol": null,
+   "title": "All Colour but the Black",
+   "isbn": "9781421518848",
+   "date": "2008-10-14",
+   "price": "19.99 USD",
+   "url": "https://www.simonandschuster.com/books/All-Colour-but-the-Black/Tite-Kubo/The-Art-of-Bleach/9781421518848",
+   "priceSource": "https://www.simonandschuster.com/books/All-Colour-but-the-Black/Tite-Kubo/The-Art-of-Bleach/9781421518848"
+  },
+  {
+   "series": "Bleach",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Box set · Artbook",
+   "vol": null,
+   "title": "BLEACH イラスト集 JET",
+   "isbn": "9784087925258",
+   "date": "2018-12-04",
+   "url": "https://www.hanmoto.com/bd/isbn/9784087925258",
+   "note": "Đợt đặt trước 2018: hai sách minh họa và manga kèm hộp. Không đếm manga tặng kèm thành mục riêng.",
+   "bundlePrice": "16000 JPY (trước thuế)",
+   "bundleSource": "https://www.hanmoto.com/bd/isbn/9784087925258",
+   "bundleName": "BLEACH イラスト集 JET",
+   "noFallback": true
+  },
+  {
+   "series": "Bleach",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Artbook · JET 2026",
+   "vol": 1,
+   "title": "BLEACH Artbook JET 2026 1",
+   "isbn": "9784087926286",
+   "date": "2026-10-02",
+   "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792628-6",
+   "note": "Ấn bản kỷ niệm 25 năm, bán lẻ riêng từng tập. Không có tranh mới dành riêng cho ấn bản.",
+   "price": "4400 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/18747304/"
+  },
+  {
+   "series": "Bleach",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Artbook · JET 2026",
+   "vol": 2,
+   "title": "BLEACH Artbook JET 2026 2",
+   "isbn": "9784087926293",
+   "date": "2026-10-02",
+   "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792629-3",
+   "note": "Ấn bản kỷ niệm 25 năm, bán lẻ riêng từng tập. Không có tranh mới dành riêng cho ấn bản.",
+   "price": "3740 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/18747305/"
+  },
+  {
+   "series": "Bleach",
+   "market": "US",
+   "publisher": "VIZ Media",
+   "kind": "Collector’s Edition · Bìa cứng",
+   "title": "Bleach, Vol. 1 (Collector’s Edition)",
+   "isbn": "9781421525761",
+   "date": "2008-08",
+   "price": "19.99 USD",
+   "priceSource": "https://www.comics.org/issue/2130358/",
+   "url": "https://www.comics.org/issue/2130358/",
+   "note": "Giấy khác, bìa cứng kèm áo bìa; barcode của bản in ghi MSRP 19.99 USD. Tháng xác nhận bởi Google Books https://books.google.com/books/about/Bleach_Vol_1_Collector_s_Edition.html?id=z4uzNgAACAAJ và Midtown https://www.midtowncomics.com/product/975853 (ngày 06/08 theo cửa hàng).",
+   "vol": 1,
+   "noFallback": true
+  }
+ ],
+ "patches": [
+  {
+   "series": "Bleach",
+   "kind": "20th Anniversary Edition",
+   "market": "US",
+   "isbn": "9781974735983",
+   "correctDate": "2022-08-02",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/bleach-volume-1-0/product/7136",
+   "verifyCanonical": true,
+   "price": "9.99 USD",
+   "priceSource": "https://www.viz.com/manga-books/manga/bleach-volume-1-0/product/7136"
+  },
+  {
+   "series": "Bleach",
+   "kind": "3-in-1 Edition",
+   "market": "US",
+   "isbn": "9781421539928",
+   "correctDate": "2011-06-07",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-1-0/product/2767",
+   "verifyCanonical": true,
+   "price": "16.99 USD",
+   "priceSource": "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-1-0/product/2767"
+  },
+  {
+   "series": "Bleach",
+   "kind": "3-in-1 Edition",
+   "market": "US",
+   "isbn": "9781421539935",
+   "correctDate": "2011-08-02",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-2-0/product/2768",
+   "verifyCanonical": true,
+   "price": "16.99 USD",
+   "priceSource": "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-2-0/product/2768"
+  },
+  {
+   "series": "Bleach",
+   "kind": "3-in-1 Edition",
+   "market": "US",
+   "isbn": "9781421539942",
+   "correctDate": "2011-10-04",
+   "canonicalUrl": "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-3-0/product/2769",
+   "verifyCanonical": true,
+   "price": "16.99 USD",
+   "priceSource": "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-3-0/product/2769"
+  }
+ ],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Bleach",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.comics.org/issue/2130358/",
+    "https://www.hanmoto.com/bd/isbn/9784087925258",
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792628-6",
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792629-3",
+    "https://www.simonandschuster.com/books/All-Colour-but-the-Black/Tite-Kubo/The-Art-of-Bleach/9781421518848",
+    "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-1-0/product/2767",
+    "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-2-0/product/2768",
+    "https://www.viz.com/manga-books/manga/bleach-3-in-1-edition-volume-3-0/product/2769",
+    "https://www.viz.com/manga-books/manga/bleach-volume-1-0/product/7136"
+   ],
+   "gaps": "Đã bổ sung các đầu sách in có mã và nguồn ấn bản xác nhận được, không gộp với tập thường. Các ấn bản đặc biệt, chợ cũ và đầu mối ngoài nhóm nguồn này chưa chốt toàn bộ."
+  }
+ ]
+}

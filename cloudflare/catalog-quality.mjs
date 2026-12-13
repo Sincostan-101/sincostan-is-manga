@@ -75,7 +75,8 @@ export function applyCatalogQuality(data, payload){
   changed.added++;ids.add(d.id);put(d);data.push(d)
  }
  for(const x of payload.patches||[]){
-  const possible=(index.get(signature(x.series,x.market,x.isbn||x.code))||[]).filter(d=>(!x.kind||d.kind===x.kind)&&(!x.variant||d.variant===x.variant))
+  const matches=x.recordId?data.filter(d=>d.id===x.recordId&&d.series===x.series&&d.market===x.market):(index.get(signature(x.series,x.market,x.isbn||x.code))||[])
+  const possible=matches.filter(d=>(!x.kind||d.kind===x.kind)&&(!x.variant||d.variant===x.variant))
   if(possible.length!==1){changed.unmatched++;continue}
   const d=possible[0]
   const corrected=compact(x.correctIsbn||x.newIsbn)
@@ -91,6 +92,17 @@ export function applyCatalogQuality(data, payload){
    put(d);changed.isbnCorrected++
   }
   if(x.verifyCanonical===true&&https(x.canonicalUrl))d.url=x.canonicalUrl
+  if(https(x.canonicalUrl)&&/^\d{4}-\d{2}-\d{2}$/.test(x.correctDate||'')){
+   const actual=new Date(x.correctDate)
+   if(!Number.isNaN(actual.valueOf())&&actual.toISOString().slice(0,10)===x.correctDate){
+    if(d.date&&d.date!==x.correctDate){
+     const oldDate='Ngày ghi nhận trước: '+d.date
+     if(!String(d.note||'').includes(oldDate))d.note=[d.note,oldDate].filter(Boolean).join(' · ')
+    }
+    d.date=x.correctDate
+   }
+  }
+  if(https(x.canonicalUrl)&&text(x.correctNote))d.note=text(x.correctNote)
   if(x.correctKind&&https(x.canonicalUrl)){
    d.kind=text(x.correctKind);d.url=x.canonicalUrl
    if(x.correctTitle)d.title=text(x.correctTitle)

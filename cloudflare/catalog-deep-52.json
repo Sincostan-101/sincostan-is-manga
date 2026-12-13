@@ -1,0 +1,152 @@
+{
+ "series": "Kusuriya no Hitorigoto",
+ "patches": [
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "US",
+   "isbn": "9798899100208",
+   "verifyCanonical": true,
+   "canonicalUrl": "https://www.penguinrandomhouse.com/books/829633/the-apothecary-diaries-16-manga-by-story-by-natsu-hyuuga-art-by-nekokurage-compiled-by-itsuki-nanao-character-design-by-touco-shino/9798899100208/",
+   "correctDate": "2026-11-10"
+  }
+ ],
+ "additions": [
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "JP",
+   "publisher": "Square Enix",
+   "kind": "Ngoại truyện · Tiểu Lan · Đặc biệt",
+   "title": "薬屋のひとりごと外伝 小蘭回想録 2 特装版",
+   "vol": 2,
+   "isbn": "9784301009092",
+   "date": "2026-12-09",
+   "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784301009092/",
+   "price": "1518 JPY",
+   "priceSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784301009092/",
+   "note": "Khổ B6; kèm booklet 64 trang, không cộng booklet thành một tập riêng."
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "US",
+   "publisher": "Square Enix Books",
+   "kind": "Light novel",
+   "title": "The Apothecary Diaries (Light Novel) 11",
+   "vol": 11,
+   "isbn": "9781646094264",
+   "date": "2026-11-10",
+   "preorder": false,
+   "url": "https://squareenixmangaandbooks.square-enix-games.com/en-us/product/9781646094264",
+   "price": "18.99 USD",
+   "priceSource": "https://prhcomics.com/book/?isbn=9781646094264"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "US",
+   "publisher": "Square Enix Books",
+   "kind": "Light novel",
+   "title": "The Apothecary Diaries (Light Novel) 12",
+   "vol": 12,
+   "isbn": "9798899100086",
+   "date": "2027-02-02",
+   "preorder": true,
+   "url": "https://prhcomics.com/book/?isbn=9798899100086",
+   "price": "18.99 USD",
+   "priceSource": "https://prhcomics.com/book/?isbn=9798899100086"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "US",
+   "publisher": "Square Enix Books",
+   "kind": "Light novel",
+   "title": "The Apothecary Diaries (Light Novel) 13",
+   "vol": 13,
+   "isbn": "9798899100093",
+   "date": "2027-05-04",
+   "preorder": true,
+   "url": "https://prhcomics.com/book/?isbn=9798899100093",
+   "price": "18.99 USD",
+   "priceSource": "https://prhcomics.com/book/?isbn=9798899100093"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "US",
+   "publisher": "Square Enix Books",
+   "kind": "Light novel",
+   "title": "The Apothecary Diaries (Light Novel) 14",
+   "vol": 14,
+   "isbn": "9798899100109",
+   "date": "2027-08-03",
+   "preorder": true,
+   "url": "https://prhcomics.com/book/?isbn=9798899100109",
+   "price": "18.99 USD",
+   "priceSource": "https://prhcomics.com/book/?isbn=9798899100109"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "market": "US",
+   "publisher": "Square Enix Manga",
+   "kind": "Manga · Nekokurage",
+   "title": "The Apothecary Diaries 17 (Manga)",
+   "vol": 17,
+   "isbn": "9798899100994",
+   "date": "2027-07-06",
+   "preorder": true,
+   "url": "https://prhcomics.com/book/?isbn=9798899100994",
+   "price": "12.99 USD",
+   "priceSource": "https://prhcomics.com/book/?isbn=9798899100994"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "noFallback": true,
+   "market": "US",
+   "publisher": "Square Enix Books",
+   "kind": "Artbook · Bìa cứng",
+   "title": "The Apothecary Diaries Art Book",
+   "isbn": "9781646093489",
+   "date": "2025-05-06",
+   "url": "https://squareenixmangaandbooks.square-enix-games.com/en-us/product/9781646093489",
+   "price": "27.99 USD",
+   "note": "Bìa cứng, 168 trang.",
+   "priceSource": "https://squareenixmangaandbooks.square-enix-games.com/en-us/product/9781646093489"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "noFallback": true,
+   "market": "JP",
+   "publisher": "Hero Bunko · Imagica Infos",
+   "kind": "Tiểu thuyết phim",
+   "title": "小説 薬屋のひとりごと 亡妃の秘宝",
+   "isbn": "9784074643950",
+   "date": "2026-12-09",
+   "url": "https://herobunko.com/book/18722/",
+   "price": "946 JPY",
+   "priceSource": "https://herobunko.com/book/18722/"
+  },
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "noFallback": true,
+   "market": "JP",
+   "publisher": "Đơn vị phát hành phim · phát tại rạp",
+   "kind": "Booklet · Quà rạp",
+   "title": "劇場版 薬屋のひとりごと 亡妃の秘宝 · 帰路の向日葵",
+   "code": "JP-APO-2026-KIRO",
+   "date": "2026-12-11",
+   "url": "https://www.theatrecinq.jp/present-info/entry-3464.html",
+   "note": "Quà có hạn cho người xem, không bán lẻ. Có truyện ngắn của tác giả và nội dung phỏng vấn. Không nhập giá bằng 0."
+  }
+ ],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Kusuriya no Hitorigoto",
+   "date": "14/12/2026",
+   "checked": [
+    "https://magazine.jp.square-enix.com/top/comics/detail/9784301009092/",
+    "https://squareenixmangaandbooks.square-enix-games.com/en-us/product/9781646094264",
+    "https://prhcomics.com/book/?isbn=9798899100994",
+    "https://prhcomics.com/book/?isbn=9798899100208"
+   ],
+   "gaps": "Bổ sung Tiểu Lan tập 2 bản giới hạn kèm booklet ở Nhật, light novel Mỹ tập 11–14 và manga Mỹ tập 17. Tập chưa tới lịch giữ nhãn dự kiến. Manga Mỹ tập 16: PRH hiện ghi 10/11/2026, khác lịch cũ 03/11; giữ ghi chú nguồn. Các ấn bản phụ và thị trường khác chưa chốt toàn bộ."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "series": "Dandadan",
+ "patches": [
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100001",
+   "correctDate": "2026-04-17",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-4-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100002",
+   "correctDate": "2026-05-08",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-5-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100003",
+   "correctDate": "2026-05-22",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-5-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100004",
+   "correctDate": "2026-06-05",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-6-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100005",
+   "correctDate": "2026-06-19",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-6-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100006",
+   "correctDate": "2026-07-03",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-7-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100007",
+   "correctDate": "2026-07-17",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-7-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100008",
+   "correctDate": "2026-07-31",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-7-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100009",
+   "correctDate": "2026-08-14",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-8-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100010",
+   "correctDate": "2026-08-28",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-8-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "code": "5262220100011",
+   "correctDate": "2026-09-11",
+   "canonicalUrl": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-9-2026",
+   "noteAppend": "Đợt in đầu có bìa Special Cover theo danh mục NXB; đây không phải một ISBN riêng."
+  }
+ ],
+ "additions": [
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "publisher": "Kim Đồng",
+   "kind": "Bản thường",
+   "title": "Dandadan – Tập 12 (bản thường)",
+   "vol": 12,
+   "date": "2026-12-18",
+   "preorder": true,
+   "code": "KD-DD-12-45000",
+   "url": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-12-2026",
+   "price": "45000 VND",
+   "priceSource": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-12-2026",
+   "noFallback": true,
+   "note": "Lịch chính thức; chưa xác minh ISBN và ảnh bìa.",
+   "cover": "https://cdn1.fahasa.com/media/catalog/product/d/a/dan_da_dan_ban_thuong_tap_12_bia_qua.jpg",
+   "artSource": "https://www.fahasa.com/dan-da-dan-tap-12-tang-kem-special-cover.html",
+   "caption": "Ảnh đặt trước: sách và bìa rời đợt đầu."
+  },
+  {
+   "series": "Dandadan",
+   "market": "VN",
+   "publisher": "Kim Đồng",
+   "kind": "Bản đặc biệt",
+   "title": "Dandadan – Tập 12 (bản đặc biệt kèm quà)",
+   "vol": 12,
+   "date": "2026-12-18",
+   "preorder": true,
+   "code": "KD-DD-12-200000",
+   "url": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-12-2026",
+   "price": "200000 VND",
+   "priceSource": "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-12-2026",
+   "noFallback": true,
+   "note": "Lịch chính thức; chưa xác minh ISBN và ảnh bìa.",
+   "cover": "https://cdn1.fahasa.com/media/catalog/product/d/a/dan_da_dan_ban_dac_biet_tap_12_bia_full_qua.jpg",
+   "artSource": "https://www.fahasa.com/dan-da-dan-tap-12-ban-dac-biet-tang-kem-bia-pvc-standee-hop-dung.html",
+   "caption": "Ảnh đặt trước: cả gói bản đặc biệt, không phải bìa độc lập."
+  }
+ ],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Dandadan",
+   "date": "14/12/2026",
+   "checked": [
+    "https://nxbkimdong.com.vn/lich-phat-hanh-sach-dinh-ki-thang-12-2026"
+   ],
+   "gaps": "Đối chiếu lịch Kim Đồng: tập 12 hai bản dự kiến ngày 18/12/2026. ISBN chưa xác minh; hình là ảnh của từng gói đặt trước, không khẳng định đã phát hành; lịch cũ tháng 9 không dùng làm ngày phát hành. Chưa chốt biến thể ngoài danh mục này. Ngày in tập 1–11 theo lịch NXB; cần đối chiếu trực quan bìa đang gắn cho tập 8."
+  }
+ ]
+}

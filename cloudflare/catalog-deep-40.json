@@ -1,0 +1,118 @@
+{
+ "series": "Real",
+ "patches": [],
+ "additions": [
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Tạp chí · Tuần san",
+   "code": "YJ-2026-06-07",
+   "date": "2026-01-08",
+   "title": "週刊ヤングジャンプ 2026 No.06–07 · リアル",
+   "url": "https://youngjump.jp/history/2026.html",
+   "note": "Có chương REAL mở đầu màu và bài về thể thao người khuyết tật.",
+   "price": "480 JPY",
+   "priceSource": "https://youngjump.jp/history/2026.html",
+   "noFallback": true
+  },
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Tạp chí · Tuần san",
+   "code": "YJ-2026-18",
+   "date": "2026-04-02",
+   "title": "週刊ヤングジャンプ 2026 No.18 · リアル",
+   "url": "https://youngjump.jp/history/2026.html",
+   "note": "Có mục 障害者スポーツの真実, một phần của リアル祭り.",
+   "price": "510 JPY",
+   "priceSource": "https://youngjump.jp/history/2026.html",
+   "noFallback": true
+  },
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Tạp chí · Tuần san",
+   "code": "YJ-2026-19",
+   "date": "2026-04-09",
+   "title": "週刊ヤングジャンプ 2026 No.19 · リアル",
+   "url": "https://youngjump.jp/history/2026.html",
+   "note": "Có mục リアルOSARAI, không tính chương mới.",
+   "price": "510 JPY",
+   "priceSource": "https://youngjump.jp/history/2026.html",
+   "noFallback": true
+  },
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Tạp chí · Tuần san",
+   "code": "YJ-2026-20",
+   "date": "2026-04-16",
+   "title": "週刊ヤングジャンプ 2026 No.20 · リアル",
+   "url": "https://youngjump.jp/history/2026.html",
+   "note": "Chương 104, bìa và mở đầu màu; có bài リアル完全読本 và áo bìa rời tập 17, chỉ cộng giá toàn số.",
+   "price": "490 JPY",
+   "priceSource": "https://youngjump.jp/history/2026.html",
+   "noFallback": true
+  },
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Tạp chí · Tuần san",
+   "code": "YJ-2026-35",
+   "date": "2026-07-30",
+   "title": "週刊ヤングジャンプ 2026 No.35 · リアル",
+   "url": "https://youngjump.jp/history/2026.html",
+   "note": "Có chương REAL màu và bài 障害者スポーツの真実.",
+   "price": "490 JPY",
+   "priceSource": "https://youngjump.jp/history/2026.html",
+   "noFallback": true
+  },
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Tạp chí · Tuần san",
+   "code": "4912281721160",
+   "date": "2026-10-29",
+   "title": "週刊ヤングジャンプ 2026 No.48 · リアル",
+   "url": "https://youngjump.jp/history/2026.html",
+   "note": "Có chương REAL màu và bài 障害者スポーツの真実.",
+   "price": "510 JPY",
+   "priceSource": "https://youngjump.jp/history/2026.html",
+   "noFallback": true
+  },
+  {
+   "series": "Real",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Áo bìa thay thế · Quà kèm",
+   "code": "YJ-2026-20-REAL17-JACKET",
+   "date": "2026-04-16",
+   "title": "リアル 17 着せ替えカバー SPECIAL ver.",
+   "url": "https://youngjump.jp/real/17/",
+   "note": "Áo bìa rời tập 17, quà kèm số YJ No.20, hợp tác New Era. Không phải tập sách in riêng; không gán giá cho bìa.",
+   "noFallback": true
+  }
+ ],
+ "audit": [
+  {
+   "series": "Real",
+   "date": "14/12/2026",
+   "checked": [
+    "https://youngjump.jp/real/17/",
+    "https://youngjump.jp/history/2026.html",
+    "https://www.s-manga.net/items/contents.html?jdcn=08X10000000070672200",
+    "https://ndlsearch.ndl.go.jp/books/R100000002-I034660956",
+    "https://www.fujisan.co.jp/product/2680/b/2779085/",
+    "https://www.yodobashi.com/product/100000009004304210/"
+   ],
+   "gaps": "17/17 tập giấy Nhật đối chiếu danh mục NXB. Đã kiểm tra đợt tạp chí/quà bìa tập 17 và một số số khác năm 2026. Áo bìa rời không phải bản in mới; chưa gán giá riêng. Chưa kiểm kê đủ các số Young Jump qua mọi năm."
+  }
+ ],
+ "sales": []
+}
