@@ -168,11 +168,11 @@ $('suggest').hidden=true
 let d=all[i],n=d.series,offers=sale(d).filter(x=>!x.type),used=sale(d).filter(x=>x.type),b=S['r'+n]?.books?.[isbn(d)]?.date
 let ad=x=>`<p>${link(x.url,x.title)} · Giá rao ${priceText(x)}<small>${x.condition} · ${x.status} · ${date(x.checked)}</small></p>`
 let other=all.filter(x=>x!==d&&x.series===n&&((d.vol&&covers(x).some(v=>covers(d).includes(v)))||(d.isbn&&d.isbn===x.isbn)))
-$('modal').innerHTML=`<div class="line"><button class="text" onclick="go('profile','${n}')">${n} · ${info[n][0]}</button><button aria-label="Đóng" onclick="dismissBook()">${icon('close')}</button></div><div class="profile">${thumb(n,d,true)}<div><h3>${esc(d.title)}</h3><small>${d.kind} · ${markets[d.market]} · Tiếng ${lang(d.market)}</small><small>${status(d)} · ${date(d.date)}</small>${link(d.url,d.publisher)}${d.artSource?' · '+link(d.artSource,'Đối chiếu bìa'):d.cover?' · '+link(d.cover,'Ảnh nguồn'):''}</div></div>${d.format?`<div class="detail">${d.unverified?'<b>Cần xác minh · Chưa tính vào tổng tập</b>':''}<p>${d.kind==='Boxset Blu-ray'?'Mã hộp':d.format} · ${d.isbn?'ISBN '+d.isbn+(d.code?' · Mã '+d.code:''):d.code||'Chưa rõ mã'}</p>${esc(d.note).replace(/USD 18\.99/g,()=>priceText({price:"USD 18.99"}))}${d.market==="VN"?vietnam(n):""}${d.source2?link(d.source2,' · Nguồn bổ sung'):''}<p>${d.price?"Giá bìa / niêm yết · ":""}${priceText(d)} ${d.priceNote?esc(d.priceNote):""}${d.bundlePrice?`<small>${link(d.bundleSource,d.bundleName)} · Giá hộp kèm sách, không cộng vào tổng sách.</small>`:""} ${d.priceSource?link(d.priceSource,"Đối chiếu giá"):""}<small>Đối chiếu 12–13/12/2026 · Tồn kho NXB chưa xác minh</small></p>${comparison(d)}${d.secondaryUrl?link(d.secondaryUrl,'Đối chiếu nguồn thứ hai'):''}${b&&b!==(d.date||'').replaceAll('-','')?`<p>openBD ghi ${esc(b)}. Ưu tiên ngày trên trang nhà xuất bản.</p>`:''}<label>Bộ sưu tập<select onchange="dismissBook();action('save',all[${i}].id,this.value)">${['',...states].map(x=>`<option value="${x}" ${S['s'+d.id]===x?'selected':''}>${x||'Chưa lưu'}</option>`).join('')}</select></label><hr><small>Đối chiếu theo ISBN. Cần kiểm tra ảnh gáy khi nhiều biến thể dùng chung mã.</small>${used.length?"<h3>Giá thị trường · "+used.length+" tin</h3>"+used.map(shopQuote).join("")+"<small>Giá tham khảo riêng, chưa cộng vào tổng giá niêm yết.</small>":""}<div class="pad">${resaleLink(n)} ${marketLinks(d)}</div><b>Tin bán sách khác · ${offers.filter(active).length} đang bán</b>${offers.filter(active).map(ad).join('')||'<small>Chưa có tin còn hiệu lực được xác minh.</small>'}${offers.some(x=>!active(x))?`<details><summary>Lịch sử và tin chưa xác nhận lại</summary>${offers.filter(x=>!active(x)).map(ad).join('')}</details>`:''}${other.length?`<details><summary>Các bản cùng nội dung hoặc ISBN</summary>${other.map(row).join('')}</details>`:''}</div>`:''}`
+$('modal').innerHTML=`<div class="line"><button class="text" onclick="go('profile','${n}')">${n} · ${info[n][0]}</button><button aria-label="Đóng" onclick="dismissBook()">${icon('close')}</button></div><div class="profile">${thumb(n,d,true)}<div><h3>${esc(d.title)}</h3><small>${d.kind} · ${markets[d.market]} · Tiếng ${lang(d.market)}</small><small>${status(d)} · ${date(d.date)}</small>${link(d.url,d.publisher)}${d.artSource?' · '+link(d.artSource,'Đối chiếu bìa'):d.cover?' · '+link(d.cover,'Ảnh nguồn'):''}</div></div>${d.format?`<div class="detail">${d.unverified?'<b>Cần xác minh · Chưa tính vào tổng tập</b>':''}<p>${d.kind==='Boxset Blu-ray'?'Mã hộp':d.format} · ${d.isbn?'ISBN '+d.isbn+(d.code?' · Mã '+d.code:''):d.code||'Chưa rõ mã'}</p>${esc(d.note).replace(/USD 18\.99/g,()=>priceText({price:"USD 18.99"}))}${d.market==="VN"?vietnam(n):""}${d.source2?link(d.source2,' · Nguồn bổ sung'):''}<p>${d.price?"Giá bìa / niêm yết · ":""}${priceText(d)} ${d.priceNote?esc(d.priceNote):""}${d.bundlePrice?`<small>${link(d.bundleSource,d.bundleName)} · Giá hộp kèm sách, không cộng vào tổng sách.</small>`:""} ${d.priceSource?link(d.priceSource,"Đối chiếu giá"):""}<small>Đối chiếu 12–13/12/2026 · Tồn kho NXB chưa xác minh</small></p>${comparisonPriceDetail(d)}${comparison(d)}${d.secondaryUrl?link(d.secondaryUrl,'Đối chiếu nguồn thứ hai'):''}${b&&b!==(d.date||'').replaceAll('-','')?`<p>openBD ghi ${esc(b)}. Ưu tiên ngày trên trang nhà xuất bản.</p>`:''}<label>Bộ sưu tập<select onchange="dismissBook();action('save',all[${i}].id,this.value)">${['',...states].map(x=>`<option value="${x}" ${S['s'+d.id]===x?'selected':''}>${x||'Chưa lưu'}</option>`).join('')}</select></label><hr><small>Đối chiếu theo ISBN. Cần kiểm tra ảnh gáy khi nhiều biến thể dùng chung mã.</small>${used.length?"<h3>Giá thị trường · "+used.length+" tin</h3>"+used.map(shopQuote).join("")+"<small>Giá tham khảo riêng, chưa cộng vào tổng giá niêm yết.</small>":""}<div class="pad">${resaleLink(n)} ${marketLinks(d)}</div><b>Tin bán sách khác · ${offers.filter(active).length} đang bán</b>${offers.filter(active).map(ad).join('')||'<small>Chưa có tin còn hiệu lực được xác minh.</small>'}${offers.some(x=>!active(x))?`<details><summary>Lịch sử và tin chưa xác nhận lại</summary>${offers.filter(x=>!active(x)).map(ad).join('')}</details>`:''}${other.length?`<details><summary>Các bản cùng nội dung hoặc ISBN</summary>${other.map(row).join('')}</details>`:''}</div>`:''}`
 $('modal').showModal();$('modal').scrollTop=0
 }
 
-function covers(d){if(newSeries.has(d.series))return Array.isArray(d.spans)?d.spans:(d.vol&&d.kind==='Bản thường'?[d.vol]:[]);if(d.series==="Neon Genesis Evangelion")return d.spans||[];if(profileNotes[d.series]?.en)return ['Box set','Combo'].includes(d.kind)?Array.from({length:14},(_,i)=>i+1):['Bản thường','Bản đặc biệt','Tái bản'].includes(d.kind)?[d.vol]:[];
+function covers(d){if(Array.isArray(d.spans))return d.spans;if(newSeries.has(d.series))return d.vol&&d.kind==='Bản thường'?[d.vol]:[];if(d.series==="Neon Genesis Evangelion")return d.spans||[];if(profileNotes[d.series]?.en)return ['Box set','Combo'].includes(d.kind)?Array.from({length:14},(_,i)=>i+1):['Bản thường','Bản đặc biệt','Tái bản'].includes(d.kind)?[d.vol]:[];
 if(!d.vol||d.kind==='Truyện kỳ Mỹ')return []
 let size=['Deluxe','VIZBIG','Definitive Edition'].includes(d.kind)?3:d.series==='Vinland Saga'&&lang(d.market)==='Anh'?2:1
 return Array.from({length:size},(_,i)=>(d.vol-1)*size+i+1).filter(v=>v<=(d.series==='Vinland Saga'?29:d.series==='Berserk'&&size===3?41:99))
@@ -184,8 +184,8 @@ return `<h3>Lịch sử xuất bản</h3><p class="muted">Chọn một dòng đ�
 }
 function setTab(i){if(i===tab)return;saveView();resetBooks();tab=i;excluded.clear();group=0;limit=10;filters=false;f={};render();waveInfo();pushView();document.querySelector('.sections [aria-expanded=true]')?.scrollIntoView({block:'nearest',inline:'center'})}
 function source(a){
-let r=S['r'+name]||{},m=r.meta
-return `<h3>Đã rà soát</h3>${profileNotes[name]?.en?esc(profileNotes[name].caveat):""}<p>Danh mục gốc · ${(newSeries.has(name)||["Neon Genesis Evangelion","Chanto Suenai Kyuuketsuki-chan"].includes(name))?"13":"12"}/12/2026. Lần thử cập nhật API gần nhất · ${r.at?time(r.at):'Chưa chạy'}.</p>${['JP','US','UK','VN'].map(k=>{let b=a.filter(x=>x.market===k);return `<details><summary>${markets[k]} · ${sets(b.filter(x=>x.format)).length} ấn phẩm</summary>${unique(b.map(x=>new URL(x.url).hostname)).join(', ')}<p>${unique(b.map(x=>x.kind)).join(', ')||'Chưa tìm thấy · '+link('https://inori.live/manga','Inori')}</p>${b.map(x=>`<p>${link(x.url,x.title)} ${x.unverified?' · Cần xác minh':''} ${x.secondaryUrl?link(x.secondaryUrl,'Đối chiếu'):''}</p>`).join('')}</details>`}).join('')}
+let r=S['r'+name]||{},m=r.meta,e=catalogEvidence[name]
+return `<h3>Đã rà soát</h3>${e?`<section class="box detail"><b>Đối chiếu danh mục ${esc(e.date||'13/12/2026')}</b><p>${esc(e.gaps)}</p><p>${(e.checked||[]).map(u=>link(u,new URL(u).hostname)).join(' · ')}</p><small>Các nguồn đối chiếu không chứng minh đã bao phủ hết mọi lần in, biến thể và sách kèm.</small></section>`:''}${profileNotes[name]?.en?esc(profileNotes[name].caveat):""}<p>Danh mục gốc · ${(newSeries.has(name)||["Neon Genesis Evangelion","Chanto Suenai Kyuuketsuki-chan"].includes(name))?"13":"12"}/12/2026. Lần thử cập nhật API gần nhất · ${r.at?time(r.at):'Chưa chạy'}.</p>${['JP','US','UK','VN'].map(k=>{let b=a.filter(x=>x.market===k);return `<details><summary>${markets[k]} · ${sets(b.filter(x=>x.format)).length} ấn phẩm</summary>${unique(b.map(x=>new URL(x.url).hostname)).join(', ')}<p>${unique(b.map(x=>x.kind)).join(', ')||'Chưa tìm thấy · '+link('https://inori.live/manga','Inori')}</p>${b.map(x=>`<p>${link(x.url,x.title)} ${x.unverified?' · Cần xác minh':''} ${x.secondaryUrl?link(x.secondaryUrl,'Đối chiếu'):''}</p>`).join('')}</details>`}).join('')}
 <p>Jikan / MyAnimeList · ${esc(r.jikan||'Chưa chạy')}. openBD · ${esc(r.open||'Chưa chạy')}.</p>${m?`<p>${link(m.url,'MyAnimeList')} · ${time(m.at)} · ${esc(m.status)} · ${m.chapters??'Chưa rõ số'} chương · ${m.volumes??'Chưa rõ số'} tập</p>${m.related.map(x=>`<p>${esc(x.relation)} · ${x.entry.map(y=>link(y.url,y.name)).join(', ')}</p>`).join('')}`:''}
 <p>Ưu tiên nhà xuất bản khi ngày khác cơ sở dữ liệu. Đối chiếu trong chi tiết mỗi cuốn.</p>
 <p>Chưa kiểm tra được nguồn tự động cho tin tạp chí, giá, tồn kho và chợ cũ. Tin AbeBooks được ghi nhận thủ công. Chưa kết nối NDL, BookWalker, Amazon, Rakuten, Animate, Mercari, Mandarake, Suruga-ya, Yahoo! Auctions, WorldCat, eBay, Fahasa, Tiki, Shopee và Chợ Tốt.</p>
@@ -390,6 +390,15 @@ function moneyHTML(original,by){
  if(!Object.keys(by).length)return esc(original)
  return `<span class="nativePrice">${esc(original)}</span><span class="converted" title="${esc(original)}" data-amounts="${esc(JSON.stringify(by))}">${asVnd(by)}</span>`
 }
+function comparisonPriceText(q){
+ const label={estimate:'Ước tính',reprint:'Giá tái bản đối chiếu',market:'Giá thị trường tham khảo',catalog:'Giá đối chiếu'}[q.basis]||'Giá tham khảo'
+ return label+' · '+priceText({price:q.price})
+}
+function comparisonPriceDetail(d){
+ const q=d.comparisonPrice
+ if(!q)return ''
+ return `<details class="itemcompare"><summary>${comparisonPriceText(q)}</summary><p>${esc(q.note)}</p>${q.neighbors?.length?q.neighbors.map(b=>'<p>'+link(b.source,'Tập '+b.vol)+' · '+esc(b.price)+'</p>').join(''):link(q.source,'Nguồn giá đối chiếu')}<small>Không cộng con số này vào tổng giá niêm yết.</small></details>`
+}
 function priceText(d){
  if(!d.price){
   if(d.id){
@@ -398,6 +407,7 @@ function priceText(d){
    if(offer)return (offer.type==='sold'?'Đã bán · ':'Giá rao · ')+priceText(offer)+(q.length>1?' · '+q.length+' tin':'')
    if(d.bundlePrice)return 'Cả hộp · '+priceText({price:d.bundlePrice})
   }
+  if(d.comparisonPrice)return comparisonPriceText(d.comparisonPrice)
   return 'Chưa xác minh giá riêng'
  }
  const value=unit(d)
@@ -408,6 +418,7 @@ function ratePanel(){
  return `<details class="fxPanel"><summary>Tỷ giá VNĐ · ${custom?'Tự nhập':date(new Date(fx.day).toISOString())}</summary><form onsubmit="applyManual(event)"><div class="filters">${['JPY','USD','GBP'].map(k=>`<label>1 ${k} = <input id="rate${k}" required type="number" step="any" min="0.000001" value="${+rates[k].toFixed(6)}"> ₫</label>`).join('')}</div><div class="actions"><button class="btn solid">Áp dụng toàn trang</button><button type="button" class="btn" onclick="changeRates(null)">Dùng tỷ giá tự động</button></div></form><small>Tổng được làm tròn sau khi quy đổi. ${link('https://www.exchangerate-api.com','Rates By Exchange Rate API')} · ${esc(fxWarning)}</small></details>`
 }
 function vietnam(n){
+ if(catalogEvidence[n]?.vn)return '<p>'+esc(catalogEvidence[n].vn)+'</p>'
  if(newSeries.has(n))return '<p>'+esc(profileNotes[n]?.vn||'Chưa xác minh thông tin bản in tiếng Việt.')+'</p>'
  if(n==="Neon Genesis Evangelion")return "\u003csection class=\"viet\"\u003e\u003ch3\u003eCollector’s Edition · IPM / NXB Hà Nội\u003c/h3\u003e\u003cp\u003e7 tập bìa cứng, 14,5 × 20,5 cm, 2023–2024. Mỗi cuốn gộp hai tập truyện. Giá bìa 200.000 ₫/cuốn. Giá combo được so sánh riêng. Chưa xác minh đủ mã hàng, ngày phát hành và ảnh bìa từng cuốn.\u003c/p\u003e\u003c/section\u003e";
  if(profileNotes[n]?.en)return n==='Dungeon Meshi'?'<section class="viet"><h3>Mỹ Vị Hầm Ngục</h3><p>IPM và NXB Hồng Đức · 14 tập. Tách mã tái bản ở tập 1, 2, 4, 7, 8, 9, 13 và 14. Chưa xác minh đủ ảnh gáy và phụ kiện từng đợt in.</p></section>':'<p>Chưa tìm thấy bản in tiếng Việt được nhà xuất bản xác nhận.</p>'
@@ -427,7 +438,7 @@ function sumCost(a){
  return {by,known,label}
 }
 function dedup(a){
- a=a.filter(x=>!(newSeries.has(x.series)&&['Box set','Combo'].includes(x.kind)&&covers(x).length&&a.some(y=>y.series===x.series&&y.market===x.market&&y.kind==='Bản thường'&&covers(x).includes(y.vol))))
+ a=a.filter(x=>!(/^(?:Box set|Boxset|Boxset theo mùa anime|Combo)$/i.test(x.kind)&&covers(x).length&&a.some(y=>y.series===x.series&&y.market===x.market&&y.kind==='Bản thường'&&covers(x).includes(y.vol))))
  a=a.filter(x=>!(x.series==='Dungeon Meshi'&&['Box set','Combo'].includes(x.kind)&&a.some(y=>y.series===x.series&&x.market===y.market&&y.kind==='Bản thường')))
  a=a.filter(x=>!(x.series==="Neon Genesis Evangelion"&&x.kind==="Combo"&&a.some(y=>y.series===x.series&&y.market===x.market&&y.vol)))
  const us=new Set(a.filter(x=>x.market==='US'&&x.isbn).map(x=>isbn(x)+x.kind))
@@ -442,7 +453,7 @@ function asVnd(by){
 }
 function changeBudget(){excluded.clear();render()}
 function costPanel(n){
- let a=budgetBooks(n),lines=sets(a),selected=a.filter(d=>!excluded.has(groupKey(d))),books=dedup(selected),total=sumCost(books)
+ let a=budgetBooks(n),lines=sets(a),selected=a.filter(d=>!excluded.has(groupKey(d))),books=dedup(selected),total=sumCost(books),rough=books.filter(d=>!unit(d)&&!d.bundlePrice&&d.comparisonPrice?.basis==='estimate'),roughTotal=sumCost(rough.map(d=>({price:d.comparisonPrice.price})))
  return `${resaleLink(n)}<div class="filters">
  <select aria-label="Thị trường tính giá" onchange="costMarket=this.value;changeBudget()"><option value="">Mọi thị trường</option>${Object.entries(markets).map(([k,v])=>`<option value="${k}" ${costMarket===k?'selected':''}>${v}</option>`).join('')}</select>
  <select aria-label="Phạm vi tính giá" onchange="scope=this.value;changeBudget()">${Object.entries({'':'Mọi ấn phẩm','Chính':'Chỉ bản thường','Thiếu':'Chưa sở hữu','Đã có':'Đã có','Muốn mua':'Muốn mua','Đang tìm':'Đang tìm'}).map(([k,v])=>`<option value="${k}" ${scope===k?'selected':''}>${v}</option>`).join('')}</select>
@@ -451,7 +462,8 @@ function costPanel(n){
  <section class="money"><small>${esc(n||'Tất cả các bộ')} · ${books.length-total.known?'Tạm tính theo giá đã biết':'Tổng giá niêm yết'}</small>
  <h2>${moneyHTML(total.label,total.by)}</h2><button class="text" onclick="toggleMoney()">Chuyển giá gốc / VNĐ</button>
  <p>${total.known}/${books.length} cuốn có giá bìa hoặc niêm yết · ${books.length-total.known} chưa có giá bìa hoặc niêm yết · ${books.filter(d=>unit(d)&&d.unverified).length} giá cần xác minh</p>
- <small>Giá ghi nhận ngày 12–13/12/2026. Không cộng tin rao, phí vận chuyển hoặc thuế bổ sung.${selected.length>books.length?' Đã loại '+(selected.length-books.length)+' mục trùng. Ưu tiên tập lẻ khi chọn cả hộp hoặc combo cùng thị trường, ưu tiên Mỹ với ISBN trùng bản Anh.':''}${books.some(d=>d.price?.includes('trước thuế'))?' Có giá trước thuế.':''}</small>
+ <small>Giá ghi nhận trong đợt rà tháng 12/2026. Giá lưu theo thư mục không đồng nghĩa với giá đang bán. Không cộng tin rao, phí vận chuyển hoặc thuế bổ sung.${selected.length>books.length?' Đã loại '+(selected.length-books.length)+' mục trùng. Ưu tiên tập lẻ khi chọn cả hộp hoặc combo cùng thị trường, ưu tiên Mỹ với ISBN trùng bản Anh.':''}${books.some(d=>d.price?.includes('trước thuế'))?' Có giá trước thuế.':''}</small>
+ ${rough.length?`<p><b>Ước tính riêng ${rough.length} cuốn chưa có giá niêm yết:</b> ${moneyHTML(roughTotal.label,roughTotal.by)}. Không cộng vào tổng trên.</p>`:''}
  ${ratePanel()}</section>
  <div class="line pad"><h3>${lines.length} ấn phẩm</h3><div class="actions"><button class="text" onclick="changeBudget()">Chọn hết</button><button class="text" onclick="excluded=new Set(budgetBooks('${n}').map(groupKey));render()">Bỏ chọn hết</button></div></div>
  ${lines.map(v=>{

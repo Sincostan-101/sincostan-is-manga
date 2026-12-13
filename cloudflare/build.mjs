@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {applyCatalogQuality,priceFromNeighbors} from './catalog-quality.mjs'
 const read=p=>fs.readFileSync(p,'utf8').replace(/^\uFEFF/,'')
 const json=p=>JSON.parse(read(p+'.json'))
 const data=[...json('jp'),...json('jpExtra'),...json('enExtra'),...json('en'),...json('vn'),...json('news'),...json('supplement'),...json('expansion').books].filter(x=>!x.format||x.format==='In')
@@ -365,11 +366,18 @@ for(const p of additions){
  }
  reviews[p.series]={editions:entries}
 }
+const quality=fs.existsSync('catalog-quality.json')?JSON.parse(read('catalog-quality.json')):{patches:[],additions:[],audit:[]}
+if(quality)for(const f of fs.readdirSync('.').filter(x=>/^catalog-quality-p[0-9][0-9]\.json$/.test(x)).sort()){
+ const q=JSON.parse(read(f))
+ if(!Array.isArray(q))throw Error('Invalid quality shard '+f)
+ quality.patches=(quality.patches||[]).concat(q)
+}
+const evidence=Object.fromEntries((quality.audit||[]).map(e=>[e.series,e]))
 const client=read('client.js')
  .replace(/^const newSeries=new Set\([^\n]*\)$/m,()=> 'const newSeries=new Set('+inline(Object.keys(extraInfo))+')')
  .replace('let names=Object.keys(info)',()=> 'info['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.info)+';\nObject.assign(info,'+inline(extraInfo)+');\nlet names=Object.keys(info)')
  .replace('Object.assign(profileNotes,',()=> 'profileNotes['+JSON.stringify(vampire.series)+']='+JSON.stringify(vampire.profile)+';\nObject.assign(profileNotes,'+inline(extraProfiles)+');\nObject.assign(profileNotes,')
-const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';'+client)
+const html=read('page.html').replace('STYLE_HERE',()=>read('style.css').replace('GUTS_IMAGE',fs.readFileSync('guts.jpg').toString('base64'))).replace('SCRIPT_HERE',()=> 'const reference='+JSON.stringify(json('reference').concat(eva.reference))+';const catalogEvidence='+inline(evidence)+';'+client)
 const constants={html,seed:data,images:json('assets'),sales:json('listings').concat(json('expansion').sales)}
 ;((data,sales,market)=>{const ids=new Set(data.map(x=>x.id))
  for(const key of Object.keys(market.corrections))if(!ids.has(key))throw Error('Unknown edition '+key)
@@ -391,6 +399,9 @@ for(const q of audit.quotes){
  if(!q.url.startsWith('https://') || !q.price || !(q.lot || keys.has(q.record)))throw Error(q.url)
  if(!constants.sales.some(s=>s.record===q.record&&s.url===q.url))constants.sales.push(q)
 }
+const qualityChanges=applyCatalogQuality(data,quality)
+const nearbyEstimates=priceFromNeighbors(data)
+console.log('Catalog quality',JSON.stringify({...qualityChanges,nearbyEstimates,titles:Object.keys(evidence).length,withDirectCover:data.filter(d=>d.cover).length,withExactPrice:data.filter(d=>d.price||d.bundlePrice).length,withComparisonPrice:data.filter(d=>d.comparisonPrice).length}))
 constants.images.vinland1=jackets.get('0000029270')
 constants.images.berserk1=data[0].cover
 constants.images.vagabond1=jackets.get('0000007491')
