@@ -18,6 +18,43 @@ for (const d of data){
  keys.add(d.id)
 }
 const eva=json('evangelion'), rt=json('retake')
+// King Records sells these as complete packages. Keep the legacy collection
+// keys on their corresponding editions and price each package only once.
+const packaged=eva.seed.filter(d=>d.kind==='Sách kèm đĩa')
+function box(match,title,code,date,amount,cover,url,note,artSource=url){
+ const d=packaged.find(x=>x.title.includes(match))
+ if(!d)throw Error('Missing package '+match)
+ Object.assign(d,{title,code,date,kind:'Boxset Blu-ray',vol:null,cover,url,artSource,
+  bundleSource:url,bundleName:code,bundlePrice:amount+' JPY',price:'',
+  note:code+' · '+note,preorder:date==='2027-02-24'})
+ return d
+}
+const movie='EVANGELION 30th Anniversary Movie Collection · '
+const movieURL='https://www.evangelion.jp/30th_anniversary_movie_collection.html'
+box('TV · Tái bản',movie+'Full Complete · 28 đĩa','KIZX-90683～90710','2025-12-10',110000,
+ 'https://www.evangelion.jp/img_rn/30th/item2_1.jpg',movieURL,'Bản giới hạn gồm TV và Rebuild. 24 Blu-ray + 4 UHD 4K, hộp acrylic. Kèm sách Rebuild 232 trang và sách TV 176 trang tái bản từ hộp 2015.')
+const complete=box('Collection · Rebuild',movie+'Complete · 18 đĩa','KIZX-90711～90728','2025-12-10',77000,
+ 'https://www.evangelion.jp/img_rn/30th/item1_1.jpg',movieURL,'Bản giới hạn Rebuild. 14 Blu-ray + 4 UHD 4K, hộp acrylic và sách 232 trang.')
+const standard={...complete,id:'Neon Genesis Evangelion|JP|Boxset Blu-ray|In|KIXA-1007|',title:'Standard KIXA-1007',ref:0}
+packaged.push(standard)
+eva.seed.push(standard)
+box('Standard KIXA-1007',movie+'Blu-ray · 6 đĩa','KIXA-1007～1012','2025-12-10',27500,
+ 'https://www.evangelion.jp/img_rn/30th/item3_1.jpg',movieURL,'Bản thường Rebuild. 6 Blu-ray, hộp ngoài và sách 24 trang có nội dung riêng.')
+box('BOX · 2015','Neon Genesis Evangelion Blu-ray BOX · 2015','KIXA-90501','2015-08-26',41800,
+ 'https://cdn.suruga-ya.jp/database/pics_webp/game/428049253.jpg.webp','https://www.suruga-ya.jp/product/detail/428049253','10 Blu-ray và sách gốc 176 trang. Giá niêm yết theo Suruga-ya.')
+const shin='EVANGELION:3.0+1.11 · '
+const shinArt='https://jbox.com/media/cache/sylius_shop_product_original/34/81/c32405eea95b2bc438486a1fd1f9.jpg'
+const shinSource='https://jbox.com/shop/product/EVANGELION3010-THRICE-UPON-A-TIME----First-Limited-Edition--Blu-ray4K-Ultra-HD-Blu-ray'
+box('Booklet giải thích',shin+'Giới hạn 4K','KIZX-90548～90550','2023-03-08',10780,shinArt,
+ 'https://www.evangelion.jp/final_bd_dvd.html','2 Blu-ray + 1 UHD 4K, hộp digipak và sách giải thích 28 trang.',shinSource)
+box('AVANT1',shin+'Giới hạn 4K · EVANGELION STORE','KIZX-90548～90550 · STORE','2023-03-08',12100,shinArt,
+ 'https://news.kingrecords.co.jp/2022/12/9936/','Cùng hộp 4K và sách 28 trang. Gói riêng của EVANGELION STORE có thêm bản sao kịch bản AVANT1 / AVANT2 / A PART. Giá đã gồm toàn bộ hộp.',shinSource)
+const script=packaged.find(d=>d.title.includes('Kịch bản lồng tiếng'))
+const eventBox=box('Booklet phỏng vấn','EVANGELION:30+； Blu-ray BOX · 4 đĩa','KIXA-1030～1033','2027-02-24',27500,
+ 'https://www.kingrecords.co.jp/img/goods/L/KIXA-1030_53cbecd0cefb434e964794e0624ae32d.jpg','https://www.kingrecords.co.jp/cs/g/gKIXA-1030/','Hộp sự kiện kỷ niệm 30 năm. Kèm bản sao kịch bản lồng tiếng và sách phỏng vấn diễn viên cùng ê-kíp.')
+eventBox.caption='Hình sản phẩm đặt trước · King Records'
+eventBox.legacyId=script.id
+eva.seed=eva.seed.filter(d=>d!==script)
 eva.seed.push(...rt.seed)
 eva.sales.push(...rt.sales)
 for(const d of eva.seed){if(d.series!=='Neon Genesis Evangelion'||!d.url||!d.id||keys.has(d.id))throw Error(d.id);keys.add(d.id);data.push(d)}
