@@ -178,7 +178,8 @@
    "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000434945",
    "price": "880 JPY",
    "priceSource": "https://www.kodansha.co.jp/comic/products/0000434945",
-   "priceNote": "Giá in dự kiến của Kodansha, đã gồm thuế."
+   "priceNote": "Giá in dự kiến của Kodansha, đã gồm thuế.",
+   "noFallback": true
   },
   {
    "series": "Cheat Fuyo Majutsushi",
@@ -286,7 +287,8 @@
    "priceSource": "https://www.kodansha.co.jp/comic/products/0000367289",
    "priceType": "reprint",
    "priceNote": "Giá tái bản hiện hành theo ISBN, không phải giá xác nhận của đợt bọc đai năm 2023.",
-   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương. Chưa đối chiếu được ảnh riêng của đai nên không dùng ảnh bìa tái bản thay thế."
+   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương. Chưa đối chiếu được ảnh riêng của đai nên không dùng ảnh bìa tái bản thay thế.",
+   "noFallback": true
   },
   {
    "series": "Cheat Fuyo Majutsushi",
@@ -323,7 +325,8 @@
    "priceSource": "https://www.kodansha.co.jp/comic/products/0000370047",
    "priceType": "reprint",
    "priceNote": "Giá tái bản hiện hành theo ISBN, không phải giá xác nhận của đợt bọc đai năm 2023.",
-   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương. Chưa đối chiếu được ảnh riêng của đai nên không dùng ảnh bìa tái bản thay thế."
+   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương. Chưa đối chiếu được ảnh riêng của đai nên không dùng ảnh bìa tái bản thay thế.",
+   "noFallback": true
   },
   {
    "series": "Cheat Fuyo Majutsushi",
@@ -341,6 +344,91 @@
    "priceSource": "https://books.rakuten.co.jp/rb/18814487/",
    "priceNote": "Giá bán bản in tại Rakuten Books và Yodobashi, đã thuế; e-hon niêm yết 700 JPY.",
    "note": "B5 · JAN 4912047771163 · Mã tạp chí 04777-11. Mục lục bản tháng ghi 出張掲載 (đăng khách mời), không tính là một tập truyện mới. Số tháng 11 phát hành ngày 06/10/2026."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Shufu to Seikatsu Sha",
+   "kind": "Tạp chí anime · PASH!",
+   "code": "4912074151167",
+   "date": "2026-10-09",
+   "title": "PASH! 2026年11月号 · チー付与",
+   "url": "https://www.pashplus.jp/blog/497298/",
+   "cover": "https://www.pashplus.jp/wp-content/uploads/ed1740ce8af8c9112ed060c925f43647.jpg",
+   "artSource": "https://www.pashplus.jp/blog/497298/",
+   "caption": "Bìa số 2026年11月号 · 銀河特急 ミルキー☆サブウェイ; bài về チー付与 ở bên trong.",
+   "price": "1500 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/18830708/",
+   "priceNote": "Giá cả số tạp chí in, đã thuế.",
+   "note": "Khổ A4 biến thể · Tọa đàm với 山下大輝, Lynn và 柴田理恵 về anime チー付与. Đây là bài phỏng vấn, không phải chương manga."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Tạp chí anime · Newtype",
+   "code": "4912070091160",
+   "date": "2026-10-09",
+   "title": "月刊ニュータイプ 2026年11月号 · チー付与",
+   "url": "https://www.kadokawa.co.jp/product/322512000913/",
+   "cover": "https://cdn.kdkw.jp/cover_1000/322512/322512000913.webp",
+   "artSource": "https://www.kadokawa.co.jp/product/322512000913/",
+   "caption": "Bìa số 2026年11月号 · ファイブスター物語; bài về チー付与 ở bên trong.",
+   "price": "1000 JPY",
+   "priceSource": "https://www.kadokawa.co.jp/product/322512000913/",
+   "priceNote": "Giá cả số tạp chí in, đã thuế.",
+   "note": "Khổ A4 biến thể · 170 trang · Đối thoại với 山下大輝 và Lynn về anime チー付与. Đây là bài phỏng vấn, không phải chương manga."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Tạp chí anime · Newtype",
+   "code": "0700912",
+   "date": "2026-11-10",
+   "title": "月刊ニュータイプ 2026年12月号 · チー付与",
+   "url": "https://webnewtype.com/magazine/newtype/entry-49660.html",
+   "cover": "https://webnewtype.com/archives/008/202611/132a135e42d097fa59d8c62f48e6d47897570da4ebda247b380e689fa78300fb.jpg",
+   "artSource": "https://webnewtype.com/magazine/newtype/entry-49660.html",
+   "caption": "Bìa số 2026年12月号 · 魔法騎士レイアース; bài về チー付与 ở bên trong.",
+   "price": "930 JPY",
+   "priceSource": "https://webnewtype.com/magazine/newtype/entry-49660.html",
+   "priceNote": "Giá cả số tạp chí in, đã thuế.",
+   "note": "Khổ A4 biến thể · 154 trang · Phỏng vấn 青山吉能 và 富田美憂 về anime チー付与. Đây là bài phỏng vấn, không phải chương manga."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "KADOKAWA",
+   "kind": "Tạp chí anime · Newtype",
+   "code": "0700901",
+   "date": "2026-12-10",
+   "title": "月刊ニュータイプ 2027年1月号 · チー付与",
+   "url": "https://webnewtype.com/magazine/newtype/entry-51084.html",
+   "cover": "https://webnewtype.com/archives/008/202612/2716c5191271c4d29e11db8558dad82138ea4ac98c0aff18cea6513e29a56bac.jpg",
+   "artSource": "https://webnewtype.com/magazine/newtype/entry-51084.html",
+   "caption": "Bìa số 2027年1月号 · ケロロ軍曹☆; bài về チー付与 ở bên trong.",
+   "price": "930 JPY",
+   "priceSource": "https://webnewtype.com/magazine/newtype/entry-51084.html",
+   "priceNote": "Giá cả số tạp chí in, đã thuế.",
+   "note": "Khổ A4 biến thể · 154 trang · Phỏng vấn 本間修, 辻充仁, 御手洗絵里 và 柴田理恵 về anime チー付与. Đây là bài phỏng vấn, không phải chương manga. Số tháng 1/2027 đã ra từ 10/12/2026."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Shufu to Seikatsu Sha",
+   "kind": "Tạp chí anime · PASH!",
+   "code": "4912074150177",
+   "date": "2026-12-10",
+   "title": "PASH! 2027年1月号 · チー付与",
+   "url": "https://www.pashplus.jp/blog/505467/",
+   "cover": "https://www.pashplus.jp/wp-content/uploads/94447b604228c9059743002e338bf6c3.jpg",
+   "artSource": "https://www.pashplus.jp/blog/505467/",
+   "caption": "Bìa số tháng 1/2027 · ユーリ!!! on ICE; bài về チー付与 ở bên trong.",
+   "price": "1500 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/18923629/",
+   "priceNote": "Giá cả số tạp chí in, đã thuế.",
+   "note": "Khổ A4 biến thể · Phỏng vấn 米内山陽子, phụ trách kịch bản tổng thể của anime チー付与. Số tháng 1/2027 đã phát hành ngày 10/12/2026. Không phải chương manga."
   }
  ],
  "sales": [
@@ -381,6 +469,32 @@
    "url": "https://jp.mercari.com/item/m16877487194",
    "condition": "Đã gồm phí gửi nội địa; gọi là bản in đầu theo người bán, chưa kiểm được trang bản quyền từng tập.",
    "status": "Đang bán"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "lot": "Manga Nhật · Tập 1–22",
+   "record": "",
+   "type": "sold",
+   "title": "Yahoo!フリマ",
+   "price": "14900 JPY",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z742046092",
+   "checked": "2026-12-13",
+   "condition": "Mới, chưa sử dụng theo người bán; phí gửi nội địa đã gồm trong giá lô.",
+   "status": "Đã bán ngày 08/12/2026"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "lot": "Manga Nhật · Tập 1–22",
+   "record": "",
+   "type": "sold",
+   "title": "Yahoo!フリマ",
+   "price": "14000 JPY",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z731633888",
+   "checked": "2026-12-13",
+   "condition": "Mới, còn màng co theo người bán; phí gửi nội địa đã gồm trong giá lô.",
+   "status": "Đã bán ngày 28/11/2026"
   }
  ],
  "audit": [
@@ -407,9 +521,19 @@
     "https://www.netoff.co.jp/detail/0014243687/",
     "https://www.kodansha.co.jp/comic/products/0000358232",
     "https://www.kodansha.co.jp/comic/products/0000370457",
-    "https://sh-anime.shochiku.co.jp/chiifuyo-anime/news/173"
+    "https://sh-anime.shochiku.co.jp/chiifuyo-anime/news/173",
+    "https://www.pashplus.jp/blog/497298/",
+    "https://www.kadokawa.co.jp/product/322512000913/",
+    "https://webnewtype.com/magazine/newtype/entry-49660.html",
+    "https://webnewtype.com/magazine/newtype/entry-51084.html",
+    "https://books.rakuten.co.jp/rb/18830708/",
+    "https://www.pashplus.jp/interview/500399/",
+    "https://www.animate-onlineshop.jp/pn/pd/3570552/",
+    "https://www.animate-onlineshop.jp/pn/pd/3609955/",
+    "https://www.pashplus.jp/blog/505467/",
+    "https://books.rakuten.co.jp/rb/18923629/"
    ],
-   "gaps": "Đến 13/12/2026: đã khớp 22/22 tập manga và 2/2 light novel Nhật đã phát hành với Kodansha. Tập 23 (07/01/2027) và hộp SHBR-0835 kèm sách (24/03/2027) là lịch dự kiến. Tập 1–3 có bìa gốc, đai phủ toàn bìa và thiết kế hiện hành, không phải 6 tập mới. Chưa có ảnh đúng đai tập 2, 3 hoặc bìa tập 23; giá bìa cũ cần đối chiếu. Đã rà 64/64 mục lục 月刊少年マガジン từ số 10/2021 đến 01/2027, xác nhận đăng khách mời ở số 11/2026. Không cộng các kỳ Magazine R vì khi truyện ra mắt đây đã là tạp chí điện tử. K MANGA xác nhận bản Anh đọc trực tuyến; chưa xác nhận bản in Anh, Việt hay toàn bộ phụ trương, quà nhà sách. Anime: Shochiku đăng giới thiệu tập 11 ngày 13/12 (thông báo trước khi chiếu); không phải một ấn phẩm in."
+   "gaps": "Đến 13/12/2026: đã khớp 22/22 tập manga và 2/2 light novel Nhật đã phát hành với Kodansha. Tập 23 (07/01/2027) và hộp SHBR-0835 kèm sách (24/03/2027) là lịch dự kiến. Tập 1–3 có bìa gốc, đai phủ toàn bìa và thiết kế hiện hành, không phải 6 tập mới. Chưa có ảnh đúng đai tập 2, 3 hoặc bìa tập 23; giá bìa cũ cần đối chiếu. Đã rà 64/64 mục lục 月刊少年マガジン từ số 10/2021 đến 01/2027, xác nhận đăng khách mời ở số 11/2026. Không cộng các kỳ Magazine R vì khi truyện ra mắt đây đã là tạp chí điện tử. K MANGA xác nhận bản Anh đọc trực tuyến; chưa xác nhận bản in Anh, Việt hay toàn bộ phụ trương, quà nhà sách. Anime: Shochiku đăng giới thiệu tập 11 ngày 13/12 (thông báo trước khi chiếu); không phải một ấn phẩm in. Ngoài số tạp chí có manga đăng khách mời, đã xác nhận 5 số in có bài về anime: PASH! 11/2026, 01/2027 và Newtype 11/2026, 12/2026, 01/2027. Không tính các bài này là chương manga. Newtype Animate 11/2026 (JAN 4912100291164) vẫn là đầu mối bìa khác, chưa xác nhận bằng ảnh mục lục bản in. Giá chợ cũ lưu riêng theo cả lô."
   }
  ],
  "series": "Cheat Fuyo Majutsushi"

@@ -60,6 +60,7 @@ export function applyCatalogQuality(data, payload){
   if(x.variant)d.variant=text(x.variant)
   if(/^\d{4}(?:-\d{2}){0,2}$/.test(x.date??''))d.date=x.date
   if(x.noCover)d.noCover=true
+  if(x.noFallback===true)d.noFallback=true
   if(x.unverified)d.unverified=true
   if(Array.isArray(x.spans))d.spans=x.spans.filter(v=>Number.isInteger(v)&&v>=0)
   d.id=[d.series,d.market,d.kind,d.format,d.isbn||d.code,d.variant||''].join('|')
@@ -106,6 +107,7 @@ export function applyCatalogQuality(data, payload){
   }
   const kind=packet&&d.bundlePrice?'exact':x.fallbackOnly&&(d.price||d.bundlePrice||d.comparisonPrice)?null:priceInto(d,x)
   if(kind)changed[kind]++
+  if(x.noFallback===true)d.noFallback=true
   if(x.noteAppend&&!String(d.note||'').includes(text(x.noteAppend)))d.note=[d.note,text(x.noteAppend)].filter(Boolean).join(' · ')
  }
  return changed

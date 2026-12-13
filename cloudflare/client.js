@@ -20,6 +20,8 @@ if(window.location?.hash==="#retake"){mode="retake";name="Neon Genesis Evangelio
 if(window.location?.hash==="#evangelion"){mode="profile";name="Neon Genesis Evangelion"}
 const date=d=>d?d.slice(0,10).split('-').reverse().join('/'):'Chưa rõ',time=t=>new Date(t).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'}),link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`,unique=a=>[...new Set(a)],normalize=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d').replace(/[\s.-]/g,''),idx=d=>all.indexOf(d),isbn=d=>String(d.isbn||'').replace(/-/g,''),sale=d=>S.sales.filter(x=>x.record?x.record===d.id:!x.lot&&d.kind!=='Gáy DMP'&&x.isbn&&x.isbn===isbn(d)&&d.market===x.market),active=x=>x.status==='Đang bán'&&today<=new Date(Date.parse(x.checked)+7*86400000).toISOString().slice(0,10),future=d=>d.date>today,status=d=>d.unverified?'Cần xác minh':!d.date?(d.released?'Đã phát hành · chưa rõ ngày':'Chưa rõ ngày'):future(d)?d.preorder?groups[4]:'Đã công bố':d.format?'Đã phát hành':'Đã đăng'
 function binding(n,d){
+if(d?.noCover)return [[],d.caption||'']
+if(d?.noFallback)return [[d.cover].filter(Boolean),d.caption||'']
 let k=n.split(' ')[0].toLowerCase()
 if(!d?.format&&profileNotes[n]?.en){let v=all.find(x=>x.series===n&&x.vol===1&&x.market==='JP'&&x.kind==='Bản thường');if(v)return binding(n,v)}
 if(!d?.format)return [[data.images[k+1]].filter(Boolean),'']
