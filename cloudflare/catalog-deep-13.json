@@ -62,7 +62,200 @@
    "correctNote": "Blu-ray VPXY-72035, giá 36.300 JPY gồm thuế. DVD VPBY-14186 giá 33.000 JPY gồm thuế, cùng booklet. Ảnh cả hộp, không phải bìa riêng của booklet. Không cộng hai giá thành hai cuốn."
   }
  ],
- "additions": [],
+ "additions": [
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Afternoon",
+   "title": "月刊アフタヌーン 2025年9月号 · ヴィンランド・サガ 最終回",
+   "code": "4910138710954",
+   "date": "2025-07-25",
+   "url": "https://www.fujisan.co.jp/product/92/b/2696808/",
+   "price": "730 JPY",
+   "priceSource": "https://www.yodobashi.com/product/100000009004147019/",
+   "priceNote": "Giá niêm yết của số bản giấy.",
+   "noFallback": true,
+   "note": "Có chương cuối, không tính là tập truyện riêng."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年20号 · ヴィンランド・サガ",
+   "code": "M535721",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535721",
+   "noFallback": true,
+   "note": "Số mở đầu, ngày bán 13/04/2005, ngày ghi trên số 27/04/2005. Mã đối chiếu thư mục, không phải JAN.",
+   "date": "2005-04-13"
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年21号 · ヴィンランド・サガ",
+   "code": "M535720",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535720",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-05-04; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年22/23号 · ヴィンランド・サガ",
+   "code": "M692609",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M692609",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-05-18; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年24号 · ヴィンランド・サガ",
+   "code": "M535718",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535718",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-05-25; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年25号 · ヴィンランド・サガ",
+   "code": "M535717",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535717",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-06-01; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年26号 · ヴィンランド・サガ",
+   "code": "M535716",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535716",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-06-08; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年29号 · ヴィンランド・サガ",
+   "code": "M535713",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535713",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-06-29; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年30号 · ヴィンランド・サガ",
+   "code": "M535712",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535712",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-07-06; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年31号 · ヴィンランド・サガ",
+   "code": "M535711",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535711",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-07-13; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年33号 · ヴィンランド・サガ",
+   "code": "M535709",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535709",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-07-27; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年34号 · ヴィンランド・サガ",
+   "code": "M535708",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535708",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-08-03; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年40号 · ヴィンランド・サガ",
+   "code": "M535703",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535703",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-09-14; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年41号 · ヴィンランド・サガ",
+   "code": "M535702",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535702",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-09-21; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年42号 · ヴィンランド・サガ",
+   "code": "M535701",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535701",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-09-28; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年44号 · ヴィンランド・サガ",
+   "code": "M535699",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535699",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-10-12; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  },
+  {
+   "series": "Vinland Saga",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Weekly Shōnen Magazine",
+   "title": "週刊少年マガジン 2005年45号 · ヴィンランド・サガ",
+   "code": "M535698",
+   "url": "https://mediaarts-db.artmuseums.go.jp/id/M535698",
+   "noFallback": true,
+   "note": "Ngày in trên số báo: 2005-10-19; chưa xác minh ngày bán hoặc giá gốc. Mã của Media Arts Database, không phải JAN."
+  }
+ ],
  "sales": [],
  "audit": [
   {
@@ -71,9 +264,14 @@
    "checked": [
     "https://vinlandsaga.jp/bddvd/",
     "https://kodansha.us/book/vinland-saga-volume-15/",
-    "https://www.penguinrandomhouse.com/books/772275/vinland-saga-deluxe-9-by-makoto-yukimura/"
+    "https://www.penguinrandomhouse.com/books/772275/vinland-saga-deluxe-9-by-makoto-yukimura/",
+    "https://mediaarts-db.artmuseums.go.jp/id/C90253",
+    "https://www.fujisan.co.jp/product/92/b/2696808/",
+    "https://www.asahi-net.or.jp/~su2n-ni/nikkj/0504.htm",
+    "https://www.kodansha.co.jp/comic/products/0000011954",
+    "https://www.kodansha.co.jp/comic/products/0000011975"
    ],
-   "gaps": "Ấn bản Mỹ tập thường 15 và Deluxe 9 đã có; chưa thấy công bố Deluxe 10. Sáu hộp Blu-ray được đếm theo hộp; DVD tương ứng được ghi rõ mã/giá nhưng không cộng thành sách khác. Chưa chốt toàn bộ phụ bản và lượng giao dịch cũ."
+   "gaps": "Ấn bản Mỹ tập thường 15 và Deluxe 9 đã có; chưa thấy công bố Deluxe 10. Sáu hộp Blu-ray được đếm theo hộp; DVD tương ứng được ghi rõ mã/giá nhưng không cộng thành sách khác. Chưa chốt toàn bộ phụ bản và lượng giao dịch cũ. Đã đối chiếu 16 số Weekly Shōnen Magazine 2005 thư mục xác nhận in truyện; ngày trên bìa được ghi riêng. Đã xác nhận số in Afternoon chứa chương cuối; chưa kiểm hết các số Afternoon trung gian, bìa hoặc giá cũ."
   }
  ]
 }

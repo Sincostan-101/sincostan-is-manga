@@ -40,7 +40,10 @@ console.log(vm.runInContext("names.map(n=>[n,refSum(reference.filter(x=>x.series
 console.log('SQLite and render tests passed')
 for(const p of JSON.parse(readFileSync('manga-collections.json','utf8'))){
  const rows=state.catalog.filter(d=>d.series===p.series)
- assert.equal(rows.length,p.books.length)
+ const editionIds = new Set(rows.map(d=>d.id))
+ assert.equal(rows.length, editionIds.size)
+ for(const d of p.books)
+  assert(editionIds.has([p.series,d.market,d.kind,'In',d.isbn||d.code,d.variant||''].join('|')), 'Missing original edition '+d.title)
  ctx.selectedSeries=p.series
  vm.runInContext("go('profile',selectedSeries,0)",ctx)
  assert(elements.app.innerHTML.includes(p.series))
