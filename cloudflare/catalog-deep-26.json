@@ -343,6 +343,63 @@
    "note": "Box chứa sách hướng dẫn #13, 5 mô hình ngón tay, diorama và hộp chứa cả bộ. Đây là ISBN riêng của box tập 13, không có 12 tập chính kèm theo. Không nhầm bộ 12+13 ISBN 9784088519111. Giá tham chiếu danh mục Rakuten.",
    "vol": 13,
    "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "JP",
+   "publisher": "VAP",
+   "kind": "Boxset · Kèm sách",
+   "title": "DEATH NOTE Blu-ray BOX（TVアニメ）",
+   "code": "VPXY-71482",
+   "date": "2016-10-19",
+   "bundlePrice": "44444 JPY (trước thuế)",
+   "bundleSource": "https://www.vap.co.jp/deathnote/anime.html",
+   "url": "https://www.vap.co.jp/deathnote/anime.html",
+   "note": "Trọn Blu-ray box anime JP, in booklet đặc biệt và storyboard tập 25. Mã JAN 4988021714822; không nhầm box phim live-action.",
+   "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "JP",
+   "publisher": "VAP",
+   "kind": "Boxset · Kèm sách",
+   "title": "デスノート Light up the NEW world Blu-ray complete set",
+   "code": "VPXT-71512",
+   "date": "2017-04-19",
+   "bundlePrice": "7777 JPY (trước thuế)",
+   "bundleSource": "https://www.vap.co.jp/deathnote/deathnote2016.html",
+   "url": "https://www.vap.co.jp/deathnote/deathnote2016.html",
+   "note": "Trọn gói bản complete set của phim live-action; có booklet in, VAP xác nhận nội dung dùng chung Blu-ray và DVD. Không cộng bản thường vì không có booklet.",
+   "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "JP",
+   "publisher": "VAP",
+   "kind": "Boxset · Kèm sách",
+   "title": "デスノート Light up the NEW world DVD complete set",
+   "code": "VPBT-14587",
+   "date": "2017-04-19",
+   "bundlePrice": "6666 JPY (trước thuế)",
+   "bundleSource": "https://www.vap.co.jp/deathnote/deathnote2016.html",
+   "url": "https://www.vap.co.jp/deathnote/deathnote2016.html",
+   "note": "Trọn gói bản complete set của phim live-action; có booklet in, VAP xác nhận nội dung dùng chung Blu-ray và DVD. Không cộng bản thường vì không có booklet.",
+   "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "US",
+   "publisher": "VIZ Media",
+   "kind": "Boxset · Kèm sách",
+   "title": "Death Note: The Omega Edition · Blu-ray Limited Edition",
+   "code": "VIZ-12204",
+   "date": "2016-03-01",
+   "bundlePrice": "69.99 USD",
+   "bundleSource": "https://comicattack.net/deathnoteblurayomega/",
+   "url": "https://www.viz.com/blog/posts/check-out-our-anime-gift-guide",
+   "note": "Box 6 đĩa Mỹ có booklet 64 trang chứa pilot manga. VIZ-12204 là ID sản phẩm từ liên kết VIZ gốc, không phải UPC. Ấn bản Standard không có sách.",
+   "noFallback": true,
+   "coverSource": "https://www.viz.com/blog/posts/check-out-our-anime-gift-guide"
   }
  ],
  "patches": [
@@ -399,9 +456,12 @@
     "https://www.books.or.jp/book-details/9784087821468",
     "https://books.rakuten.co.jp/rb/1794623/",
     "https://www.amiami.jp/top/detail/detail?gcode=BOK-08691-R",
-    "https://books.rakuten.co.jp/rb/4074829/"
+    "https://books.rakuten.co.jp/rb/4074829/",
+    "https://www.vap.co.jp/deathnote/anime.html",
+    "https://www.vap.co.jp/deathnote/deathnote2016.html",
+    "https://www.viz.com/blog/posts/check-out-our-anime-gift-guide"
    ],
-   "gaps": "Đã bổ sung các đầu sách in có mã và nguồn ấn bản xác nhận được, không gộp với tập thường. Các ấn bản đặc biệt, chợ cũ và đầu mối ngoài nhóm nguồn này chưa chốt toàn bộ. Ba SKU hiếm JP có định danh độc lập; không biến các ấn phẩm số của Shueisha thành bản in."
+   "gaps": "Đã bổ sung các đầu sách in có mã và nguồn ấn bản xác nhận được, không gộp với tập thường. Các ấn bản đặc biệt, chợ cũ và đầu mối ngoài nhóm nguồn này chưa chốt toàn bộ. Ba SKU hiếm JP có định danh độc lập; không biến các ấn phẩm số của Shueisha thành bản in. Các bản chuẩn không có sách không thuộc phạm vi. Omega VIZ và box TV VAP là các box khác nhau theo thị trường và vật phẩm in."
   }
  ]
 }

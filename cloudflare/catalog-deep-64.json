@@ -1,0 +1,32 @@
+{
+ "series": "Rosen Garten Saga",
+ "patches": [
+  {
+   "series": "Rosen Garten Saga",
+   "market": "JP",
+   "isbn": "9784868052159",
+   "kind": "Bản thường",
+   "price": "1320 JPY",
+   "priceSource": "https://www.hanmoto.com/bd/isbn/9784868052159",
+   "priceType": "catalog",
+   "canonicalUrl": "https://books.rakuten.co.jp/rb/18667272/",
+   "verifyCanonical": true,
+   "noCover": true,
+   "noFallback": true,
+   "noteAppend": "Tập cuối 15 theo mô tả phát hành chính thức của dòng Hero’s. Giá 1.320 JPY là bản giấy; sản phẩm giá 1.100 JPY là bản số, không dùng cho ô này.",
+   "recordId": "Rosen Garten Saga|JP|Bản thường|In|9784868052159|"
+  }
+ ],
+ "additions": [],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Rosen Garten Saga",
+   "date": "14/12/2026",
+   "checked": [
+    "https://books.rakuten.co.jp/rb/18667272/"
+   ],
+   "gaps": " Không thấy tập 16, biên tập lại, sách in thêm hoặc bản in EN/VN có bằng chứng. Hero’s công bố thẻ tập 7, không phải sách. Tập 8 ‘電子特典付き’ là bản số. Bộ Rakuten mã cửa hàng là lô, không phải ISBN NXB. Giữ toàn bộ noCover cũ và không lấy bất kỳ hình nào từ các nguồn."
+  }
+ ]
+}

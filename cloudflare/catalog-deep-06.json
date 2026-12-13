@@ -1,6 +1,47 @@
 {
  "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
- "patches": [],
+ "patches": [
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "VN",
+   "code": "5262816680006",
+   "correctPreorder": true,
+   "preorderSource": "https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12",
+   "noteAppend": "NXB ghi sắp phát hành; cờ có hàng của cửa hàng chưa chứng minh ngày chính thức. Không gán ngày dự kiến. Nguồn: https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12"
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "VN",
+   "code": "5262816680106",
+   "correctPreorder": true,
+   "preorderSource": "https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12",
+   "noteAppend": "NXB ghi sắp phát hành; cờ có hàng của cửa hàng chưa chứng minh ngày chính thức. Không gán ngày dự kiến. Nguồn: https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12"
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "VN",
+   "code": "5262817820014",
+   "correctPreorder": true,
+   "preorderSource": "https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12",
+   "noteAppend": "NXB ghi sắp phát hành; cờ có hàng của cửa hàng chưa chứng minh ngày chính thức. Không gán ngày dự kiến. Nguồn: https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12"
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "VN",
+   "code": "CB816680106",
+   "correctPreorder": true,
+   "preorderSource": "https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12",
+   "noteAppend": "NXB ghi sắp phát hành; cờ có hàng của cửa hàng chưa chứng minh ngày chính thức. Không gán ngày dự kiến. Nguồn: https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12"
+  },
+  {
+   "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+   "market": "VN",
+   "code": "CB816680006",
+   "correctPreorder": true,
+   "preorderSource": "https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12",
+   "noteAppend": "NXB ghi sắp phát hành; cờ có hàng của cửa hàng chưa chứng minh ngày chính thức. Không gán ngày dự kiến. Nguồn: https://nxbkimdong.com.vn/livestream-wingsbooks-booklish-december20h-21h-11-12"
+  }
+ ],
  "additions": [
   {
    "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",

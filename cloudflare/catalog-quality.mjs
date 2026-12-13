@@ -103,6 +103,7 @@ export function applyCatalogQuality(data, payload){
     if(typeof x.correctPreorder==='boolean')d.preorder=x.correctPreorder
    }
   }
+  if(typeof x.correctPreorder==='boolean'&&https(x.preorderSource))d.preorder=x.correctPreorder
   if(https(x.canonicalUrl)&&text(x.correctNote))d.note=text(x.correctNote)
   if(x.correctKind&&https(x.canonicalUrl)){
    d.kind=text(x.correctKind);d.url=x.canonicalUrl

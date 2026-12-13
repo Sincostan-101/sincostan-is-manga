@@ -1,0 +1,179 @@
+{
+ "series": "Oyasumi Punpun",
+ "patches": [
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091590589",
+   "canonicalUrl": "https://www.books.or.jp/book-details/9784091590589",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2007-12-28",
+   "verifyCanonical": true,
+   "price": "648 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784091590589",
+   "priceNote": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091590589|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091590619",
+   "canonicalUrl": "https://www.books.or.jp/book-details/9784091590619",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2008-06-05",
+   "verifyCanonical": true,
+   "price": "1886 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784091590619",
+   "priceNote": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091590619|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091590701",
+   "canonicalUrl": "https://www.books.or.jp/book-details/9784091590701",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2009-12-26",
+   "verifyCanonical": true,
+   "price": "1429 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784091590701",
+   "priceNote": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091590701|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091591067",
+   "canonicalUrl": "https://www.books.or.jp/book-details/9784091591067",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2011-10-28",
+   "verifyCanonical": true,
+   "price": "1886 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784091591067",
+   "priceNote": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091591067|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091591302",
+   "canonicalUrl": "https://www.books.or.jp/book-details/9784091591302",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2012-11-30",
+   "verifyCanonical": true,
+   "price": "1238 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784091591302",
+   "priceNote": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091591302|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091591494",
+   "canonicalUrl": "https://www.books.or.jp/book-details/9784091591494",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2013-06-28",
+   "verifyCanonical": true,
+   "oldPriceMustEqual": "6 JPY",
+   "replacePrice": "2286 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784091591494",
+   "priceNote": "Giá NXB trước thuế, thay số nhập lỗi.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091591494|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091591708",
+   "canonicalUrl": "https://www.hanmoto.com/bd/isbn/9784091591708",
+   "noteAppend": "Dữ liệu giá niêm yết trước thuế của nhà xuất bản, không phải giá chợ cũ; sửa lỗi ¥6/¥9 ở #12/#13.",
+   "correctDate": "2013-12-27",
+   "verifyCanonical": true,
+   "oldPriceMustEqual": "9 JPY",
+   "replacePrice": "1829 JPY (trước thuế)",
+   "priceSource": "https://www.hanmoto.com/bd/isbn/9784091591708",
+   "priceNote": "Giá NXB trước thuế, thay số nhập lỗi.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091591708|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091590695",
+   "canonicalUrl": "https://www.suruga-ya.jp/kaitori/kaitori_detail/WO1006",
+   "noteAppend": "Tháng xuất bản xác minh: 2009-12. Bản A plush ngồi. Suruga-ya ghi 31/12; chưa có xác nhận ngày bán của bản A từ NXB nên lưu tháng.",
+   "verifyCanonical": true,
+   "price": "1572 JPY",
+   "priceSource": "https://www.suruga-ya.jp/kaitori/kaitori_detail/WO1006",
+   "priceNote": "Bản A plush ngồi. Suruga-ya ghi 31/12; chưa có xác nhận ngày bán của bản A từ NXB nên lưu tháng.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091590695|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091590282",
+   "canonicalUrl": "https://www.bmshop.jp/comic/release_table_201009.html",
+   "noteAppend": "Lịch nhà sách đúng ISBN tập 7 hộp 7 bút chì hình.",
+   "correctDate": "2010-09-30",
+   "verifyCanonical": true,
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091590282|"
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "isbn": "9784091591166",
+   "canonicalUrl": "https://www.suruga-ya.jp/kaitori/kaitori_detail/WO1535",
+   "noteAppend": "Bản kèm kính; ¥1572 giá bìa tham chiếu trong danh mục Suruga-ya, không phải ¥400 giá mua lại.",
+   "correctDate": "2012-04-27",
+   "verifyCanonical": true,
+   "price": "1572 JPY",
+   "priceSource": "https://www.suruga-ya.jp/kaitori/kaitori_detail/WO1535",
+   "priceNote": "Bản kèm kính; ¥1572 giá bìa tham chiếu trong danh mục Suruga-ya, không phải ¥400 giá mua lại.",
+   "recordId": "Oyasumi Punpun|JP|Bản giới hạn|In|9784091591166|"
+  }
+ ],
+ "additions": [
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "title": "Ctrl+T mini 浅野いにおWORKS",
+   "kind": "Artbook · Tuyển tập tác giả",
+   "date": "2010-09-30",
+   "price": "1210 JPY",
+   "publisher": "Shogakukan",
+   "url": "https://shogakukan-comic.jp/book?isbn=9784091835772",
+   "format": "In",
+   "coverHold": true,
+   "isbn": "9784091835772",
+   "note": "Artbook B6 có storyboard chương đầu Punpun và bản vẽ; không có bìa Solanin kèm bản B5.",
+   "noFallback": true
+  },
+  {
+   "series": "Oyasumi Punpun",
+   "market": "JP",
+   "title": "Ctrl+T 浅野いにおWORKS",
+   "kind": "Artbook · Tuyển tập tác giả",
+   "date": "2010-03",
+   "price": "1980 JPY",
+   "publisher": "Shogakukan",
+   "url": "https://www.bmshop.jp/cgi-bin/comic/item.cgi?ctg_id=author&item_id=9784091791054&page=990",
+   "format": "In",
+   "coverHold": true,
+   "isbn": "9784091791054",
+   "datePrecision": "published_month",
+   "secondaryUrl": "https://www.suruga-ya.jp/product/detail/185013420",
+   "note": "Bản B5 độc lập có bản vẽ/storyboard và bìa Solanin kèm. BMSHOP 30/03, Animate 31/03, Suruga-ya 01/04; chỉ chốt tháng công bố lịch gốc.",
+   "noFallback": true
+  }
+ ],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Oyasumi Punpun",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.books.or.jp/book-details/9784091591494",
+    "https://www.hanmoto.com/bd/isbn/9784091591708"
+   ],
+   "gaps": " Đã đối chiếu các bản giới hạn và nguồn giá trước thuế; không dùng giá 6 hay 9 yên bị nhập sai. Sách tranh có nội dung liên quan ghi riêng, không tính là tập chính. Chưa chốt mọi lần in, bìa bản đặc biệt hay chợ cũ."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "series": "Vagabond",
+ "patches": [
+  {
+   "series": "Vagabond",
+   "market": "US",
+   "isbn": "9781421520582",
+   "canonicalUrl": "https://www.midtowncomics.com/product/984654",
+   "noteAppend": "Full list price $34.99; Diamond JUN084357. Book trade Sept 16 already in record; comic shop date Sept 17 is alternate channel.",
+   "price": "34.99 USD",
+   "priceSource": "https://www.midtowncomics.com/product/984654",
+   "priceNote": "Full list price $34.99; Diamond JUN084357. Book trade Sept 16 already in record; comic shop date Sept 17 is alternate channel.",
+   "recordId": "Vagabond|US|Artbook|In|9781421520582|"
+  },
+  {
+   "series": "Vagabond",
+   "market": "US",
+   "isbn": "9781974770090",
+   "canonicalUrl": "https://www.simonandschuster.co.uk/books/Vagabond-Definitive-Edition-Vol-9/Takehiko-Inoue/Vagabond-Definitive-Edition/9781974770090",
+   "noteAppend": "Cùng ISBN tại Anh: dự kiến 2027-05-20, giá 42.00 GBP theo https://www.simonandschuster.co.uk/books/Vagabond-Definitive-Edition-Vol-9/Takehiko-Inoue/Vagabond-Definitive-Edition/9781974770090. Không tính thêm một ấn bản vật lý.",
+   "recordId": "Vagabond|US|Definitive Edition|In|9781974770090|"
+  },
+  {
+   "series": "Vagabond",
+   "market": "US",
+   "isbn": "9781974772773",
+   "canonicalUrl": "https://www.simonandschuster.co.uk/books/Vagabond-Definitive-Edition-Vol-10/Takehiko-Inoue/Vagabond-Definitive-Edition/9781974772773",
+   "noteAppend": "Cùng ISBN tại Anh: dự kiến 2027-08-26, giá 42.00 GBP theo https://www.simonandschuster.co.uk/books/Vagabond-Definitive-Edition-Vol-10/Takehiko-Inoue/Vagabond-Definitive-Edition/9781974772773. Không tính thêm một ấn bản vật lý.",
+   "recordId": "Vagabond|US|Definitive Edition|In|9781974772773|"
+  }
+ ],
+ "additions": [],
+ "sales": [],
+ "audit": [
+  {
+   "series": "Vagabond",
+   "date": "14/12/2026",
+   "checked": [
+    "https://www.simonandschuster.co.uk/books/Vagabond-Definitive-Edition-Vol-9/Takehiko-Inoue/Vagabond-Definitive-Edition/9781974770090",
+    "https://www.simonandschuster.co.uk/books/Vagabond-Definitive-Edition-Vol-10/Takehiko-Inoue/Vagabond-Definitive-Edition/9781974772773"
+   ],
+   "gaps": " Hai tập Definitive 9–10 đã có trên kệ; ngày và giá Anh là ghi chú thị trường trên cùng ISBN Mỹ. Chưa dùng ảnh mặc định tập 10 hay thêm một ấn bản Anh trùng ISBN. Tiếp tục đối chiếu bản in và tạp chí Nhật cũ."
+  }
+ ]
+}
