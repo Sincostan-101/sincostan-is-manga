@@ -89,6 +89,7 @@ export function applyCatalogQuality(data, payload){
    if(prior){delete d.price;delete d.priceSource;delete d.comparisonPrice;if(d.cover&&!x.cover){delete d.cover;delete d.artSource}}
    put(d);changed.isbnCorrected++
   }
+  if(x.verifyCanonical===true&&https(x.canonicalUrl))d.url=x.canonicalUrl
   if(x.correctKind&&https(x.canonicalUrl)){
    d.kind=text(x.correctKind);d.url=x.canonicalUrl
    if(x.correctTitle)d.title=text(x.correctTitle)
@@ -98,7 +99,12 @@ export function applyCatalogQuality(data, payload){
   if(wasHeld&&x.unholdCover===true&&https(x.artSource)&&https(x.cover))delete d.noCover
   if(coverInto(d,x))changed.covers++
   else if(wasHeld)d.noCover=true
-  const kind=x.fallbackOnly&&(d.price||d.bundlePrice||d.comparisonPrice)?null:priceInto(d,x)
+  const packet=amount(x.bundlePrice)
+  if(packet&&packet.currency===currencies[d.market]&&https(x.bundleSource||x.canonicalUrl)&&/boxset|box set|hộp/i.test(d.kind)){
+   d.bundlePrice=text(x.bundlePrice);d.bundleSource=x.bundleSource||x.canonicalUrl;d.bundleName=text(x.bundleName)||d.code||d.title
+   delete d.price;delete d.priceSource
+  }
+  const kind=packet&&d.bundlePrice?'exact':x.fallbackOnly&&(d.price||d.bundlePrice||d.comparisonPrice)?null:priceInto(d,x)
   if(kind)changed[kind]++
   if(x.noteAppend&&!String(d.note||'').includes(text(x.noteAppend)))d.note=[d.note,text(x.noteAppend)].filter(Boolean).join(' · ')
  }

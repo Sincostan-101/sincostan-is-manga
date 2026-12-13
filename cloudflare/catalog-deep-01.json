@@ -1,0 +1,416 @@
+{
+ "patches": [
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065269213",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 160 trang. Ảnh là thiết kế bìa mới theo danh mục Kodansha; ngày phát hành là ngày đầu của tập, không phải ngày đổi bìa.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000361838"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065284247",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 160 trang. Ảnh là thiết kế bìa mới theo danh mục Kodansha; ngày phát hành là ngày đầu của tập, không phải ngày đổi bìa.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000367289"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065295540",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 160 trang. Ảnh là thiết kế bìa mới theo danh mục Kodansha; ngày phát hành là ngày đầu của tập, không phải ngày đổi bìa.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000370047"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065306734",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065319918",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065334591",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000381948"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065344385",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065350829",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000387182"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065350799",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065359518",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065372777",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 160 trang.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000396144"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065378045",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 208 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065379349",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065391013",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065400937",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 176 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065401576",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065411179",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065414347",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 159 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065423127",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065434352",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 160 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065444580",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 160 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065448977",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000430650"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065462799",
+   "kind": "Bản thường",
+   "noteAppend": "B6 · 192 trang. Kodansha xác nhận lịch dự kiến; ảnh trên trang NXB vẫn là thẻ chờ in.",
+   "correctKind": "Bản thường",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000434945",
+   "price": "880 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000434945",
+   "priceNote": "Giá in dự kiến của Kodansha, đã gồm thuế."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065260494",
+   "kind": "Light novel",
+   "noteAppend": "B6 · 308 trang.",
+   "correctKind": "Light novel",
+   "canonicalUrl": "https://www.kodansha.co.jp/comic/products/0000358232"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "isbn": "9784065297049",
+   "kind": "Light novel",
+   "noteAppend": "B6 · 304 trang."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "code": "SHBR-0835",
+   "kind": "Booklet",
+   "correctKind": "Boxset Blu-ray",
+   "correctTitle": "チー付与 Blu-ray BOX · チー付与 解体新書",
+   "canonicalUrl": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/blu-ray/bdbox",
+   "noteAppend": "Sách có truyện tranh mới của 業務用餅 và phỏng vấn đoàn phim. Ngày dự kiến của bộ hộp là 24/03/2027.",
+   "bundleName": "SHBR-0835 · Blu-ray BOX kèm sách 50 trang",
+   "bundlePrice": "39600 JPY",
+   "bundleSource": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/blu-ray/bdbox"
+  }
+ ],
+ "additions": [
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "isbn": "9784065269213",
+   "kind": "Bìa gốc 2022",
+   "variant": "初期カバー",
+   "vol": 1,
+   "date": "2022-02-09",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 1 · 初期カバー",
+   "url": "https://gmaga.co/comics/2022-02/0000361838.html",
+   "cover": "https://gmaga.co/content/images/_kc/cheatfuyo_book_001.jpg",
+   "artSource": "https://gmaga.co/comics/2022-02/0000361838.html",
+   "caption": "Bìa đầu tiên trong kho ảnh của tạp chí Kodansha.",
+   "price": "792 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000361838",
+   "priceType": "reprint",
+   "priceNote": "Giá tái bản hiện hành theo ISBN; không xác nhận giá in trên bìa cũ.",
+   "note": "B6 · 160 trang. Thiết kế bìa ban đầu, trước khi Kodansha đổi minh họa. Không mặc định mọi cuốn có bìa này đều là lần in thứ nhất."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "isbn": "9784065269213",
+   "kind": "Đai bọc kín 2023",
+   "variant": "全面帯カバー",
+   "vol": 1,
+   "date": "2023-06-08",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 1 · 全面帯カバー",
+   "url": "https://prtimes.jp/main/html/rd/p/000005180.000001719.html",
+   "price": "792 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000361838",
+   "priceType": "reprint",
+   "priceNote": "Giá tái bản hiện hành theo ISBN, không phải giá xác nhận của đợt bọc đai năm 2023.",
+   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương.",
+   "cover": "https://prcdn.freetls.fastly.net/release_image/1719/5180/1719-5180-8d2a5f278760d48e2aa46e4a5326e52c-1750x1226.png?format=jpeg&auto=webp&quality=85%2C65&width=1950&height=1350&fit=bounds",
+   "artSource": "https://prtimes.jp/main/html/rd/p/000005180.000001719.html",
+   "caption": "Ảnh trải mặt trước và sau của đai bọc kín tập 1 do Kodansha công bố."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "isbn": "9784065284247",
+   "kind": "Bìa gốc 2022",
+   "variant": "初期カバー",
+   "vol": 2,
+   "date": "2022-06-09",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 2 · 初期カバー",
+   "url": "https://gmaga.co/news/239.html",
+   "cover": "https://gmaga.co/content/images/_kc/cheatfuyo_book_002.jpg",
+   "artSource": "https://gmaga.co/news/239.html",
+   "caption": "Bìa đầu tiên trong kho ảnh của tạp chí Kodansha.",
+   "price": "792 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000367289",
+   "priceType": "reprint",
+   "priceNote": "Giá tái bản hiện hành theo ISBN; không xác nhận giá in trên bìa cũ.",
+   "note": "B6 · 160 trang. Thiết kế bìa ban đầu, trước khi Kodansha đổi minh họa. Không mặc định mọi cuốn có bìa này đều là lần in thứ nhất."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "isbn": "9784065284247",
+   "kind": "Đai bọc kín 2023",
+   "variant": "全面帯カバー",
+   "vol": 2,
+   "date": "2023-06-08",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 2 · 全面帯カバー",
+   "url": "https://prtimes.jp/main/html/rd/p/000005180.000001719.html",
+   "price": "792 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000367289",
+   "priceType": "reprint",
+   "priceNote": "Giá tái bản hiện hành theo ISBN, không phải giá xác nhận của đợt bọc đai năm 2023.",
+   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương. Chưa đối chiếu được ảnh riêng của đai nên không dùng ảnh bìa tái bản thay thế."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "isbn": "9784065295540",
+   "kind": "Bìa gốc 2022",
+   "variant": "初期カバー",
+   "vol": 3,
+   "date": "2022-10-07",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 3 · 初期カバー",
+   "url": "https://gmaga.co/news/289.html",
+   "cover": "https://gmaga.co/content/images/_kc/cheatfuyo_book_003.jpg",
+   "artSource": "https://gmaga.co/news/289.html",
+   "caption": "Bìa đầu tiên trong kho ảnh của tạp chí Kodansha.",
+   "price": "792 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000370047",
+   "priceType": "reprint",
+   "priceNote": "Giá tái bản hiện hành theo ISBN; không xác nhận giá in trên bìa cũ.",
+   "note": "B6 · 160 trang. Thiết kế bìa ban đầu, trước khi Kodansha đổi minh họa. Không mặc định mọi cuốn có bìa này đều là lần in thứ nhất."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "isbn": "9784065295540",
+   "kind": "Đai bọc kín 2023",
+   "variant": "全面帯カバー",
+   "vol": 3,
+   "date": "2023-06-08",
+   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 3 · 全面帯カバー",
+   "url": "https://prtimes.jp/main/html/rd/p/000005180.000001719.html",
+   "price": "792 JPY",
+   "priceSource": "https://www.kodansha.co.jp/comic/products/0000370047",
+   "priceType": "reprint",
+   "priceNote": "Giá tái bản hiện hành theo ISBN, không phải giá xác nhận của đợt bọc đai năm 2023.",
+   "note": "B6 · 160 trang. Từ 08/06/2023, Kodansha lần lượt đưa ra nhà sách các tập 1–3 có đai giấy phủ kín áo bìa cũ. Cùng nội dung, không có thêm chương. Chưa đối chiếu được ảnh riêng của đai nên không dùng ảnh bìa tái bản thay thế."
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "publisher": "Kodansha",
+   "kind": "Tạp chí · Monthly Shōnen Magazine",
+   "title": "月刊少年マガジン 2026年11月号 · チー付与",
+   "code": "4912047771163",
+   "date": "2026-10-06",
+   "url": "https://gmaga.co/getsumaga/2026/11.html",
+   "cover": "https://gmaga.co/content/images/_magazine/gmaga/2026/getsumaga_202611.jpg",
+   "artSource": "https://gmaga.co/getsumaga/2026/11.html",
+   "caption": "Bìa số tháng 11/2026, góc trái ghi 出張掲載 チー付与.",
+   "price": "699 JPY",
+   "priceSource": "https://books.rakuten.co.jp/rb/18814487/",
+   "priceNote": "Giá bán bản in tại Rakuten Books và Yodobashi, đã thuế; e-hon niêm yết 700 JPY.",
+   "note": "B5 · JAN 4912047771163 · Mã tạp chí 04777-11. Mục lục bản tháng ghi 出張掲載 (đăng khách mời), không tính là một tập truyện mới. Số tháng 11 phát hành ngày 06/10/2026."
+  }
+ ],
+ "sales": [
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "lot": "Manga Nhật · Tập 1–22",
+   "checked": "2026-12-13",
+   "record": "",
+   "type": "rao",
+   "title": "Mercari Shops",
+   "price": "34503 JPY",
+   "url": "https://jp.mercari.com/shops/product/2JaKCnDKdyGWTAdaxWgsx9",
+   "condition": "Bộ cũ, người bán mô tả rất tốt; ảnh minh họa, không đảm bảo còn đai giấy. Giá đã gồm phí gửi nội địa. Trang hiện còn 1 bộ tại lần kiểm ngày 13/12.",
+   "status": "Đang bán"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "lot": "Manga Nhật · Tập 1–22",
+   "checked": "2026-12-13",
+   "record": "",
+   "type": "historical",
+   "title": "NetOff",
+   "price": "13998 JPY",
+   "url": "https://www.netoff.co.jp/detail/0014243687/",
+   "condition": "Bộ 22 tập đã qua sử dụng, giá có thuế và miễn phí giao nội địa.",
+   "status": "Giá lưu · chờ hàng về, không phải giao dịch đã bán"
+  },
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "market": "JP",
+   "lot": "Manga Nhật · Tập 1–22",
+   "checked": "2026-12-13",
+   "type": "rao",
+   "title": "Mercari",
+   "price": "24900 JPY",
+   "url": "https://jp.mercari.com/item/m16877487194",
+   "condition": "Đã gồm phí gửi nội địa; gọi là bản in đầu theo người bán, chưa kiểm được trang bản quyền từng tập.",
+   "status": "Đang bán"
+  }
+ ],
+ "audit": [
+  {
+   "series": "Cheat Fuyo Majutsushi",
+   "date": "13/12/2026",
+   "checked": [
+    "https://www.kodansha.co.jp/titles/1000041405",
+    "https://www.kodansha.co.jp/comic/products/0000434945",
+    "https://prtimes.jp/main/html/rd/p/000005180.000001719.html",
+    "https://realsound.jp/book/2023/06/post-1345620.html",
+    "https://gmaga.co/getsumaga/2026/11.html",
+    "https://books.rakuten.co.jp/rb/18814487/",
+    "https://www.yodobashi.com/product/100000009004293481/",
+    "https://www.e-hon.ne.jp/bec/SA/DetailZasshi?Action_id=101&Sza_id=A0&refShinCode=0900000004912047771163",
+    "https://gmaga.co/news/203.html",
+    "https://pocket.shonenmagazine.com/article/entry/mgznr_20200325",
+    "https://kmanga.kodansha.com/title/10658/episode/363601",
+    "https://sh-anime.shochiku.co.jp/chiifuyo-anime/blu-ray/bdbox",
+    "https://note.com/teotoriteo/n/n9a42f8a15a19",
+    "https://gmaga.co/news/239.html",
+    "https://gmaga.co/news/289.html",
+    "https://gmaga.co/getsumaga/bn.html",
+    "https://www.netoff.co.jp/detail/0014243687/",
+    "https://www.kodansha.co.jp/comic/products/0000358232",
+    "https://www.kodansha.co.jp/comic/products/0000370457",
+    "https://sh-anime.shochiku.co.jp/chiifuyo-anime/news/173"
+   ],
+   "gaps": "Đến 13/12/2026: đã khớp 22/22 tập manga và 2/2 light novel Nhật đã phát hành với Kodansha. Tập 23 (07/01/2027) và hộp SHBR-0835 kèm sách (24/03/2027) là lịch dự kiến. Tập 1–3 có bìa gốc, đai phủ toàn bìa và thiết kế hiện hành, không phải 6 tập mới. Chưa có ảnh đúng đai tập 2, 3 hoặc bìa tập 23; giá bìa cũ cần đối chiếu. Đã rà 64/64 mục lục 月刊少年マガジン từ số 10/2021 đến 01/2027, xác nhận đăng khách mời ở số 11/2026. Không cộng các kỳ Magazine R vì khi truyện ra mắt đây đã là tạp chí điện tử. K MANGA xác nhận bản Anh đọc trực tuyến; chưa xác nhận bản in Anh, Việt hay toàn bộ phụ trương, quà nhà sách. Anime: Shochiku đăng giới thiệu tập 11 ngày 13/12 (thông báo trước khi chiếu); không phải một ấn phẩm in."
+  }
+ ],
+ "series": "Cheat Fuyo Majutsushi"
+}

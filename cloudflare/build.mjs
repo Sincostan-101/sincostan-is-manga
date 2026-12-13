@@ -372,6 +372,21 @@ if(quality)for(const f of fs.readdirSync('.').filter(x=>/^catalog-quality-p[0-9]
  if(!Array.isArray(q))throw Error('Invalid quality shard '+f)
  quality.patches=(quality.patches||[]).concat(q)
 }
+const deepSales=[]
+const deepNames=new Set()
+for(const f of fs.readdirSync('.').filter(x=>/^catalog-deep-[0-9]{2}\.json$/.test(x)).sort()){
+ const q=JSON.parse(read(f))
+ const n=q.series
+ if(typeof n!=='string'||deepNames.has(n)||!data.some(d=>d.series===n))throw Error('Invalid deep audit '+f)
+ for(const k of ['patches','additions','audit','sales']){
+  if(!Array.isArray(q[k])||q[k].some(x=>x.series!==n))throw Error('Deep audit must cover just one title '+f+' '+k)
+ }
+ deepNames.add(n)
+ quality.patches=(quality.patches||[]).concat(q.patches)
+ quality.additions=(quality.additions||[]).concat(q.additions)
+ quality.audit=(quality.audit||[]).concat(q.audit)
+ deepSales.push(...q.sales)
+}
 const evidence=Object.fromEntries((quality.audit||[]).map(e=>[e.series,e]))
 const client=read('client.js')
  .replace(/^const newSeries=new Set\([^\n]*\)$/m,()=> 'const newSeries=new Set('+inline(Object.keys(extraInfo))+')')
@@ -398,6 +413,16 @@ for(const [key,change] of Object.entries(audit.fix)){
 for(const q of audit.quotes){
  if(!q.url.startsWith('https://') || !q.price || !(q.lot || keys.has(q.record)))throw Error(q.url)
  if(!constants.sales.some(s=>s.record===q.record&&s.url===q.url))constants.sales.push(q)
+}
+for(const q of deepSales){
+ if(!q.lot||q.record||!/^https:\/\//.test(q.url||'')||!q.price||!/^\d{4}-\d{2}-\d{2}$/.test(q.checked||'')||!['rao','sold','historical'].includes(q.type))throw Error('Invalid deep resale evidence '+q.url)
+ const prior=constants.sales.find(s=>s.series===q.series&&s.url===q.url)
+ if(!prior)constants.sales.push(q)
+ else if(q.checked>=String(prior.checked||'')&&(prior.type!=='sold'||q.type==='sold')){
+  const priorPrice=prior.price, priorDay=prior.checked
+  Object.assign(prior,q)
+  if(priorPrice!==q.price&&priorDay)prior.condition=[q.condition,'Lần kiểm '+priorDay+': '+priorPrice].filter(Boolean).join(' · ')
+ }
 }
 const qualityChanges=applyCatalogQuality(data,quality)
 const nearbyEstimates=priceFromNeighbors(data)
