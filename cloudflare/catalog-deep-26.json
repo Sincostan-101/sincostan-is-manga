@@ -299,6 +299,50 @@
    "priceNote": "Giá bìa lịch sử trước thuế, không phải giá người bán rao.",
    "priceType": "catalog",
    "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Artbook",
+   "title": "小畑健画集 blanc et noir",
+   "isbn": "9784087821468",
+   "date": "2006-05-31",
+   "price": "4700 JPY (trước thuế)",
+   "priceSource": "https://www.books.or.jp/book-details/9784087821468",
+   "priceType": "cover",
+   "url": "https://www.books.or.jp/book-details/9784087821468",
+   "note": "JP Books công bố ngày bán 31/05 và giá cơ sở 4700 JPY; không nhầm với ngày ghi 07/05 ở chợ cũ hoặc bản VIZ ISBN khác.",
+   "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Boxset · Kèm sách",
+   "title": "小畑健画集 blanc et noir · DEATH BOX 限定版",
+   "isbn": "9784089080429",
+   "date": "2006-05",
+   "bundlePrice": "19800 JPY",
+   "bundleSource": "https://www.suruga-ya.jp/kaitori/kaitori_detail/185006556",
+   "url": "https://books.rakuten.co.jp/rb/1794623/",
+   "note": "Trọn box 7 phụ kiện gồm artbook blanc et noir có bìa/hộp biến thể. Rakuten Books và ảnh/chợ cũ Suruga-ya đồng nhất ISBN; dùng tháng xuất bản vì danh mục cửa hàng còn khác ngày. Không tách artbook lấy ra như một SKU độc lập.",
+   "noFallback": true
+  },
+  {
+   "series": "Death Note",
+   "market": "JP",
+   "publisher": "Shueisha",
+   "kind": "Boxset · Kèm sách",
+   "title": "DEATH NOTE HOW TO READ 13 初回限定特装版",
+   "isbn": "9784089080535",
+   "date": "2006-10",
+   "bundlePrice": "3666 JPY",
+   "bundleSource": "https://books.rakuten.co.jp/rb/4074829/",
+   "url": "https://www.amiami.jp/top/detail/detail?gcode=BOK-08691-R",
+   "note": "Box chứa sách hướng dẫn #13, 5 mô hình ngón tay, diorama và hộp chứa cả bộ. Đây là ISBN riêng của box tập 13, không có 12 tập chính kèm theo. Không nhầm bộ 12+13 ISBN 9784088519111. Giá tham chiếu danh mục Rakuten.",
+   "vol": 13,
+   "noFallback": true
   }
  ],
  "patches": [
@@ -351,9 +395,13 @@
     "https://www.viz.com/manga-books/manga/death-note-short-stories/product/7069/paperback",
     "https://www.viz.com/manga-books/manga/death-note/product/5272/paperback",
     "https://www.viz.com/manga-books/novel/death-note-another-note-the-los-angeles-bb-murder-cases-novel/product/1332",
-    "https://www.viz.com/manga-books/novel/death-note-l-change-the-world-novel/product/2192"
+    "https://www.viz.com/manga-books/novel/death-note-l-change-the-world-novel/product/2192",
+    "https://www.books.or.jp/book-details/9784087821468",
+    "https://books.rakuten.co.jp/rb/1794623/",
+    "https://www.amiami.jp/top/detail/detail?gcode=BOK-08691-R",
+    "https://books.rakuten.co.jp/rb/4074829/"
    ],
-   "gaps": "Đã bổ sung các đầu sách in có mã và nguồn ấn bản xác nhận được, không gộp với tập thường. Các ấn bản đặc biệt, chợ cũ và đầu mối ngoài nhóm nguồn này chưa chốt toàn bộ."
+   "gaps": "Đã bổ sung các đầu sách in có mã và nguồn ấn bản xác nhận được, không gộp với tập thường. Các ấn bản đặc biệt, chợ cũ và đầu mối ngoài nhóm nguồn này chưa chốt toàn bộ. Ba SKU hiếm JP có định danh độc lập; không biến các ấn phẩm số của Shueisha thành bản in."
   }
  ]
 }

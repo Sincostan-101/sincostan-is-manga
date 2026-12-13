@@ -589,6 +589,34 @@
    "priceSource": "https://yenpress.com/titles/9798855439434-frieren-beyond-journey-s-end-prelude-vol-2-novel",
    "noFallback": true,
    "note": "Ấn bản sách in bìa cứng, tách mã bản điện tử."
+  },
+  {
+   "series": "Frieren",
+   "market": "JP",
+   "publisher": "Shogakukan",
+   "kind": "Guidebook",
+   "title": "葬送のフリーレン 公式ファンブック",
+   "isbn": "9784098531066",
+   "date": "2024-01-12",
+   "price": "880 JPY",
+   "priceSource": "https://shogakukan-comic.jp/book?isbn=9784098531066",
+   "priceType": "cover",
+   "url": "https://shogakukan-comic.jp/book?isbn=9784098531066",
+   "note": "Fanbook của nguyên tác manga, không trùng hai sách anime bổ trợ.",
+   "noFallback": true
+  },
+  {
+   "series": "Frieren",
+   "market": "US",
+   "publisher": "Crunchyroll",
+   "kind": "Boxset · Kèm sách",
+   "title": "Frieren: Beyond Journey's End · Season 1 Part 2 Limited Edition Blu-ray + DVD",
+   "code": "704400110863",
+   "date": "2025-10-21",
+   "url": "https://store.crunchyroll.com/products/frieren-beyond-journeys-end-part-2-bluray-dvd-limited-edition-704400110863.html",
+   "note": "SKU combo Blu-ray + DVD có Art Book in, không tách sách như SKU lẻ. Ngày phát hành bản Limited do Crunchyroll công bố; không lấy ngày của bản Standard.",
+   "vol": 2,
+   "noFallback": true
   }
  ],
  "audit": [
@@ -605,9 +633,12 @@
     "https://frieren-anime.jp/bddvd/1st/vol1/",
     "https://frieren-anime.jp/bddvd/2nd/s2vol3/",
     "https://yenpress.com/titles/9798855430493-frieren-beyond-journey-s-end-prelude-vol-1-novel",
-    "https://yenpress.com/titles/9798855439434-frieren-beyond-journey-s-end-prelude-vol-2-novel"
+    "https://yenpress.com/titles/9798855439434-frieren-beyond-journey-s-end-prelude-vol-2-novel",
+    "https://yenpress.com/series/frieren",
+    "https://shogakukan-comic.jp/book?isbn=9784098531066",
+    "https://store.crunchyroll.com/products/frieren-beyond-journeys-end-part-2-bluray-dvd-limited-edition-704400110863.html"
    ],
-   "gaps": "Ba sản phẩm Việt còn thiếu: tập 12 và 13 bản đặc biệt và artbook riêng tập 1. Hai cuốn phụ bản được ghi trong cấu hình của gói đặc biệt, không ngầm tính như hàng bán rời. Có lịch phát hành lần đầu cho các tập 1–12, tách về mặt dữ liệu khỏi SKU tái bản 2026. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn. Sách giấy Nhật và bản phát hành anime có booklet đã được tách theo thị trường và SKU. Không có địa chỉ nhà xuất bản đủ tin để thêm tập 16 JP hoặc US ở lượt này."
+   "gaps": "Ba sản phẩm Việt còn thiếu: tập 12 và 13 bản đặc biệt và artbook riêng tập 1. Hai cuốn phụ bản được ghi trong cấu hình của gói đặc biệt, không ngầm tính như hàng bán rời. Có lịch phát hành lần đầu cho các tập 1–12, tách về mặt dữ liệu khỏi SKU tái bản 2026. Đã bổ sung các mục có nguồn theo đúng dòng in hoặc mã hộp; đây không phải kết luận đủ toàn thị trường. Những bìa, giá hoặc ngày chưa kiểm giữ trống hoặc ghi rõ nguồn mâu thuẫn. Sách giấy Nhật và bản phát hành anime có booklet đã được tách theo thị trường và SKU. Không có địa chỉ nhà xuất bản đủ tin để thêm tập 16 JP hoặc US ở lượt này. Hai hardcover Yen On là hai ISBN giấy riêng; các ISBN ebook bị loại khỏi bản in. Sách tô màu Nhật và bản UK còn kiểm riêng."
   }
  ],
  "sales": []
