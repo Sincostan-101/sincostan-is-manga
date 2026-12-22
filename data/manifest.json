@@ -16,7 +16,8 @@
     "data/updates/dog-20261223.json",
     "data/updates/secret-20261223.json",
     "data/updates/youchien-20261223.json",
-    "data/updates/takopi-20261223.json"
+    "data/updates/takopi-20261223.json",
+    "data/updates/darwin-20261223.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
