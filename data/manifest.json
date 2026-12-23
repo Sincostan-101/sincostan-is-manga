@@ -70,7 +70,8 @@
     "data/updates/death-note-cover-audit-20261224.json",
     "data/updates/maison-ikkoku-cover-audit-20261224.json",
     "data/updates/gto-cover-audit-20261224.json",
-    "data/updates/kyou-kara-ore-wa-cover-audit-20261224.json"
+    "data/updates/kyou-kara-ore-wa-cover-audit-20261224.json",
+    "data/updates/ranma-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -98,6 +99,7 @@
     "data/updates/cover-repair-20261224-death-note.json",
     "data/updates/cover-repair-20261224-maison-ikkoku.json",
     "data/updates/cover-repair-20261224-gto.json",
-    "data/updates/cover-repair-20261224-kyou-kara-ore-wa.json"
+    "data/updates/cover-repair-20261224-kyou-kara-ore-wa.json",
+    "data/updates/cover-repair-20261224-ranma.json"
   ]
 }
