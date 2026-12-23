@@ -64,7 +64,8 @@
     "data/updates/nana-cover-audit-20261223.json",
     "data/updates/parasyte-cover-audit-20261223.json",
     "data/updates/jojo-cover-audit-20261223.json",
-    "data/updates/bleach-cover-audit-20261223.json"
+    "data/updates/bleach-cover-audit-20261223.json",
+    "data/updates/jin-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -86,6 +87,7 @@
     "data/updates/cover-repair-20261223-nana.json",
     "data/updates/cover-repair-20261223-parasyte.json",
     "data/updates/cover-repair-20261223-jojo.json",
-    "data/updates/cover-repair-20261223-bleach.json"
+    "data/updates/cover-repair-20261223-bleach.json",
+    "data/updates/cover-repair-20261224-jin.json"
   ]
 }
