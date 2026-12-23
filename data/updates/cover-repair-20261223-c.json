@@ -1,0 +1,1080 @@
+{
+  "date": "2026-12-23",
+  "covers": [
+    {
+      "id": "GTO|JP|GTO Paradise Lost Kai (改) · Tân bản|In|9784065421741|",
+      "isbn": "9784065421741",
+      "series": "GTO",
+      "title": "GTO パラダイス・ロスト 改(14)",
+      "volume": 14,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000422797/2SfNmrxX7cYpT6pgdz15KdDfyCciLYDv81oT9MKS.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000422797"
+    },
+    {
+      "id": "GTO|JP|GTO Paradise Lost Kai (改) · Tân bản|In|9784065421734|",
+      "isbn": "9784065421734",
+      "series": "GTO",
+      "title": "GTO パラダイス・ロスト 改(13)",
+      "volume": 13,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000422796/mhxQdFksCUQKxDZYhF7bPYut1x5UxjqsUdFTWVEd.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000422796"
+    },
+    {
+      "id": "GTO|JP|GTO Paradise Lost Kai (改) · Tân bản|In|9784065390290|",
+      "isbn": "9784065390290",
+      "series": "GTO",
+      "title": "GTO パラダイス・ロスト 改(12)",
+      "volume": 12,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000409944/gGJWnPEcrwnBpM3iEmdItA2HYaj4CgQXzygVUwJJ.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000409944"
+    },
+    {
+      "id": "GTO|JP|GTO Paradise Lost Kai (改) · Tân bản|In|9784065390245|",
+      "isbn": "9784065390245",
+      "series": "GTO",
+      "title": "GTO パラダイス・ロスト 改(7)",
+      "volume": 7,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000409939/0cYtyZup28AC9TVskyCUftpKMpYCQYREZL3Hh1O5.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000409939"
+    },
+    {
+      "id": "GTO|JP|GTO Paradise Lost · Bản đầu|In|9784063828931|",
+      "isbn": "9784063828931",
+      "series": "GTO",
+      "title": "GTO パラダイス・ロスト(7)",
+      "volume": 7,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000016698/ijPYghw2ZVUJt2fwGrJwpBSIuthwwTrTf45X9xZl.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000016698"
+    },
+    {
+      "id": "GTO|JP|GTO · Omnibus Bunko|In|9784065102985|",
+      "isbn": "9784065102985",
+      "series": "GTO",
+      "title": "GTO(3)",
+      "volume": 3,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000052070/IudqzqskBlgSCpg3ZGyA35rXGIjYdgk2dxv2Lo94.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000052070"
+    },
+    {
+      "id": "Yotsuba|JP|Photobook · Artbook|In|9784048918794|",
+      "isbn": "9784048918794",
+      "series": "Yotsuba",
+      "title": "ＦｉＮＤ ＹＯＴＳＵＢＡ －「よつばと！」カレンダー写真集－",
+      "volume": null,
+      "cover": "https://cdn.kdkw.jp/cover_1000/311908/311908900000.webp",
+      "artSource": "https://www.kadokawa.co.jp/product/311908900000/"
+    },
+    {
+      "id": "86|JP|Boxset · Kèm sách|In|9784049143980|",
+      "isbn": "9784049143980",
+      "series": "86",
+      "title": "８６―エイティシックス―Ep.12 ねんどろいどヴラディレーナ・ミリーゼ ブラッディレジーナVer.付き特装版",
+      "volume": 12,
+      "cover": "https://cdn.kdkw.jp/cover_1000/322201/322201000058.webp",
+      "artSource": "https://www.kadokawa.co.jp/product/322201000058/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 1|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 1",
+      "volume": 1,
+      "expectedTitle": "聖闘士星矢 Final Edition · 1",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_one.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 2|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 2",
+      "volume": 2,
+      "expectedTitle": "聖闘士星矢 Final Edition · 2",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_two.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 3|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 3",
+      "volume": 3,
+      "expectedTitle": "聖闘士星矢 Final Edition · 3",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_three.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 4|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 4",
+      "volume": 4,
+      "expectedTitle": "聖闘士星矢 Final Edition · 4",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_four.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 5|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 5",
+      "volume": 5,
+      "expectedTitle": "聖闘士星矢 Final Edition · 5",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_five.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 6|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 6",
+      "volume": 6,
+      "expectedTitle": "聖闘士星矢 Final Edition · 6",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_six.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Saint Seiya|JP|聖闘士星矢 Final Edition|In|聖闘士星矢 Final Edition · 7|",
+      "series": "Saint Seiya",
+      "title": "聖闘士星矢 Final Edition · 7",
+      "volume": 7,
+      "expectedTitle": "聖闘士星矢 Final Edition · 7",
+      "expectedKind": "聖闘士星矢 Final Edition",
+      "expectedUrl": "https://landing.akitashoten.co.jp/saintseiya-final/",
+      "cover": "https://landing.akitashoten.co.jp/saintseiya-final/img/books_seven.jpg",
+      "artSource": "https://landing.akitashoten.co.jp/saintseiya-final/"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bunko|In|9784091934680|",
+      "isbn": "9784091934680",
+      "series": "Kyou Kara Ore Wa!!",
+      "title": "今日から俺は！！ ・ 小学館文庫 · 1",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w200/books/9784091934680.jpg",
+      "artSource": "https://shogakukan-comic.jp/book-series?cd=26741"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bunko|In|9784091934901|",
+      "isbn": "9784091934901",
+      "series": "Kyou Kara Ore Wa!!",
+      "title": "今日から俺は！！ ・ 小学館文庫 · 18",
+      "volume": 18,
+      "cover": "https://shogakukan-comic.jp/book-images/w200/books/9784091934901.jpg",
+      "artSource": "https://shogakukan-comic.jp/book-series?cd=26741"
+    },
+    {
+      "id": "JoJo|JP|Bunko · Chính truyện|In|9784086177849|",
+      "isbn": "9784086177849",
+      "title": "ジョジョの奇妙な冒険 文庫版 1",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784086177849",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40861/4086177846.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bunko · Chính truyện|In|9784086177856|",
+      "isbn": "9784086177856",
+      "title": "ジョジョの奇妙な冒険 文庫版 2",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784086177856",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40861/4086177854.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · Stone Ocean|In|9784088730271|",
+      "isbn": "9784088730271",
+      "title": "ジョジョの奇妙な冒険 Part 6 ストーンオーシャン 3",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088730271",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/4088730275.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · Steel Ball Run|In|9784088736730|",
+      "isbn": "9784088736730",
+      "title": "STEEL BALL RUN 3",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088736730",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/4088736737.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · JoJolion|In|9784088705262|",
+      "isbn": "9784088705262",
+      "title": "ジョジョリオン 3",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088705262",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/4088705262.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bunko · Chính truyện|In|9784086177863|",
+      "isbn": "9784086177863",
+      "title": "ジョジョの奇妙な冒険 文庫版 3",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784086177863",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40861/4086177862.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · Jump Comics|In|9784088511290|",
+      "isbn": "9784088511290",
+      "title": "ジョジョの奇妙な冒険 4",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088511290",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40885/4088511298.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · Stone Ocean|In|9784088730516|",
+      "isbn": "9784088730516",
+      "title": "ジョジョの奇妙な冒険 Part 6 ストーンオーシャン 4",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088730516",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/4088730518.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · Steel Ball Run|In|9784088736891|",
+      "isbn": "9784088736891",
+      "title": "STEEL BALL RUN 4",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088736891",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/4088736893.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bunko · Steel Ball Run|In|9784086196598|",
+      "isbn": "9784086196598",
+      "title": "STEEL BALL RUN 文庫版 3",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784086196598",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40861/408619659X.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · Jump Comics|In|9784088511306|",
+      "isbn": "9784088511306",
+      "title": "ジョジョの奇妙な冒険 5",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088511306",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40885/4088511301.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bản thường · JoJolion|In|9784088706429|",
+      "isbn": "9784088706429",
+      "title": "ジョジョリオン 4",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088706429",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/4088706420.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bunko · Steel Ball Run|In|9784086196604|",
+      "isbn": "9784086196604",
+      "title": "STEEL BALL RUN 文庫版 4",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784086196604",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40861/4086196603.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224019|",
+      "isbn": "9784091224019",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 1",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224019",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224016.jpg"
+    },
+    {
+      "id": "JoJo|JP|Bunko · Chính truyện|In|9784086177870|",
+      "isbn": "9784086177870",
+      "title": "ジョジョの奇妙な冒険 文庫版 4",
+      "series": "JoJo",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784086177870",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40861/4086177870.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224026|",
+      "isbn": "9784091224026",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 2",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224026",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224024.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224033|",
+      "isbn": "9784091224033",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 3",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224033",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224032.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224071|",
+      "isbn": "9784091224071",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 7",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224071",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224075.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224057|",
+      "isbn": "9784091224057",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 5",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224057",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224059.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224064|",
+      "isbn": "9784091224064",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 6",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224064",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224067.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224040|",
+      "isbn": "9784091224040",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 4",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224040",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224040.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224095|",
+      "isbn": "9784091224095",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 9",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224095",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224091.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224101|",
+      "isbn": "9784091224101",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 10",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224101",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224105.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091224088|",
+      "isbn": "9784091224088",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 8",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091224088",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091224083.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091230539|",
+      "isbn": "9784091230539",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 13",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091230539",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091230539.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091230515|",
+      "isbn": "9784091230515",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 11",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091230515",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091230512.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091230546|",
+      "isbn": "9784091230546",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 14",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091230546",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091230547.jpg"
+    },
+    {
+      "id": "Kyou Kara Ore Wa!!|JP|Bản thường|In|9784091230522|",
+      "isbn": "9784091230522",
+      "title": "今日から俺は!! ・ 少年サンデーコミックス · 12",
+      "series": "Kyou Kara Ore Wa!!",
+      "artSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091230522",
+      "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091230520.jpg"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087032499|",
+      "isbn": "9784087032499",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- 鬼燈の城 ブラッド・プリズン",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_bloodprison.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_bloodprison.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087032796|",
+      "isbn": "9784087032796",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- 迅雷伝 狼の哭く日",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_jinraiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_jinraiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034011|",
+      "isbn": "9784087034011",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- 木ノ葉新伝 湯煙忍法帖",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_konohasinden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_konohasinden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034479|",
+      "isbn": "9784087034479",
+      "series": "Naruto",
+      "title": "NARUTO -ナルト- ナルト新伝",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_narutosinden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_narutosinden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034813|",
+      "isbn": "9784087034813",
+      "series": "Naruto",
+      "title": "NARUTO -ナルト- サスケ烈伝　うちはの末裔と天球の星屑",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_sasukeretuden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_sasukeretuden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034509|",
+      "isbn": "9784087034509",
+      "series": "Naruto",
+      "title": "NARUTO -ナルト- サスケ新伝",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_sasukesinden01.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_sasukesinden01.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034868|",
+      "isbn": "9784087034868",
+      "series": "Naruto",
+      "title": "NARUTO -ナルト- ナルト烈伝  うずまきナルトと螺旋の天命",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_narutoretuden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_narutoretuden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034561|",
+      "isbn": "9784087034561",
+      "series": "Naruto",
+      "title": "NARUTO -ナルト- シカマル新伝",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_sikamarusinden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_sikamarusinden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087034776|",
+      "isbn": "9784087034776",
+      "series": "Naruto",
+      "title": "NARUTO -ナルト- カカシ烈伝　六代目火影と落ちこぼれの少年",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_kakasiretuden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_kakasiretuden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033441|",
+      "isbn": "9784087033441",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- カカシ秘伝 氷天の雷",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_kakasihiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_kakasihiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033472|",
+      "isbn": "9784087033472",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- シカマル秘伝 闇の黙に浮ぶ雲",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_sikamaruhiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_sikamaruhiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033540|",
+      "isbn": "9784087033540",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- サクラ秘伝 思恋、春風にのせて",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_sakurahiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_sakurahiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033601|",
+      "isbn": "9784087033601",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- 木ノ葉秘伝 祝言日和",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_konohahiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_konohahiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033649|",
+      "isbn": "9784087033649",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- 我愛羅秘伝 砂塵幻想",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_gaarahiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_gaarahiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033670|",
+      "isbn": "9784087033670",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- 暁秘伝 咲き乱れる悪の華",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_akatukihiden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_akatukihiden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087032291|",
+      "isbn": "9784087032291",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- ド根性忍伝",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_dokonjo.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_dokonjo.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033755|",
+      "isbn": "9784087033755",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- イタチ真伝 光明篇",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_itati_01.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_itati_01.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033809|",
+      "isbn": "9784087033809",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- イタチ真伝 暗夜篇",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_itati_02.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_itati_02.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033847|",
+      "isbn": "9784087033847",
+      "series": "Naruto",
+      "title": "NARUTO-ナルト- サスケ真伝 来光篇",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_sasukesinden.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_sasukesinden.html"
+    },
+    {
+      "id": "Naruto|JP|Light novel · JUMP j BOOKS|In|9784087033397|",
+      "isbn": "9784087033397",
+      "series": "Naruto",
+      "title": "THE LAST -NARUTO THE MOVIE-",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/naruto_movie_thelast.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/naruto_movie_thelast.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087031812|",
+      "isbn": "9784087031812",
+      "series": "Gintama",
+      "title": "銀魂 3年Z組銀八先生2 修学旅行だよ！全員集合！！",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_02.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_02.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087031935|",
+      "isbn": "9784087031935",
+      "series": "Gintama",
+      "title": "銀魂 3年Z組銀八先生3 生徒相談室へ行こう！",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_03.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_03.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087032017|",
+      "isbn": "9784087032017",
+      "series": "Gintama",
+      "title": "銀魂 3年Z組銀八先生4 あんなことこんなことあったでしょーがァァ！！",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_04.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_04.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087032437|",
+      "isbn": "9784087032437",
+      "series": "Gintama",
+      "title": "銀魂 帰ってきた3年Z組銀八先生リターンズ 冷血硬派高杉くん",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_05.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_05.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087032772|",
+      "isbn": "9784087032772",
+      "series": "Gintama",
+      "title": "銀魂 帰ってきた3年Z組銀八先生フェニックス ファンキーモンキーティーチャーズ",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_06.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_06.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087032994|",
+      "isbn": "9784087032994",
+      "series": "Gintama",
+      "title": "銀魂 帰ってきた3年Z組銀八先生フォーエバー さらば、愛しき3Zたちよ",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_07.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_07.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087034516|",
+      "isbn": "9784087034516",
+      "series": "Gintama",
+      "title": "銀魂 帰ってきた３年Z組銀八先生もっとリターンズ 冷血硬派高杉くん",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_08.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_08.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087035513|",
+      "isbn": "9784087035513",
+      "series": "Gintama",
+      "title": "銀魂 3年Z組銀八先生 すぺしゃる それゆけ大球技大会",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama3z_09.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama3z_09.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087035063|",
+      "isbn": "9784087035063",
+      "series": "Gintama",
+      "title": "映画ノベライズ 銀魂 THE FINAL",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama_the_final.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama_the_final.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087034608|",
+      "isbn": "9784087034608",
+      "series": "Gintama",
+      "title": "映画ノベライズ 銀魂2 掟は破るためにこそある",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama_movie_02.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama_movie_02.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087032949|",
+      "isbn": "9784087032949",
+      "series": "Gintama",
+      "title": "劇場版 銀魂 完結篇 万事屋よ永遠なれ",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama_movie_kanketuhen.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama_movie_kanketuhen.html"
+    },
+    {
+      "id": "Gintama|JP|Light novel|In|9784087035681|",
+      "isbn": "9784087035681",
+      "series": "Gintama",
+      "title": "新劇場版 銀魂 －吉原大炎上－",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/gintama_yoshiwara_daienjou.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/gintama_yoshiwara_daienjou.html"
+    },
+    {
+      "id": "My Hero Academia|JP|Tiểu thuyết · School Briefs|In|9784087035179|",
+      "isbn": "9784087035179",
+      "series": "My Hero Academia",
+      "title": "僕のヒーローアカデミア 雄英白書 桜",
+      "volume": 6,
+      "cover": "https://j-books.shueisha.co.jp/icon/bokunoheroacademia_06.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/bokunoheroacademia_06.html"
+    },
+    {
+      "id": "Black Clover|JP|Tiểu thuyết in|In|9784087034004|",
+      "isbn": "9784087034004",
+      "series": "Black Clover",
+      "title": "ブラッククローバー 暴牛の書",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/blackclover_bougyuuno.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/blackclover_bougyuuno.html"
+    },
+    {
+      "id": "Black Clover|JP|Tiểu thuyết in|In|9784087034295|",
+      "isbn": "9784087034295",
+      "series": "Black Clover",
+      "title": "ブラッククローバー 騎士団の書",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/blackclover_kisidanno.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/blackclover_kisidanno.html"
+    },
+    {
+      "id": "Black Clover|JP|Tiểu thuyết in|In|9784087034875|",
+      "isbn": "9784087034875",
+      "series": "Black Clover",
+      "title": "ブラッククローバー ユノの書",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/blackclove_yunono.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/blackclove_yunono.html"
+    },
+    {
+      "id": "Black Clover|JP|Tiểu thuyết in|In|9784087035353|",
+      "isbn": "9784087035353",
+      "series": "Black Clover",
+      "title": "ブラッククローバー 魔法帝の剣（JUMP j BOOKS）",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/blackclover_mahoteinoken.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/blackclover_mahoteinoken.html"
+    },
+    {
+      "id": "Jujutsu Kaisen|JP|Tiểu thuyết|In|9784087034769|",
+      "isbn": "9784087034769",
+      "series": "Jujutsu Kaisen",
+      "title": "呪術廻戦 逝く夏と還る秋",
+      "volume": 1,
+      "cover": "https://j-books.shueisha.co.jp/icon/jujutsukaisen_ikunatsu.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/jujutsukaisen_ikunatsu.html"
+    },
+    {
+      "id": "Jujutsu Kaisen|JP|Tiểu thuyết phim|In|9784087035193|",
+      "isbn": "9784087035193",
+      "series": "Jujutsu Kaisen",
+      "title": "劇場版 呪術廻戦 0 ノベライズ",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/jujutsukaisen_zero.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/jujutsukaisen_zero.html"
+    },
+    {
+      "id": "JoJo|JP|Tiểu thuyết|In|9784087901184|",
+      "isbn": "9784087901184",
+      "series": "JoJo",
+      "title": "クレイジーDの悪霊的失恋 ージョジョの奇妙な冒険よりー",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/jojo_crazyheartbreakers.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/jojo_crazyheartbreakers.html"
+    },
+    {
+      "id": "JoJo|JP|Tiểu thuyết · Jump j Books|In|9784087033106|",
+      "isbn": "9784087033106",
+      "series": "JoJo",
+      "title": "恥知らずのパープルヘイズ ―ジョジョの奇妙な冒険より―",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/jojo_hajisirazu.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/jojo_hajisirazu.html"
+    },
+    {
+      "id": "Kaguya-sama|JP|Tiểu thuyết · Jump J Books|In|9784087034462|",
+      "isbn": "9784087034462",
+      "series": "Kaguya-sama",
+      "title": "かぐや様は告らせたい 小説版 ～秀知院学園七不思議～",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/kaguyasamahakokurasetai_shutiingakuen.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/kaguyasamahakokurasetai_shutiingakuen.html"
+    },
+    {
+      "id": "Kaguya-sama|JP|Tiểu thuyết · Jump J Books|In|9784087035414|",
+      "isbn": "9784087035414",
+      "series": "Kaguya-sama",
+      "title": "かぐや様は告らせたい 小説版 ～天才たちの恋愛人狼戦～",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/kaguyasamahakokurasetai_tensaitatinorenaijinrousen.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/kaguyasamahakokurasetai_tensaitatinorenaijinrousen.html"
+    },
+    {
+      "id": "Haikyuu|JP|Tiểu thuyết chuyển thể phim · JUMP j BOOKS|In|9784087034271|",
+      "isbn": "9784087034271",
+      "series": "Haikyuu",
+      "title": "ハイキュー!! · 才能とセンス",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/haikyu_movie_sainouto.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/haikyu_movie_sainouto.html"
+    },
+    {
+      "id": "Haikyuu|JP|Tiểu thuyết chuyển thể phim · JUMP j BOOKS|In|9784087034288|",
+      "isbn": "9784087034288",
+      "series": "Haikyuu",
+      "title": "ハイキュー!! · コンセプトの戦い",
+      "volume": null,
+      "cover": "https://j-books.shueisha.co.jp/icon/haikyu_movie_conceptno.jpg",
+      "artSource": "https://j-books.shueisha.co.jp/books/haikyu_movie_conceptno.html"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757576605|",
+      "isbn": "9784757576605",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 20th ANNIVERSARY BOOK",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757576605.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757576605/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757526389|",
+      "isbn": "9784757526389",
+      "series": "Fullmetal Alchemist",
+      "title": "TV ANIMATION 鋼の錬金術師 FULLMETAL ALCHEMIST OFFICIAL GUIDEBOOK",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757526389.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757526389/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757528413|",
+      "isbn": "9784757528413",
+      "series": "Fullmetal Alchemist",
+      "title": "TV ANIMATION 鋼の錬金術師 FULLMETAL ALCHEMIST OFFICIAL GUIDEBOOK 3",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757528413.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757528413/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel|In|9784757508712|",
+      "isbn": "9784757508712",
+      "series": "Fullmetal Alchemist",
+      "title": "小説 鋼の錬金術師 砂礫の大地",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757508712.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757508712/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel|In|9784757510296|",
+      "isbn": "9784757510296",
+      "series": "Fullmetal Alchemist",
+      "title": "小説 鋼の錬金術師 2 囚われの錬金術師",
+      "volume": 2,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757510296.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757510296/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel|In|9784757511989|",
+      "isbn": "9784757511989",
+      "series": "Fullmetal Alchemist",
+      "title": "小説 鋼の錬金術師 3 白い花の舞う谷",
+      "volume": 3,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757511989.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757511989/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel|In|9784757513150|",
+      "isbn": "9784757513150",
+      "series": "Fullmetal Alchemist",
+      "title": "小説 鋼の錬金術師 4 遠い空の下で",
+      "volume": 4,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757513150.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757513150/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel|In|9784757514713|",
+      "isbn": "9784757514713",
+      "series": "Fullmetal Alchemist",
+      "title": "小説 鋼の錬金術師 5 それぞれの絆",
+      "volume": 5,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757514713.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757514713/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel|In|9784757519848|",
+      "isbn": "9784757519848",
+      "series": "Fullmetal Alchemist",
+      "title": "小説 鋼の錬金術師 6 新たな始まり",
+      "volume": 6,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757519848.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757519848/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757529526|",
+      "isbn": "9784757529526",
+      "series": "Fullmetal Alchemist",
+      "title": "TV ANIMATION 鋼の錬金術師 FULLMETAL ALCHEMIST OFFICIAL GUIDEBOOK 4",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757529526.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757529526/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757512702|",
+      "isbn": "9784757512702",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 ハガレン研究所DX",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757512702.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757512702/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel · Game adaptation|In|9784757528666|",
+      "isbn": "9784757528666",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 FULLMETAL ALCHEMIST 暁の王子-黄昏の少女",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757528666.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757528666/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel · Game adaptation|In|9784757515703|",
+      "isbn": "9784757515703",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 3 神を継ぐ少女",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757515703.jpg?t=20260415175620",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757515703/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Postcard book|In|9784757527416|",
+      "isbn": "9784757527416",
+      "series": "Fullmetal Alchemist",
+      "title": "TV ANIMATION 鋼の錬金術師 FULLMETAL ALCHEMIST POSTCARD BOOK",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757527416.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757527416/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757527409|",
+      "isbn": "9784757527409",
+      "series": "Fullmetal Alchemist",
+      "title": "TV ANIMATION 鋼の錬金術師 FULLMETAL ALCHEMIST OFFICIAL GUIDEBOOK 2",
+      "volume": 2,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757527409.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757527409/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757527133|",
+      "isbn": "9784757527133",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師パーフェクトガイドブック3",
+      "volume": 3,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757527133.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757527133/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Guidebook|In|9784757532496|",
+      "isbn": "9784757532496",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 CHRONICLE",
+      "volume": null,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757532496.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532496/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel · Game adaptation|In|9784757512474|",
+      "isbn": "9784757512474",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 翔べない天使",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757512474.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757512474/"
+    },
+    {
+      "id": "Fullmetal Alchemist|JP|Light novel · Game adaptation|In|9784757513457|",
+      "isbn": "9784757513457",
+      "series": "Fullmetal Alchemist",
+      "title": "鋼の錬金術師 2 赤きエリクシルの悪魔",
+      "volume": 2,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757513457.jpg?t=20260415175600",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757513457/"
+    },
+    {
+      "id": "Black Butler|JP|Artbook|In|9784757541948|",
+      "isbn": "9784757541948",
+      "series": "Black Butler",
+      "title": "枢やな画集 黒執事 1",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757541948.jpg?t=20251201000151",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757541948/"
+    },
+    {
+      "id": "Black Butler|JP|Artbook|In|9784757546578|",
+      "isbn": "9784757546578",
+      "series": "Black Butler",
+      "title": "枢やな画集 黒執事 2",
+      "volume": 2,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757546578.jpg?t=20251201000151",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757546578/"
+    },
+    {
+      "id": "Black Butler|JP|Artbook|In|9784757574434|",
+      "isbn": "9784757574434",
+      "series": "Black Butler",
+      "title": "枢やな画集 黒執事 3",
+      "volume": 3,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757574434.jpg?t=20251201000151",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757574434/"
+    },
+    {
+      "id": "Black Butler|JP|Artbook|In|9784757580008|",
+      "isbn": "9784757580008",
+      "series": "Black Butler",
+      "title": "枢やな画集 黒執事 4",
+      "volume": 4,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757580008.jpg?t=20251201000151",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757580008/"
+    },
+    {
+      "id": "Black Butler|JP|manga-anthology|In|9784757525306|",
+      "isbn": "9784757525306",
+      "series": "Black Butler",
+      "title": "黒執事アンソロジーコミック 虹執事",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757525306.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757525306/"
+    },
+    {
+      "id": "Black Butler|JP|manga-anthology|In|9784757529847|",
+      "isbn": "9784757529847",
+      "series": "Black Butler",
+      "title": "黒執事アンソロジーコミック 虹執事 2",
+      "volume": 2,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757529847.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757529847/"
+    },
+    {
+      "id": "Black Butler|JP|character-guide|In|9784757525054|",
+      "isbn": "9784757525054",
+      "series": "Black Butler",
+      "title": "黒執事 キャラクターガイド その執事、集合",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757525054.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757525054/"
+    },
+    {
+      "id": "Black Butler|JP|anime-guide|In|9784757525351|",
+      "isbn": "9784757525351",
+      "series": "Black Butler",
+      "title": "TVアニメーション「黒執事」Black Record",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757525351.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757525351/"
+    },
+    {
+      "id": "Black Butler|JP|anime-guide|In|9784757529601|",
+      "isbn": "9784757529601",
+      "series": "Black Butler",
+      "title": "TVアニメーション「黒執事II」 Final Record",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757529601.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757529601/"
+    },
+    {
+      "id": "Black Butler|JP|anime-guide|In|9784757595934|",
+      "isbn": "9784757595934",
+      "series": "Black Butler",
+      "title": "TVアニメ 黒執事 -寄宿学校編- 公式ファンブック",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757595934.jpg?t=20241227125903",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757595934/"
+    },
+    {
+      "id": "Black Butler|JP|animation-artbook|In|9784757544567|",
+      "isbn": "9784757544567",
+      "series": "Black Butler",
+      "title": "TV ANIMATION 黒執事 Book of Circus 原画集 - THE FRAMIAN - Art Works by A-1 Pictures",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757544567.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757544567/"
+    },
+    {
+      "id": "Black Butler|JP|animation-artbook|In|9784757553637|",
+      "isbn": "9784757553637",
+      "series": "Black Butler",
+      "title": "劇場版「黒執事 Book of the Atlantic」原画資料集",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757553637.jpg?t=20230131103223",
+      "artSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757553637/"
+    }
+  ]
+}

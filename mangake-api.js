@@ -29,11 +29,14 @@ async function loadCatalog(){
   // Cover-only overlays retain catalogue IDs, prices and collection history.
   for(const file of manifest.coverUpdates||[]){
    const patch=await fetchJSON(file);
-   if(!Array.isArray(patch.covers)||patch.covers.some(r=>!r.id||!r.isbn||!/^https:\/\//.test(r.cover)||!/^https:\/\//.test(r.artSource)))throw Error('Invalid cover patch');
+   if(!Array.isArray(patch.covers)||patch.covers.some(r=>!r.id||!(r.isbn||(r.expectedTitle&&r.expectedKind&&r.expectedUrl))||!/^https:\/\//.test(r.cover)||!/^https:\/\//.test(r.artSource)))throw Error('Invalid cover patch');
    const byId=new Map(all.seed.filter(r=>r.market==='JP').map(r=>[r.id,r]));
    for(const item of patch.covers){
     const row=byId.get(item.id);
-    if(!row||String(row.isbn).replace(/-/g,'')!==String(item.isbn).replace(/-/g,'')||row.cover&&!row.noCover)continue;
+    if(!row||row.cover&&!row.noCover)continue;
+    const exactISBN=item.isbn&&String(row.isbn??'').replace(/-/g,'')===String(item.isbn).replace(/-/g,'');
+    const exactUntitledISBN=!item.isbn&&!String(row.isbn??'').trim()&&row.title===item.expectedTitle&&row.kind===item.expectedKind&&row.url===item.expectedUrl;
+    if(!exactISBN&&!exactUntitledISBN)continue;
     row.cover=item.cover;row.artSource=item.artSource;row.noCover=false;row.noFallback=true;
    }
   }
