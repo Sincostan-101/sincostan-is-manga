@@ -127,8 +127,8 @@ function binding(n,d){if(!d?.format&&n==='Shirley'){let v=all.find(x=>x.series==
 if(d?.noCover)return [[],d.caption||'']
 if(d?.noFallback)return [[d.cover].filter(Boolean),d.caption||'']
 let k=n.split(' ')[0].toLowerCase()
-if(!d?.format&&newSeries.has(n)){let row=all.find(x=>x.series===n&&x.market==='JP'&&x.kind==='Bản thường'&&+x.vol===1&&x.cover&&!x.noCover)||all.find(x=>x.series===n&&x.kind==='Bản thường'&&+x.vol===1&&x.cover&&!x.noCover);if(row)return binding(n,row)} if(!d?.format&&profileNotes[n]?.en){let v=all.find(x=>x.series===n&&x.vol===1&&x.market==='JP'&&x.kind==='Bản thường');if(v)return binding(n,v)}
-if(!d?.format)return [[data.images[k+1]].filter(Boolean),'']
+if(!d?.format&&newSeries.has(n)){let row=all.find(x=>x.series===n&&x.market==='JP'&&x.kind==='Bản thường'&&+x.vol===1&&x.cover&&!x.noCover)||all.find(x=>x.series===n&&x.kind==='Bản thường'&&+x.vol===1&&x.cover&&!x.noCover);if(row)return binding(n,row)} if(!d?.format&&profileNotes[n]?.en){let v=all.find(x=>x.series===n&&x.vol===1&&x.market==='JP'&&x.kind==='Bản thường');if(v){let b=binding(n,v);if(b[0].length)return b}}
+if(!d?.format){let row=all.find(x=>x.series===n&&x.market==='JP'&&x.kind==='Bản thường'&&+x.vol===1&&x.cover&&!x.noCover)||all.find(x=>x.series===n&&x.market==='JP'&&x.kind==='Bản thường'&&x.cover&&!x.noCover);return [[data.images[k+1],row?.cover].filter(Boolean),'']}
 let ref=d.kind==='Gáy DMP', label=ref?'Bìa Mỹ · chưa rõ gáy':d.caption||''
 if(ref)d=all.find(x=>x.series===n&&x.market==='US'&&x.kind==='Bản thường'&&+x.vol===+d.vol)||d
 let s=isbn(d), urls=[d.cover]

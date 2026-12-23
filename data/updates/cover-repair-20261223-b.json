@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-23",
+  "covers": [
+    {
+      "id": "Attack on Titan|JP|Bản đặc biệt|In|9784063622270|",
+      "isbn": "9784063622270",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Bản đặc biệt · Tập 8",
+      "volume": 8,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000011435/xDMBeAwq6N4mm61z4lca6W19RcifOH67AnQy4WRb.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000011435"
+    },
+    {
+      "id": "Attack on Titan|JP|Bản đặc biệt|In|9784063587234|",
+      "isbn": "9784063587234",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Bản đặc biệt · Tập 16",
+      "volume": 16,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000039928/P3axf8pRtrSaeEWSdkGC5yUT4JR61Itfsb73X4fM.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000039928"
+    },
+    {
+      "id": "Attack on Titan|JP|Tiểu thuyết · Garrison Girl|In|9784065153475|",
+      "isbn": "9784065153475",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tiểu thuyết · Garrison Girl · Tập 1",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000321323/qSEsadGv3HEjCMNNVmm5DMmzHrZgqpkjViYjkzZe.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000321323"
+    },
+    {
+      "id": "Attack on Titan|JP|Tuyển tập hài · ひとコマ大喜利ブック|In|9784065123300|",
+      "isbn": "9784065123300",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tuyển tập hài · ひとコマ大喜利ブック · Tập 1",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000312419/ljaoYDP9omj0yNqXnsqJb39NVpcSicqq4ZuNKONL.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000312419"
+    },
+    {
+      "id": "Attack on Titan|JP|Ngoại truyện · Full Color|In|9784063932058|",
+      "isbn": "9784063932058",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 悔いなき選択 フルカラー完全版 1",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000048128/qh89HRBSHeWQVCPDwifad9QdPXJhBzcQrh1q9Qdn.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000048128"
+    },
+    {
+      "id": "Attack on Titan|JP|Ngoại truyện · Full Color|In|9784063932065|",
+      "isbn": "9784063932065",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 悔いなき選択 フルカラー完全版 2",
+      "volume": 2,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000048129/xO1KmXyyMxoIvAHq9dzI72XOYCoDiPhQI2FSRzQ1.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000048129"
+    },
+    {
+      "id": "Attack on Titan|JP|Artbook|In|9784065108697|",
+      "isbn": "9784065108697",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 ANIME ILLUSTRATIONS",
+      "volume": null,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000053055/PV5ejLUaEwPmivwLZgjYrfJN9XKaQ1JvHyPaSLJy.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000053055"
+    },
+    {
+      "id": "Blue Lock|JP|Fanbook|In|9784065372227|",
+      "isbn": "9784065372227",
+      "series": "Blue Lock",
+      "title": "ブルーロック キャラクターブック 2",
+      "volume": 2,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000398917/52AzkI8y0wHlJxpNljf4aAkyr1EngJcQXltDshi3.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000398917"
+    },
+    {
+      "id": "Blue Lock|JP|Manga · Tuyển tập màu|In|9784065407035|",
+      "isbn": "9784065407035",
+      "series": "Blue Lock",
+      "title": "ブルーロック フルカラーセレクション 潔 世一",
+      "volume": null,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000417953/P3A5eeXnow8kqUbOPAHZYo0zbRgNpRmcGnHXLIdt.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000417953"
+    },
+    {
+      "id": "Blue Lock|JP|Manga · Tuyển tập màu|In|9784065411056|",
+      "isbn": "9784065411056",
+      "series": "Blue Lock",
+      "title": "ブルーロック フルカラーセレクション 凪 誠士郎",
+      "volume": null,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000419083/8cpt1533dG38CuEggR3Etz7g3AAPTTtZbdlj6xOC.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000419083"
+    },
+    {
+      "id": "Blue Lock|JP|Manga · Tuyển tập màu|In|9784065415559|",
+      "isbn": "9784065415559",
+      "series": "Blue Lock",
+      "title": "ブルーロック フルカラーセレクション ミヒャエル・カイザー",
+      "volume": null,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000420457/MzuKgFOUoCvdxUnXr0Vo2AhBVwdeNowDaspw8dVf.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000420457"
+    },
+    {
+      "id": "Mushishi|JP|Katsuhiro Otomo Mushishi film-making|In|9784063646894|",
+      "isbn": "9784063646894",
+      "series": "Mushishi",
+      "title": "Katsuhiro Otomo Mushishi film-making",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000041051/CdgLld1O2H0GRlvH7VijmgbfdX8ygiEj5j8WeiOh.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000041051"
+    },
+    {
+      "id": "Ajin|JP|Bản giới hạn OAD|In|9784063587968|",
+      "isbn": "9784063587968",
+      "series": "Ajin",
+      "title": "亜人 8 OAD",
+      "volume": 8,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000039996/jyH5lSq5ChtyOrNco87UeAmcevYMIKIQB3bEDZAh.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000039996"
+    },
+    {
+      "id": "Ajin|JP|Bản giới hạn OAD|In|9784063587975|",
+      "isbn": "9784063587975",
+      "series": "Ajin",
+      "title": "亜人 9 OAD",
+      "volume": 9,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000039997/jpBy1EBwWkHKLJ7Q5ALce9R7mcAu0jNfaerioIgf.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000039997"
+    },
+    {
+      "id": "Ajin|JP|Bản giới hạn OAD|In|9784063587982|",
+      "isbn": "9784063587982",
+      "series": "Ajin",
+      "title": "亜人 10 OAD",
+      "volume": 10,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000039998/jBn8jv5lG36JVr0IaLgZAPoeeqvAnAwIxyhMymIo.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000039998"
+    },
+    {
+      "id": "Ajin|JP|Tiểu thuyết|In|9784063932706|",
+      "isbn": "9784063932706",
+      "series": "Ajin",
+      "title": "小説 映画 亜人",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000225100/g61arG3w9okAVA6vWe21Mp1gHVN1xKVHxoZsLLDT.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000225100"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065102039|",
+      "isbn": "9784065102039",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 2 特装版",
+      "volume": 2,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000023100/PqGe85WukKoIBJrN3YpVxXFVOUJ80kZH3wk3umG6.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000023100"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065108949|",
+      "isbn": "9784065108949",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 3 特装版",
+      "volume": 3,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000053076/VFCXL1lolfNIuFhuGnTLrUhQQDIDeIaHiSww84yc.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000053076"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065117668|",
+      "isbn": "9784065117668",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 4 特装版",
+      "volume": 4,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000310503/qgKJ33WtjKKrFUG46KidS6DEWZ6MQOiUlLh9TzbC.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000310503"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065155981|",
+      "isbn": "9784065155981",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 5 特装版",
+      "volume": 5,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000321893/DzwgsVStfUfZWLEvbCD0xKOfm8MGT0T7MxxzGvmb.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000321893"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065179093|",
+      "isbn": "9784065179093",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 6 特装版",
+      "volume": 6,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000327203/oCcjuCF9QfFrWjQTz1GVWrKuTNoMdItDN2l5lJQ4.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000327203"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065202661|",
+      "isbn": "9784065202661",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 7 特装版",
+      "volume": 7,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000340923/Rq9eJSPLvS7sum7F72Do0M1e8Y96uwNJg7dY8oys.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000340923"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065216262|",
+      "isbn": "9784065216262",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 8 特装版",
+      "volume": 8,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000347192/eLsl2QRrA9yEGe5mwoiWuToXtb9Bm1304Smc0XMv.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000347192"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065240984|",
+      "isbn": "9784065240984",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 9 特装版",
+      "volume": 9,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000352539/8pk3msJjHnE0txmaRGRk2GZmqI1RLRgRVFl4OWWC.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000352539"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065296042|",
+      "isbn": "9784065296042",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 11 特装版",
+      "volume": 11,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000370196/qkNZiQMh5OC1UNjmgPQtQPuRFJiAjyX3NZGHWdbJ.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000370196"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065318294|",
+      "isbn": "9784065318294",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 12 特装版",
+      "volume": 12,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000376625/AomJH7eukPAld9vMD8KkyC0LeJRJI4mEaO2qEwZA.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000376625"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065347270|",
+      "isbn": "9784065347270",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 13 特装版",
+      "volume": 13,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000386000/te8R26Yf7aLnRZqOrupnMtveYAmxzokd98vlkXq4.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000386000"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065415207|",
+      "isbn": "9784065415207",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 15 特装版",
+      "volume": 15,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000420256/EP7CJOUh1sAl5QmwO8pV6OitxXbr3peRPiNylhrP.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000420256"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản đặc biệt|In|9784065431504|",
+      "isbn": "9784065431504",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 16 特装版",
+      "volume": 16,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000425341/toQr8DBNOmlpL8ec1T4OuMO38AnwVqGU3ZNMQQEr.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000425341"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Artbook|In|9784065438145|",
+      "isbn": "9784065438145",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ イラスト集",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000427473/n2zZYXP7wYBL1VG90k6qJTZgROX2w1Sf54Wpb7z2.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000427473"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Tiểu thuyết · Chuyện Chưa Kể|In|9784065411797|",
+      "isbn": "9784065411797",
+      "series": "Witch Hat Atelier",
+      "title": "小説 とんがり帽子のアトリエ スペシャルストーリーズ",
+      "volume": 1,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000419234/Q6SzAuFeMWPeeZ0lYRWbAtd0Hnc29O4KMgQAD6lo.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000419234"
+    },
+    {
+      "id": "Frieren|JP|Artbook|In|9784091990822|",
+      "isbn": "9784091990822",
+      "series": "Frieren",
+      "title": "葬送のフリーレン 画集 Vol.1",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990822.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091990822"
+    },
+    {
+      "id": "Frieren|JP|Guidebook|In|9784091990341|",
+      "isbn": "9784091990341",
+      "series": "Frieren",
+      "title": "TVアニメ『葬送のフリーレン』公式ガイドブック",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990341.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091990341"
+    },
+    {
+      "id": "Frieren|JP|Guidebook|In|9784091990884|",
+      "isbn": "9784091990884",
+      "series": "Frieren",
+      "title": "TVアニメ『葬送のフリーレン』副読本 1 フリーレン＆ヒンメルがわかる魔法",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990884.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091990884"
+    },
+    {
+      "id": "Frieren|JP|Guidebook|In|9784091990891|",
+      "isbn": "9784091990891",
+      "series": "Frieren",
+      "title": "TVアニメ『葬送のフリーレン』副読本 2 フェルン＆シュタルクがわかる魔法",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990891.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091990891"
+    },
+    {
+      "id": "Frieren|JP|Light novel|In|9784098532360|",
+      "isbn": "9784098532360",
+      "series": "Frieren",
+      "title": "小説 葬送のフリーレン ～前奏～",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784098532360.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784098532360"
+    },
+    {
+      "id": "Frieren|JP|Light novel|In|9784098543908|",
+      "isbn": "9784098543908",
+      "series": "Frieren",
+      "title": "小説 葬送のフリーレン 2 ～前奏～",
+      "volume": 2,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784098543908.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784098543908"
+    },
+    {
+      "id": "Frieren|JP|Guidebook|In|9784098531066|",
+      "isbn": "9784098531066",
+      "series": "Frieren",
+      "title": "葬送のフリーレン 公式ファンブック",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784098531066.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784098531066"
+    },
+    {
+      "id": "Frieren|JP|Guidebook|In|9784091990785|",
+      "isbn": "9784091990785",
+      "series": "Frieren",
+      "title": "TVアニメ『葬送のフリーレン』公式スターティングガイド",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990785.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091990785"
+    },
+    {
+      "id": "Frieren|JP|Light novel · Anime adaptation|In|9784092315020|",
+      "isbn": "9784092315020",
+      "series": "Frieren",
+      "title": "小説 アニメ 葬送のフリーレン 1",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092315020.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092315020"
+    },
+    {
+      "id": "Frieren|JP|Light novel · Anime adaptation|In|9784092315099|",
+      "isbn": "9784092315099",
+      "series": "Frieren",
+      "title": "小説 アニメ 葬送のフリーレン 2",
+      "volume": 2,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092315099.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092315099"
+    },
+    {
+      "id": "Frieren|JP|Light novel · Anime adaptation|In|9784092315150|",
+      "isbn": "9784092315150",
+      "series": "Frieren",
+      "title": "小説 アニメ 葬送のフリーレン 3",
+      "volume": 3,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092315150.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092315150"
+    },
+    {
+      "id": "Frieren|JP|Light novel · Anime adaptation|In|9784092315242|",
+      "isbn": "9784092315242",
+      "series": "Frieren",
+      "title": "小説 アニメ 葬送のフリーレン 4",
+      "volume": 4,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092315242.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092315242"
+    },
+    {
+      "id": "Frieren|JP|Light novel · Anime adaptation|In|9784092315303|",
+      "isbn": "9784092315303",
+      "series": "Frieren",
+      "title": "小説 アニメ 葬送のフリーレン 5",
+      "volume": 5,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092315303.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092315303"
+    },
+    {
+      "id": "Frieren|JP|Sách tô màu|In|9784091795052|",
+      "isbn": "9784091795052",
+      "series": "Frieren",
+      "title": "葬送のフリーレン ぬり絵BOOK",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091795052.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091795052"
+    },
+    {
+      "id": "20th Century Boys|JP|21st Century Boys · Kanzenban|In|9784091875440|",
+      "isbn": "9784091875440",
+      "series": "20th Century Boys",
+      "title": "21世紀少年 完全版",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091875440.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091875440"
+    },
+    {
+      "id": "20th Century Boys|JP|Ngoại truyện|In|9784091832450|",
+      "isbn": "9784091832450",
+      "series": "20th Century Boys",
+      "title": "20世紀少年 の脇役 ウジコウジオ作品集",
+      "volume": null,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091832450.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091832450"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Ares no Tenbin|In|9784092312333|",
+      "isbn": "9784092312333",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン アレスの天秤 １",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092312333.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092312333"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Ares no Tenbin|In|9784092312470|",
+      "isbn": "9784092312470",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン アレスの天秤 ２",
+      "volume": 2,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092312470.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092312470"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Ares no Tenbin|In|9784092312593|",
+      "isbn": "9784092312593",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン アレスの天秤 ３",
+      "volume": 3,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092312593.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092312593"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Ares no Tenbin|In|9784092312661|",
+      "isbn": "9784092312661",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン アレスの天秤 ４",
+      "volume": 4,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092312661.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092312661"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Orion no Kokuin|In|9784092312838|",
+      "isbn": "9784092312838",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン オリオンの刻印 １",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092312838.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092312838"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Orion no Kokuin|In|9784092312968|",
+      "isbn": "9784092312968",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン オリオンの刻印 ２",
+      "volume": 2,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092312968.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092312968"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Orion no Kokuin|In|9784092313057|",
+      "isbn": "9784092313057",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン オリオンの刻印 ３",
+      "volume": 3,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092313057.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092313057"
+    },
+    {
+      "id": "Inazuma Eleven|JP|Tiểu thuyết · Orion no Kokuin|In|9784092313132|",
+      "isbn": "9784092313132",
+      "series": "Inazuma Eleven",
+      "title": "小説 イナズマイレブン オリオンの刻印 ４",
+      "volume": 4,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784092313132.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784092313132"
+    },
+    {
+      "id": "Karakuri Circus|JP|Box set|In|9784091795007|",
+      "isbn": "9784091795007",
+      "series": "Karakuri Circus",
+      "title": "からくりサーカス 完全版 26 tập · Hộp NXB",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091795007.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091795007"
+    },
+    {
+      "id": "Ranma 1/2|JP|Fanbook|In|9784091795021|",
+      "isbn": "9784091795021",
+      "series": "Ranma 1/2",
+      "title": "らんま1/2 大歓喜",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091795021.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091795021"
+    },
+    {
+      "id": "Ranma 1/2|JP|Artbook|In|9784091990860|",
+      "isbn": "9784091990860",
+      "series": "Ranma 1/2",
+      "title": "らんま1/2 メモリアル・ブック",
+      "volume": 1,
+      "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990860.jpg",
+      "artSource": "https://shogakukan-comic.jp/book?isbn=9784091990860"
+    }
+  ]
+}
