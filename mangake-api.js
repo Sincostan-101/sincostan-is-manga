@@ -26,6 +26,17 @@ async function loadCatalog(){
    if(patch.profileNotes&&typeof patch.profileNotes==='object')profileNotes[patch.series]=patch.profileNotes;
    if(patch.evidence&&typeof patch.evidence==='object')evidence[patch.series]=patch.evidence;
   }
+  // Cover-only overlays retain catalogue IDs, prices and collection history.
+  for(const file of manifest.coverUpdates||[]){
+   const patch=await fetchJSON(file);
+   if(!Array.isArray(patch.covers)||patch.covers.some(r=>!r.id||!r.isbn||!/^https:\/\//.test(r.cover)||!/^https:\/\//.test(r.artSource)))throw Error('Invalid cover patch');
+   const byId=new Map(all.seed.filter(r=>r.market==='JP').map(r=>[r.id,r]));
+   for(const item of patch.covers){
+    const row=byId.get(item.id);
+    if(!row||String(row.isbn).replace(/-/g,'')!==String(item.isbn).replace(/-/g,'')||row.cover&&!row.noCover)continue;
+    row.cover=item.cover;row.artSource=item.artSource;row.noCover=false;row.noFallback=true;
+   }
+  }
   return {catalog:viewRows(all.seed),sales:viewRows(all.sales),images:all.images,mal:all.mal,profiles,profileNotes,evidence};
  })().catch(e=>{catalogPromise=null;throw e});
  return catalogPromise;

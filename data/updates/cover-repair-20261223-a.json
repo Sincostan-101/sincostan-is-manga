@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-23",
+  "covers": [
+    {
+      "id": "Attack on Titan|JP|Bản thường|In|9784063844696|",
+      "isbn": "9784063844696",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tập 4",
+      "volume": 4,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000017255/gg8VHDiOV7B9zRuLWrTNi83OwXrusiF3qHM5QfcA.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000017255"
+    },
+    {
+      "id": "Attack on Titan|JP|Bản thường|In|9784063846522|",
+      "isbn": "9784063846522",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tập 7",
+      "volume": 7,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000017435/jSCYTwj9RqRoxeaXAzbPW1aXcYITsX52i9I4xPhP.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000017435"
+    },
+    {
+      "id": "Attack on Titan|JP|Bản thường|In|9784063847123|",
+      "isbn": "9784063847123",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tập 8",
+      "volume": 8,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000017494/vTCObchO0FOhVDVhTgObSB5wR7LZQOC4F9LxIPRu.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000017494"
+    },
+    {
+      "id": "Attack on Titan|JP|Bản thường|In|9784063848397|",
+      "isbn": "9784063848397",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tập 10",
+      "volume": 10,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000017620/c5oFR1gUDu5CnrM4WUFiGcBGRWPnw5SFXGvZbUJG.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000017620"
+    },
+    {
+      "id": "Attack on Titan|JP|Bản thường|In|9784063949766|",
+      "isbn": "9784063949766",
+      "series": "Attack on Titan",
+      "title": "進撃の巨人 · Tập 12",
+      "volume": 12,
+      "cover": "https://dvs-cover.kodansha.co.jp/0000019058/GOzBoP9HFayVJnpdLzxoX9YUeDu5wrRW2v5PHCEh.jpg",
+      "artSource": "https://www.kodansha.co.jp/comic/products/0000019058"
+    },
+    {
+      "id": "Yotsuba|JP|Bản thường|In|9784048913522|",
+      "isbn": "9784048913522",
+      "series": "Yotsuba",
+      "title": "よつばと！ 12",
+      "volume": 12,
+      "cover": "https://cdn.kdkw.jp/cover_1000/311812/311812400000.webp",
+      "artSource": "https://www.kadokawa.co.jp/product/311812400000/"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784063886900|",
+      "isbn": "9784063886900",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 1",
+      "volume": 1,
+      "cover": "https://img.hanmoto.com/bd/img/9784063886900_600.jpg?lastupdated=2026-10-13T11%3A07%3A58%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784063886900"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065101384|",
+      "isbn": "9784065101384",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 2",
+      "volume": 2,
+      "cover": "https://img.hanmoto.com/bd/img/9784065101384_600.jpg?lastupdated=2026-10-13T11%3A06%3A52%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065101384"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065109304|",
+      "isbn": "9784065109304",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 3",
+      "volume": 3,
+      "cover": "https://img.hanmoto.com/bd/img/9784065109304_600.jpg?lastupdated=2026-10-13T11%3A06%3A46%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065109304"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065126813|",
+      "isbn": "9784065126813",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 4",
+      "volume": 4,
+      "cover": "https://img.hanmoto.com/bd/img/9784065126813_600.jpg?lastupdated=2026-10-06T11%3A17%3A11%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065126813"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065155974|",
+      "isbn": "9784065155974",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 5",
+      "volume": 5,
+      "cover": "https://img.hanmoto.com/bd/img/9784065155974_600.jpg?lastupdated=2026-10-13T11%3A06%3A14%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065155974"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065177785|",
+      "isbn": "9784065177785",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 6",
+      "volume": 6,
+      "cover": "https://img.hanmoto.com/bd/img/9784065177785_600.jpg?lastupdated=2026-09-29T11%3A21%3A31%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065177785"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065192665|",
+      "isbn": "9784065192665",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 7",
+      "volume": 7,
+      "cover": "https://img.hanmoto.com/bd/img/9784065192665_600.jpg?lastupdated=2026-10-13T11%3A06%3A32%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065192665"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065216255|",
+      "isbn": "9784065216255",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 8",
+      "volume": 8,
+      "cover": "https://img.hanmoto.com/bd/img/9784065216255_600.jpg?lastupdated=2026-09-24T11%3A11%3A07%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065216255"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065241004|",
+      "isbn": "9784065241004",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 9",
+      "volume": 9,
+      "cover": "https://img.hanmoto.com/bd/img/9784065241004_600.jpg?lastupdated=2026-10-01T11%3A17%3A02%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065241004"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065274125|",
+      "isbn": "9784065274125",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 10",
+      "volume": 10,
+      "cover": "https://img.hanmoto.com/bd/img/9784065274125_600.jpg?lastupdated=2026-10-01T11%3A16%3A06%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065274125"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065296059|",
+      "isbn": "9784065296059",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 11",
+      "volume": 11,
+      "cover": "https://img.hanmoto.com/bd/img/9784065296059_600.jpg?lastupdated=2026-09-24T11%3A10%3A53%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065296059"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065319697|",
+      "isbn": "9784065319697",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 12",
+      "volume": 12,
+      "cover": "https://img.hanmoto.com/bd/img/9784065319697_600.jpg?lastupdated=2026-09-24T11%3A10%3A27%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065319697"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065346525|",
+      "isbn": "9784065346525",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 13",
+      "volume": 13,
+      "cover": "https://img.hanmoto.com/bd/img/9784065346525_600.jpg?lastupdated=2026-10-07T11%3A15%3A33%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065346525"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065391822|",
+      "isbn": "9784065391822",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 14",
+      "volume": 14,
+      "cover": "https://img.hanmoto.com/bd/img/9784065391822_600.jpg?lastupdated=2026-09-24T11%3A09%3A01%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065391822"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065415191|",
+      "isbn": "9784065415191",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 15",
+      "volume": 15,
+      "cover": "https://img.hanmoto.com/bd/img/9784065415191_600.jpg?lastupdated=2026-09-28T11%3A16%3A22%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065415191"
+    },
+    {
+      "id": "Witch Hat Atelier|JP|Bản thường|In|9784065431528|",
+      "isbn": "9784065431528",
+      "series": "Witch Hat Atelier",
+      "title": "とんがり帽子のアトリエ 16",
+      "volume": 16,
+      "cover": "https://img.hanmoto.com/bd/img/9784065431528_600.jpg?lastupdated=2026-10-09T11%3A15%3A13%2B09%3A00",
+      "artSource": "https://www.hanmoto.com/bd/isbn/9784065431528"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757519633|",
+      "isbn": "9784757519633",
+      "series": "Black Butler",
+      "title": "黒執事 1",
+      "volume": 1,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_01.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757520639|",
+      "isbn": "9784757520639",
+      "series": "Black Butler",
+      "title": "黒執事 2",
+      "volume": 2,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_02.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757521926|",
+      "isbn": "9784757521926",
+      "series": "Black Butler",
+      "title": "黒執事 3",
+      "volume": 3,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_03.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757522916|",
+      "isbn": "9784757522916",
+      "series": "Black Butler",
+      "title": "黒執事 4",
+      "volume": 4,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_04.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757523784|",
+      "isbn": "9784757523784",
+      "series": "Black Butler",
+      "title": "黒執事 5",
+      "volume": 5,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_05.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757524859|",
+      "isbn": "9784757524859",
+      "series": "Black Butler",
+      "title": "黒執事 6",
+      "volume": 6,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_06.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757526013|",
+      "isbn": "9784757526013",
+      "series": "Black Butler",
+      "title": "黒執事 7",
+      "volume": 7,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_07.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757527362|",
+      "isbn": "9784757527362",
+      "series": "Black Butler",
+      "title": "黒執事 8",
+      "volume": 8,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_08.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757528918|",
+      "isbn": "9784757528918",
+      "series": "Black Butler",
+      "title": "黒執事 9",
+      "volume": 9,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_09.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757530126|",
+      "isbn": "9784757530126",
+      "series": "Black Butler",
+      "title": "黒執事 10",
+      "volume": 10,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_10.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757531512|",
+      "isbn": "9784757531512",
+      "series": "Black Butler",
+      "title": "黒執事 11",
+      "volume": 11,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_11.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757533073|",
+      "isbn": "9784757533073",
+      "series": "Black Butler",
+      "title": "黒執事 12",
+      "volume": 12,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_12.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757534605|",
+      "isbn": "9784757534605",
+      "series": "Black Butler",
+      "title": "黒執事 13",
+      "volume": 13,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_13.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757536111|",
+      "isbn": "9784757536111",
+      "series": "Black Butler",
+      "title": "黒執事 14",
+      "volume": 14,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_14.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757537668|",
+      "isbn": "9784757537668",
+      "series": "Black Butler",
+      "title": "黒執事 15",
+      "volume": 15,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_15.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757539280|",
+      "isbn": "9784757539280",
+      "series": "Black Butler",
+      "title": "黒執事 16",
+      "volume": 16,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_16.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757540538|",
+      "isbn": "9784757540538",
+      "series": "Black Butler",
+      "title": "黒執事 17",
+      "volume": 17,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_17.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757541993|",
+      "isbn": "9784757541993",
+      "series": "Black Butler",
+      "title": "黒執事 18",
+      "volume": 18,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_18.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757543447|",
+      "isbn": "9784757543447",
+      "series": "Black Butler",
+      "title": "黒執事 19",
+      "volume": 19,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_19.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757545236|",
+      "isbn": "9784757545236",
+      "series": "Black Butler",
+      "title": "黒執事 20",
+      "volume": 20,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_20.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757546561|",
+      "isbn": "9784757546561",
+      "series": "Black Butler",
+      "title": "黒執事 21",
+      "volume": 21,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_21.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757547896|",
+      "isbn": "9784757547896",
+      "series": "Black Butler",
+      "title": "黒執事 22",
+      "volume": 22,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_22.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757549975|",
+      "isbn": "9784757549975",
+      "series": "Black Butler",
+      "title": "黒執事 23",
+      "volume": 23,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_23.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757552074|",
+      "isbn": "9784757552074",
+      "series": "Black Butler",
+      "title": "黒執事 24",
+      "volume": 24,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_24.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757553590|",
+      "isbn": "9784757553590",
+      "series": "Black Butler",
+      "title": "黒執事 25",
+      "volume": 25,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_25.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757555709|",
+      "isbn": "9784757555709",
+      "series": "Black Butler",
+      "title": "黒執事 26",
+      "volume": 26,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_26.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757557956|",
+      "isbn": "9784757557956",
+      "series": "Black Butler",
+      "title": "黒執事 27",
+      "volume": 27,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_27.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757560314|",
+      "isbn": "9784757560314",
+      "series": "Black Butler",
+      "title": "黒執事 28",
+      "volume": 28,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_28.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757564510|",
+      "isbn": "9784757564510",
+      "series": "Black Butler",
+      "title": "黒執事 29",
+      "volume": 29,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_29.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757569164|",
+      "isbn": "9784757569164",
+      "series": "Black Butler",
+      "title": "黒執事 30",
+      "volume": 30,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_30.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757574427|",
+      "isbn": "9784757574427",
+      "series": "Black Butler",
+      "title": "黒執事 31",
+      "volume": 31,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_31.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757580466|",
+      "isbn": "9784757580466",
+      "series": "Black Butler",
+      "title": "黒執事 32",
+      "volume": 32,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_32.jpg?new220727",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757586994|",
+      "isbn": "9784757586994",
+      "series": "Black Butler",
+      "title": "黒執事 33",
+      "volume": 33,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_33.jpg?new220727",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784757591653|",
+      "isbn": "9784757591653",
+      "series": "Black Butler",
+      "title": "黒執事 34",
+      "volume": 34,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_34.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784301001973|",
+      "isbn": "9784301001973",
+      "series": "Black Butler",
+      "title": "黒執事 35",
+      "volume": 35,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_35.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Black Butler|JP|Bản thường|In|9784301007807|",
+      "isbn": "9784301007807",
+      "series": "Black Butler",
+      "title": "黒執事 36",
+      "volume": 36,
+      "cover": "https://magazine.jp.square-enix.com/gfantasy/images/comics/kuroshitsuji_36.jpg",
+      "artSource": "https://magazine.jp.square-enix.com/gfantasy/story/kuroshitsuji/"
+    },
+    {
+      "id": "Yotsuba|JP|Bản thường|In|9784840237024|",
+      "isbn": "9784840237024",
+      "series": "Yotsuba",
+      "title": "よつばと！ 6",
+      "volume": 6,
+      "cover": "https://image.yodobashi.com/product/100/000/009/000/472/134/100000009000472134_10203.jpg",
+      "artSource": "https://www.yodobashi.com/product/100000009000472134/"
+    },
+    {
+      "id": "Yotsuba|JP|Bản thường|In|9784840240536|",
+      "isbn": "9784840240536",
+      "series": "Yotsuba",
+      "title": "よつばと！ 7",
+      "volume": 7,
+      "cover": "https://tshop.r10s.jp/book/cabinet/8402/84024053.jpg?downsize=600:*",
+      "artSource": "https://books.rakuten.co.jp/rb/4492534/"
+    }
+  ]
+}
