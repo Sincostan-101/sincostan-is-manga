@@ -95,7 +95,8 @@
     "data/updates/kagurabachi-cover-audit-20261224.json",
     "data/updates/one-piece-cover-audit-20261224.json",
     "data/updates/shangri-la-cover-audit-20261224.json",
-    "data/updates/black-clover-cover-audit-20261224.json"
+    "data/updates/black-clover-cover-audit-20261224.json",
+    "data/updates/frieren-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -147,6 +148,7 @@
     "data/updates/cover-repair-20261224-kagurabachi.json",
     "data/updates/cover-repair-20261224-one-piece.json",
     "data/updates/cover-repair-20261224-shangri-la.json",
-    "data/updates/cover-repair-20261224-black-clover.json"
+    "data/updates/cover-repair-20261224-black-clover.json",
+    "data/updates/cover-repair-20261224-frieren.json"
   ]
 }
