@@ -8,15 +8,15 @@ const db=window.supabase.createClient(config.url,config.key,{auth:{autoRefreshTo
 let session=null, catalogPromise=null, lastUser=null, claimChecked=false;
 const checked=async p=>{const r=await p;if(r.error)throw new Error(r.error.message);return r.data;};
 const fetchJSON=async file=>{const r=await fetch(new URL(file,baseURL),{cache:'no-cache'});if(!r.ok)throw new Error('Cannot load '+file);const buf=new Uint8Array(await r.arrayBuffer());if(buf[0]===31&&buf[1]===139){return JSON.parse(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text());}return JSON.parse(new TextDecoder().decode(buf));};
+const fetchJSONBatch=async files=>{const results=new Array(files.length);let next=0;await Promise.all(Array.from({length:Math.min(6,files.length)},async()=>{while(next<files.length){const index=next++;results[index]=await fetchJSON(files[index]);}}));return results;};
 const viewRows=rows=>rows.filter(r=>r.market==='JP').map(r=>typeof r.price==='number'?{...r,price:Number.isFinite(r.price)&&/^(JPY|USD|GBP|VND|CAD|AUD|NZD|EUR)$/.test(String(r.currency||r.priceCurrency||'').toUpperCase())?r.price+' '+String(r.currency||r.priceCurrency||'').toUpperCase():''}:r);
 async function loadCatalog(){
  if(catalogPromise)return catalogPromise;
  catalogPromise=(async()=>{
   const manifest=await fetchJSON('data/manifest.json');
-  const all=await fetchJSON(manifest.base);const profiles={},profileNotes={},evidence={};
+  const [all,patches,coverPatches]=await Promise.all([fetchJSON(manifest.base),fetchJSONBatch(manifest.updates||[]),fetchJSONBatch(manifest.coverUpdates||[])]);const profiles={},profileNotes={},evidence={};
   if(!Array.isArray(all.seed)||!Array.isArray(all.sales)||!all.images||!all.mal)throw Error('Invalid base catalog');
-  for(const file of manifest.updates||[]){
-   const patch=await fetchJSON(file);
+  for(const patch of patches){
    if(!patch.series||!Array.isArray(patch.rows)||!Array.isArray(patch.sales)||patch.rows.some(r=>r.series!==patch.series||r.market!=='JP')||patch.sales.some(r=>r.series!==patch.series||r.market!=='JP'))throw Error('Invalid title patch');
    all.seed=all.seed.filter(x=>!(x.series===patch.series&&x.market==='JP')).concat(patch.rows);
    all.sales=all.sales.filter(x=>!(x.series===patch.series&&x.market==='JP')).concat(patch.sales);
@@ -27,8 +27,7 @@ async function loadCatalog(){
    if(patch.evidence&&typeof patch.evidence==='object')evidence[patch.series]=patch.evidence;
   }
   // Cover-only overlays retain catalogue IDs, prices and collection history.
-  for(const file of manifest.coverUpdates||[]){
-   const patch=await fetchJSON(file);
+  for(const patch of coverPatches){
    if(!Array.isArray(patch.covers)||patch.covers.some(r=>!r.id||!(r.isbn||(r.expectedTitle&&r.expectedKind&&r.expectedUrl))||!/^https:\/\//.test(r.cover)||!/^https:\/\//.test(r.artSource)))throw Error('Invalid cover patch');
    const byId=new Map(all.seed.filter(r=>r.market==='JP').map(r=>[r.id,r]));
    for(const item of patch.covers){
