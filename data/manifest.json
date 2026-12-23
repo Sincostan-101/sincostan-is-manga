@@ -36,7 +36,8 @@
     "data/updates/asobi-asobase-20261223.json",
     "data/updates/shachisaretai-20261223.json",
     "data/updates/isekai-meikyuu-de-harem-wo-20261223.json",
-    "data/updates/monogatari-discs-20261223.json"
+    "data/updates/monogatari-discs-20261223.json",
+    "data/updates/index-20261223.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
