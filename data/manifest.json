@@ -56,7 +56,8 @@
     "data/updates/redo-of-healer-20261223.json",
     "data/updates/ajin-audit-20261223.json",
     "data/updates/mato-seihei-cover-audit-20261223.json",
-    "data/updates/liar-game-cover-audit-20261223.json"
+    "data/updates/liar-game-cover-audit-20261223.json",
+    "data/updates/gokusen-cover-audit-20261223.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -70,6 +71,7 @@
     "data/updates/cover-repair-20261223-e.json",
     "data/updates/cover-repair-20261223-ajin.json",
     "data/updates/cover-repair-20261223-mato.json",
-    "data/updates/cover-repair-20261223-liar.json"
+    "data/updates/cover-repair-20261223-liar.json",
+    "data/updates/cover-repair-20261223-gokusen.json"
   ]
 }
