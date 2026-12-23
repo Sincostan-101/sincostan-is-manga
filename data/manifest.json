@@ -86,7 +86,8 @@
     "data/updates/blue-lock-cover-audit-20261224.json",
     "data/updates/uchuu-kyoudai-cover-audit-20261224.json",
     "data/updates/mob-psycho-cover-audit-20261224.json",
-    "data/updates/captain-tsubasa-cover-audit-20261224.json"
+    "data/updates/captain-tsubasa-cover-audit-20261224.json",
+    "data/updates/fate-zero-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -129,6 +130,7 @@
     "data/updates/cover-repair-20261224-blue-lock.json",
     "data/updates/cover-repair-20261224-uchuu-kyoudai.json",
     "data/updates/cover-repair-20261224-mob-psycho.json",
-    "data/updates/cover-repair-20261224-captain-tsubasa.json"
+    "data/updates/cover-repair-20261224-captain-tsubasa.json",
+    "data/updates/cover-repair-20261224-fate-zero.json"
   ]
 }
