@@ -60,7 +60,8 @@
     "data/updates/gokusen-cover-audit-20261223.json",
     "data/updates/skip-loafer-cover-audit-20261223.json",
     "data/updates/gachiakuta-cover-audit-20261223.json",
-    "data/updates/karakuri-circus-cover-audit-20261223.json"
+    "data/updates/karakuri-circus-cover-audit-20261223.json",
+    "data/updates/nana-cover-audit-20261223.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -78,6 +79,7 @@
     "data/updates/cover-repair-20261223-gokusen.json",
     "data/updates/cover-repair-20261223-skip-loafer.json",
     "data/updates/cover-repair-20261223-gachiakuta.json",
-    "data/updates/cover-repair-20261223-karakuri.json"
+    "data/updates/cover-repair-20261223-karakuri.json",
+    "data/updates/cover-repair-20261223-nana.json"
   ]
 }
