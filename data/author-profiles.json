@@ -4717,6 +4717,996 @@
           "url": null
         }
       ]
+    },
+    "kumo-kagyu": {
+      "name": "Kumo Kagyu",
+      "jp": "蝸牛くも",
+      "bio": "Nhà văn light novel Nhật Bản. Viết Goblin Slayer, được GA Bunko phát hành từ năm 2016, và Blade & Bastard thuộc DRECOM Media.",
+      "sources": [
+        {
+          "label": "GA Bunko",
+          "url": "https://ga.sbcr.jp/product/9784797386158/"
+        },
+        {
+          "label": "DRECOM",
+          "url": "https://drecom-media.jp/drecomics/product/41"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "ブレイド＆バスタード",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://drecom-media.jp/drecomics/product/41"
+        }
+      ]
+    },
+    "noboru-kannatsuki": {
+      "name": "Noboru Kannatsuki",
+      "jp": "神奈月昇",
+      "bio": "Họa sĩ minh họa nguyên tác Goblin Slayer và thiết kế nhân vật gốc cho manga chuyển thể.",
+      "sources": [
+        {
+          "label": "GA Bunko",
+          "url": "https://ga.sbcr.jp/product/9784797386158/"
+        },
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/goblin_slayer/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "kosuke-kurose": {
+      "name": "Kōsuke Kurose",
+      "jp": "黒瀬浩介",
+      "bio": "Mangaka thực hiện bản manga chính Goblin Slayer của Square Enix, dựa trên nguyên tác Kumo Kagyu và thiết kế nhân vật của Noboru Kannatsuki.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/goblin_slayer/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "motoro-mase": {
+      "name": "Motoro Mase",
+      "jp": "間瀬元朗",
+      "bio": "Mangaka Nhật Bản sáng tác Ikigami và Demokratia, hai manga về xã hội và các vấn đề đạo đức do Shogakukan phát hành.",
+      "sources": [
+        {
+          "label": "Shogakukan — Ikigami",
+          "url": "https://e-comi.shogakukan.co.jp/books/091532810000d0000000"
+        },
+        {
+          "label": "Shogakukan — Demokratia",
+          "url": "https://e-comi.shogakukan.co.jp/books/091857060000d0000000?rcmd=a3"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ikigami",
+          "series": "Ikigami",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "デモクラティア",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://e-comi.shogakukan.co.jp/books/091857060000d0000000?rcmd=a3"
+        }
+      ]
+    },
+    "mohiro-kitoh": {
+      "name": "Mohiro Kitoh",
+      "jp": "鬼頭莫宏",
+      "bio": "Mangaka sáng tác Narutaru, có tập đầu xuất bản năm 1998, và Bokurano: Ours, một manga khoa học viễn tưởng đăng trên Monthly Ikki.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/books/091885020000d0000000"
+        },
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000030101"
+        }
+      ],
+      "works": [
+        {
+          "title": "Bokurano",
+          "series": "Bokurano",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "なるたる",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000030101"
+        }
+      ]
+    },
+    "mami-tsumura": {
+      "name": "Mami Tsumura",
+      "jp": "津村マミ",
+      "bio": "Mangaka xuất thân tỉnh Saitama, tác giả Kotaro Lives Alone. Shogakukan còn ghi nhận các tác phẩm Konbini no Shimizu và các truyện ngắn khác.",
+      "sources": [
+        {
+          "label": "Shogakukan — hồ sơ",
+          "url": "https://bigcomicbros.net/author/6705/"
+        },
+        {
+          "label": "Shogakukan — danh mục",
+          "url": "https://shogakukan-comic.jp/author?cd=10144"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kotaro Lives Alone",
+          "series": "Kotaro Lives Alone",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "コンビニの清水",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shogakukan-comic.jp/author?cd=10144"
+        }
+      ]
+    },
+    "yoshichi-shimada": {
+      "name": "Yoshichi Shimada",
+      "jp": "島田洋七",
+      "bio": "Nghệ sĩ hài manzai Nhật Bản, nổi tiếng với nhóm B&B từ thập niên 1980. Tác phẩm hồi ký về thời thơ ấu sống với bà ở Saga được chuyển thể thành manga và phim.",
+      "sources": [
+        {
+          "label": "Trang chính thức",
+          "url": "https://shimada-yoshichi.com/profile"
+        },
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007615433"
+        }
+      ],
+      "works": [
+        {
+          "title": "Người Bà Tài Giỏi Vùng Saga",
+          "series": "Người Bà Tài Giỏi Vùng Saga",
+          "role": "Nguyên tác hồi ký",
+          "url": null
+        }
+      ]
+    },
+    "saburo-ishikawa": {
+      "name": "Saburo Ishikawa",
+      "jp": "石川サブロウ",
+      "bio": "Mangaka chuyển thể hồi ký Saga no Gabai Bāchan trên Business Jump từ 2005. Shogakukan ghi nhận các tác phẩm khác gồm Haha no Kōya và Fighter Densetsu Kin to Gin.",
+      "sources": [
+        {
+          "label": "Pokeman — hồ sơ",
+          "url": "https://pokeman.co.jp/member_profile.html?id=3"
+        },
+        {
+          "label": "Shogakukan — danh mục",
+          "url": "https://shogakukan-comic.jp/author?cd=537"
+        }
+      ],
+      "works": [
+        {
+          "title": "Người Bà Tài Giỏi Vùng Saga",
+          "series": "Người Bà Tài Giỏi Vùng Saga",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "母の曠野",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shogakukan-comic.jp/author?cd=537"
+        },
+        {
+          "title": "ファイター伝説 金と銀",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shogakukan-comic.jp/author?cd=537"
+        }
+      ]
+    },
+    "toufu": {
+      "name": "toufu",
+      "jp": "toufu",
+      "bio": "Mangaka của loạt Level 1 Demon Lord and One Room Hero, được Houbunsha phát hành và chuyển thể anime năm 2023. Tên tác giả công khai được ghi là toufu.",
+      "sources": [
+        {
+          "label": "Houbunsha",
+          "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A3%25CC%25A3%25F6%25A3%25B1%25CB%25E2%25B2%25A6%25A4%25C8%25A5%25EF%25A5%25F3%25A5%25EB%25A1%25BC%25A5%25E0%25CD%25A6%25BC%25D4"
+        }
+      ],
+      "works": [
+        {
+          "title": "Lv1 Maou to One Room Yuusha",
+          "series": "Lv1 Maou to One Room Yuusha",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "hayao-miyazaki": {
+      "name": "Hayao Miyazaki",
+      "jp": "宮﨑駿",
+      "bio": "Đạo diễn hoạt hình sinh năm 1941 tại Tokyo, học kinh tế chính trị ở Gakushuin rồi làm việc tại Toei Dōga. Đạo diễn Totoro (1988), Nausicaä, Spirited Away và nhiều phim Ghibli. Ông còn sáng tác sách và manga, gồm Shuna’s Journey.",
+      "sources": [
+        {
+          "label": "Tokuma Shoten — hồ sơ",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        },
+        {
+          "label": "Studio Ghibli",
+          "url": "https://www.ghibli.jp/works/totoro/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Totoro",
+          "series": "Totoro",
+          "role": "Nguyên tác, đạo diễn",
+          "url": null
+        },
+        {
+          "title": "シュナの旅",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        },
+        {
+          "title": "出発点",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        },
+        {
+          "title": "虫眼とアニ眼",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        },
+        {
+          "title": "折り返し点",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        },
+        {
+          "title": "トトロの住む家 増補改訂版",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        },
+        {
+          "title": "本へのとびら",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/author/a237868.html"
+        }
+      ]
+    },
+    "eriko-ono": {
+      "name": "Eriko Ono",
+      "jp": "おのえりこ",
+      "bio": "Mangaka sáng tác loạt Miiko cho tạp chí Ciao. Hồ sơ chính thức của Shogakukan ghi nhận cả Kocchi Muite! Miiko và Miiko desu!.",
+      "sources": [
+        {
+          "label": "Ciao — hồ sơ",
+          "url": "https://ciao.shogakukan.co.jp/author/1437/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nhóc Miko",
+          "series": "Nhóc Miko",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "flipflops": {
+      "name": "FLIPFLOPs",
+      "jp": "FLIPFLOPs",
+      "bio": "Nhóm sáng tác gồm Shū Miyama (Ginko, nguyên tác và kịch bản) và Yuki Takahata (họa sĩ, thiết kế nhân vật). Các tác phẩm tiêu biểu gồm Darwin’s Game và Nekogami Yaoyorozu.",
+      "sources": [
+        {
+          "label": "Trang chính thức",
+          "url": "https://blog.flipflops.jp/profile"
+        },
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/comics/4253233651"
+        }
+      ],
+      "works": [
+        {
+          "title": "Trò Chơi Tiến Hoá",
+          "series": "Trò Chơi Tiến Hoá",
+          "role": "Nhóm sáng tác",
+          "url": null
+        },
+        {
+          "title": "猫神やおよろず",
+          "series": null,
+          "role": "Nhóm sáng tác",
+          "url": "https://www.akitashoten.co.jp/comics/4253233651"
+        }
+      ]
+    },
+    "shu-miyama": {
+      "name": "Shū Miyama",
+      "jp": "深山秀（ぎんこ）",
+      "bio": "Thành viên nhóm FLIPFLOPs, được công bố với vai trò nguyên tác, kịch bản. Cũng viết tiểu thuyết và thiết kế trò chơi.",
+      "sources": [
+        {
+          "label": "FLIPFLOPs",
+          "url": "https://blog.flipflops.jp/profile"
+        }
+      ],
+      "works": [
+        {
+          "title": "Trò Chơi Tiến Hoá",
+          "series": "Trò Chơi Tiến Hoá",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "猫神やおよろず",
+          "series": null,
+          "role": "Nguyên tác cùng FLIPFLOPs",
+          "url": "https://www.akitashoten.co.jp/comics/4253233651"
+        }
+      ]
+    },
+    "yuki-takahata": {
+      "name": "Yuki Takahata",
+      "jp": "高畑ゆき",
+      "bio": "Thành viên nhóm FLIPFLOPs, đảm nhiệm minh họa manga và thiết kế nhân vật, trong đó có Darwin’s Game.",
+      "sources": [
+        {
+          "label": "FLIPFLOPs",
+          "url": "https://blog.flipflops.jp/profile"
+        }
+      ],
+      "works": [
+        {
+          "title": "Trò Chơi Tiến Hoá",
+          "series": "Trò Chơi Tiến Hoá",
+          "role": "Họa sĩ",
+          "url": null
+        },
+        {
+          "title": "猫神やおよろず",
+          "series": null,
+          "role": "Họa sĩ cùng FLIPFLOPs",
+          "url": "https://www.akitashoten.co.jp/comics/4253233651"
+        }
+      ]
+    },
+    "kyoko-hikawa": {
+      "name": "Kyoko Hikawa",
+      "jp": "ひかわきょうこ",
+      "bio": "Mangaka Nhật Bản, tác giả From Far Away (Kanata Kara) và Otogi Moyou Ayanishiki, được Hakusensha xuất bản thuộc dòng shōjo.",
+      "sources": [
+        {
+          "label": "Hakusensha — Kanata Kara",
+          "url": "https://www.hakusensha.co.jp/comicslist/42543/"
+        },
+        {
+          "label": "Hakusensha — Otogi Moyou",
+          "url": "https://www.hakusensha.co.jp/comicslist/41402/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Vùng Đất Xa Xăm",
+          "series": "Vùng Đất Xa Xăm",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "お伽もよう綾にしき",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.hakusensha.co.jp/comicslist/41402/"
+        }
+      ]
+    },
+    "ao-jumonji": {
+      "name": "Ao Jūmonji",
+      "jp": "十文字青",
+      "bio": "Nhà văn light novel Nhật Bản, tác giả Grimgar of Fantasy and Ash, do Overlap Bunko phát hành và được chuyển thể manga trên Gangan Joker từ tháng 4/2015.",
+      "sources": [
+        {
+          "label": "Overlap Bunko",
+          "url": "https://www.over-lap.co.jp/bunko/jumonjiao/"
+        },
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/joker/series/grimgar/index.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Grimgar",
+          "series": "Grimgar",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "eiri-shirai": {
+      "name": "Eiri Shirai",
+      "jp": "白井鋭利",
+      "bio": "Họa sĩ minh họa Grimgar of Fantasy and Ash, kiêm thiết kế nhân vật gốc được ghi nhận trong manga chuyển thể.",
+      "sources": [
+        {
+          "label": "Overlap Bunko",
+          "url": "https://www.over-lap.co.jp/bunko/jumonjiao/"
+        },
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/joker/series/grimgar/index.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Grimgar",
+          "series": "Grimgar",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "mutsumi-okubashi": {
+      "name": "Mutsumi Okubashi",
+      "jp": "奥橋睦",
+      "bio": "Mangaka thực hiện bản chuyển thể Grimgar of Fantasy and Ash của Square Enix trên Gangan Joker từ năm 2015.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/joker/series/grimgar/index.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Grimgar",
+          "series": "Grimgar",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "brownie": {
+      "name": "Brownie (Bu Lang Ni)",
+      "jp": "布朗尼",
+      "bio": "Họa sĩ thuộc studio truyện tranh Trung Quốc Muxing She (幕星社), tác giả Nam Hào Thượng Phong. Bản Nhật được KADOKAWA xuất bản từ tháng 4/2023.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322207000119/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nam Hào Thượng Phong",
+          "series": "Nam Hào Thượng Phong",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "dai-kushiyama": {
+      "name": "Dai Kushiyama",
+      "jp": "串山大",
+      "bio": "Dịch giả bản Nhật Nam Hào Thượng Phong, được KADOKAWA ghi nhận bên cạnh tác giả Brownie.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322207000119/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nam Hào Thượng Phong",
+          "series": "Nam Hào Thượng Phong",
+          "role": "Dịch giả bản Nhật",
+          "url": null
+        }
+      ]
+    },
+    "takeru-hokazono": {
+      "name": "Takeru Hokazono",
+      "jp": "外薗健",
+      "bio": "Mangaka Nhật Bản sáng tác Kagurabachi, manga hành động kỳ ảo của Shueisha đăng trên Weekly Shōnen Jump.",
+      "sources": [
+        {
+          "label": "Weekly Shōnen Jump",
+          "url": "https://www.shonenjump.com/j/rensai/kagurabachi.html"
+        },
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-884740-5"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kagurabachi",
+          "series": "Kagurabachi",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "yuto-sano": {
+      "name": "Yuto Sano",
+      "jp": "佐乃夕斗",
+      "bio": "Mangaka Nhật Bản, tác giả Gokurakugai, manga kỳ ảo hành động được Shueisha phát hành trên Jump SQ.",
+      "sources": [
+        {
+          "label": "Jump SQ",
+          "url": "https://jumpsq-sp.shueisha.co.jp/rensai/gokurakugai/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gokurakugai",
+          "series": "Gokurakugai",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "yukito-ayatsuji": {
+      "name": "Yukito Ayatsuji",
+      "jp": "綾辻行人",
+      "bio": "Nhà văn trinh thám Nhật Bản ra mắt năm 1987 với The Decagon House Murders, một trong những người mở đầu làn sóng trinh thám Shin-honkaku. Tác giả Another và loạt tiểu thuyết Mansion.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/topics/4861"
+        }
+      ],
+      "works": [
+        {
+          "title": "Another",
+          "series": "Another",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        },
+        {
+          "title": "十角館の殺人",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        },
+        {
+          "title": "水車館の殺人",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        },
+        {
+          "title": "びっくり館の殺人",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        },
+        {
+          "title": "緋色の囁き",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        },
+        {
+          "title": "霧越邸殺人事件",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        },
+        {
+          "title": "殺人鬼",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html"
+        }
+      ]
+    },
+    "hiro-kiyohara": {
+      "name": "Hiro Kiyohara",
+      "jp": "清原紘",
+      "bio": "Mangaka và họa sĩ minh họa, chuyển thể Another và The Decagon House Murders từ các tác phẩm của Yukito Ayatsuji.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/201177000204/"
+        },
+        {
+          "label": "Kodansha",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000325725"
+        }
+      ],
+      "works": [
+        {
+          "title": "Another",
+          "series": "Another",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "十角館の殺人",
+          "series": null,
+          "role": "Họa sĩ manga",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000325725"
+        }
+      ]
+    },
+    "waka-hirako": {
+      "name": "Waka Hirako",
+      "jp": "平庫ワカ",
+      "bio": "Mangaka ra mắt với My Broken Mariko. Sau đó KADOKAWA phát hành tuyển tập truyện đầu tay Tenrai-sama to Ningen no Heso, chứa tác phẩm đoạt giải MF Comic.",
+      "sources": [
+        {
+          "label": "KADOKAWA — Mariko",
+          "url": "https://www.kadokawa.co.jp/product/321908000317/"
+        },
+        {
+          "label": "KADOKAWA — tuyển tập",
+          "url": "https://www.kadokawa.co.jp/product/322011000177/"
+        }
+      ],
+      "works": [
+        {
+          "title": "My Broken Mariko",
+          "series": "My Broken Mariko",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "天雷様と人間のへそ―平庫ワカ初期作品集―",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/322011000177/"
+        }
+      ]
+    },
+    "john-tarachine": {
+      "name": "John Tarachine",
+      "jp": "たらちねジョン",
+      "bio": "Mangaka sáng tác Good Night, I Love You, phát hành tập đầu năm 2015, và Umi ga Hashiru End Roll, câu chuyện về người phụ nữ 65 tuổi bắt đầu làm phim.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/comics/4253265219"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321506000100/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Khúc Danh Đề Biển Cả",
+          "series": "Khúc Danh Đề Biển Cả",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "グッドナイト、アイラブユー",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/321506000100/"
+        }
+      ]
+    },
+    "yugo-kobayashi": {
+      "name": "Yugo Kobayashi",
+      "jp": "小林有吾",
+      "bio": "Mangaka sáng tác Ao Ashi, tác phẩm về bóng đá đào tạo trẻ Nhật Bản. Ông cũng viết manga Fermat’s Cuisine, kết nối toán học và ẩm thực.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09860244"
+        },
+        {
+          "label": "Kodansha",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000323095"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ao Ashi",
+          "series": "Ao Ashi",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "フェルマーの料理",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000323095"
+        }
+      ]
+    },
+    "naohiko-ueno": {
+      "name": "Naohiko Ueno",
+      "jp": "上野直彦",
+      "bio": "Cộng tác viên nghiên cứu và ý tưởng nguyên tác cho Ao Ashi. Shogakukan xác nhận vai trò 取材・原案協力, phân biệt với tác giả manga Yugo Kobayashi.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09860244"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ao Ashi",
+          "series": "Ao Ashi",
+          "role": "Nghiên cứu, hỗ trợ nguyên án",
+          "url": null
+        }
+      ]
+    },
+    "yasuhisa-kubo": {
+      "name": "Yasuhisa Kubo",
+      "jp": "久保保久",
+      "bio": "Mangaka Nhật Bản, tác giả You’re Being Summoned, Azazel-san, manga hài siêu nhiên của Kodansha, phát hành tập đầu tháng 4/2008.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000038615"
+        }
+      ],
+      "works": [
+        {
+          "title": "Yondemasu yo, Azazel-san",
+          "series": "Yondemasu yo, Azazel-san",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "rin-suzukawa": {
+      "name": "Rin Suzukawa",
+      "jp": "涼川りん",
+      "bio": "Mangaka sáng tác Asobi Asobase, manga hài được Hakusensha xuất bản tập đầu năm 2016, và Outsider Paradise thuộc Futabasha.",
+      "sources": [
+        {
+          "label": "Hakusensha",
+          "url": "https://www.hakusensha.co.jp/comicslist/42923/"
+        },
+        {
+          "label": "Futabasha",
+          "url": "https://www.futabasha.co.jp/book/97845758591190000000?type=1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Asobi Asobase",
+          "series": "Asobi Asobase",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "アウトサイダーパラダイス",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.futabasha.co.jp/book/97845758591190000000?type=1"
+        }
+      ]
+    },
+    "imari-arita": {
+      "name": "Imari Arita",
+      "jp": "有田イマリ",
+      "bio": "Mangaka của Square Enix, sáng tác Happy End. (tập đầu năm 2017) và The Little Ghost Wants to Heal Her Corporate Slave Friend, manga đời thường trên Monthly Shōnen Gangan.",
+      "sources": [
+        {
+          "label": "Square Enix — Shachisaretai",
+          "url": "https://magazine.jp.square-enix.com/gangan/introduction/youjoyuurei/"
+        },
+        {
+          "label": "Square Enix — Happy End",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554412/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Shachisaretai",
+          "series": "Shachisaretai",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "はっぴぃヱンド。",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554412/"
+        }
+      ]
+    },
+    "sogano-shachi": {
+      "name": "Sogano Shachi",
+      "jp": "蘇我捨恥",
+      "bio": "Tác giả nguyên tác light novel Isekai Meikyuu de Harem wo. Thư viện Quốc hội Nhật xác nhận tên và vai trò trong hồ sơ bản in chuyển thể.",
+      "sources": [
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034498052"
+        }
+      ],
+      "works": [
+        {
+          "title": "Isekai Meikyuu de Harem wo",
+          "series": "Isekai Meikyuu de Harem wo",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "shiki-douji": {
+      "name": "Shiki Douji",
+      "jp": "四季童子",
+      "bio": "Họa sĩ minh họa và thiết kế nhân vật gốc của Isekai Meikyuu de Harem wo. Cũng được KADOKAWA ghi nhận ở Full Metal Panic! Sigma.",
+      "sources": [
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034498052"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/200505000048/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Isekai Meikyuu de Harem wo",
+          "series": "Isekai Meikyuu de Harem wo",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        },
+        {
+          "title": "フルメタル・パニック！Σ",
+          "series": null,
+          "role": "Thiết kế nhân vật gốc",
+          "url": "https://www.kadokawa.co.jp/product/200505000048/"
+        }
+      ]
+    },
+    "issei-hyouju": {
+      "name": "Issei Hyouju",
+      "jp": "氷樹一世",
+      "bio": "Mangaka phụ trách bản manga Isekai Meikyuu de Harem wo. Vai trò tác giả manga được xác nhận trong hồ sơ thư viện Nhật.",
+      "sources": [
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034498052"
+        }
+      ],
+      "works": [
+        {
+          "title": "Isekai Meikyuu de Harem wo",
+          "series": "Isekai Meikyuu de Harem wo",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "rui-tsukiyo": {
+      "name": "Rui Tsukiyo",
+      "jp": "月夜涙",
+      "bio": "Nhà văn light novel, nguyên tác Redo of Healer và The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat. Hồ sơ chỉ ghi thông tin thư mục và vai trò sáng tác.",
+      "sources": [
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784041163085"
+        },
+        {
+          "label": "KADOKAWA — danh mục sách",
+          "url": "https://www.kadokawa.co.jp/product/321811000145/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Redo of Healer",
+          "series": "Redo of Healer",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "世界最高の暗殺者、異世界貴族に転生する",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/321811000145/"
+        }
+      ]
+    },
+    "shiokonbu": {
+      "name": "Shiokonbu",
+      "jp": "しおこんぶ",
+      "bio": "Họa sĩ minh họa và thiết kế nhân vật nguyên tác Redo of Healer. Thông tin chỉ xác minh vai trò từ hồ sơ thư mục Nhật.",
+      "sources": [
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784041163085"
+        }
+      ],
+      "works": [
+        {
+          "title": "Redo of Healer",
+          "series": "Redo of Healer",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "soken-haga": {
+      "name": "Sōken Haga",
+      "jp": "羽賀ソウケン",
+      "bio": "Họa sĩ thực hiện bản manga Redo of Healer, được ghi nhận là người thực hiện mỹ thuật trong hồ sơ Thư viện Quốc hội Nhật.",
+      "sources": [
+        {
+          "label": "Thư viện Quốc hội Nhật",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784041163085"
+        }
+      ],
+      "works": [
+        {
+          "title": "Redo of Healer",
+          "series": "Redo of Healer",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "ken-nagao": {
+      "name": "Ken Nagao",
+      "jp": "長尾件",
+      "bio": "Mangaka thực hiện ngoại truyện Kaifuku Jutsushi no Omotenashi, được KADOKAWA xác nhận. Tập đầu phát hành tháng 8/2021.",
+      "sources": [
+        {
+          "label": "KADOKAWA — ngoại truyện",
+          "url": "https://www.kadokawa.co.jp/product/322103001447/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Redo of Healer",
+          "series": "Redo of Healer",
+          "role": "Họa sĩ manga ngoại truyện",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -5203,6 +6193,90 @@
     ],
     "Tower of God": [
       "siu"
+    ],
+    "Goblin Slayer": [
+      "kumo-kagyu",
+      "noboru-kannatsuki",
+      "kosuke-kurose"
+    ],
+    "Ikigami": [
+      "motoro-mase"
+    ],
+    "Bokurano": [
+      "mohiro-kitoh"
+    ],
+    "Kotaro Lives Alone": [
+      "mami-tsumura"
+    ],
+    "Người Bà Tài Giỏi Vùng Saga": [
+      "yoshichi-shimada",
+      "saburo-ishikawa"
+    ],
+    "Lv1 Maou to One Room Yuusha": [
+      "toufu"
+    ],
+    "Totoro": [
+      "hayao-miyazaki"
+    ],
+    "Nhóc Miko": [
+      "eriko-ono"
+    ],
+    "Trò Chơi Tiến Hoá": [
+      "flipflops",
+      "shu-miyama",
+      "yuki-takahata"
+    ],
+    "Vùng Đất Xa Xăm": [
+      "kyoko-hikawa"
+    ],
+    "Grimgar": [
+      "ao-jumonji",
+      "eiri-shirai",
+      "mutsumi-okubashi"
+    ],
+    "Nam Hào Thượng Phong": [
+      "brownie",
+      "dai-kushiyama"
+    ],
+    "Kagurabachi": [
+      "takeru-hokazono"
+    ],
+    "Gokurakugai": [
+      "yuto-sano"
+    ],
+    "Another": [
+      "yukito-ayatsuji",
+      "hiro-kiyohara"
+    ],
+    "My Broken Mariko": [
+      "waka-hirako"
+    ],
+    "Khúc Danh Đề Biển Cả": [
+      "john-tarachine"
+    ],
+    "Ao Ashi": [
+      "yugo-kobayashi",
+      "naohiko-ueno"
+    ],
+    "Yondemasu yo, Azazel-san": [
+      "yasuhisa-kubo"
+    ],
+    "Asobi Asobase": [
+      "rin-suzukawa"
+    ],
+    "Shachisaretai": [
+      "imari-arita"
+    ],
+    "Isekai Meikyuu de Harem wo": [
+      "sogano-shachi",
+      "shiki-douji",
+      "issei-hyouju"
+    ],
+    "Redo of Healer": [
+      "rui-tsukiyo",
+      "shiokonbu",
+      "soken-haga",
+      "ken-nagao"
     ]
   },
   "updated": "2026-12-24"
