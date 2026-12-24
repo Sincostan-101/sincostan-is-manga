@@ -158,7 +158,8 @@
     "data/updates/orange-cover-audit-20261224.json",
     "data/updates/akira-cover-audit-20261224.json",
     "data/updates/fullmetal-alchemist-cover-audit-20261224.json",
-    "data/updates/hunter-x-hunter-cover-audit-20261224.json"
+    "data/updates/hunter-x-hunter-cover-audit-20261224.json",
+    "data/updates/ma-vuong-di-lam-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -273,6 +274,7 @@
     "data/updates/cover-repair-20261224-orange.json",
     "data/updates/cover-repair-20261224-akira.json",
     "data/updates/cover-repair-20261224-fullmetal-alchemist.json",
-    "data/updates/cover-repair-20261224-hunter-x-hunter.json"
+    "data/updates/cover-repair-20261224-hunter-x-hunter.json",
+    "data/updates/cover-repair-20261224-ma-vuong-di-lam.json"
   ]
 }
