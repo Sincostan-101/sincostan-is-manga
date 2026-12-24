@@ -474,7 +474,13 @@ function authorCredits(n,credits){
  return main.map(id=>authorLink(id,ad.authors[id].name)).join(' · ')+(ids.length>main.length?' <button class="author-more" onclick="setTab(10)" title="Xem các đồng tác giả và người tham gia">+'+(ids.length-main.length)+'</button>':'');
 }
 function visibleAuthorWorks(a){
- return Array.isArray(a?.works)?a.works.filter(w=>w&&w.commercial!==false):[];
+ return Array.isArray(a?.works)?a.works.filter(w=>w&&w.commercial===true):[];
+}
+function commercialReviewed(a){
+ return a?.audit?.commercialReviewed===true||a?.commercialReviewed===true;
+}
+function authorReviewMessage(a){
+ return commercialReviewed(a)?'Đã rà soát sách thương mại'+(a.audit?.date?' ngày '+esc(a.audit.date):'')+'.':'Đang rà soát sách thương mại… Chỉ hiển thị các mục đã xác minh.';
 }
 function authorWorkCover(w){
  const url=typeof w.cover==='string'?w.cover.trim():'';
@@ -487,29 +493,22 @@ function authorWorkRow(w,inCatalog){
 function authorPage(){
  const a=data.authorData?.authors?.[name];
  if(!a)return '<button class="text" onclick="go(\'home\')">Trang chủ</button><div class="box detail"><h2>Không tìm thấy tác giả</h2><p>Hồ sơ chưa có hoặc đường dẫn không còn hợp lệ.</p></div>';
- const works=visibleAuthorWorks(a);
+ const works=visibleAuthorWorks(a), reviewed=commercialReviewed(a);
  const linked=works.filter(w=>w.series&&info[w.series]), outside=works.filter(w=>!w.series||!info[w.series]);
 
- return '<div class="author-breadcrumb"><button class="text" onclick="go(\'home\')">Trang chủ</button> / Tác giả / '+esc(a.name)+'</div><section class="box detail author-hero"><small>Hồ sơ tác giả</small><h2>'+esc(a.name)+'</h2>'+(a.jp?'<p class="author-jp">'+esc(a.jp)+'</p>':'')+'<h3>Tiểu sử</h3><p>'+esc(a.bio||'Tiểu sử đang được đối chiếu.')+'</p><p class="author-sources">'+(a.sources||[]).map(x=>link(x.url,x.label)).join(' · ')+'</p></section><section class="box detail author-library"><div class="line"><h3>Tác phẩm manga &amp; light novel</h3><span class="badge">'+works.length+' mục</span></div><p class="author-note">'+(a.audit?.status==='reviewed'?'Đã rà thư mục ngày '+esc(a.audit.date)+'. Các tác phẩm thương mại và vai trò đóng góp được ghi riêng.':'Đang chờ rà sâu thư mục; danh sách ban đầu có thể chưa đầy đủ.')+'</p>'+(a.audit?.limitations?'<p class="author-note"><b>Giới hạn xác minh:</b> '+esc(a.audit.limitations)+'</p>':'')+'<p class="author-note">Chỉ ẩn các mục đã xác định không thương mại; mục chưa rà vẫn hiện trong thời gian đối chiếu. Một tác phẩm có thể nằm trong tuyển tập; số mục không phải số ấn phẩm giấy riêng.</p><h4>Có trên MangaKệ ('+linked.length+')</h4>'+(linked.map(w=>authorWorkRow(w,true)).join('')||'<p>Chưa có danh mục ấn phẩm Nhật.</p>')+'<h4>Ngoài danh mục ('+outside.length+')</h4>'+(outside.map(w=>authorWorkRow(w,false)).join('')||'<p>Chưa ghi nhận thêm tác phẩm khác.</p>')+'</section>';
+ return '<div class="author-breadcrumb"><button class="text" onclick="go(\'home\')">Trang chủ</button> / Tác giả / '+esc(a.name)+'</div><section class="box detail author-hero"><small>Hồ sơ tác giả</small><h2>'+esc(a.name)+'</h2>'+(a.jp?'<p class="author-jp">'+esc(a.jp)+'</p>':'')+'<h3>Tiểu sử</h3><p>'+esc(a.bio||'Tiểu sử đang được đối chiếu.')+'</p><p class="author-sources">'+(a.sources||[]).map(x=>link(x.url,x.label)).join(' · ')+'</p></section><section class="box detail author-library"><div class="line"><h3>Tác phẩm manga &amp; light novel</h3><span class="badge">'+works.length+' mục đã xác minh</span></div><p class="author-note">'+authorReviewMessage(a)+'</p>'+(a.audit?.limitations?'<p class="author-note"><b>Giới hạn xác minh:</b> '+esc(a.audit.limitations)+'</p>':'')+'<p class="author-note">Chỉ liệt kê sách thương mại Nhật đã xác minh. Các mục đang chờ đối chiếu chưa được tính.</p><h4>Có trên MangaKệ ('+linked.length+')</h4>'+(linked.map(w=>authorWorkRow(w,true)).join('')||(reviewed?'<p>Chưa ghi nhận mục thương mại trong danh mục.</p>':'<p>Đang rà soát sách thương mại…</p>'))+'<h4>Ngoài danh mục ('+outside.length+')</h4>'+(outside.map(w=>authorWorkRow(w,false)).join('')||(reviewed?'<p>Chưa ghi nhận thêm mục thương mại.</p>':'<p>Đang rà soát sách thương mại…</p>'))+'</section>';
 }
 function authorPanel(n){
  const credits=info[n]?.[1]||'Chưa xác minh', ad=data.authorData||{}, ids=ad.bySeries?.[n]||[], authors=ad.authors||{};
- const credit=esc(credits), linked=new Set(), excluded=new Set();
+ const credit=esc(credits);
  let body=ids.filter(id=>authors[id]).map(id=>{
- const a=authors[id];const works=visibleAuthorWorks(a);
- for(const w of a.works||[])if(w?.commercial===false&&w.series)excluded.add(w.series);
- const cards=works.filter(w=>w.series&&info[w.series]).map(w=>{
- linked.add(w.series);
- return authorWorkRow(w,true);
- }).join('');
+ const a=authors[id];const works=visibleAuthorWorks(a), reviewed=commercialReviewed(a);
+ const cards=works.filter(w=>w.series&&info[w.series]).map(w=>authorWorkRow(w,true)).join('');
  const outside=works.filter(w=>!w.series||!info[w.series]).map(w=>authorWorkRow(w,false)).join('');
- return `<div class="box pad" style="margin:12px 0"><h3>${authorLink(id,a.name)}${a.jp?' · '+esc(a.jp):''}</h3><p>${esc(a.bio||'Tiểu sử đang được đối chiếu.')}</p><p>${(a.sources||[]).map(x=>link(x.url,x.label)).join(' · ')}</p><h4>Tác phẩm có trên MangaKệ</h4>${cards||'<p>Chưa có danh mục chi tiết.</p>'}${outside?'<h4>Tác phẩm liên quan ngoài danh mục</h4>'+outside:''}</div>`
+ return `<div class="box pad" style="margin:12px 0"><h3>${authorLink(id,a.name)}${a.jp?' · '+esc(a.jp):''}</h3><p>${esc(a.bio||'Tiểu sử đang được đối chiếu.')}</p><p>${(a.sources||[]).map(x=>link(x.url,x.label)).join(' · ')}</p><p class="author-note">${authorReviewMessage(a)} · ${works.length} mục đã xác minh</p><h4>Tác phẩm có trên MangaKệ</h4>${cards||(reviewed?'<p>Chưa ghi nhận mục thương mại trong danh mục.</p>':'<p>Đang rà soát sách thương mại…</p>')}${outside?'<h4>Tác phẩm liên quan ngoài danh mục</h4>'+outside:''}</div>`
  }).join('');
- // Exact identical catalog credits are a safe fallback, not an inferred biography.
- const related=names.filter(k=>k!==n&&info[k]?.[1]===credits&&!linked.has(k)&&!excluded.has(k));
- if(!body)body='<p>Tiểu sử và thư mục chi tiết đang được đối chiếu. Nguồn hồ sơ bộ: '+link(info[n]?.[8]||'','Thông tin tác phẩm')+'</p>';
- const fallback=related.map(k=>`<div class="row"><div><strong>${esc(k)}</strong><p>Cùng tên tác giả trong hồ sơ đã lưu</p></div><button class="btn" onclick="go('profile',${jsArg(k)},3)">Xem ấn phẩm Nhật</button></div>`).join('');
- return `<h3>Tác giả & tác phẩm</h3><p>Ghi công của bộ: ${credit}</p>${body}${fallback?'<h4>Tác phẩm cùng ghi công</h4>'+fallback:''}<div class="row"><div><strong>${esc(n)}</strong><p>Danh mục ấn phẩm giấy Nhật của bộ này</p></div><button class="btn" onclick="setTab(3)">Xem toàn bộ ấn phẩm</button></div>`;
+ if(!body)body='<p>Tiểu sử và thư mục chi tiết đang được đối chiếu. Đang rà soát sách thương mại… Nguồn hồ sơ bộ: '+link(info[n]?.[8]||'','Thông tin tác phẩm')+'</p>';
+ return `<h3>Tác giả & tác phẩm</h3><p>Ghi công của bộ: ${credit}</p>${body}<button class="btn" onclick="setTab(3)">Xem toàn bộ ấn phẩm Nhật của bộ này</button>`;
 }
 
 function profile(){
