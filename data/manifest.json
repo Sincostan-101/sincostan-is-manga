@@ -209,7 +209,8 @@
     "data/updates/hirayasumi-cover-audit-20261224.json",
     "data/updates/ho-so-mat-cover-audit-20261224.json",
     "data/updates/kizetsu-yuusha-to-ansatsu-hime-cover-audit-20261224.json",
-    "data/updates/lovely-complex-cover-audit-20261224.json"
+    "data/updates/lovely-complex-cover-audit-20261224.json",
+    "data/updates/monster-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -375,6 +376,7 @@
     "data/updates/cover-repair-20261224-hirayasumi.json",
     "data/updates/cover-repair-20261224-ho-so-mat.json",
     "data/updates/cover-repair-20261224-kizetsu-yuusha-to-ansatsu-hime.json",
-    "data/updates/cover-repair-20261224-lovely-complex.json"
+    "data/updates/cover-repair-20261224-lovely-complex.json",
+    "data/updates/cover-repair-20261224-monster.json"
   ]
 }
