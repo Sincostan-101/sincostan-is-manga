@@ -117,7 +117,8 @@
     "data/updates/konosuba-cover-audit-20261224.json",
     "data/updates/attack-on-titan-cover-audit-20261224.json",
     "data/updates/ao-ashi-cover-audit-20261224.json",
-    "data/updates/girls-last-tour-cover-audit-20261224.json"
+    "data/updates/girls-last-tour-cover-audit-20261224.json",
+    "data/updates/blue-period-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -191,6 +192,7 @@
     "data/updates/cover-repair-20261224-konosuba.json",
     "data/updates/cover-repair-20261224-attack-on-titan.json",
     "data/updates/cover-repair-20261224-ao-ashi.json",
-    "data/updates/cover-repair-20261224-girls-last-tour.json"
+    "data/updates/cover-repair-20261224-girls-last-tour.json",
+    "data/updates/cover-repair-20261224-blue-period.json"
   ]
 }
