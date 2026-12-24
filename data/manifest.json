@@ -147,7 +147,8 @@
     "data/updates/oyasumi-punpun-cover-audit-20261224.json",
     "data/updates/takopi-cover-audit-20261224.json",
     "data/updates/school-babysitters-cover-audit-20261224.json",
-    "data/updates/ikigami-cover-audit-20261224.json"
+    "data/updates/ikigami-cover-audit-20261224.json",
+    "data/updates/crows-zero-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -251,6 +252,7 @@
     "data/updates/cover-repair-20261224-oyasumi-punpun.json",
     "data/updates/cover-repair-20261224-takopi.json",
     "data/updates/cover-repair-20261224-school-babysitters.json",
-    "data/updates/cover-repair-20261224-ikigami.json"
+    "data/updates/cover-repair-20261224-ikigami.json",
+    "data/updates/cover-repair-20261224-crows-zero.json"
   ]
 }
