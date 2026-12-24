@@ -187,7 +187,8 @@
     "data/updates/kusuriya-no-hitorigoto-cover-audit-20261224.json",
     "data/updates/around-40-otoko-no-isekai-tsuuhan-cover-audit-20261224.json",
     "data/updates/asobi-asobase-cover-audit-20261224.json",
-    "data/updates/grand-blue-cover-audit-20261224.json"
+    "data/updates/grand-blue-cover-audit-20261224.json",
+    "data/updates/love-after-world-domination-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -331,6 +332,7 @@
     "data/updates/cover-repair-20261224-kusuriya-no-hitorigoto.json",
     "data/updates/cover-repair-20261224-around-40-otoko-no-isekai-tsuuhan.json",
     "data/updates/cover-repair-20261224-asobi-asobase.json",
-    "data/updates/cover-repair-20261224-grand-blue.json"
+    "data/updates/cover-repair-20261224-grand-blue.json",
+    "data/updates/cover-repair-20261224-love-after-world-domination.json"
   ]
 }
