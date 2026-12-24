@@ -155,7 +155,8 @@
     "data/updates/hanamaru-kindergarten-cover-audit-20261224.json",
     "data/updates/fly-me-to-the-moon-cover-audit-20261224.json",
     "data/updates/dr-stone-cover-audit-20261224.json",
-    "data/updates/orange-cover-audit-20261224.json"
+    "data/updates/orange-cover-audit-20261224.json",
+    "data/updates/akira-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -267,6 +268,7 @@
     "data/updates/cover-repair-20261224-hanamaru-kindergarten.json",
     "data/updates/cover-repair-20261224-fly-me-to-the-moon.json",
     "data/updates/cover-repair-20261224-dr-stone.json",
-    "data/updates/cover-repair-20261224-orange.json"
+    "data/updates/cover-repair-20261224-orange.json",
+    "data/updates/cover-repair-20261224-akira.json"
   ]
 }
