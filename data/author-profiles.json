@@ -1195,6 +1195,469 @@
           "url": null
         }
       ]
+    },
+    "chuya-koyama": {
+      "name": "Chūya Koyama",
+      "jp": "小山宙哉",
+      "bio": "Từng nhận giải Watase Seizō tại MANGA OPEN lần thứ 14 với Jijijii. Năm 2006 đăng manga trượt tuyết Harujan trên Morning; Space Brothers là loạt đăng hằng tuần đầu tiên của ông.",
+      "sources": [
+        {
+          "label": "Kodansha Morning",
+          "url": "https://morning.kodansha.co.jp/a/koyamachuya.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Uchuu Kyoudai",
+          "series": "Uchuu Kyoudai",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ハルジャン",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://morning.kodansha.co.jp/a/koyamachuya.html"
+        },
+        {
+          "title": "ジジジイ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://morning.kodansha.co.jp/a/koyamachuya.html"
+        }
+      ]
+    },
+    "tohru-fujisawa": {
+      "name": "Tohru Fujisawa",
+      "jp": "藤沢とおる",
+      "bio": "Tác giả GTO và Shōnan Junai Gumi!, xây dựng các câu chuyện xoay quanh nhân vật Onizuka. GTO nhận giải manga Kodansha hạng mục thiếu niên năm 1998; các tác phẩm khác gồm Bad Company và Tokko.",
+      "sources": [
+        {
+          "label": "Kodansha — tiểu sử",
+          "url": "https://www.kodansha.co.jp/comic/products/0000005708"
+        }
+      ],
+      "works": [
+        {
+          "title": "GTO",
+          "series": "GTO",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "湘南純愛組！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000006417"
+        },
+        {
+          "title": "BAD COMPANY",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000005708"
+        },
+        {
+          "title": "TOKKO",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000005708"
+        }
+      ]
+    },
+    "ai-yazawa": {
+      "name": "Ai Yazawa",
+      "jp": "矢沢あい",
+      "bio": "Mangaka Nhật Bản nổi tiếng với NANA, Neighborhood Story, Tenshi Nanka Janai, Last Quarter và Paradise Kiss. NANA nhận giải manga Shogakukan lần thứ 48.",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65a70fb28ce11528ad000000"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nana",
+          "series": "Nana",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Tenshi Nanka Janai",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65a70fb28ce11528ad000000"
+        },
+        {
+          "title": "Neighborhood Story",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65a70fb28ce11528ad000000"
+        },
+        {
+          "title": "Last Quarter",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65a70fb28ce11528ad000000"
+        },
+        {
+          "title": "Paradise Kiss",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65a70fb28ce11528ad000000"
+        }
+      ]
+    },
+    "hiroyuki-nishimori": {
+      "name": "Hiroyuki Nishimori",
+      "jp": "西森博之",
+      "bio": "Ra mắt năm 1987 với Pūtarō trên Shōnen Sunday. Kyō Kara Ore Wa!! chuyển sang tạp chí tuần năm 1990; Cheeky Angel nhận giải manga Shogakukan năm 2001. Ông còn viết nguyên tác manga và tiểu thuyết.",
+      "sources": [
+        {
+          "label": "Shogakukan — hồ sơ",
+          "url": "https://websunday.net/author/668/"
+        },
+        {
+          "label": "Shogakukan — Kyō Kara Ore Wa",
+          "url": "https://websunday.net/3272/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kyou Kara Ore Wa!!",
+          "series": "Kyou Kara Ore Wa!!",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "天使な小生意気",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/668/"
+        },
+        {
+          "title": "お茶にごす。",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/668/"
+        },
+        {
+          "title": "カナカナ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/668/"
+        }
+      ]
+    },
+    "tetsuya-chiba": {
+      "name": "Tetsuya Chiba",
+      "jp": "ちばてつや",
+      "bio": "Sinh ngày 11/1/1939 tại Tokyo, ra mắt manga chuyên nghiệp năm 1956. Họa sĩ của Ashita no Joe và tác giả Ore wa Teppei, Notari Matsutarō, Ashita Tenki ni Naare. Ông nhận Huân chương Văn hóa năm 2024.",
+      "sources": [
+        {
+          "label": "Trang chính thức",
+          "url": "https://www.chibapro.co.jp/"
+        },
+        {
+          "label": "Kodansha — Ashita no Joe",
+          "url": "https://www.kodansha.co.jp/comic/products/0000044255"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ashita no Joe",
+          "series": "Ashita no Joe",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "おれは鉄兵",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.chibapro.co.jp/"
+        },
+        {
+          "title": "のたり松太郎",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.chibapro.co.jp/"
+        },
+        {
+          "title": "あした天気になあれ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.chibapro.co.jp/"
+        }
+      ]
+    },
+    "ikki-kajiwara": {
+      "name": "Ikki Kajiwara / Asao Takamori",
+      "jp": "梶原一騎 / 高森朝雄",
+      "bio": "Bắt đầu viết truyện thể thao từ tuổi 17, sau đó chuyển sang nguyên tác manga. Từ năm 1968 dùng bút danh Asao Takamori viết Ashita no Joe với Tetsuya Chiba. Các tác phẩm khác gồm Star of the Giants và Tiger Mask.",
+      "sources": [
+        {
+          "label": "Trang chính thức",
+          "url": "https://ikki-k.jp/about.html"
+        },
+        {
+          "label": "Kodansha — Ashita no Joe",
+          "url": "https://www.kodansha.co.jp/comic/products/0000044255"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ashita no Joe",
+          "series": "Ashita no Joe",
+          "role": "Nguyên tác, bút danh 高森朝雄",
+          "url": null
+        },
+        {
+          "title": "巨人の星",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://ikki-k.jp/about.html"
+        },
+        {
+          "title": "タイガーマスク",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://ikki-k.jp/about.html"
+        },
+        {
+          "title": "愛と誠",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://ikki-k.jp/about.html"
+        }
+      ]
+    },
+    "yoichi-takahashi": {
+      "name": "Yōichi Takahashi",
+      "jp": "高橋陽一",
+      "bio": "Mangaka Nhật Bản, Captain Tsubasa bắt đầu đăng năm 1981. Tác phẩm ảnh hưởng sâu rộng tới sự phát triển bóng đá Nhật Bản và người chơi quốc tế. Takahashi còn sáng tác manga về tennis, bóng chày và boxing.",
+      "sources": [
+        {
+          "label": "JFA — Hall of Fame",
+          "url": "https://jfa.jp/about_jfa/hall_of_fame/member/TAKAHASHI_Yoichi.html"
+        },
+        {
+          "label": "Shueisha Manga Expo",
+          "url": "https://shueisha-mangaexpo.jp/memory/019.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Captain Tsubasa",
+          "series": "Captain Tsubasa",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "翔の伝説",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha-mangaexpo.jp/memory/019.html"
+        },
+        {
+          "title": "エース！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha-mangaexpo.jp/memory/019.html"
+        },
+        {
+          "title": "CHIBI",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha-mangaexpo.jp/memory/019.html"
+        }
+      ]
+    },
+    "chica-umino": {
+      "name": "Chica Umino",
+      "jp": "羽海野チカ",
+      "bio": "Mangaka sinh ngày 30/8 tại Adachi, Tokyo. Tác giả Honey and Clover; năm 2007 bắt đầu March Comes in Like a Lion về shogi. Bộ sau nhận giải lớn manga Japan Media Arts Festival lần thứ 24 năm 2021.",
+      "sources": [
+        {
+          "label": "Hakusensha — hồ sơ",
+          "url": "https://3lion.younganimal.com/author.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "3-gatsu no Lion",
+          "series": "3-gatsu no Lion",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Honey and Clover",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://3lion.younganimal.com/author.html"
+        }
+      ]
+    },
+    "reiko-shimizu": {
+      "name": "Reiko Shimizu",
+      "jp": "清水玲子",
+      "bio": "Mangaka Nhật Bản với các tác phẩm khoa học viễn tưởng và trinh thám như The Top Secret, Kaguya Hime và Moon Child. The Top Secret tập 1 phát hành tháng 12/2001, được bổ sung sách hướng dẫn chính thức năm 2016.",
+      "sources": [
+        {
+          "label": "Hakusensha — The Top Secret",
+          "url": "https://www.hakusensha.co.jp/comicslist/40659/"
+        },
+        {
+          "label": "Hakusensha — guidebook",
+          "url": "https://www.hakusensha.co.jp/comicslist/46906/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hồ Sơ Mật",
+          "series": "Hồ Sơ Mật",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "輝夜姫",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.hakusensha.co.jp/comicslist/47874/"
+        },
+        {
+          "title": "月の子 MOON CHILD",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.hakusensha.co.jp/comicslist/42068/"
+        }
+      ]
+    },
+    "takashi-murakami": {
+      "name": "Takashi Murakami",
+      "jp": "村上たかし",
+      "bio": "Mangaka Nhật Bản, sinh ngày 8/4/1965 tại Osaka. Paji nhận giải xuất sắc manga tại Japan Media Arts Festival năm 2000; Stargazing Dog được chọn là tác phẩm đề cử tại cùng liên hoan năm 2008 và được chuyển thể điện ảnh.",
+      "sources": [
+        {
+          "label": "Shinchosha — hồ sơ",
+          "url": "https://www.shinchosha.co.jp/writer/5026/"
+        },
+        {
+          "label": "Japan Media Arts Festival",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/hoshimamoruinu/index.html"
+        },
+        {
+          "label": "Đại học Hiroshima",
+          "url": "https://archive.hiroshima-u.ac.jp/koho_press/HU-style_Vol.25.pdf#page=2"
+        }
+      ],
+      "works": [
+        {
+          "title": "Chú Chó Ngắm Sao",
+          "series": "Chú Chó Ngắm Sao",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ぱじ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://bigcomicbros.net/author/33695/"
+        },
+        {
+          "title": "ナマケモノが見てた",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://bigcomicbros.net/author/33695/"
+        }
+      ]
+    },
+    "sui-ishida": {
+      "name": "Sui Ishida",
+      "jp": "石田スイ",
+      "bio": "Mangaka Nhật Bản, tác giả Tokyo Ghoul (tập đầu 2012) và Choujin X (tập đầu tháng 12/2021). Phong cách mang yếu tố kỳ ảo, kinh dị và xung đột bản sắc cá nhân.",
+      "sources": [
+        {
+          "label": "Shueisha — Tokyo Ghoul",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879272-9"
+        },
+        {
+          "label": "Shueisha — Choujin X",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-892166-2"
+        }
+      ],
+      "works": [
+        {
+          "title": "Tokyo Ghoul",
+          "series": "Tokyo Ghoul",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Choujin X",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-892166-2"
+        }
+      ]
+    },
+    "katsuhiro-otomo": {
+      "name": "Katsuhiro Otomo",
+      "jp": "大友克洋",
+      "bio": "Tác giả AKIRA, bắt đầu đăng trên Young Magazine năm 1982, và Dōmu. Năm 1988, ông tự đạo diễn bộ phim hoạt hình AKIRA, góp phần đưa anime Nhật Bản đến khán giả quốc tế.",
+      "sources": [
+        {
+          "label": "Kodansha — AKIRA",
+          "url": "https://www.kodansha.co.jp/comic/products/0000397736"
+        },
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://www.kodansha.co.jp/comic/products/0000429260"
+        }
+      ],
+      "works": [
+        {
+          "title": "Akira",
+          "series": "Akira",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "童夢 (Dōmu)",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000429260"
+        }
+      ]
+    },
+    "hiroya-oku": {
+      "name": "Hiroya Oku",
+      "jp": "奥浩哉",
+      "bio": "Mangaka Nhật Bản. Ra mắt với HEN, sau đó sáng tác 01 ZERO ONE và GANTZ, bắt đầu đăng trên Weekly Young Jump năm 2000. GANTZ có anime truyền hình năm 2004 và hai phim người đóng năm 2011.",
+      "sources": [
+        {
+          "label": "Shueisha — hồ sơ tác giả",
+          "url": "https://shinsho.shueisha.co.jp/specials/gantz/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gantz",
+          "series": "Gantz",
+          "role": "Tác giả chính, nguyên tác các ngoại truyện",
+          "url": null
+        },
+        {
+          "title": "HEN",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shinsho.shueisha.co.jp/specials/gantz/"
+        },
+        {
+          "title": "01 ZERO ONE",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shinsho.shueisha.co.jp/specials/gantz/"
+        }
+      ]
     }
   },
   "bySeries": {
@@ -1368,6 +1831,43 @@
     ],
     "Blue Period": [
       "tsubasa-yamaguchi"
+    ],
+    "Uchuu Kyoudai": [
+      "chuya-koyama"
+    ],
+    "GTO": [
+      "tohru-fujisawa"
+    ],
+    "Nana": [
+      "ai-yazawa"
+    ],
+    "Kyou Kara Ore Wa!!": [
+      "hiroyuki-nishimori"
+    ],
+    "Ashita no Joe": [
+      "tetsuya-chiba",
+      "ikki-kajiwara"
+    ],
+    "Captain Tsubasa": [
+      "yoichi-takahashi"
+    ],
+    "3-gatsu no Lion": [
+      "chica-umino"
+    ],
+    "Hồ Sơ Mật": [
+      "reiko-shimizu"
+    ],
+    "Chú Chó Ngắm Sao": [
+      "takashi-murakami"
+    ],
+    "Tokyo Ghoul": [
+      "sui-ishida"
+    ],
+    "Akira": [
+      "katsuhiro-otomo"
+    ],
+    "Gantz": [
+      "hiroya-oku"
     ]
   },
   "updated": "2026-12-24"
