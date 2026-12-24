@@ -35698,11 +35698,274 @@
         {
           "title": "Fate/Zero",
           "series": "Fate/Zero",
-          "role": "Minh họa tiểu thuyết",
-          "url": null,
-          "type": "Tiểu thuyết"
+          "role": "Minh họa bìa và nội dung cùng TYPE-MOON",
+          "url": "https://seikaisha.co.jp/books/bunko/7o2zunz135/",
+          "type": "Tiểu thuyết",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40613/4061389033.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784061389038",
+          "notes": "6 tập Seikaisha Bunko, bản 2011; không đếm trùng bản gốc 4 tập. ISBN 9784061389038. HTTP 200, PIL JPEG 667×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "空の境界 the Garden of sinners",
+          "series": null,
+          "role": "Minh họa",
+          "type": "Tiểu thuyết",
+          "url": "https://seikaisha.co.jp/books/others/c7fr0_mma/",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40651/4065110122.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784065110126",
+          "coverNote": "HTTP 200, PIL JPEG 708×1000; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "NXB ghi công minh họa; bản 2004, 2007–08 và 2018 cùng tác phẩm. ISBN 9784065110126. HTTP 200, PIL JPEG 708×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "空の境界 未来福音",
+          "series": null,
+          "role": "Minh họa",
+          "type": "Tiểu thuyết",
+          "url": "https://seikaisha.co.jp/books/bunko/32c3t-hdmv7h/",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40613/406138919X.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784061389199",
+          "coverNote": "HTTP 200, PIL JPEG 713×1000; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Tiểu thuyết ngoại truyện giấy 2011; bản 2018 bổ sung 終末録音 do 武内崇 và 森井しづき minh họa; không tính riêng reprint. ISBN 9784061389199. HTTP 200, PIL JPEG 713×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "空の境界 the Garden of sinners 全画集＋未来福音 extra chorus",
+          "series": null,
+          "role": "Tác giả / họa sĩ manga và artbook",
+          "type": "Artbook / tuyển tập manga",
+          "url": "https://www.kodansha.co.jp/comic/products/0000028094",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40621/4062186977.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784062186971",
+          "coverNote": "HTTP 200, PIL JPEG 700×1000; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Tuyển tập chính thức 2013 có manga do Takeuchi sáng tác và tranh minh họa mới; không tách extra chorus thành SKU riêng. ISBN 9784062186971. HTTP 200, PIL JPEG 700×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "Return to AVALON -武内崇 Fate ART WORKS-",
+          "series": null,
+          "role": "Tác giả / họa sĩ",
+          "type": "Artbook",
+          "url": "https://www.kadokawa.co.jp/product/321903000912/",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40410/4041084709.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784041084700",
+          "coverNote": "HTTP 200, PIL JPEG 706×1000; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Artbook 2019, gồm tuyển tranh và series tranh mới イギリス紀行. ISBN 9784041084700. HTTP 200, PIL JPEG 706×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "月の珊瑚",
+          "series": null,
+          "role": "Đồng minh họa cùng 逢倉千尋; 奈須きのこ viết",
+          "type": "Tiểu thuyết minh họa",
+          "url": "https://www.kodansha.co.jp/book/products/0000025490",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40613/4061388169.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784061388161",
+          "coverNote": "HTTP 200, PIL JPEG 699×1000; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "76 trang sách cứng thương mại giấy, kèm 2 CD đọc; không tính riêng audio hoặc comic chuyển thể chỉ ghi thiết kế nhân vật nguyên mẫu. ISBN 9784061388161. HTTP 200, PIL JPEG 699×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "コミティア30thクロニクル 第1集",
+          "series": null,
+          "role": "Tác giả manga メイドさんは魔女 trong tuyển tập",
+          "type": "Tuyển tập manga",
+          "url": "https://www.comitia.co.jp/30th/30th-chronicle-1.html",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45753/4575306770.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784575306774",
+          "coverNote": "HTTP 200, PIL JPEG 702×1000; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Futabasha phân phối thương mại toàn quốc 2014, tác phẩm manga độc lập xuất bản trong tuyển tập, không tách truyện lẻ. ISBN 9784575306774. HTTP 200, PIL JPEG 702×1000; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "Character Material",
+          "series": null,
+          "role": "Đồng họa sĩ thiết kế nhân vật mới",
+          "type": "Artbook / sách thiết kế",
+          "url": "https://www.typemoon.com/goods/goods_book_visual.html",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhoro628.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO628",
+          "coverNote": "HTTP 200, PIL JPEG 363×512; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Hãng TYPE-MOON thương mại, 80 trang mới, bán độc lập qua Animate/Melonbooks/Toranoana từ 2006-08-20. https://www.typemoon.com/information/html/index_2006.html Hãng doanh nghiệp phát hành thương mại, không tính như doujin tự xuất bản của nhóm 竹帚; shop cũ phân loại đồng nhân nhưng có quyết định bán rộng rãi và tái bản của TYPE-MOON. HTTP 200, PIL JPEG 363×512; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "月姫読本 Plus Period",
+          "series": null,
+          "role": "Minh họa và bình luận nhân vật trong sách",
+          "type": "Artbook",
+          "url": "https://www.typemoon.com/goods/goods_book_visual.html",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47767/4776790378.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784776790372",
+          "coverNote": "HTTP 200, PIL JPEG 430×602; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Sách thương mại 2004, bìa mới, tranh và bình luận nội dung của Takeuchi, không tính doujin 青本. https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=F2&refShinCode=0100000000000031443333 ISBN 9784776790372. HTTP 200, PIL JPEG 430×602; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "Fate/complete material",
+          "series": null,
+          "role": "Họa sĩ nguyên họa, tranh và bình luận nội dung (tập II)",
+          "type": "Artbook / sách thiết kế",
+          "url": "https://store.kadokawa.co.jp/shop/g/g201005000426/",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40472/4047266809.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784047266803",
+          "coverNote": "HTTP 200, PIL JPEG 354×500; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Tập II có bản phác, nguyên họa, nhận xét trực tiếp; đối chiếu https://www.hlj.co.jp/product/ENT26680. Gộp theo series; không đưa guide/game riêng; cover tập II. ISBN 9784047266803. HTTP 200, PIL JPEG 354×500; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "真月譚月姫聖典",
+          "series": null,
+          "role": "Họa sĩ đóng góp minh họa trong sách cùng đội anime",
+          "type": "Artbook / sách hướng dẫn tác phẩm",
+          "url": "https://www.hanmoto.com/bd/isbn/9784048537193",
+          "commercial": true,
+          "cover": "https://images-na.ssl-images-amazon.com/images/P/4048537199.09.LZZZZZZZ.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4048537199",
+          "coverNote": "HTTP 200, PIL JPEG 114×140; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "NXB/JPRO xác nhận tranh nội dung; CiNii https://ci.nii.ac.jp/ncid/BA71365706; không chỉ ghi nguyên tác. ISBN 9784048537193. HTTP 200, PIL JPEG 114×140; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "フェイト／エクストラ ビジュアルファンブック",
+          "series": null,
+          "role": "Họa sĩ minh họa, bản phác đầu tiên và phỏng vấn",
+          "type": "Artbook / sách thiết kế",
+          "url": "https://www.kadokawa.co.jp/product/201012000111/",
+          "commercial": true,
+          "cover": "",
+          "coverSource": "",
+          "coverNote": "Không truy ảnh do mô tả NXB/độc giả cảnh báo bìa có thể không phù hợp; giữ metadata giấy và vai trò.",
+          "notes": "TYPE-MOON xác nhận tranh nội dung và các bản phác chưa công bố https://www.typemoon.com/information/html/index_2011.html; sách artbook độc lập, không phải game guide. Bìa chưa lấy do phản hồi NXB mô tả hình ảnh nhạy cảm. ISBN 9784048546089."
+        },
+        {
+          "title": "Fate/Zero material",
+          "series": "Fate/Zero",
+          "role": "Họa sĩ bản phác và thiết kế nhân vật trong sách",
+          "type": "Artbook / sách thiết kế",
+          "url": "https://www.typemoon.com/goods/goods_book_visual.html",
+          "commercial": true,
+          "cover": "https://www.typemoon.com/goods/image/book/zero_material.jpg",
+          "coverSource": "https://www.typemoon.com/goods/goods_book_visual.html",
+          "coverNote": "HTTP 200, PIL JPEG 100×147; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Hãng bán 1300 JPY 2008, gồm bản phác/thiết kế nhân vật chưa công bố. Tín dụng họa sĩ từ sách mua bán thực tế https://jp.mercari.com/item/m25255153553; xác nhận nội dung https://www.typemoon.com/information/html/index_2008.html. NXB đối tác NitroPlus bán riêng bản 148 trang toàn màu: https://nitroplus.ecq.sc/npo487.html?nitroplus_catalog_category=300&nitroplus_catalog_subcategory=309&nitroplus_catalog_work=368. HTTP 200, PIL JPEG 100×147; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "Fate/Grand Order material",
+          "series": null,
+          "role": "Họa sĩ thiết kế và bình luận nội dung cho các nhân vật do ông vẽ",
+          "type": "Artbook / sách thiết kế",
+          "url": "https://typemoon.com/news/2025/7l_yus",
+          "commercial": true,
+          "cover": "https://cache.typemoon.com/images/i8468ac8336d1b38cc833c97f7fe79c3amg",
+          "coverSource": "https://typemoon.com/news/2025/7l_yus",
+          "coverNote": "HTTP 200, PIL JPEG 207×252; kiểm trực quan đúng bìa ấn bản in Nhật.",
+          "notes": "Series sách giấy thương mại do TYPE-MOON phát hành, từ tập I năm 2016; hãng xác nhận tập I có Mash và Artoria cùng lời bình họa sĩ. Không phải game guide; không gán tất cả các tập cho Takeuchi. https://www.typemoon.com/event/c90/index.html Đối chiếu credits Mash (武内崇) https://gamewith.jp/fgo/article/show/17177. HTTP 200, PIL JPEG 207×252; kiểm trực quan đúng bìa ấn bản in Nhật."
+        },
+        {
+          "title": "Takashi Takeuchi KaleidoWorks : 2006–2021",
+          "series": null,
+          "role": "Tác giả / họa sĩ",
+          "type": "Artbook doujin mọi lứa tuổi",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032480124",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhore252370.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORE252370",
+          "coverNote": "HTTP 200, PIL JPEG 723×1024; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "NDL ghi công Takeuchi và NXB 竹箒. Bản in A4, 68 trang, 57 tranh, bán tại C100 ngày 14/08/2022 giá 1.000 JPY theo thông báo circle được Famitsu dẫn: https://www.famitsu.com/news/202208/03270913.html . Surugaya phân loại 男性向一般同人誌, có bán sách giấy; PDF miễn phí về sau không thay thế bản giấy. HTTP 200, PIL JPEG 723×1024; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "型月稿本",
+          "series": null,
+          "role": "Đồng họa sĩ, tác giả phần tranh và sơ thảo cùng 奈須きのこ",
+          "type": "Artbook doujin mọi lứa tuổi",
+          "url": "https://ecs.toranoana.jp/tora/ec/item/040031004254/",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhoro74236.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO74236",
+          "coverNote": "HTTP 200, PIL JPEG 727×1024; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "Toranoana trang bán 全年齢: 1.650 JPY, B5 192 trang, 2022/08/14, có tranh, phác thảo và bản thảo trước công bố; NDL xác nhận riêng https://ndlsearch.ndl.go.jp/books/R100000002-I032479907 . HTTP 200, PIL JPEG 727×1024; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "春と月と空と",
+          "series": null,
+          "role": "Tác giả/họa sĩ tuyển tranh, bản thảo và bình luận sáng tác",
+          "type": "Artbook doujin mọi lứa tuổi",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORE53073",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhore53073.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORE53073",
+          "coverNote": "HTTP 200, PIL JPEG 272×384; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "Độc lập in 2012/05/05; bản booklet riêng từ Surugaya phân loại general; giá phát hành COMITIA100 1.000 JPY (kèm bưu thiếp), bán rộng riêng tại Toranoana/Melonbooks/Comic ZIN ngày 19/5. https://akibablog.blog.jp/archives/51337526.html ; nội dung gồm thiết kế, phác họa, tranh và bình luận về 京都、春。, 月の珊瑚, 空の境界; không chỉ ghi nguyên tác. HTTP 200, PIL JPEG 272×384; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "京都、春。",
+          "series": null,
+          "role": "Đồng tác giả, họa sĩ cùng 小林尽",
+          "type": "Artbook / truyện minh họa doujin mọi lứa tuổi",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO2665",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhoro2665.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO2665",
+          "coverNote": "HTTP 200, PIL JPEG 268×384; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "Rubicon Hearts, C77 31/12/2009; 2.400 JPY cho sách A3 in màu bán độc lập; hai họa sĩ kể hai câu chuyện bằng tranh và cùng gặp nhau giữa sách. https://akibablog.blog.jp/archives/50994554.html . Surugaya general, có bán. Không đếm riêng bản postscript bán kèm bưu thiếp. HTTP 200, PIL JPEG 268×384; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "Valkyria (ワルキューレ)",
+          "series": null,
+          "role": "Tác giả manga",
+          "type": "Manga doujin mọi lứa tuổi",
+          "url": "https://www.mandarake.co.jp/dir/gcs/deep/2018/09/11/10-4f922-type-moonvalkyria5.html",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhoro1761.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO1761",
+          "coverNote": "HTTP 200, PIL JPEG 269×384; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "Nhóm các manga gốc Takeuchi thời 1998–2005, không đếm reprint. Hai sách giấy có nguồn general cụ thể: Valkyria Episode 1 SVAHILDER+α, 1999 (https://www.suruga-ya.jp/kaitori/kaitori_detail/ZHORO747), Valkyria NEAV SAGA 1999/2005 (https://www.suruga-ya.jp/product/detail/ZHORO1761; bản 2005 32 trang có giá bán). Mandarake xác nhận tác phẩm manga nguyên gốc và rao bán nhiều bản; không quy tất cả phiên bản copy khác là mục độc lập. HTTP 200, PIL JPEG 269×384; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "Angel Voice",
+          "series": null,
+          "role": "Đồng tác giả tuyển tập; manga clowick canaan-vail do Takeuchi vẽ",
+          "type": "Tuyển tập manga/tiểu thuyết doujin mọi lứa tuổi",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO2091",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhoro2091.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO2091",
+          "coverNote": "HTTP 200, PIL JPEG 268×384; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "腰掛倶楽部, COMITIA48 ngày 04/05/1999; sách general giấy có mã hàng và giá thu mua thật; retailer ghi công trực tiếp Takeuchi và Nasu. Đóng góp là manga clowick canaan-vail, không chỉ bìa; đối chiếu https://tsukikan.com/tmdb/angel-voice (chuyên mục thư mục, thứ cấp). Một phần được in lại trong 月姫読本 (青本), không tạo dòng reprint riêng. HTTP 200, PIL JPEG 268×384; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "これっくす Vol.2",
+          "series": null,
+          "role": "Đóng góp bản thảo minh họa / manga trong tuyển tập",
+          "type": "Tuyển tập manga doujin mọi lứa tuổi",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORE15540",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhore15540.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORE15540",
+          "coverNote": "HTTP 200, PIL JPEG 268×384; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "Ichijinsha, REX editorial, 17/08/2007; editor xuất bản thông báo bán và nêu trực tiếp đã mời Takeuchi viết/vẽ bản thảo https://www.akibablog.net/archives/2007/09/etc_ichijinsha_070904.html . Danh sách tác giả https://www.akibablog.net/archives/2007/08/etc_ichijinsha_070806.html; Surugaya ghi công 画 và general, bán từ 700 JPY. Không gán toàn bộ tuyển tập cho Takeuchi. HTTP 200, PIL JPEG 268×384; đối chiếu trực quan đúng bìa sách giấy Nhật."
+        },
+        {
+          "title": "CONCEPT",
+          "series": null,
+          "role": "Họa sĩ tuyển tập tranh và bình luận sáng tác",
+          "type": "Artbook",
+          "url": "https://www.typemoon.com/information/html/index_2009.html",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/zhore7922.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORE7922",
+          "coverNote": "HTTP 200, PIL JPEG 320×384; đối chiếu trực quan đúng bìa sách giấy Nhật.",
+          "notes": "TYPE-MOON chính thức, không chỉ fan doujin. 130 trang màu, giá 2.000 JPY, bán từ C75 tháng 12/2008 và tại 8 chuỗi nhà sách 09/01/2009; NXB xác nhận có tranh và bình luận. Surugaya general ghi Takeuchi là họa sĩ. HTTP 200, PIL JPEG 320×384; đối chiếu trực quan đúng bìa sách giấy Nhật."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đã rà NDL authority 001152383, NDL/Media Arts, danh mục tác giả BookWalker để đối chiếu, NXB Kodansha/Seikaisha/KADOKAWA/TYPE-MOON và các nguồn sách in Nhật. Tách vai trò minh họa nội dung, tác giả manga, đồng giám sát, đóng góp phỏng vấn sáng tạo; không quy toàn bộ manga/chuyển thể hoặc game TYPE-MOON là tác phẩm của ông. Loại 日本のメイドカルチャー史 chỉ vẽ obi, Fate/Zero manga tập 3 limited chỉ vẽ bìa, lời ghi công nguyên mẫu nhân vật của manga 月の珊瑚, fanbook chỉ tái sử dụng IP. かんなぎ tập 1 chỉ pin-up khách mời, không tác phẩm riêng. TYPE-MOONの軌跡 chỉ có credit 絵 nhưng chưa xác minh phần nội dung do ông vẽ; không thêm. ヴァンパイヤー戦争: sách giấy 11 tập có bìa của ông được chính tác giả xác nhận; nguồn thứ cấp gọi ông là 挿絵 nhưng chưa có xác nhận đáng tin về tranh bên trong từ hồ sơ NXB/NDL; không thêm theo tiêu chí không chỉ bìa. ONE ～輝く季節へ～ コミックアンソロジー2: xác minh giấy Movic ISBN 9784896014686; nguồn thứ cấp có mô tả truyện của ông, chưa tìm được credit trực tiếp/TOC của tuyển tập, không thêm. F (tác phẩm dự thi) và 勇者部ただいま活動中！！ (tạp chí) chưa xác minh thương mại giấy độc lập/tuyển tập. Beyond Grudging Moment chỉ tạp chí. Fate/Grand Order material và Fate/complete material gộp theo series do có minh họa/bản phác và phần bình luận nội dung; không quy tất cả tập riêng lẻ cho ông. Character Material là sách thương mại do doanh nghiệp TYPE-MOON tự phát hành, có giá và phát hành riêng tại nhà sách; không nhầm với nhóm 竹帚 tự xuất bản. Không tính các sách chỉ phỏng vấn/giám sát hoặc nguyên mẫu thiết kế khi chưa xác minh phần sáng tác viết/vẽ nội dung trực tiếp. Còn một bìa không truy vì nguy cơ không phù hợp (Fate/EXTRA ビジュアルファンブック). Các bìa khác đều HTTP/PIL và trực quan chính xác. Không có đầu mối khả thi chưa xử lý. Đã sửa cách hiểu phạm vi: doujin giấy mọi lứa tuổi bán độc lập được tính nếu có đóng góp nghệ thuật thật. 8 mục bổ sung không trùng các mục giữ lại; không thay oldIndex 0 Fate/Zero. Avalon le Fae Synopsys chỉ ghi tác giả Nasu tại Toranoana, không thêm. Fate/side side materiale là bonus game; postscript Kyoto bán trong set postcard; artbook Catalogue 10th tặng kèm BD; không thêm. 月姫日和, 月姫通信 và 宵明星 có phần được tập hợp trong 月姫読本 Plus Period; メイドさんは魔女 đã được đại diện bằng tuyển tập コミティア30thクロニクル 第1集; không đếm lại tác phẩm lẻ. Lucky Maid-S có nguồn xung đột phân loại tuổi, không thêm; các đầu ゆ～じん/STYLE/khác chưa đủ chứng cứ mọi lứa tuổi và vai trò nội dung. Không mở ảnh từ các mục mơ hồ. Các sách giấy của nhóm thường thiếu ISBN; đối chiếu nhà bán lẻ Nhật ghi rõ general, NDL/circle hoặc publisher và chứng cứ bán có giá. Các bìa đã tải và giải mã PIL, đối chiếu title/visual. これっくす Vol.2 có bằng chứng editor mời bản thảo nhưng chưa có tựa truyện chính xác. Không gán sai toàn bộ tác phẩm. Không cộng 空の境界 bản manga chỉ giám sát/thiết kế; Fate/Prototype Tribute Phantasm, TYPE-MOON展図録 và TYPE-MOON 10th Anniversary Phantasm chỉ xác minh credit phỏng vấn/bình luận sáng tạo, chưa xác minh phần viết/vẽ nội dung trực tiếp. Ấn phẩm 竹箒 có bán được nhận theo chứng cứ độc lập ở trên; không loại chỉ vì doujin. 22 tác phẩm, 21 bìa xác minh."
+      }
     },
     "shinjiro": {
       "name": "Shinjirō",
@@ -38399,19 +38662,298 @@
       ],
       "works": [
         {
-          "title": "Date A Live",
+          "title": "Date A Live（デート・ア・ライブ）",
           "series": "Date A Live",
-          "role": "Minh họa light novel",
-          "url": null,
-          "type": "Light novel"
+          "role": "Minh họa nội dung, 22 tập chính; tác giả 橘公司",
+          "url": "https://www.kadokawa.co.jp/product/301402000701/",
+          "type": "Light novel",
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/301402/301402000701.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/301402000701/",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (710, 1000), kiểm tra trực quan phù hợp.",
+          "previousTitle": "Date A Live"
         },
         {
           "title": "王様のプロポーズ",
           "series": null,
-          "role": "Minh họa",
-          "url": "https://promo.kadokawa.co.jp/fantasiabunko/special/202109propose/"
+          "role": "Minh họa bìa và nội dung; tác giả 橘公司",
+          "url": "https://www.kadokawa.co.jp/product/322012001025/",
+          "type": "Light novel",
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322012/322012001025.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322012001025/",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (704, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "デート・ア・ライブ アンコール",
+          "type": "Tuyển tập light novel",
+          "role": "Minh họa nội dung series truyện ngắn, 11 tập; tác giả 橘公司",
+          "url": "https://www.kadokawa.co.jp/product/301311001461/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/301311/301311001461.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/301311001461/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (715, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (715, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "魔術探偵・時崎狂三の事件簿",
+          "type": "Light novel",
+          "role": "Minh họa nội dung; tác giả 橘公司",
+          "url": "https://www.kadokawa.co.jp/product/322306000957/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322306/322306000957.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322306000957/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (704, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (704, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "デート・ア・ライブ マテリアル",
+          "type": "Fanbook",
+          "role": "Minh họa nội dung 2 tập (2015/2021) và đối thoại sáng tác; Fantasia Bunko biên tập",
+          "url": "https://www.kadokawa.co.jp/product/321501000043/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321501/321501000043.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321501000043/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (706, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (706, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "デート・ア・ライブ アナザールート",
+          "type": "Tuyển tập light novel",
+          "role": "Minh họa bìa và nội dung, đồng họa sĩ với các khách mời",
+          "url": "https://www.kadokawa.co.jp/product/322108001002/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322108/322108001002.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322108001002/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (705, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (705, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "つなこ画集 -Conserves-",
+          "type": "Artbook",
+          "role": "Tác giả, minh họa tuyển tập 400+ hình và 4 bản vẽ mới (2016)",
+          "url": "https://www.kadokawa.co.jp/product/321511000122/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321511/321511000122.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321511000122/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (180, 255), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (180, 255), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "デート・ア・ライブ つなこ画集 SPIRIT",
+          "type": "Artbook",
+          "role": "Tác giả và minh họa; 200+ hình, tranh riêng cho artbook (2017)",
+          "url": "https://www.kadokawa.co.jp/product/321610000534/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321610/321610000534.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321610000534/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (705, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (705, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "マンガでわかる！東大式麻雀入門",
+          "type": "Sách manga hướng dẫn",
+          "role": "Vẽ manga minh họa, bìa và một số hình; giám sát 井出洋介 (2007)",
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784262107332",
+          "series": null,
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42621/4262107337.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784262107332",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (340, 494), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (340, 494), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "マンガでわかる！東大式麻雀 役の覚え方入門",
+          "type": "Sách manga hướng dẫn",
+          "role": "Vẽ manga giải thích và minh họa; giám sát 井出洋介 (2010)",
+          "url": "https://books.rakuten.co.jp/rb/6379753/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://tshop.r10s.jp/book/cabinet/7349/9784262107349.jpg?downsize=600:*",
+          "coverSource": "https://books.rakuten.co.jp/rb/6379753/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (445, 640), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (445, 640), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "マンガでわかる！東大式麻雀 勝つ打ち方入門",
+          "type": "Sách manga hướng dẫn",
+          "role": "Vẽ manga giải thích và minh họa; giám sát 井出洋介 (2010)",
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784262107356",
+          "series": null,
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42621/4262107353.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784262107356",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (354, 500), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (354, 500), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "キャラクターデザインの教科書 メイキングで学ぶ魅力的な人物イラストの描き方",
+          "type": "Sách hướng dẫn",
+          "role": "Đồng minh họa/giải thích quy trình CHAPTER 03 (2015)",
+          "url": "https://books.mdn.co.jp/books/3215303020/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48443/4844365568.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784844365563",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (710, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (710, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "この素晴らしい世界に爆焔を！ Art Fan Book 2020 春",
+          "type": "Artbook",
+          "role": "Khách mời sáng tác 1 tranh màu (2020), bán sách riêng KADOKAWA",
+          "url": "https://store.kadokawa.co.jp/shop/g/g302003000104/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://store.kadokawa.co.jp/img/goods/L/302003000104.jpg",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g302003000104/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (1000, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (1000, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "Innocent White -イノセント ホワイト- 三嶋くろね 10th Anniversary BOOK",
+          "type": "Artbook",
+          "role": "Khách mời minh họa 1 tranh chúc mừng (2021)",
+          "url": "https://books.rakuten.co.jp/rb/17001938/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://tshop.r10s.jp/book/cabinet/7039/9784899767039_1_2.jpg?downsize=600:*",
+          "coverSource": "https://books.rakuten.co.jp/rb/17001938/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (569, 800), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (569, 800), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "100+ 麗 by Melonbooks Girls Collection 2022 SUMMER",
+          "type": "Artbook",
+          "role": "Đồng minh họa, đóng góp trực tiếp theo portfolio (2022), đồng nhân thông thường 266p",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO74032",
+          "series": null,
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Căn cứ ấn bản đồng nhân thông thường và portfolio xác nhận trực tiếp; chưa xác minh ảnh bìa phù hợp vì tuyển tập có các tranh chủ đề nhạy cảm, không tải/đăng."
+        },
+        {
+          "title": "スレイヤーズ30周年記念トーク＆ライブ パンフレット",
+          "type": "Sách kỷ niệm",
+          "role": "Khách mời minh họa 1 tranh chúc mừng (2020), sách sự kiện bán độc lập",
+          "url": "https://store.kadokawa.co.jp/shop/g/g302011001048/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://store.kadokawa.co.jp/img/goods/L/302011001048.jpg",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g302011001048/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (1000, 1000), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (1000, 1000), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "すーぱーゲイムのねぷねぷ 感謝本！",
+          "type": "Tuyển tập manga & artbook",
+          "role": "Vẽ trên 200 truyện 4-koma và gần 100 tranh minh họa. Bản hoàn chỉnh 2021 có chương 100 mới, gộp các sách ゲイムのねぷねぷ 感謝本！Vol.1–3 (2014–2018) và nội dung tạp chí",
+          "url": "https://store.kadokawa.co.jp/shop/g/g4570017180386/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://store.kadokawa.co.jp/img/goods/L/main_54825_500x500.jpg",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g4570017180386/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (500, 500), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (500, 500), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "超次元ゲイム ネプテューヌ＋mk2 アートブック",
+          "type": "Artbook",
+          "role": "Minh họa, 3 hình vẽ mới bên cạnh tranh tái tuyển (2011); artbook chứ không phải sách hướng dẫn game",
+          "url": "https://books.rakuten.co.jp/rb/11463001/",
+          "series": null,
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Sách in artbook xác minh; thông báo bìa từ nhà phát hành có mô tả nhạy cảm, không tải/đăng hình chưa xác minh phù hợp."
+        },
+        {
+          "title": "ネプテューヌシリーズ 超次元ビジュアルクロニクル",
+          "type": "Artbook",
+          "role": "Đồng họa sĩ, tuyển hình trực tiếp vẽ trong 8 năm và lời bình; 2018, artbook tổng hợp 1400+ hình, không phải guide",
+          "url": "https://store.kadokawa.co.jp/shop/g/g321705000115/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.kdkw.jp/cover_500/321705/321705000115.jpg",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g321705000115/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (351, 500), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (351, 500), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "電撃PlayStationアワード2012 メモリアルビジュアルブック",
+          "type": "Artbook",
+          "role": "Khách mời tranh mới Neptunia V (2013); bán độc lập bản kỷ niệm",
+          "url": "https://jp.mercari.com/shops/product/H5Apq3dWx7xyFFBskjtMt6",
+          "series": null,
+          "commercial": true,
+          "cover": "https://assets.mercari-shops-static.com/-/large/plain/wNPcmiU7ZnQ9FVbfvnFeXE.webp@jpg",
+          "coverSource": "https://jp.mercari.com/shops/product/H5Apq3dWx7xyFFBskjtMt6",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (313, 384), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (313, 384), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "Cannery",
+          "type": "Artbook (Doujinshi mọi lứa tuổi)",
+          "role": "Tác giả/họa sĩ, 3 tập giấy 2019, 2020, 2023; khách mời 三嶋くろね",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO62421",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/zhoro62421.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO62421",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (363, 512), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (363, 512), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "SWEETS BOX",
+          "type": "Artbook (Doujinshi mọi lứa tuổi)",
+          "role": "Đồng tổ chức/đồng họa sĩ với 壱; tập tranh đồ ngọt (2023)",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO81639",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/zhoro81639.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO81639",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (360, 512), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (360, 512), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "ブラックボックスガール vol.2",
+          "type": "Artbook (Doujinshi mọi lứa tuổi)",
+          "role": "Đồng minh họa khách mời cùng 三嶋くろね, tập 2 (2019), không có chứng cứ tham gia tập 1",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO62397",
+          "series": null,
+          "commercial": true,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/zhoro62397.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO62397",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (361, 512), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (361, 512), kiểm tra trực quan phù hợp."
+        },
+        {
+          "title": "ねぷねぷ15周年記念本！",
+          "type": "Artbook (Doujinshi mọi lứa tuổi)",
+          "role": "Tác giả/đồng minh họa, sách 60p do circle つなまよざ phát hành, Compile Heart công nhận, bán KADOKAWA 2026",
+          "url": "https://store.kadokawa.co.jp/shop/g/g7015026022832/",
+          "series": null,
+          "commercial": true,
+          "cover": "https://store.kadokawa.co.jp/img/goods/L/7015026022832.png",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g7015026022832/",
+          "coverNote": "Bìa đúng sách giấy, HTTP 200 và PIL (779, 1100), kiểm tra trực quan phù hợp.",
+          "notes": "Bìa đúng sách giấy, HTTP 200 và PIL (779, 1100), kiểm tra trực quan phù hợp."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Nguồn đối chiếu tác giả chính thức https://www.tunamayoza.com/works (L73–87, 226, 269–276, 319–323, 463, 599, 644, 680, 697–724); NXB KADOKAWA, MdN/CiNii https://ci.nii.ac.jp/ncid/BB20441644?l=ja, Rakuten, Kinokuniya, Surugaya, KadoStore và danh mục tác giả BookWalker. Loại light novel ネプテューヌ はいすくーる (Tsunako chỉ bìa, うりも vẽ nội dung), ファンタジア文庫25周年アニバーサリーブック (portfolio và https://opac.kadcul.com/en/library/search/000072036 xác nhận カバーイラスト, không có minh họa mới bên trong), các manga Date A Live/Engage Kiss/王様のプロポーズ do nghệ sĩ khác vẽ chỉ ghi character design, Date A Bullet do NOCO minh họa; loại anime/CD/game/guidebook chỉ thiết kế nhân vật, tạp chí và bonus. Các artbook Neptunia có tranh trực tiếp của Tsunako trong sách được nhận, không phải sách hướng dẫn chơi game. ゲイムのねぷねぷ 感謝本 Vol.1–3 có bán 2014/2016/2018 (https://www.suruga-ya.jp/product/detail/185127028, https://www.amiami.jp/top/detail/detail?gcode=MED-BOOK-007529, https://www.suruga-ya.jp/product/detail/185160487); đã gộp thành một work tuyển tập đầy đủ 2021 có chương mới theo https://dengekionline.com/articles/71112/. 2017 ゲイムのねぷねぷ4コマ本！ xuất hiện trong portfolio nhưng chưa thấy chứng cứ độc lập bán lẻ, nội dung 4-koma đã tập hợp bản 2021. Không đếm từng tập, reprint hoặc bonus. Doujin giấy mọi lứa tuổi bán riêng: Cannery 1–3 (vol.2 xác nhận tác giả https://www.tunamayoza.com/blog/page/23), SWEETS BOX (tsunako tự công bố https://buhitter.com/search?offset=580&q=%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88), ブラックボックスガール vol.2 và ねぷねぷ15周年. つなこパンダミュージアム chỉ xác minh bán kèm plush, không có chứng cứ bán sách riêng: https://store.kadokawa.co.jp/shop/g/g7015024123171/. Cửa hàng BOOTH hiện private, Melonbooks circle chặn nhưng tác giả và nhà sách đã xác nhận các đầu sách trên. Hoạt động commercial anthology trước 2007 nhắc chung, chưa có title/sale/credit cụ thể. Sắp phát hành: デート・ア・ライブ つなこ画集２ PRINCESS, ngày 19/03/2027, ISBN 9784040766539, https://www.kadokawa.co.jp/product/322607000719/. Chưa phát hành 24/12/2026, không đếm vào ấn phẩm đã in. Không thể cam đoan toàn bộ doujin đã phát hành nếu chưa có hồ sơ công bố, nhưng toàn bộ đầu mối có tên trong danh mục tác giả, book retailer và sự kiện đã đối chiếu."
+      }
     },
     "riku-misora": {
       "name": "Riku Misora",
@@ -38447,107 +38989,156 @@
         {
           "title": "Chivalry of a Failed Knight",
           "series": "Chivalry of a Failed Knight",
-          "role": "Nguyên tác",
+          "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://ga.sbcr.jp/product/9784815602444/"
+          "url": "https://www.sbcr.jp/product/4797374681/",
+          "cover": "https://www.sbcr.jp/wp-content/uploads/product/4797374681-1-416x596.jpg",
+          "coverSource": "https://www.sbcr.jp/product/4797374681/",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "超人高校生たちは異世界でも余裕で生き抜くようです！",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://ga.sbcr.jp/product/9784797385052/"
+          "url": "https://www.sbcr.jp/product/4797385052/",
+          "cover": "https://www.sbcr.jp/wp-content/uploads/product/4797385052-417x596.jpg",
+          "coverSource": "https://www.sbcr.jp/product/4797385052/",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "断罪のイクシード",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.sbcr.jp/product/4797362275/",
+          "cover": "https://www.sbcr.jp/wp-content/uploads/product/4797362275-417x596.jpg",
+          "coverSource": "https://www.sbcr.jp/product/4797362275/",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "彼女の恋が放してくれない！",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.sbcr.jp/product/4797369946/",
+          "cover": "https://www.sbcr.jp/wp-content/uploads/product/4797369946-417x596.jpg",
+          "coverSource": "https://www.sbcr.jp/product/4797369946/",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "アルティメット・アンチヒーロー",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.kodansha.co.jp/comic/products/0000224092",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000224092/kQBvJjVJ2FLld5SrHGvhKGyZuXnPfXSuEqq36bxL.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000224092",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "カノジョの妹とキスをした。",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.sbcr.jp/product/4815606312/",
+          "cover": "https://www.sbcr.jp/wp-content/uploads/product/4815606312-418x596.jpg",
+          "coverSource": "https://www.sbcr.jp/product/4815606312/",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "落第騎士の英雄譚 (漫画版)",
           "series": null,
           "role": "Nguyên tác; họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể từ tiểu thuyết của tác giả, do người khác thực hiện; không đếm tác phẩm mới chỉ dựa trên ghi công nguyên tác/IP."
         },
         {
           "title": "超人高校生たちは異世界でも余裕で生き抜くようです！ (漫画版)",
           "series": null,
           "role": "Nguyên tác; họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể từ tiểu thuyết của tác giả, do người khác thực hiện; không đếm tác phẩm mới chỉ dựa trên ghi công nguyên tác/IP."
         },
         {
           "title": "アルティメット・アンチヒーロー (漫画版)",
           "series": null,
           "role": "Nguyên tác; họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể từ tiểu thuyết của tác giả, do người khác thực hiện; không đếm tác phẩm mới chỉ dựa trên ghi công nguyên tác/IP."
         },
         {
           "title": "カノジョの妹とキスをした。 (漫画版)",
           "series": null,
           "role": "Nguyên tác; họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể từ tiểu thuyết của tác giả, do người khác thực hiện; không đếm tác phẩm mới chỉ dựa trên ghi công nguyên tác/IP."
         },
         {
           "title": "子連れオーク",
           "series": null,
-          "role": "Nguyên tác; họa sĩ khác",
+          "role": "Viết nguyên tác manga; họa sĩ 才谷ウメタロウ",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.neowing.co.jp/product/NEOBK-3114382",
+          "cover": "https://www.neowing.co.jp/pictures/l/14/19/NEOBK-3114382.jpg",
+          "coverSource": "https://www.neowing.co.jp/product/NEOBK-3114382",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "野球で戦争する異世界で超高校級エースが弱小国家を救うようです。",
           "series": null,
-          "role": "Nguyên tác; họa sĩ khác",
+          "role": "Viết nguyên tác manga; họa sĩ 西田拓矢",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.kodansha.co.jp/comic/products/0000349092",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000349092/Csq7hNSrkXHlJAsrTSVHs2eTEioXyo62LJYQWagA.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000349092",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "捕虜英雄～捨て駒にされた剣奴は敵国で成り上がる～",
           "series": null,
-          "role": "Nguyên tác; họa sĩ khác",
+          "role": "Viết nguyên tác manga; họa sĩ 真じろう",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/1360/?detail=1&order=rank"
+          "url": "https://www.hakusensha.co.jp/comicslist/76510/",
+          "cover": "https://www.hakusensha.co.jp/wp_hakusensha/postimage/2025/09/9784592163152.jpg",
+          "coverSource": "https://www.hakusensha.co.jp/comicslist/76510/",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         },
         {
           "title": "限界集落を脱村した錬金術士、都会で“最強”なのがバレまくる。～老害どもにはいい加減愛想が尽きました～",
           "series": null,
-          "role": "Nguyên tác; Nishida Takuya vẽ",
+          "role": "Viết nguyên tác manga; họa sĩ 西田拓矢",
           "type": "Manga",
-          "url": "https://shonen-sirius.com/c/dasson.html"
+          "url": "https://www.kodansha.co.jp/comic/products/0000416818",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000416818/SBEMnjeXr0o13WJ49OcegU8jzMuX3OluNzT1aKmw.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000416818",
+          "notes": "Bìa tập 1, xác minh HTTP 200, giải mã PIL và đối chiếu trực quan.",
+          "commercial": true
         }
       ],
       "audit": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "status": "reviewed",
-        "scope": "Tiểu thuyết độc lập, manga nguyên tác, manga chuyển thể; tác phẩm mới.",
-        "limitations": "Không tính bản hợp tập điện tử hoặc tập đọc thử; truyện bonus chưa có danh mục đầy đủ."
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Rà toàn bộ trang danh mục NDL Search (OpenSearch, creator=海空りく, dpid=iss-ndl-opac, cnt=200), danh mục NXB SB Creative, Kodansha, Hakusensha, Houbunsha, Mangal, Mangaseek, Manba, Manganavi, BookWalker và các điểm bán Neowing, Kinokuniya, Rakuten. Gom các tập của cùng series, gồm 落第騎士の英雄譚 零 và tập đặc biệt trong Chivalry of a Failed Knight; không đếm hợp tập điện tử, tạp chí, quà SS, sách đính kèm, artbook do họa sĩ sáng tác, đĩa, anthology feat. Stella (NXB ghi tác giả là năm mangaka khác, Misora chỉ IP). Không phát hiện tác phẩm giấy trực tiếp khác sau đối chiếu. 10/10 ảnh bìa đại diện đúng tập 1 đã kiểm HTTP 200 và PIL, xem trực quan. Không khẳng định số tập hiện tại nếu các danh mục cập nhật khác ngày.",
+        "commercialReviewed": true
       }
     },
     "kaiu-shirai": {
@@ -38801,16 +39392,354 @@
         {
           "title": "The Promised Neverland",
           "series": "The Promised Neverland",
-          "role": "Họa sĩ",
-          "url": null
+          "role": "Họa sĩ manga; nguyên tác Kaiu Shirai",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880872-7",
+          "type": "Manga",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088808727/1200/9784088808727.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880872-7",
+          "commercial": true
         },
         {
           "title": "出水ぽすかアートブック ポ〜ン",
           "series": null,
-          "role": "Họa sĩ",
-          "url": "https://pie.co.jp/book/i/4847/?lang=ja%2F"
+          "role": "Họa sĩ, tác giả tranh; 2016",
+          "url": "https://pie.co.jp/book/i/4847/",
+          "type": "Artbook",
+          "cover": "https://pie.co.jp/wp/wp-content/uploads/itemimage/4847/img1.jpg",
+          "coverSource": "https://pie.co.jp/book/i/4847/",
+          "commercial": true
+        },
+        {
+          "title": "オレカバトル オレカモンスターズ冒険烈伝",
+          "series": null,
+          "role": "Tác giả manga; nguyên án/giám sát Konami",
+          "type": "Manga",
+          "url": "https://www.shogakukan.co.jp/books/09140027",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09140027",
+          "coverSource": "https://www.shogakukan.co.jp/books/09140027",
+          "commercial": true
+        },
+        {
+          "title": "魔王だゼッ!! オレカバトル",
+          "series": null,
+          "role": "Tác giả manga",
+          "type": "Manga",
+          "url": "https://www.shogakukan.co.jp/books/09142026",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09142026",
+          "coverSource": "https://www.shogakukan.co.jp/books/09142026",
+          "commercial": true
+        },
+        {
+          "title": "BEYBLADE X",
+          "series": null,
+          "role": "Họa sĩ manga; nguyên tác Homura Kawamoto, Hikaru Muno; cộng tác ZIONAO từ các tập sau",
+          "type": "Manga",
+          "url": "https://www.shogakukan.co.jp/books/09143648",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09143648",
+          "coverSource": "https://www.shogakukan.co.jp/books/09143648",
+          "commercial": true
+        },
+        {
+          "title": "キルぐみ",
+          "series": null,
+          "role": "Minh họa nội dung tiểu thuyết 3 tập của Yu Takeuchi",
+          "type": "Light novel",
+          "url": "https://www.shogakukan.co.jp/books/09451418",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09451418",
+          "coverSource": "https://www.shogakukan.co.jp/books/09451418",
+          "commercial": true
+        },
+        {
+          "title": "約束のネバーランド ART BOOK WORLD",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ, tác giả tranh; 2020",
+          "type": "Artbook",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792559-3",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087925593/1200/9784087925593.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792559-3",
+          "commercial": true
+        },
+        {
+          "title": "シークレットバイブル 約束のネバーランド 0 MYSTIC CODE",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ, đồng tác giả nội dung; tranh mới và thiết kế nhân vật",
+          "type": "Fanbook",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882462-8",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088824628/1200/9784088824628.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882462-8",
+          "commercial": true
+        },
+        {
+          "title": "出水ぽすかアートブック 『POSTCARD PLANET』",
+          "series": null,
+          "role": "Họa sĩ, tác giả tranh; 2021",
+          "type": "Artbook",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792588-3",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087925883/1200/9784087925883.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792588-3",
+          "commercial": true
+        },
+        {
+          "title": "miroirs",
+          "series": null,
+          "role": "Họa sĩ manga; nguyên tác Kaiu Shirai; 2021",
+          "type": "Manga tuyển tập",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882695-0",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088826950/1200/9784088826950.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882695-0",
+          "commercial": true
+        },
+        {
+          "title": "白井カイウ×出水ぽすか短編集",
+          "series": null,
+          "role": "Họa sĩ manga; nguyên tác Kaiu Shirai; 2021, gồm ポピィの願い, 心霊写真師 鴻野三郎, We Were Born, DC3 và Dreams Come True",
+          "type": "Manga tuyển tập",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882781-0",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088827810/1200/9784088827810.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882781-0",
+          "commercial": true
+        },
+        {
+          "title": "もしも、東京",
+          "series": null,
+          "role": "Tham gia truyện ngắn ここにいる街 trong tuyển tập 20 mangaka",
+          "type": "Manga tuyển tập",
+          "url": "https://www.shogakukan.co.jp/books/09199072",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09199072",
+          "coverSource": "https://www.shogakukan.co.jp/books/09199072",
+          "commercial": true
+        },
+        {
+          "title": "アルマーク（小説）",
+          "series": null,
+          "role": "Minh họa nội dung tập 1–2 (2022); từ tập 3 họa sĩ khác; nguyên tác Noboru Yamada",
+          "type": "Light novel",
+          "url": "https://www.kadokawa.co.jp/product/322109001094/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322109/322109001094.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322109001094/",
+          "commercial": true
+        },
+        {
+          "title": "ジュラシック・ワールド ～オーウェンとブルーたちのきずな～",
+          "series": null,
+          "role": "Họa sĩ minh họa nội dung sách tranh; lời Shinji Oishi; 2025",
+          "type": "Sách tranh",
+          "url": "https://www.shogakukan.co.jp/books/09725419",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09725419",
+          "coverSource": "https://www.shogakukan.co.jp/books/09725419",
+          "commercial": true
+        },
+        {
+          "title": "魔老紳士ビーティー",
+          "series": null,
+          "role": "Họa sĩ manga; nguyên tác Nisio Isin, ý tưởng gốc Hirohiko Araki; 2026",
+          "type": "Manga",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-885115-0",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088851150/1200/9784088851150.jpg",
+          "coverSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-885115-0",
+          "commercial": true
+        },
+        {
+          "title": "約束のネバーランド ～ノーマンからの手紙～",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ được NXB ghi công 作画; tiểu thuyết ngoại truyện riêng do Nanao viết, nguyên tác Kaiu Shirai",
+          "type": "Light novel",
+          "url": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_norman.html",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087034523/1200/9784087034523.jpg",
+          "coverSource": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_norman.html",
+          "commercial": true
+        },
+        {
+          "title": "約束のネバーランド ～ママたちの追想曲～",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ được NXB ghi công 作画; tiểu thuyết ngoại truyện riêng do Nanao viết, nguyên tác Kaiu Shirai; 4 trang minh họa mở đầu (口絵)",
+          "type": "Light novel",
+          "url": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_mama.html",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087034714/1200/9784087034714.jpg",
+          "coverSource": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_mama.html",
+          "commercial": true
+        },
+        {
+          "title": "約束のネバーランド ～戦友たちのレコード～",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ được NXB ghi công 作画; tiểu thuyết ngoại truyện riêng do Nanao viết, nguyên tác Kaiu Shirai; 4 trang minh họa mở đầu (口絵)",
+          "type": "Light novel",
+          "url": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_senyuu.html",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087035018/1200/9784087035018.jpg",
+          "coverSource": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_senyuu.html",
+          "commercial": true
+        },
+        {
+          "title": "約束のネバーランド ～想い出のフィルムたち～",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ được NXB ghi công 作画; tiểu thuyết ngoại truyện riêng do Nanao viết, nguyên tác Kaiu Shirai; 4 trang minh họa mở đầu (口絵)",
+          "type": "Light novel",
+          "url": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_omoideno.html",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087035056/1200/9784087035056.jpg",
+          "coverSource": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_omoideno.html",
+          "commercial": true
+        },
+        {
+          "title": "約束のネバーランド ～10年目の贈りもの～",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ được NXB ghi công 作画; tiểu thuyết ngoại truyện riêng do Nanao viết, nguyên tác Kaiu Shirai; 4 trang minh họa mở đầu (口絵)",
+          "type": "Light novel",
+          "url": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_10nengo.html",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087035797/1200/9784087035797.jpg",
+          "coverSource": "https://j-books.shueisha.co.jp/books/yakusokunoneverland_10nengo.html",
+          "commercial": true
+        },
+        {
+          "title": "Oceanic Tranquility（展覧会ZINE）",
+          "series": null,
+          "role": "Tác giả tranh; zine thương mại triển lãm 2024",
+          "type": "Artbook / Zine",
+          "url": "https://store.tsite.jp/ginza/blog/humanities/42201-1001210816.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Ginza Tsutaya xác nhận bán ZINE của triển lãm năm 2024; chưa tìm được ảnh bìa chính xác hoặc nhan đề riêng; không dùng poster triển lãm làm bìa.",
+          "commercial": true
+        },
+        {
+          "title": "ILLUSTRATION 2016",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.books.or.jp/book-details/9784798142876",
+          "cover": "https://img.hanmoto.com/bd/img/9784798142876_600.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784798142876",
+          "source": "https://shichigoro.com/news/2015/10/31/illustration-2016/",
+          "commercial": true
+        },
+        {
+          "title": "ILLUSTRATION 2017",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.books.or.jp/book-details/9784798147567",
+          "cover": "https://img.hanmoto.com/bd/img/9784798147567_600.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784798147567",
+          "source": "https://www.books.or.jp/book-details/9784798147567",
+          "commercial": true
+        },
+        {
+          "title": "ILLUSTRATION 2018",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.books.or.jp/book-details/9784798153896",
+          "cover": "https://img.hanmoto.com/bd/img/9784798153896_600.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784798153896",
+          "source": "https://www.cinra.net/index.php/news/20171114-illustration",
+          "commercial": true
+        },
+        {
+          "title": "ILLUSTRATION 2019",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập; thêm bìa và đối thoại về thiết kế",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.books.or.jp/book-details/9784798158792",
+          "cover": "https://img.hanmoto.com/bd/img/9784798158792_600.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784798158792",
+          "source": "https://news.livedoor.com/article/detail/15524834/",
+          "commercial": true
+        },
+        {
+          "title": "ILLUSTRATION 2020",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.books.or.jp/book-details/9784798163185",
+          "cover": "https://img.hanmoto.com/bd/img/9784798163185_600.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784798163185",
+          "source": "https://www.bannaitaku.jp/post/2019/11/27/illustration-2020",
+          "commercial": true
+        },
+        {
+          "title": "絵師100人 ver.3 The Best Masterpieces of 100 Eshi",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://bnn.co.jp/products/9784802510592",
+          "cover": "https://cdn.shopify.com/s/files/1/0724/1616/6199/products/9784802510592_obi_RGB.jpg?v=1678351206",
+          "coverSource": "https://bnn.co.jp/products/9784802510592",
+          "source": "https://bnn.co.jp/products/9784802510592",
+          "commercial": true
+        },
+        {
+          "title": "VISIONS 2021 ILLUSTRATORS BOOK",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.kadokawa.co.jp/product/322003000283/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322003/322003000283.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322003000283/",
+          "source": "https://www.pixiv.co.jp/2020/11/13/150000",
+          "commercial": true
+        },
+        {
+          "title": "VISIONS 2023 ILLUSTRATORS BOOK",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.kadokawa.co.jp/product/322204000304/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322204/322204000304.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322204000304/",
+          "source": "https://www.kadokawa.co.jp/product/322204000304/",
+          "commercial": true
+        },
+        {
+          "title": "GREATEST ILLUSTRATIONS!! 世界を魅了する注目のイラストレーター158選",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.sbcr.jp/product/4815627041/",
+          "cover": "https://img.hanmoto.com/bd/img/9784815627041_600.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784815627041",
+          "source": "https://www.sbcr.jp/product/4815627041/",
+          "commercial": true
+        },
+        {
+          "title": "pixiv年鑑2014 オフィシャルブック",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập 182 họa sĩ, dưới tên ポ〜ン",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.kadokawa.co.jp/product/301407001325/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/301407/301407001325.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/301407001325/",
+          "source": "https://www.yesasia.com/global/pixiv%E5%B9%B4%E9%91%912014-%E5%85%AC%E5%BC%8F%E4%B9%A6/1037012573-0-0-0-zh_CN/info.html",
+          "commercial": true
+        },
+        {
+          "title": "pixivイラストレーター年鑑 2016",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.kadokawa.co.jp/product/321510000657/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321510/321510000657.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321510000657/",
+          "source": "https://prtimes.jp/main/html/rd/p/000001975.000007006.html",
+          "commercial": true
+        },
+        {
+          "title": "pixivイラストレーター年鑑 2017",
+          "series": null,
+          "role": "Họa sĩ có tác phẩm trong tuyển tập tranh",
+          "type": "Artbook / tuyển tập",
+          "url": "https://www.kadokawa.co.jp/product/321611000634/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321611/321611000634.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321611000634/",
+          "source": "https://www.kadokawa.co.jp/product/321611000634/",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đã rà trang tác giả posuka.net, hồ sơ Art Cafe/FUN'S PROJECT/GENSEKI, CoroCoro/Shogakukan, Shueisha/JUMP j BOOKS, KADOKAWA, Pixiv, danh mục ISBN Books/Hanmoto, NDL và nhà sách. API NDL truy vấn đầy đủ trả HTTP 429; các bản ghi NDL riêng lẻ vẫn đối chiếu qua web. 5 tiểu thuyết JUMP j BOOKS là 5 sách ngoại truyện riêng biệt; Nanao là người viết, Demizu được ghi công 作画. NXB ghi 4 trang 口絵 ở tập 2–5; tập 1 NXB ghi illustrator và 作画. Năm 2026 có thêm 10年目の贈りもの. Không tính hai bản novel hóa phim của Orange Bunko/Mirai Bunko vì crédit 作画 của nguyên tác manga, chưa có căn cứ minh họa thực chất cho sách phim (CiNii BC04763680). Không tính cover-only: ヤング・シャーロック・ホームズ (1–3), 5分で読める恐怖のラストの物語, リアルケイドロ (minh họa nội dung ニリツ), BEASTS ART BOOK 獣人アンソロジー画集 (NXB nêu Demizu chỉ bìa), manga アルマーク của 柚ノ木ヒヨト (chỉ nguyên án nhân vật). Không tính tạp chí, phụ kiện/quà kèm, game-only, gamebook, truyện ngắn nằm trong tuyển tập, tác phẩm chỉ web/tạp chí: 火炎の竜カゲロウ, まめ太 (出水あすか), トマト目玉, はなさけ！はなかっぱ, 超絶!!ナマケモンキー ひでよし, おっす！グレートアニマルカイザーゴッド/ビッガー, ぐるっと！ギアギアン, チキンサバイバー, 中の人, các ngoại truyện TPN chưa có sách bán riêng. ONE PIECE magazine 別冊 Focus on “ONE PIECE FAN LETTER” là tạp chí nên bỏ. Sách gamebook 織田信長 名将の決断 có tranh Demizu nhưng nằm ngoài phạm vi. Tuyển tập 白井カイウ×出水ぽすか短編集 gồm 4 truyện ngắn, hậu truyện Dream Come True và nội dung mới; không tách các short thành từng sách. 公式図録 約束のネバーランド展 56p là đặc quyền vé triển lãm; chưa xác lập giá bán độc lập nên không thêm. ZINE Oceanic Tranquility được đơn vị bán xác nhận bán riêng; ghi mô tả tên, chưa có tựa chính xác và bìa. Không tìm thấy doujin all-ages thương mại độc lập khác từ tên Demizu/ポ～ン/出水あすか. Các annual artbook 2016–2020 (ILLUSTRATION), pixiv năm 2014/2016/2017, VISIONS 2021/2023 và 絵師100人 ver.3 thật sự có tranh của tác giả. 2022 絵師100人 và VISIONS EDGE 悪と力 danh sách NXB không có Demizu, bỏ. Không khẳng định bao phủ tuyệt đối các tuyển tập nghệ thuật ít tên tác giả trong thư mục."
+      }
     },
     "mei-hachimoku": {
       "name": "Mei Hachimoku",
@@ -38986,12 +39915,130 @@
       ],
       "works": [
         {
-          "title": "Thời gian và Bốn mùa",
+          "title": "夏へのトンネル、さよならの出口",
           "series": "Thời gian và Bốn mùa",
           "role": "Minh họa",
-          "url": null
+          "url": "https://shogakukan-comic.jp/book?isbn=9784094518023",
+          "type": "Light novel",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40945/4094518029.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784094518023",
+          "notes": "Tiểu thuyết Hè trong 時と四季シリーズ. Tác giả 八目迷, minh họa くっか. Ba tiểu thuyết còn lại được ghi riêng vì nội dung độc lập.",
+          "commercial": true,
+          "previousTitle": "Thời gian và Bốn mùa"
+        },
+        {
+          "title": "ミモザの告白",
+          "role": "Minh họa",
+          "type": "Light novel",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784094530186",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40945/4094530185.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784094530186",
+          "notes": "Bộ 5 tập in, minh họa màu và đơn sắc trong nội dung.",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "やはり俺の青春ラブコメはまちがっている。アンソロジー 3 結衣side",
+          "role": "Minh họa trong tuyển tập",
+          "type": "Tuyển tập light novel",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784094518450",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784094518450.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784094518450",
+          "notes": "Tập 3 có góp minh họa mới; không gộp các tập khác không ghi công. https://e-comi.shogakukan.co.jp/books/094518450000d0000000",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "KUKKA くっか作品集",
+          "role": "Minh họa / tác giả",
+          "type": "Artbook",
+          "url": "https://www.kadokawa.co.jp/product/322005000832/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40460/4046049391.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784046049391",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "アオハル・ミステリカ",
+          "role": "Minh họa",
+          "type": "Tiểu thuyết thiếu nhi",
+          "url": "https://www.php.co.jp/books/detail.php?isbn=978-4-569-78834-0",
+          "cover": "https://www.php.co.jp/atch/books/9784569788340.jpg",
+          "coverSource": "https://www.php.co.jp/books/detail.php?isbn=978-4-569-78834-0",
+          "notes": "PHP Junior Novel: nhà xuất bản ghi công minh họa trên trang sách; catalogue sách thiếu nhi mô tả các minh họa bên trong https://www.php.co.jp/books/jidou/img/2020_school01.pdf#page=11",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "VISIONS 2021 ILLUSTRATORS BOOK",
+          "role": "Minh họa đóng góp",
+          "type": "Tuyển tập artbook",
+          "url": "https://www.kadokawa.co.jp/product/322003000283/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40406/4040647343.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784040647340",
+          "notes": "Danh sách họa sĩ của đơn vị biên soạn pixiv: https://www.pixiv.co.jp/2020/11/13/150000",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "VISIONS 2022 ILLUSTRATORS BOOK",
+          "role": "Minh họa đóng góp",
+          "type": "Tuyển tập artbook",
+          "url": "https://www.kadokawa.co.jp/product/322104000273/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40468/4046806737.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784046806734",
+          "notes": "Danh sách họa sĩ của đơn vị biên soạn pixiv: https://www.pixiv.co.jp/2021/09/21/140000",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "絵師100人［2022］— New masterpieces of 100 Eshi ver.4",
+          "role": "Minh họa đóng góp",
+          "type": "Tuyển tập artbook",
+          "url": "https://bnn.co.jp/products/9784802512220",
+          "cover": "https://bnn.co.jp/cdn/shop/products/9784802512220_obi_RGB.jpg?v=1677235184&width=400",
+          "coverSource": "https://bnn.co.jp/products/9784802512220",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "きのうの春で、君を待つ",
+          "type": "Light novel",
+          "role": "Minh họa nội dung; Mei Hachimoku viết",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784094518429",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784094518429.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784094518429",
+          "commercial": true
+        },
+        {
+          "title": "琥珀の秋、０秒の旅",
+          "type": "Light novel",
+          "role": "Minh họa nội dung; Mei Hachimoku viết",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784094530865",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784094530865.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784094530865",
+          "commercial": true
+        },
+        {
+          "title": "終わらない冬、壊れた夢の国",
+          "type": "Light novel",
+          "role": "Minh họa nội dung; Mei Hachimoku viết",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784094532289",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784094532289.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784094532289",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Không thêm manga 夏へのトンネル、さよならの出口 群青 và 恋に至る病: chỉ character-original credit, người khác vẽ manga. 七まちの刃 và 私が大好きな小説家を殺すまで chỉ minh họa bìa; không thêm. 京都はんなりカフェ巡り và オーロラとサーモン có sách giấy nhưng không xác minh minh họa nội dung: preview Kyoto Animation chỉ có bìa; họa sĩ nói đã vẽ bìa và thiết kế nhân vật. Không thêm cho đến khi có chứng cứ mới. Không có ấn phẩm tự xuất bản mọi lứa tuổi bán độc lập xác minh được từ website và nhà sách Nhật. VISIONS 2021/2022 và 絵師100人［2022］ có danh sách đóng góp chính thức; không xác minh các năm khác. Mọi bìa đã có tải HTTP thành công và giải mã PIL; đối chiếu trực quan đúng từng tiêu đề qua ảnh gốc từ nhà sách hoặc nhà xuất bản. Bốn tiểu thuyết độc lập trong Thời gian và Bốn mùa có nhan đề và nội dung riêng, do đó tách theo tác phẩm, không tính nhóm tổng thêm. Ba bìa còn lại đã đối chiếu HTTP/PIL/trực quan trong lượt rà Mei Hachimoku."
+      }
     },
     "koudon": {
       "name": "Koudon",
@@ -39097,12 +40144,79 @@
       ],
       "works": [
         {
-          "title": "Alice in Borderland",
+          "title": "今際の路のアリス",
           "series": "Alice in Borderland",
-          "role": "Họa sĩ ngoại truyện",
-          "url": null
+          "role": "Họa sĩ manga ngoại truyện; Haro Aso viết",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091574312",
+          "type": "Manga",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091574718.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091574718",
+          "notes": "Bìa đại diện tập 4 Nhật.",
+          "commercial": true,
+          "previousTitle": "Alice in Borderland"
+        },
+        {
+          "title": "正しいコドモの作り方!",
+          "role": "Họa sĩ; Morita Marita viết",
+          "series": null,
+          "type": "Manga",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091240170",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091244918.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091244918",
+          "coverNote": "Bìa đại diện tập 7 Nhật.",
+          "notes": "Bìa đại diện tập 7 Nhật.",
+          "commercial": true
+        },
+        {
+          "title": "奴隷区-GANG AGE-",
+          "type": "Manga",
+          "role": "Họa sĩ; Shinichi Okada viết",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321910000519/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322004/322004000498.webp",
+          "coverSource": "https://dragonage-comic.com/product/doreiku-gangage/322004000498.html",
+          "coverNote": "Bìa đại diện tập 2 Nhật.",
+          "notes": "Bìa đại diện tập 2 Nhật.",
+          "commercial": true
+        },
+        {
+          "title": "幼馴染のS級パーティーから追放された聖獣使い。万能支援魔法と仲間を増やして最強へ！",
+          "type": "Manga",
+          "role": "Họa sĩ; Kanaritsu viết",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322107000745/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322107/322107000745.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322107000745/",
+          "commercial": true
+        },
+        {
+          "title": "アンタゴニスト",
+          "role": "Họa sĩ; Michihiko Fujie viết",
+          "series": null,
+          "type": "Manga",
+          "url": "https://books.rakuten.co.jp/rb/15803734/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41998/4199805591.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784199805592",
+          "commercial": true
+        },
+        {
+          "title": "豚の復讐",
+          "role": "Họa sĩ; Nito Sau viết",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.maruzenjunkudo.co.jp/products/9784867203125",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48672/4867203122.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784867203125",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu Shogakukan, KADOKAWA, Coamix, MangaSeek, Manba, Rakuten, MangaPedia, NetOff và nhà sách; NDL API 429, kiểm qua trang sản phẩm/NXB độc lập. Sáu dòng manga in. 闘楽師 và GREENGREEN chỉ thấy tạp chí/giải, không có sách thương mại riêng; loại bản分冊版 và タテスク chỉ điện tử. Sáu bìa phù hợp đã tải HTTP và PIL; chọn bìa đại diện tập 4 今際の路, tập 7 正しいコドモ và tập 2 奴隷区."
+      }
     },
     "natsume-akatsuki": {
       "name": "Natsume Akatsuki",
@@ -39134,163 +40248,276 @@
         {
           "title": "KonoSuba",
           "series": "KonoSuba",
-          "role": "Nguyên tác",
+          "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/"
+          "url": "https://www.kadokawa.co.jp/product/321307000151/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321307/321307000151.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321307000151/",
+          "commercial": true
         },
         {
           "title": "戦闘員、派遣します！",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://www.kadokawa.co.jp/product/321706000263/"
+          "url": "https://www.kadokawa.co.jp/product/321706000258/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321706/321706000258.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321706000258/",
+          "commercial": true
         },
         {
           "title": "この素晴らしい世界に爆焔を！",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://www.kadokawa.co.jp/pr/konosuba_spinoff/"
+          "url": "https://www.kadokawa.co.jp/product/321403000163/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321403/321403000163.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321403000163/",
+          "commercial": true
         },
         {
           "title": "続・この素晴らしい世界に爆焔を！",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://www.kadokawa.co.jp/pr/konosuba_spinoff/"
+          "url": "https://www.kadokawa.co.jp/product/321607000363/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321607/321607000363.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321607000363/",
+          "commercial": true
         },
         {
           "title": "この仮面の悪魔に相談を！",
           "series": null,
           "role": "Tác giả",
           "type": "Light novel",
-          "url": "https://www.kadokawa.co.jp/pr/konosuba_spinoff/"
+          "url": "https://www.kadokawa.co.jp/product/321601000557/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321601/321601000557.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321601000557/",
+          "commercial": true
         },
         {
-          "title": "この素晴らしい世界に祝福を！ よりみち！ (1–4)",
+          "title": "この素晴らしい世界に祝福を！ よりみち！",
           "series": null,
-          "role": "Tác giả",
-          "type": "Tuyển tập light novel",
-          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/"
+          "role": "Tác giả (4 tập)",
+          "type": "Tuyển tập truyện ngắn",
+          "url": "https://www.kadokawa.co.jp/product/321904000248/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321904/321904000248.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321904000248/",
+          "commercial": true,
+          "previousTitle": "この素晴らしい世界に祝福を！ よりみち！ (1–4)"
         },
         {
           "title": "世にも幸運な銀髪少女",
           "series": null,
           "role": "Tác giả",
           "type": "Truyện ngắn",
-          "url": "https://sneakerbunko.jp/product/321904000248.html"
+          "url": "https://sneakerbunko.jp/product/321904000248.html",
+          "commercial": false,
+          "commercialNote": "Truyện ngắn in trong tuyển tập よりみち！; không phải sách bán độc lập."
         },
         {
           "title": "領主様のお仕事",
           "series": null,
           "role": "Tác giả",
           "type": "Truyện ngắn",
-          "url": "https://www.kadokawa.co.jp/product/322511000213/"
+          "url": "https://www.kadokawa.co.jp/product/322511000213/",
+          "commercial": false,
+          "commercialNote": "Truyện ngắn in trong tuyển tập よりみち！; không phải sách bán độc lập."
         },
         {
           "title": "冷やしバニルはじめました",
           "series": null,
           "role": "Tác giả",
           "type": "Truyện ngắn",
-          "url": "https://www.kadokawa.co.jp/product/322511000213/"
+          "url": "https://www.kadokawa.co.jp/product/322511000213/",
+          "commercial": false,
+          "commercialNote": "Truyện ngắn in trong tuyển tập よりみち！; không phải sách bán độc lập."
         },
         {
           "title": "先輩冒険者の矜持と本気",
           "series": null,
           "role": "Tác giả",
           "type": "Truyện ngắn",
-          "url": "https://www.kadokawa.co.jp/product/322511000213/"
+          "url": "https://www.kadokawa.co.jp/product/322511000213/",
+          "commercial": false,
+          "commercialNote": "Truyện ngắn in trong tuyển tập よりみち！; không phải sách bán độc lập."
         },
         {
           "title": "アクセルの街の名物女神",
           "series": null,
           "role": "Tác giả",
           "type": "Truyện ngắn",
-          "url": "https://www.kadokawa.co.jp/product/322511000213/"
+          "url": "https://www.kadokawa.co.jp/product/322511000213/",
+          "commercial": false,
+          "commercialNote": "Truyện ngắn in trong tuyển tập よりみち！; không phải sách bán độc lập."
         },
         {
           "title": "この素晴らしい世界に祝福を！ あの愚か者にも脚光を！",
           "series": null,
           "role": "Nguyên tác thế giới; Hirukuma viết",
           "type": "Light novel",
-          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/"
+          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/",
+          "commercial": false,
+          "commercialNote": "Tiểu thuyết ngoại truyện do 昼熊 viết; chỉ nêu nguyên tác IP."
         },
         {
           "title": "この素晴らしい世界に祝福を！ もっとあの愚か者にも脚光を！",
           "series": null,
           "role": "Nguyên tác thế giới; Hirukuma viết",
           "type": "Light novel",
-          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/"
+          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/",
+          "commercial": false,
+          "commercialNote": "Tiểu thuyết ngoại truyện do 昼熊 viết; chỉ nêu nguyên tác IP."
         },
         {
           "title": "けものみち",
           "series": null,
-          "role": "Nguyên tác manga; Mattaku Mōsuke, Yumeuta vẽ",
+          "role": "Nguyên tác manga mới; không phải chuyển thể IP khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://www.kadokawa.co.jp/product/321612000550/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321612/321612000550.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321612000550/",
+          "commercial": true
         },
         {
           "title": "この素晴らしい世界に祝福を！ (漫画版)",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "この素晴らしい世界に爆焔を！ (漫画版)",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "続・この素晴らしい世界に爆焔を！ (漫画版)",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "この仮面の悪魔に相談を！ (漫画版)",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "この素晴らしい世界に日常を！",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "この素晴らしい世界に祝福を！ かっぽれ！",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "この素晴らしい世界に祝福を！ あの愚か者にも脚光を！ (漫画版)",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
         },
         {
           "title": "戦闘員、派遣します！ (漫画版)",
           "series": null,
           "role": "Nguyên tác, họa sĩ khác",
           "type": "Manga",
-          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1"
+          "url": "https://bookwalker.jp/author/15587/?detail=1&np=1&order=rank&qcsb=1&qnot_mgzn=3&qr15=1",
+          "commercial": false,
+          "commercialNote": "Manga chuyển thể/ngoại truyện do người khác viết hoặc vẽ, chỉ gắn tên tác giả IP."
+        },
+        {
+          "title": "三嶋くろね画集 Cheers！ この素晴らしい世界に祝福を！",
+          "type": "Artbook",
+          "role": "Viết truyện ngắn mới in trong sách",
+          "url": "https://www.kadokawa.co.jp/product/321607000407/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321607/321607000407.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321607000407/",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "三嶋くろね画集ＩＩ Blessing！！ この素晴らしい世界に祝福を！",
+          "type": "Artbook",
+          "role": "Viết truyện ngắn 雨と女神と百鬼遡上",
+          "url": "https://www.kadokawa.co.jp/product/322103000143/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322103/322103000143.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322103000143/",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "この素晴らしい世界に祝福を！ 公式メモリアルファンブック 汝、女神も認めるこの一冊を求めなさい！",
+          "type": "Fanbook",
+          "role": "Viết truyện ngắn ダンジョンマスターは世知辛い",
+          "url": "https://www.kadokawa.co.jp/product/321912000745/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321912/321912000745.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321912000745/",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "作家重飯 -魚編-",
+          "type": "Doujinshi gốc · Tuyển tập tiểu thuyết",
+          "role": "Đồng tác giả; C95 (29/12/2018), A5 52 trang, giá phát hành 500 yên",
+          "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/ZHORO56347",
+          "cover": "https://assets.ln-news.com/images/medias/f5ac2812fd4a47669fd42839a9520f8a.jpg",
+          "coverSource": "https://www.ln-news.com/articles/85692",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "作家重飯 -肉編-",
+          "type": "Doujinshi gốc · Tuyển tập tiểu thuyết",
+          "role": "Đồng tác giả; C97 (29/12/2019), phát hành riêng và phân phối qua Melonbooks",
+          "url": "https://sakkakeihan.amebaownd.com/posts/7465363?categoryIds=1015261",
+          "cover": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/414280/ad4b9c211b7f32bfc220b3d3a5191189_8b3df401e6fcd33c41d278199965cac2.jpg",
+          "coverSource": "https://sakkakeihan.amebaownd.com/posts/7465363?categoryIds=1015261",
+          "series": null,
+          "commercial": true
+        },
+        {
+          "title": "作家逃亡飯",
+          "type": "Tuyển tập sách",
+          "role": "Đồng tác giả; bản thương mại hợp tuyển 5 doujin; 星海社, ISBN 9784065199442",
+          "url": "https://seikaisha.co.jp/books/fictions/yof60noxzxar/",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000342224/l82a2w3IZoJIbJjAtm7NZdKVn4HkjOXJIvTadqEi.jpg",
+          "coverSource": "https://www.kodansha.co.jp/book/products/0000342224",
+          "series": null,
+          "commercial": true
         }
       ],
       "audit": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "status": "reviewed",
-        "scope": "Light novel gốc, ngoại truyện, tuyển tập và manga nguyên tác, đến 2026.",
-        "limitations": "Các web novel đời đầu bút danh khác và bonus nhỏ chưa xác minh toàn bộ; không gán tác giả tiểu thuyết Dust cho Akatsuki."
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu Kadokawa, Kodansha, Seikaisha, circle 作家軽飯, Surugaya, LN News, Toranoana, NDL SRU. 13 bìa HTTP 200, PIL và trực quan. Hai doujin gốc all-ages do Akatsuki trực tiếp viết, bán độc lập tại C95 và C97; ấn bản C95 ghi gía 500 yên; bản thương mại hợp tuyển là SKU khác. C94 chỉ có tờ A4 tặng kèm, không thêm; C93 và C96 không có ông tham gia sáng tác sách. Toranoana ghi 1 同人アイテム (hàng hóa doujin, không phải phân loại 同人誌), không xác định danh tính sản phẩm vì HTTP 403; không cộng. NDL SRU rà đủ 248/248 đầu mục; phần 201–248 chỉ các series đã ghi, artbook đã thêm, bản ngoại ngữ, ebook phân冊, anime và sách bonus tạp chí. Không còn đầu sách phù hợp khác. Web novel tiền thân, quà tặng không bán độc lập, trò chơi, chuyển thể do người khác viết loại khỏi phạm vi.",
+        "commercialReviewed": true
       }
     },
     "kurone-mishima": {
@@ -39311,17 +40538,608 @@
         {
           "title": "KonoSuba",
           "series": "KonoSuba",
-          "role": "Minh họa light novel",
-          "url": null,
-          "type": "Light novel"
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/321307000151/",
+          "type": "Light novel",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321307/321307000151.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321307000151/",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 704×1000, đúng hình trực quan.",
+          "commercial": true
         },
         {
-          "title": "ロクでなし魔術講師と絵画回想 三嶋くろね画集 vol.1",
+          "title": "ロクでなし魔術講師と絵画回想 三嶋くろね画集",
           "series": null,
           "role": "Họa sĩ",
-          "url": "https://www.kadokawa.co.jp/product/322101000753/"
+          "url": "https://www.kadokawa.co.jp/product/322101000753/",
+          "type": "Artbook (vol.1–3)",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322101/322101000753.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322101000753/",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 707×1000, đối chiếu trực quan. Tập 2: https://www.kadokawa.co.jp/product/322101000754/ ; tập 3: https://www.kadokawa.co.jp/product/322405001395/ . Bìa đại diện tập 1.",
+          "commercial": true,
+          "previousTitle": "ロクでなし魔術講師と絵画回想 三嶋くろね画集 vol.1"
+        },
+        {
+          "title": "三嶋くろね画集 Cheers！ この素晴らしい世界に祝福を！",
+          "type": "Artbook",
+          "role": "Họa sĩ",
+          "url": "https://www.kadokawa.co.jp/product/321607000407/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321607/321607000407.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321607000407/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 707×1000, đối chiếu trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 707×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "三嶋くろね画集 II Blessing！！ この素晴らしい世界に祝福を！",
+          "type": "Artbook",
+          "role": "Họa sĩ",
+          "url": "https://www.kadokawa.co.jp/product/322103000143/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322103/322103000143.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322103000143/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 707×1000, đối chiếu trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 707×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "この素晴らしい世界に祝福を！ よりみち！",
+          "type": "Light novel ngắn",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/321904000248/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321904/321904000248.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321904000248/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 705×1000, đúng hình trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 705×1000, đúng hình trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ロクでなし魔術講師と禁忌教典",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/301405003726/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322306/322306000959.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322306000959/",
+          "coverNote": " Bìa giấy đại diện tập 24, HTTP 200, PIL 703×1000, đối chiếu trực quan.",
+          "notes": " Bìa giấy đại diện tập 24, HTTP 200, PIL 703×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "イヴと偽りの天使たち ロクでなし魔術講師と禁忌教典【正典】",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/322407000406/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322407/322407000406.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322407000406/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 704×1000, đúng hình trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 704×1000, đúng hình trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "新世の学園戦区",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/301307005067/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bìa giấy đã tìm đúng nhưng không chọn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "これが魔法使いの切り札",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/322304001307/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322304/322304001307.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322304001307/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 704×1000, đúng hình trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 704×1000, đúng hình trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "はたらく魔王さま！ハイスクール！",
+          "type": "Manga",
+          "role": "Họa sĩ manga",
+          "url": "https://www.kadokawa.co.jp/product/311816600000/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/311816/311816600000.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/311816600000/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 180×255, đúng hình trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 180×255, đúng hình trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "はたらく魔王さま！ハイスクールN！",
+          "type": "Light novel",
+          "role": "Đồng minh họa với 029",
+          "url": "https://www.kadokawa.co.jp/product/321611000285/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321611/321611000285.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321611000285/",
+          "coverNote": "Bìa giấy NXB, HTTP 200, PIL 705×1000, đúng hình trực quan.",
+          "notes": "Bìa giấy NXB, HTTP 200, PIL 705×1000, đúng hình trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "さくらコンタクト route A 小河桃子",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.hanmoto.com/bd/isbn/9784800223227",
+          "series": null,
+          "cover": "https://img.hanmoto.com/bd/img/9784800223227_600.jpg?lastupdated=2016-07-21T10%3A12%3A48%2B09%3A00",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784800223227",
+          "coverNote": " Bìa sách giấy ISBN đúng, HTTP 200, PIL 336×500, đối chiếu trực quan. NXB cũ xác nhận minh họa và sách giấy: https://tkj.jp/book/?cd=72232201 (hiện redirect cửa hàng).",
+          "notes": " Bìa sách giấy ISBN đúng, HTTP 200, PIL 336×500, đối chiếu trực quan. NXB cũ xác nhận minh họa và sách giấy: https://tkj.jp/book/?cd=72232201 (hiện redirect cửa hàng).",
+          "commercial": true
+        },
+        {
+          "title": "さくらコンタクト route B 真智ありす",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.hanmoto.com/bd/isbn/9784800224743",
+          "series": null,
+          "cover": "https://img.hanmoto.com/bd/img/9784800224743_600.jpg?lastupdated=2016-07-21T10%3A06%3A58%2B09%3A00",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784800224743",
+          "coverNote": " Bìa sách giấy ISBN đúng, HTTP 200, PIL 340×500, đối chiếu trực quan. NXB cũ xác nhận minh họa và sách giấy: https://tkj.jp/book/?cd=72247401 (hiện redirect cửa hàng).",
+          "notes": " Bìa sách giấy ISBN đúng, HTTP 200, PIL 340×500, đối chiếu trực quan. NXB cũ xác nhận minh họa và sách giấy: https://tkj.jp/book/?cd=72247401 (hiện redirect cửa hàng).",
+          "commercial": true
+        },
+        {
+          "title": "俺のリアルとネトゲがラブコメに侵蝕され始めてヤバイ",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.suruga-ya.jp/product/detail/2K22766",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ metadata; bìa đã kiểm nhưng không chọn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "勇者（オレ）と魔王（カノジョ）のバトルはリビングで",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.hanmoto.com/bd/isbn/9784798608006",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ metadata; bìa đã kiểm nhưng không chọn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "満月の人狼と半月の吸血姫",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.hanmoto.com/bd/isbn/9784758044400",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "ISBN 9784758044400; ấn bản giấy đã xác minh, credit minh họa https://ranobe-mori.net/label/ichijinsha-bunko/?page=7 . Không chọn bìa để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "筆使いからわかる！Photoshopお絵描き上達技法",
+          "type": "Sách kỹ thuật",
+          "role": "Tác giả và minh họa",
+          "url": "https://ci.nii.ac.jp/ncid/BB09634167",
+          "series": null,
+          "cover": "https://img.hanmoto.com/bd/img/9784798033532_600.jpg?lastupdated=2018-02-16T00%3A15%3A14%2B09%3A00",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784798033532",
+          "coverNote": " Bìa sách giấy ISBN đúng, HTTP 200, PIL 286×400, đối chiếu trực quan. CiNii xác nhận tác giả, sách giấy 159p, ISBN 9784798033532.",
+          "notes": " Bìa sách giấy ISBN đúng, HTTP 200, PIL 286×400, đối chiếu trực quan. CiNii xác nhận tác giả, sách giấy 159p, ISBN 9784798033532.",
+          "commercial": true
+        },
+        {
+          "title": "Innocent White -イノセント ホワイト- 三嶋くろね 10th Anniversary BOOK",
+          "type": "Artbook",
+          "role": "Họa sĩ",
+          "url": "https://artjeuness.jp/contents/70/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ metadata; bìa đã kiểm nhưng không chọn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "黒猫のおくりもの 三嶋くろね Rough&Line Art",
+          "type": "Artbook",
+          "role": "Họa sĩ",
+          "url": "https://artjeuness.jp/contents/75/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ metadata; bìa đã kiểm nhưng không chọn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "ロクでなし魔術講師と追想日誌",
+          "url": "https://www.kadokawa.co.jp/product/321512000578/",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322405/322405001396.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322405001396/",
+          "coverNote": "  Bìa giấy đại diện tập 11, HTTP 200, PIL 704×1000, đối chiếu trực quan.",
+          "notes": "  Bìa giấy đại diện tập 11, HTTP 200, PIL 704×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "この素晴らしい世界に爆焔を！",
+          "url": "https://www.kadokawa.co.jp/product/321403000163/",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321403/321403000163.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321403000163/",
+          "coverNote": " Bìa giấy, HTTP 200, PIL 710×1000, đối chiếu trực quan.",
+          "notes": " Bìa giấy, HTTP 200, PIL 710×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "続・この素晴らしい世界に爆焔を！",
+          "url": "https://www.kadokawa.co.jp/product/321607000363/",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321607/321607000363.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321607000363/",
+          "coverNote": " Bìa giấy, HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "notes": " Bìa giấy, HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "この仮面の悪魔に相談を！",
+          "url": "https://www.kadokawa.co.jp/product/321601000557/",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/321601/321601000557.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321601000557/",
+          "coverNote": " Bìa giấy, HTTP 200, PIL 712×1000, đối chiếu trực quan.",
+          "notes": " Bìa giấy, HTTP 200, PIL 712×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "W -三嶋くろね ART WORKS-",
+          "type": "Artbook",
+          "role": "Họa sĩ",
+          "url": "https://www.hanmoto.com/bd/isbn/9784331901274",
+          "series": null,
+          "cover": "https://img.hanmoto.com/bd/img/9784331901274_600.jpg?lastupdated=2016-05-08T18%3A01%3A15%2B09%3A00",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784331901274",
+          "coverNote": "ISBN 9784331901274; thường/giới hạn cùng nội dung, chỉ một mục.  Bìa sách giấy ISBN đúng, HTTP 200, PIL 354×500, đối chiếu trực quan.",
+          "notes": "ISBN 9784331901274; thường/giới hạn cùng nội dung, chỉ một mục.  Bìa sách giấy ISBN đúng, HTTP 200, PIL 354×500, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "三嶋くろね Rough&Sketch 黒猫のあしあと",
+          "type": "Artbook",
+          "role": "Họa sĩ",
+          "url": "https://www.mangaoh.co.jp/product/9784331901977",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "ISBN 9784331901977. Hình HLJ khớp tiêu đề nhưng chỉ 80×80, không đủ xác nhận chi tiết; để trống bìa.",
+          "commercial": true
+        },
+        {
+          "title": "超次元ゲイム ネプテューヌ 電撃コミックアンソロジー",
+          "type": "Manga tuyển tập",
+          "role": "Đồng họa sĩ/đồng tác giả",
+          "url": "https://www.kadokawa.co.jp/product/311907300000/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "NXB trực tiếp liệt kê trong nhóm 執筆作家, sách giấy 130p; chuyển thể game manga chứ không phải sách hướng dẫn game. Giữ metadata; không gắn bìa chưa được xác minh trực quan đúng và phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "白焔の大剣士（IGNIS・REVIVE）",
+          "type": "Doujin manga (mọi lứa tuổi)",
+          "role": "Tác giả/họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO31147",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro31147.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO31147",
+          "coverNote": "Tập 1 sách 200p (980 yên), tập 2 200p: https://www.suruga-ya.jp/product/detail/ZHORO60873 (600 yên). IGNIS phần đầu đã tuyển tập: https://jp.mercari.com/item/m67539300351 ; REVIVE phần 2: https://www.suruga-ya.jp/product/detail/ZHORO36417 ; https://www.suruga-ya.jp/product/detail/ZHORO38858 ; https://www.suruga-ya.jp/product/detail/ZHORO49300 ; https://www.suruga-ya.jp/product/detail/ZHORO56703 . IGNIS 2/2.5/3/4: https://www.suruga-ya.jp/product/detail/ZHORO11819 ; https://www.suruga-ya.jp/product/detail/ZHORO14428 ; https://www.suruga-ya.jp/product/detail/ZHORO19366 ; https://www.suruga-ya.jp/product/detail/ZHORO28277 . Không đếm từng chương/tập thành tác phẩm riêng.  Bìa giấy, HTTP 200, PIL 271×384, đối chiếu trực quan. IGNIS vol.1 bán 210 yên: https://www.suruga-ya.jp/product/detail/ZHORO13783 .",
+          "notes": "Tập 1 sách 200p (980 yên), tập 2 200p: https://www.suruga-ya.jp/product/detail/ZHORO60873 (600 yên). IGNIS phần đầu đã tuyển tập: https://jp.mercari.com/item/m67539300351 ; REVIVE phần 2: https://www.suruga-ya.jp/product/detail/ZHORO36417 ; https://www.suruga-ya.jp/product/detail/ZHORO38858 ; https://www.suruga-ya.jp/product/detail/ZHORO49300 ; https://www.suruga-ya.jp/product/detail/ZHORO56703 . IGNIS 2/2.5/3/4: https://www.suruga-ya.jp/product/detail/ZHORO11819 ; https://www.suruga-ya.jp/product/detail/ZHORO14428 ; https://www.suruga-ya.jp/product/detail/ZHORO19366 ; https://www.suruga-ya.jp/product/detail/ZHORO28277 . Không đếm từng chương/tập thành tác phẩm riêng.  Bìa giấy, HTTP 200, PIL 271×384, đối chiếu trực quan. IGNIS vol.1 bán 210 yên: https://www.suruga-ya.jp/product/detail/ZHORO13783 .",
+          "commercial": true
+        },
+        {
+          "title": "白焔の大剣士外伝 幼き日の前奏曲",
+          "type": "Doujin novel (mọi lứa tuổi)",
+          "role": "Họa sĩ; tác giả 黒田百年",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO38857",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro38857.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO38857",
+          "coverNote": "300p, giá 750 yên, nguồn giấy và credit 画. Nhãn all ages tại https://shop.lashinbang.com/products/detail/1186799  Bìa giấy, HTTP 200, PIL 366×512, đối chiếu trực quan.",
+          "notes": "300p, giá 750 yên, nguồn giấy và credit 画. Nhãn all ages tại https://shop.lashinbang.com/products/detail/1186799  Bìa giấy, HTTP 200, PIL 366×512, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "MIRAGE",
+          "type": "Doujin manga (mọi lứa tuổi)",
+          "role": "Tác giả/họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO82329",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro88450.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO88450",
+          "coverNote": "32p tập 2, 650 yên; tập 1 40p https://www.suruga-ya.jp/product/detail/ZHORO74356 ; tập 3 https://www.suruga-ya.jp/product/detail/ZHORO88450 ; tập 4 https://www.suruga-ya.jp/product/detail/ZHORO94611 . Phần tiếp theo của 白焔の大剣士, chưa gộp trong bản tổng tập hiện hành; tác phẩm cùng vũ trụ.   Bìa giấy đại diện tập 3, HTTP 200, PIL 724×1024, trực quan.",
+          "notes": "32p tập 2, 650 yên; tập 1 40p https://www.suruga-ya.jp/product/detail/ZHORO74356 ; tập 3 https://www.suruga-ya.jp/product/detail/ZHORO88450 ; tập 4 https://www.suruga-ya.jp/product/detail/ZHORO94611 . Phần tiếp theo của 白焔の大剣士, chưa gộp trong bản tổng tập hiện hành; tác phẩm cùng vũ trụ.   Bìa giấy đại diện tập 3, HTTP 200, PIL 724×1024, trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "LUSH",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO47500",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "2017, 50p màu, 300 yên; tập 2 https://www.suruga-ya.jp/product/detail/ZHORO53725 ; tập 3 https://www.suruga-ya.jp/product/detail/ZHORO60872 ; tập 4 https://www.suruga-ya.jp/product/detail/ZHORO96246 . Bằng chứng bán tập 3 2019: https://akibablog.blog.jp/archives/51589581.html ; tập 4 42p, 700 yên; cùng series 4 tập.  Không chọn ảnh để hiển thị. Giữ metadata; không gắn bìa chưa được xác minh trực quan đúng và phù hợp. Giữ vì mô tả xuất bản xác nhận trọng tâm các nhân vật tự sáng tác của Kurone, có bonus giao thoa tranh khác; không tính fanart IP riêng.",
+          "commercial": true
+        },
+        {
+          "title": "Cannery",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Đồng họa sĩ với つなこ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO62421",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "20p màu, 250 yên; tập 3 https://www.suruga-ya.jp/product/detail/ZHORO81596 28p màu, giá 500 yên.  Tập 2 chỉ credit つなこ tại https://www.suruga-ya.jp/product/detail/ZHORO66940 nên không quy tác giả Kurone. Không chọn ảnh để hiển thị. Giữ metadata; không gắn bìa chưa được xác minh trực quan đúng và phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "BLACK BOX GIRL",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Họa sĩ; tập 2 đồng họa sĩ つなこ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO56089",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro56089.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO56089",
+          "coverNote": "38p, 420 yên; tập 2 30p https://www.suruga-ya.jp/product/detail/ZHORO62397 500 yên.  Bìa giấy đúng mục, HTTP 200, PIL 361×512, trực quan.",
+          "notes": "38p, 420 yên; tập 2 30p https://www.suruga-ya.jp/product/detail/ZHORO62397 500 yên.  Bìa giấy đúng mục, HTTP 200, PIL 361×512, trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "WHITE BOOSTER",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO11818",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro11818.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO11818",
+          "coverNote": "30p, 460 yên; tập 2 https://www.suruga-ya.jp/product/detail/ZHORE85007 (30p, 280 yên).  Bìa giấy đúng mục, HTTP 200, PIL 270×384, trực quan. Tập 1 catalog nguyên tác; tập 2 tuyển tạp có tranh nguyên tác, không tách hàng fanart.",
+          "notes": "30p, 460 yên; tập 2 https://www.suruga-ya.jp/product/detail/ZHORE85007 (30p, 280 yên).  Bìa giấy đúng mục, HTTP 200, PIL 270×384, trực quan. Tập 1 catalog nguyên tác; tập 2 tuyển tạp có tranh nguyên tác, không tách hàng fanart.",
+          "commercial": true
+        },
+        {
+          "title": "WHITE DAYZ",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO21602",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro21602.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO21602",
+          "coverNote": "28p, sách có giá 270 yên.  Bìa giấy đúng mục, HTTP 200, PIL 270×384, trực quan.",
+          "notes": "28p, sách có giá 270 yên.  Bìa giấy đúng mục, HTTP 200, PIL 270×384, trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "COLOR",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Đồng họa sĩ với 天川さっこ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO21603",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "20p, sách có giá 400 yên.  Không chọn được bìa đủ đúng/phù hợp để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "黒髪vs白髪",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Đồng họa sĩ với 和遥キナ và các tác giả",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO11581",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro11581.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO11581",
+          "coverNote": "32p in màu, sách có giá 210 yên.  Bìa giấy đúng, HTTP 200, PIL 271×384, đối chiếu trực quan.",
+          "notes": "32p in màu, sách có giá 210 yên.  Bìa giấy đúng, HTTP 200, PIL 271×384, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "白髪画集",
+          "type": "Doujin artbook (mọi lứa tuổi)",
+          "role": "Họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO9195",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro9195.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO9195",
+          "coverNote": "28p, sách có giá 800 yên.  Bìa giấy đúng, HTTP 200, PIL 272×384, đối chiếu trực quan.",
+          "notes": "28p, sách có giá 800 yên.  Bìa giấy đúng, HTTP 200, PIL 272×384, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "Sister Change!!",
+          "type": "Doujin manga (mọi lứa tuổi)",
+          "role": "Tác giả/họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO37576",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro37576.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO37576",
+          "coverNote": "18p, sách có giá 210 yên.  Bìa giấy, HTTP 200, PIL 360×512, đối chiếu trực quan.",
+          "notes": "18p, sách có giá 210 yên.  Bìa giấy, HTTP 200, PIL 360×512, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "DISCORD episode:00",
+          "type": "Doujin sách thiết lập truyện (mọi lứa tuổi)",
+          "role": "Đồng sáng tác (著 三嶋くろね), họa sĩ 有坂あこ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO48768",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro48768.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO48768",
+          "coverNote": "44p in màu, sách thiết lập cốt truyện, 500 yên.  Bìa giấy, HTTP 200, PIL 358×512, đối chiếu trực quan.",
+          "notes": "44p in màu, sách thiết lập cốt truyện, 500 yên.  Bìa giấy, HTTP 200, PIL 358×512, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "すべては装丁内",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.netoff.co.jp/detail/0013010892/",
+          "series": null,
+          "cover": "https://www.netoff.co.jp/ebimage/cmdty/0013010892.jpg",
+          "coverSource": "https://www.netoff.co.jp/detail/0013010892/",
+          "coverNote": "ISBN 9784908588914, sách giấy 2019, tác giả xác nhận credit https://coloso.jp/products/kionachi-live-jp và phỏng vấn trực tiếp họa sĩ về minh họa trong sách https://www.oricon.co.jp/special/54468/ .  Bìa giấy đúng, HTTP 200, PIL 190×300, đối chiếu trực quan.",
+          "notes": "ISBN 9784908588914, sách giấy 2019, tác giả xác nhận credit https://coloso.jp/products/kionachi-live-jp và phỏng vấn trực tiếp họa sĩ về minh họa trong sách https://www.oricon.co.jp/special/54468/ .  Bìa giấy đúng, HTTP 200, PIL 190×300, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "この素晴らしい世界に爆焔を！ Art Fan Book 2020 春",
+          "type": "Artbook tuyển tập",
+          "role": "Đồng họa sĩ",
+          "url": "https://store.kadokawa.co.jp/shop/g/g302003000104/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "NXB xác nhận riêng trong danh sách 参加イラストレーター và 表紙イラスト. Sách A4 36p giá 2.200 yên; 2018/19 không ghi tên trong nhóm họa sĩ tham gia, loại.  Không chọn được bìa đủ đúng/phù hợp để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "這いよれ！ニャル子さん コミックアンソロジー",
+          "type": "Manga tuyển tập",
+          "role": "Họa sĩ tranh minh họa trong sách",
+          "url": "https://www.e-hon.ne.jp/bec/SA/Detail?refISBN=9784593857135",
+          "series": null,
+          "cover": "https://img.hanmoto.com/bd/img/9784593857135_600.jpg?lastupdated=2016-02-06T02%3A30%3A42%2B09%3A00",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784593857135",
+          "coverNote": "ISBN 9784593857135; TOC trong nguồn đương thời xác nhận 1 trong 8 minh họa nội dung, không phải bìa https://akibablog.blog.jp/archives/51369207.html .  Bìa giấy đúng mục, HTTP 200, PIL 280×400, đối chiếu trực quan.",
+          "notes": "ISBN 9784593857135; TOC trong nguồn đương thời xác nhận 1 trong 8 minh họa nội dung, không phải bìa https://akibablog.blog.jp/archives/51369207.html .  Bìa giấy đúng mục, HTTP 200, PIL 280×400, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "４コマ公式アンソロジー とある科学の超電磁砲×とある魔術の禁書目録",
+          "type": "Manga tuyển tập",
+          "role": "Đồng tác giả manga",
+          "url": "https://www.kadokawa.co.jp/product/201201000106/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/201201/201201000106.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/201201000106/",
+          "coverNote": "Vai trò comic trực tiếp xác nhận trong danh sách nhóm tác giả https://yuruyuru-search.com/manga_page?title=%E3%81%A8%E3%81%82%E3%82%8B%E9%AD%94%E8%A1%93%E3%81%AE%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%B2&year=2007 ; manga database https://manga.hamaken.site/en/work/82584 .  Bìa giấy đúng mục, HTTP 200, PIL 180×256, đối chiếu trực quan.",
+          "notes": "Vai trò comic trực tiếp xác nhận trong danh sách nhóm tác giả https://yuruyuru-search.com/manga_page?title=%E3%81%A8%E3%81%82%E3%82%8B%E9%AD%94%E8%A1%93%E3%81%AE%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%B2&year=2007 ; manga database https://manga.hamaken.site/en/work/82584 .  Bìa giấy đúng mục, HTTP 200, PIL 180×256, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "機巧少女は傷つかない アンソロジーコミック",
+          "type": "Manga tuyển tập",
+          "role": "Họa sĩ minh họa trang màu",
+          "url": "https://www.kadokawa.co.jp/product/301312000354/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "NXB xác nhận bìa của nauribon; độc giả xác nhận đích danh tranh màu của Kurone trong nội dung; tác phẩm có trong bibliography của họa sĩ. Giữ metadata; không gắn bìa chưa được xác minh trực quan đúng và phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "SILL FRONTIER MEMORIAL MANIA",
+          "type": "Doujin sách kỷ niệm/ báo cáo live (mọi lứa tuổi)",
+          "role": "Đồng họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO37371",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "100p in màu, sách bán 210 yên; catalog ghi đúng 画 三嶋くろね, không phải chỉ cover.  Không chọn bìa để hiển thị. Đồng NXB là circle tác giả しろぷろ và クレバスランプ, tên nguyên tác オリジナル; lễ cảm ơn của circle しろぷろ và 5 năm クレバスランプ, người đồng tác giả 司 thông báo chính thức phát hành C89, đối chiếu trích bài công bố https://vocaloid-blog.seesaa.net/article/431866321.html . Không phải fanbook IP bên ngoài.",
+          "commercial": true
+        },
+        {
+          "title": "ロクでなし魔術講師と福音後記",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/322405001420/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322405/322405001420.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322405001420/",
+          "coverNote": "Sách giấy 342p, giá 792 yên; NXB.  Bìa giấy đúng mục, HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "notes": "Sách giấy 342p, giá 792 yên; NXB.  Bìa giấy đúng mục, HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "この素晴らしい世界に祝福を！ ファンタスティックデイズ",
+          "type": "Light novel",
+          "role": "Minh họa",
+          "url": "https://www.kadokawa.co.jp/product/322112000409/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/322112/322112000409.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322112000409/",
+          "coverNote": "NXB credit イラスト, không chỉ thiết kế nhân vật; novel giấy 312p, không phải guide game.  Bìa giấy đúng mục, HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "notes": "NXB credit イラスト, không chỉ thiết kế nhân vật; novel giấy 312p, không phải guide game.  Bìa giấy đúng mục, HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "SHIROKAMI-PROJECT SHIROPRO アニメ設定ハンドブック",
+          "type": "Doujin sách thiết lập (mọi lứa tuổi)",
+          "role": "Họa sĩ",
+          "url": "https://www.suruga-ya.jp/product/detail/ZHORO15296",
+          "series": null,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/zhoro15296.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/ZHORO15296",
+          "coverNote": "20p in giấy, credit trực tiếp, bán riêng 2.000 yên trên https://auctions.yahoo.co.jp/search/search/%E4%B8%89%E5%B6%8B%E3%81%8F%E3%82%8D%E3%81%AD/2084005146 .  Bìa giấy, HTTP 200, PIL 272×384, đối chiếu trực quan.",
+          "notes": "20p in giấy, credit trực tiếp, bán riêng 2.000 yên trên https://auctions.yahoo.co.jp/search/search/%E4%B8%89%E5%B6%8B%E3%81%8F%E3%82%8D%E3%81%AD/2084005146 .  Bìa giấy, HTTP 200, PIL 272×384, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "絵師100人展 展覧会図録（05～12）",
+          "type": "Artbook tuyển tập triển lãm",
+          "role": "Họa sĩ có tác phẩm và bình luận trong tuyển tập",
+          "series": null,
+          "url": "https://www.suruga-ya.jp/product/detail/185134793",
+          "cover": "https://cdn.suruga-ya.jp/database/pics_webp/game/185134793.jpg.webp",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/185134793",
+          "coverNote": "Chỉ tính gộp một series tác phẩm; đối chiếu danh sách họa sĩ từng mùa chính thức 05–12, đều có 三嶋くろね; mùa 01–04/13–16 không thấy. Tập 05–12: https://eshi100.com/season05/index.html ; https://www.suruga-ya.jp/product/detail/185134793 ; https://eshi100.com/season06/index.html ; https://www.suruga-ya.jp/product/detail/185142632 ; https://eshi100.com/season07/index.html ; https://www.suruga-ya.jp/product/detail/185149517 ; https://eshi100.com/season08/index.html ; https://www.suruga-ya.jp/product/detail/185158965 ; https://eshi100.com/season09/index.html ; https://www.suruga-ya.jp/product/detail/185196753 ; https://eshi100.com/season10/index.html ; https://www.suruga-ya.jp/product/detail/185182877 ; https://eshi100.com/season11/index.html ; https://www.suruga-ya.jp/product/detail/185192364 ; https://eshi100.com/season12/index.html ; https://www.suruga-ya.jp/product/detail/185206895. BTC xác nhận catalog gồm tác phẩm và bình luận của tất cả họa sĩ, nguồn https://eshi100.com/season12/travel_niigata_goods.html ; 09 https://akibablog.blog.jp/archives/51583012.html .  Bìa giấy, HTTP 200, PIL 297×384, đối chiếu trực quan.",
+          "notes": "Chỉ tính gộp một series tác phẩm; đối chiếu danh sách họa sĩ từng mùa chính thức 05–12, đều có 三嶋くろね; mùa 01–04/13–16 không thấy. Tập 05–12: https://eshi100.com/season05/index.html ; https://www.suruga-ya.jp/product/detail/185134793 ; https://eshi100.com/season06/index.html ; https://www.suruga-ya.jp/product/detail/185142632 ; https://eshi100.com/season07/index.html ; https://www.suruga-ya.jp/product/detail/185149517 ; https://eshi100.com/season08/index.html ; https://www.suruga-ya.jp/product/detail/185158965 ; https://eshi100.com/season09/index.html ; https://www.suruga-ya.jp/product/detail/185196753 ; https://eshi100.com/season10/index.html ; https://www.suruga-ya.jp/product/detail/185182877 ; https://eshi100.com/season11/index.html ; https://www.suruga-ya.jp/product/detail/185192364 ; https://eshi100.com/season12/index.html ; https://www.suruga-ya.jp/product/detail/185206895. BTC xác nhận catalog gồm tác phẩm và bình luận của tất cả họa sĩ, nguồn https://eshi100.com/season12/travel_niigata_goods.html ; 09 https://akibablog.blog.jp/archives/51583012.html .  Bìa giấy, HTTP 200, PIL 297×384, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "魔法少女まどか☆マギカ 4コマアンソロジーコミック 第3巻",
+          "type": "Manga tuyển tập",
+          "role": "Họa sĩ minh họa",
+          "series": null,
+          "url": "https://www.dokidokivisual.com/comics/3508/",
+          "cover": "https://www.dokidokivisual.com/wordpress/wp-content/uploads/2024/12/thumb_9784832243309.jpg",
+          "coverSource": "https://www.dokidokivisual.com/comics/3508/",
+          "coverNote": "NXB xác nhận giấy ISBN 9784832243309, 901 yên; danh sách tác giả và vai trò minh họa: https://bangumi.tv/person/7369/works/position/2003?sort=title ; bìa do họa sĩ khác nên tranh Kurone là nội dung.  Bìa giấy NXB HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "notes": "NXB xác nhận giấy ISBN 9784832243309, 901 yên; danh sách tác giả và vai trò minh họa: https://bangumi.tv/person/7369/works/position/2003?sort=title ; bìa do họa sĩ khác nên tranh Kurone là nội dung.  Bìa giấy NXB HTTP 200, PIL 705×1000, đối chiếu trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ABCAS HISTORICA",
+          "type": "Sách kỷ niệm/tuyển tập thương mại",
+          "role": "Họa sĩ tranh minh họa mới trong sách",
+          "series": null,
+          "url": "https://booth.pm/ja/items/613036",
+          "cover": "https://booth.pximg.net/c/620x620/83c56924-ce24-4ad9-8989-2a4dd0e24460/i/613036/3a4aa9d1-e386-4c26-8fdc-79e9b3a9b344_base_resized.jpg",
+          "coverSource": "https://booth.pm/ja/items/613036",
+          "coverNote": "BOOTH chính circle phát hành sách, 122p, 2.600 yên, xác nhận tranh mới của 三嶋くろね, bìa do 藤ちょこ. Bìa giấy đúng, HTTP 200, PIL 438×620, trực quan. Tập II không ghi credit cụ thể Kurone, không cộng.",
+          "notes": "BOOTH chính circle phát hành sách, 122p, 2.600 yên, xác nhận tranh mới của 三嶋くろね, bìa do 藤ちょこ. Bìa giấy đúng, HTTP 200, PIL 438×620, trực quan. Tập II không ghi credit cụ thể Kurone, không cộng.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": " NDL OpenSearch HTTP 429. Đã rà 51 trang chi tiết Surugaya, tất cả trang 200. IGNIS/REVIVE gộp vào 白焔の大剣士 vì là các chương từng bán lẻ và đã tổng tập; MIRAGE phần nối tiếp chưa tổng tập giữ riêng.  Đã rà thêm tên circle しろぷろ/白髪教団/SHIROPRO/つなまよざ trong hai category all-ages; SILL và ゆるゆり☆マギカ là các đầu mối mới. Không tính Cannery 2 do chỉ credit つなこ; không tính score nhạc, album, calendar, bonus. Fanbook KonoSuba 2020 memorial chỉ xác nhận cover, loại; sách phỏng vấn 僕らを育てたシナリオとミステリーのすごい人6 và 艦これ佐世保鎮守府編7 đều chỉ vẽ bìa (https://www.fukkan.com/fk/CartSearchDetail?i_no=68339040 ; https://dengekionline.com/elem/000/001/043/1043478/). Các sản phẩm chỉ có ghi công thiết kế nhân vật (manga KonoSuba, Akashic, và あの愚か者にも脚光を!), game/TRPG/các guide, bonus của tạp chí SACRED WHITE loại. HOLOX, Vmusume, tsuioku fortuna và anime handbook tìm ra bằng chứng bán ở Yahoo/Mercari. リトルバスターズ! エクスタシー えくすたちっくアンソロジー 7 có sách giấy 9784758006798 nhưng chưa xác minh được vai trò cụ thể của Kurone ngoài wiki, không cộng. ～白髪 shirogami～ có credit trực tiếp và archive 24p, chưa thấy bằng chứng từng bán, không cộng. SHIROPRO SOUNDBIBLE chỉ script CD, không cộng do thiếu chứng cứ bán độc lập lúc phát hành. HTTP403 khi mở trực tiếp Toranoana (cả tên artist và circle), Melonbooks, Lashinbang, Mandarake; đã tra chỉ mục web, kiểm trang bán Lashinbang cụ thể và giá, BOOTH trực tiếp phát hiện ABCAS HISTORICA là sách 122p trực tiếp minh họa mới, do chủ sở hữu circle phát hành. Trang chính shiropro.com HTTP503. NDL API 429; dùng CiNii, NDL indexed, KADOKAWA, Houbunsha, Hanmoto, publisher E2, artjeuness, Yahoo/Mercari/SURUGAYA. Rà 58 trang doujin chi tiết; lọc các bộ C96/C100/C107/コミティア130 trùng. Các rough event C92 và C107 có ấn phẩm giấy riêng được bán lại, không có xác minh giá phát hành; không xác nhận là bonus-free. Nếu scope yêu cầu bằng chứng bán độc lập tại lần phát hành đầu tiên thì giữ ngoài. C107 rough bản lẻ từng có giá 400 yên theo index, hiện hết hàng (không phải giá thu mua). Giữ tên series cũ KonoSuba. Không đưa ảnh chưa xác minh trực quan hoặc chưa phù hợp.  Nhóm 絵師100人展 05–12 là một dòng tuyển tập thương mại có tác phẩm/văn bản trực tiếp của họa sĩ, không đếm nhân 8; nếu bố cục không mong muốn tuyển tập nhiều tác giả chỉ có 1 minh họa thì nhóm này và anthology coi là tùy chọn. Theo phạm vi cập nhật của root, loại 8 doujin fan IP ngoài hoặc không đủ xác nhận quyền chính thức, 2 rough event thiếu chứng cứ bán riêng lúc phát hành. Giữ SILL FRONTIER MEMORIAL MANIA vì đồng NXB là circle tác giả, tài liệu kỷ niệm chính thức của chính các circle tổ chức. LUSH và WHITE BOOSTER giữ dưới dạng tuyển tranh nguyên tác chủ đạo, không tạo item fanart riêng. Sau lọc, 51 tác phẩm thương mại, 37 bìa phù hợp xác minh."
+      }
     },
     "masahito-watari": {
       "name": "Masahito Watari",
@@ -39338,10 +41156,108 @@
           "title": "KonoSuba",
           "series": "KonoSuba",
           "role": "Họa sĩ manga chính",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/321412000220/",
+          "type": "Manga",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321412/321412000220.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321412000220/",
+          "commercial": true
+        },
+        {
+          "title": "ツキとおたから",
+          "role": "Tác giả manga",
+          "series": null,
+          "type": "Manga",
+          "url": "https://mangaseek.net/work/75612.html",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/47580/4758061904.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784758061902",
+          "coverNote": "Bìa đại diện tập 4 Nhật.",
+          "notes": "Bìa đại diện tập 4 Nhật.",
+          "commercial": true
+        },
+        {
+          "title": "はる×どり",
+          "role": "Tác giả manga",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.dokidokivisual.com/comics/2831/",
+          "cover": "https://www.dokidokivisual.com/wordpress/wp-content/uploads/2024/12/thumb_9784832279773.jpg",
+          "coverSource": "https://www.dokidokivisual.com/comics/2831/",
+          "commercial": true
+        },
+        {
+          "title": "しゅらばら！",
+          "type": "Manga",
+          "role": "Họa sĩ; Kishi Haiya viết",
+          "series": null,
+          "url": "https://dragonage-comic.com/product/shurabara/201211000461.html",
+          "cover": "https://cdn.kdkw.jp/cover_1000/201211/201211000462.jpg",
+          "coverSource": "https://dragonage-comic.com/product/shurabara/201211000462.html",
+          "coverNote": "Bìa đại diện tập 2.",
+          "notes": "Bìa đại diện tập 2.",
+          "commercial": true
+        },
+        {
+          "title": "10歳の保健体育-補習編-",
+          "role": "Họa sĩ manga; Takei Touka viết",
+          "series": null,
+          "type": "Manga",
+          "url": "https://data.ichijinsha.co.jp/month/2014-06",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Xác minh bản giấy tập 1–2 từ lịch phát hành Ichijinsha; không chọn hình vì chưa xác minh ảnh phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "愛と哀しみのエスパーマン",
+          "type": "Light novel",
+          "role": "Họa sĩ minh họa light novel của Yoshinobu Akita",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/200507000079/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/200507/200507000079.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/200507000079/",
+          "commercial": true
+        },
+        {
+          "title": "この素晴らしい世界に祝福を！ コミックアンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Tác giả truyện ngắn trong tuyển tập",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321605000145/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321605/321605000145.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321605000145/",
+          "commercial": true
+        },
+        {
+          "title": "みれみら MILLENNIUM MIRAGE",
+          "role": "Họa sĩ manga; Burger Suzuki nguyên án",
+          "series": null,
+          "type": "Manga",
+          "url": "https://dragonage-comic.com/product/miremira/200306000090.html",
+          "cover": "https://cdn.kdkw.jp/cover_1000/200306/200306000090.jpg",
+          "coverSource": "https://dragonage-comic.com/product/miremira/200306000090.html",
+          "coverNote": "Bìa đại diện tập 2.",
+          "notes": "Bìa đại diện tập 2.",
+          "commercial": true
+        },
+        {
+          "title": "WHITE ALBUM2 コミックアンソロジー",
+          "role": "Đồng tác giả manga trong tuyển tập chính thức",
+          "series": null,
+          "type": "Tuyển tập manga",
+          "url": "https://www.mangaoh.co.jp/productlist/sale/day?category=books&count=100&date=20120725&displayMode=detail&group=day",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chưa xác minh bìa phù hợp để hiển thị; giữ metadata tuyển tập manga in.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu KADOKAWA/Dragon Age, Ichijinsha, Houbunsha, AQUAPLUS, MangaSeek, BookWalker, Rakuten, NetOff, NDL, Mangaoh, bảng sách cũ và bút danh 仁之丞. いろかみ chỉ tạp chí Comic Q Girl số 1. 紅殻のパンドラ chỉ được ghi cộng tác vẽ trong nguồn thứ cấp; không có xác nhận đóng góp nội dung riêng ở dữ liệu sách NXB nên chưa tính. Doujin circle くおーたーびゅー đã rà danh mục chung, chỉ thấy fanwork của IP khác và nội dung ngoài phạm vi, không tính. WHITE ALBUM2 là tuyển tập manga in của NXB, AQUAPLUS xác nhận Watari góp truyện. Bìa 7/9 xác minh; 2 bìa giữ metadata do chưa có ảnh phù hợp. Các bìa đại diện dùng tập 4 ツキとおたから, tập 2 しゅらばら và みれみら. Các nguồn bán cũ xác nhận bản giấy."
+      }
     },
     "minoru-sasaki": {
       "name": "Minoru Sasaki",
@@ -39355,13 +41271,86 @@
       ],
       "works": [
         {
-          "title": "Blue Exorcist",
+          "title": "サラリーマン祓魔師 奥村雪男の哀愁",
           "series": "Blue Exorcist",
-          "role": "Mangaka ngoại truyện",
-          "url": null,
-          "type": "Manga"
+          "role": "Tác giả manga ngoại truyện; Kazue Kato nguyên án/giám sát",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880227-5",
+          "type": "Manga",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088802275/1200/9784088802275.jpg",
+          "coverSource": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880227-5",
+          "commercial": true,
+          "previousTitle": "Blue Exorcist"
+        },
+        {
+          "title": "中卒労働者から始める高校生活",
+          "role": "Tác giả manga",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.nihonbungeisha.co.jp/book/netshop?bookid=328465&netshop_id=7andy&netshop_no=2031",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45371/4537130393.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784537130393",
+          "commercial": true
+        },
+        {
+          "title": "お嬢さまから始める結婚生活",
+          "role": "Tác giả manga",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.maruzenjunkudo.co.jp/products/9784537142273",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45371/4537142278.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784537142273",
+          "commercial": true
+        },
+        {
+          "title": "あかつきに漣",
+          "role": "Nguyên tác truyện; Sasaki Tamu vẽ",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.homesha.co.jp/products/items/isbn-978-4-8342-3347-6/",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784834233476/1200/9784834233476.jpg",
+          "coverSource": "https://www.s-manga.net/items/contents.html?isbn=9784834233476",
+          "commercial": true
+        },
+        {
+          "title": "ドットインベーダー",
+          "role": "Tác giả manga",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.s-manga.net/items/contents.html?jdcn=08870353870353315501",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40887/4088703537.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088703534",
+          "commercial": true
+        },
+        {
+          "title": "ブレイクハンズ ～星石を継ぐ者～",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/301309002102/",
+          "cover": "https://images-na.ssl-images-amazon.com/images/P/4840122962.09.LZZZZZZZ.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4840122962",
+          "coverNote": "Tập 1 đúng bản giấy; ảnh NXB không tải, thay bằng ảnh đúng ISBN.",
+          "notes": "Tập 1 đúng bản giấy; ảnh NXB không tải, thay bằng ảnh đúng ISBN.",
+          "commercial": true
+        },
+        {
+          "title": "炎天のいろは",
+          "role": "Tác giả manga",
+          "series": null,
+          "type": "Manga",
+          "url": "https://www.kodansha.co.jp/comic/products/0000043717",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000043717/G9kJiPOqlpXfbf1xoE2bO6m8xzdrZhBz0SlvCkO4.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000043717",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu Shueisha, Home-sha, Nihon Bungeisha, Kodansha, KADOKAWA, MangaSeek, MANGAL, BookLive, bảng ISBN/nhà sách Nhật. NDL API 429, dùng nguồn NXB và nhà bán độc lập. 7 dòng manga giấy, gộp các tập của từng series. 神サマの鎖 chỉ tìm được bản ghi tạp chí 2002, không có sách bán độc lập. 琥珀の夢 ngoại truyện mới: tác giả dự định COMITIA158 nhưng BOOTH chỉ xác minh tải PDF, chưa xác minh sách giấy từng bán, không tính. Đủ 7 bìa đúng tải HTTP/PIL và kiểm trực quan."
+      }
     },
     "aya-yajima": {
       "name": "Aya Yajima",
