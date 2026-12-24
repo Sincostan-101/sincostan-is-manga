@@ -5707,6 +5707,726 @@
           "url": null
         }
       ]
+    },
+    "tsugumi-ohba": {
+      "name": "Tsugumi Ohba",
+      "jp": "大場つぐみ",
+      "bio": "Nhà viết nguyên tác manga. Cùng Takeshi Obata sáng tác Death Note, Bakuman và Platinum End. Trong phỏng vấn Jump SQ, Ohba giải thích nguồn cảm hứng và cách xây dựng câu chuyện cho cả ba tác phẩm.",
+      "sources": [
+        {
+          "label": "Shueisha — phỏng vấn",
+          "url": "https://jumpsq-sp.shueisha.co.jp/contents/manganogokui_2nd2/interview2.html"
+        },
+        {
+          "label": "Shueisha — Death Note",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-619486-0"
+        }
+      ],
+      "works": [
+        {
+          "title": "Death Note",
+          "series": "Death Note",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "バクマン。",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://jumpsq-sp.shueisha.co.jp/contents/manganogokui_2nd2/interview2.html"
+        },
+        {
+          "title": "プラチナエンド",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://jumpsq-sp.shueisha.co.jp/contents/manganogokui_2nd2/interview2.html"
+        }
+      ]
+    },
+    "shogo-muto": {
+      "name": "Shōgo Mutō",
+      "jp": "武藤将吾",
+      "bio": "Biên kịch Crows Zero, được Akita Shoten ghi nhận bên cạnh nguyên tác Hiroshi Takahashi và họa sĩ Kenichirō Naitō.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/series/2398"
+        }
+      ],
+      "works": [
+        {
+          "title": "Crows Zero",
+          "series": "Crows Zero",
+          "role": "Kịch bản",
+          "url": null
+        }
+      ]
+    },
+    "kenichiro-naito": {
+      "name": "Kenichirō Naitō",
+      "jp": "内藤ケンイチロウ",
+      "bio": "Mangaka thực hiện manga Crows Zero, được Akita Shoten phát hành 9 tập.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/series/2398"
+        }
+      ],
+      "works": [
+        {
+          "title": "Crows Zero",
+          "series": "Crows Zero",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "vofan": {
+      "name": "VOFAN",
+      "jp": "ＶＯＦＡＮ",
+      "bio": "Họa sĩ minh họa nhiều tập tiểu thuyết Monogatari của NISIOISIN, được Kodansha ghi nhận với bút danh VOFAN.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/book/products/0000209006"
+        }
+      ],
+      "works": [
+        {
+          "title": "Monogatari",
+          "series": "Monogatari",
+          "role": "Minh họa tiểu thuyết",
+          "url": null
+        }
+      ]
+    },
+    "osamu-tezuka": {
+      "name": "Osamu Tezuka",
+      "jp": "手塚治虫",
+      "bio": "Sinh năm 1928 tại Toyonaka, Osaka, là một trong những người định hình manga và hoạt hình Nhật Bản hậu chiến. Tác phẩm Astro Boy có truyện The Greatest Robot on Earth, nguyên án để Naoki Urasawa sáng tác PLUTO.",
+      "sources": [
+        {
+          "label": "Tezuka Osamu Official",
+          "url": "https://tezukaosamu.net/jp/about/index.html"
+        },
+        {
+          "label": "Tezuka Pro — PLUTO",
+          "url": "https://tezukaosamu.net/jp/mushi/entry/26476.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Pluto",
+          "series": "Pluto",
+          "role": "Nguyên tác Astro Boy",
+          "url": null
+        },
+        {
+          "title": "鉄腕アトム",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://tezukaosamu.net/jp/about/index.html"
+        },
+        {
+          "title": "ジャングル大帝",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://tezukaosamu.net/jp/about/index.html"
+        }
+      ]
+    },
+    "kiyoto-shitara": {
+      "name": "Kiyoto Shitara",
+      "jp": "設楽清人",
+      "bio": "Mangaka của Katagimodoshi và Chiyo-chan, phụ trách tranh Bug Ego cùng nguyên tác ONE.",
+      "sources": [
+        {
+          "label": "Ultra Jump",
+          "url": "https://ultra.shueisha.co.jp/manga/manga-7504/"
+        },
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-892491-5"
+        }
+      ],
+      "works": [
+        {
+          "title": "Bug Ego",
+          "series": "Bug Ego",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "カタギモドシ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-892491-5"
+        },
+        {
+          "title": "チヨちゃん",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://ultra.shueisha.co.jp/manga/manga-7504/"
+        }
+      ]
+    },
+    "takashi-nagasaki": {
+      "name": "Takashi Nagasaki",
+      "jp": "長崎尚志",
+      "bio": "Từng làm biên tập viên và tổng biên tập nhiều tạp chí manga của Shogakukan, sau đó hoạt động độc lập với tư cách nguyên tác. Đồng sáng tạo cốt truyện Billy Bat và sản xuất PLUTO.",
+      "sources": [
+        {
+          "label": "Shogakukan — hồ sơ",
+          "url": "https://www.shogakukan.co.jp/news/158843"
+        },
+        {
+          "label": "Kodansha",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000013938"
+        },
+        {
+          "label": "Tezuka Pro",
+          "url": "https://tezukaosamu.net/jp/mushi/entry/26476.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Billy Bat",
+          "series": "Billy Bat",
+          "role": "Đồng xây dựng cốt truyện",
+          "url": null
+        },
+        {
+          "title": "Pluto",
+          "series": "Pluto",
+          "role": "Sản xuất",
+          "url": null
+        }
+      ]
+    },
+    "ukyo-kodachi": {
+      "name": "Ukyō Kodachi",
+      "jp": "小太刀右京",
+      "bio": "Nhà văn và biên kịch Nhật Bản, phụ trách kịch bản các tập đầu Boruto: Naruto Next Generations. Cũng viết tiểu thuyết Mobile Suit Gundam AGE.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880756-0"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/201109000154/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Boruto",
+          "series": "Boruto",
+          "role": "Kịch bản các tập đầu",
+          "url": null
+        },
+        {
+          "title": "機動戦士ガンダムAGE",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/201109000154/"
+        }
+      ]
+    },
+    "mikio-ikemoto": {
+      "name": "Mikio Ikemoto",
+      "jp": "池本幹雄",
+      "bio": "Mangaka Nhật Bản, phụ trách tranh Boruto: Naruto Next Generations, dựa trên nguyên tác và giám sát của Masashi Kishimoto.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880756-0"
+        }
+      ],
+      "works": [
+        {
+          "title": "Boruto",
+          "series": "Boruto",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "hiroshi-sakurazaka": {
+      "name": "Hiroshi Sakurazaka",
+      "jp": "桜坂洋",
+      "bio": "Nhà văn light novel, sáng tác All You Need Is Kill, xuất bản năm 2004, và loạt Yoku Wakaru Gendai Mahō.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://dash.shueisha.co.jp/bookDetail/index/978-4-08-630219-5"
+        },
+        {
+          "label": "Shueisha — danh mục",
+          "url": "https://dash.shueisha.co.jp/library/index/%E6%A1%9C%E5%9D%82%E6%B4%8B/1/"
+        }
+      ],
+      "works": [
+        {
+          "title": "All You Need Is Kill",
+          "series": "All You Need Is Kill",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        },
+        {
+          "title": "よくわかる現代魔法",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://dash.shueisha.co.jp/library/index/%E6%A1%9C%E5%9D%82%E6%B4%8B/1/"
+        }
+      ]
+    },
+    "ryosuke-takeuchi": {
+      "name": "Ryosuke Takeuchi",
+      "jp": "竹内良輔",
+      "bio": "Nhà viết và cấu trúc kịch bản manga, chuyển thể All You Need Is Kill và xây dựng cấu trúc Moriarty the Patriot, hợp tác với họa sĩ Hikaru Miyoshi.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08880125880125315501"
+        },
+        {
+          "label": "Jump SQ",
+          "url": "https://jumpsq.shueisha.co.jp/contents/sp_moriarty/"
+        }
+      ],
+      "works": [
+        {
+          "title": "All You Need Is Kill",
+          "series": "All You Need Is Kill",
+          "role": "Cấu trúc manga",
+          "url": null
+        },
+        {
+          "title": "憂国のモリアーティ",
+          "series": null,
+          "role": "Cấu trúc",
+          "url": "https://jumpsq.shueisha.co.jp/contents/sp_moriarty/"
+        }
+      ]
+    },
+    "yoshitoshi-abe": {
+      "name": "Yoshitoshi Abe",
+      "jp": "安倍吉俊",
+      "bio": "Họa sĩ minh họa, thiết kế nhân vật và biên kịch, phụ trách minh họa tiểu thuyết All You Need Is Kill năm 2004. Sáng tác và minh họa Haibane Renmei, có sách tranh được KADOKAWA phát hành.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://dash.shueisha.co.jp/bookDetail/index/978-4-08-630219-5"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/200302000755/"
+        }
+      ],
+      "works": [
+        {
+          "title": "All You Need Is Kill",
+          "series": "All You Need Is Kill",
+          "role": "Minh họa nguyên tác, thiết kế nhân vật",
+          "url": null
+        },
+        {
+          "title": "灰羽連盟画集 グリの街、灰羽の庭で",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.kadokawa.co.jp/product/200302000755/"
+        }
+      ]
+    },
+    "yuichiro-higashide": {
+      "name": "Yuichiro Higashide",
+      "jp": "東出祐一郎",
+      "bio": "Nhà văn và biên kịch, tác giả tiểu thuyết Date A Bullet từ năm 2017 và Fate/Apocrypha của TYPE-MOON.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321611000784/"
+        },
+        {
+          "label": "TYPE-MOON",
+          "url": "https://www.typemoon.com/products/tmbooks/apocrypha/index.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Tác giả tiểu thuyết Date A Bullet",
+          "url": null
+        },
+        {
+          "title": "Fate/Apocrypha",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.typemoon.com/products/tmbooks/apocrypha/index.html"
+        }
+      ]
+    },
+    "noco": {
+      "name": "NOCO",
+      "jp": "ＮＯＣＯ",
+      "bio": "Họa sĩ minh họa Date A Bullet, có sách tranh NIGHTMARE tổng hợp hơn 100 minh họa của bộ truyện, được KADOKAWA phát hành.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321611000784/"
+        },
+        {
+          "label": "KADOKAWA — sách tranh",
+          "url": "https://www.kadokawa.co.jp/product/322203002017/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Minh họa Date A Bullet",
+          "url": null
+        }
+      ]
+    },
+    "sekihiko-inui": {
+      "name": "Sekihiko Inui",
+      "jp": "犬威赤彦",
+      "bio": "Mangaka tác giả RATMAN (tập đầu năm 2007), thực hiện phiên bản manga Date A Live: Tohka Dead End xuất bản năm 2014.",
+      "sources": [
+        {
+          "label": "KADOKAWA — Date A Live",
+          "url": "https://www.kadokawa.co.jp/product/321311000169/"
+        },
+        {
+          "label": "KADOKAWA — RATMAN",
+          "url": "https://www.kadokawa.co.jp/product/200708000472/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Họa sĩ manga Tohka Dead End",
+          "url": null
+        },
+        {
+          "title": "RATMAN",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/200708000472/"
+        }
+      ]
+    },
+    "ringo": {
+      "name": "ringo",
+      "jp": "ｒｉｎｇｏ",
+      "bio": "Mangaka thực hiện phiên bản manga Date A Live có tập đầu xuất bản tháng 8/2012 của KADOKAWA.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321206000084/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Họa sĩ manga năm 2012",
+          "url": null
+        }
+      ]
+    },
+    "kakashi-oniyazu": {
+      "name": "Kakashi Oniyazu",
+      "jp": "鬼八頭かかし",
+      "bio": "Mangaka thực hiện Date A Strike, ngoại truyện manga Date A Live, có tập đầu xuất bản tháng 9/2012.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/201206000013"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Mangaka Date A Strike",
+          "url": null
+        }
+      ]
+    },
+    "won": {
+      "name": "Won",
+      "jp": "をん",
+      "bio": "Họa sĩ minh họa và thiết kế nhân vật gốc Chivalry of a Failed Knight, được Square Enix ghi nhận trong bản chuyển thể manga.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757544932/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Chivalry of a Failed Knight",
+          "series": "Chivalry of a Failed Knight",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "megumu-soramichi": {
+      "name": "Megumu Soramichi",
+      "jp": "空路恵",
+      "bio": "Mangaka thực hiện bản manga Chivalry of a Failed Knight năm 2014 và manga ngoại truyện From Old Country Bumpkin to Master Swordsman năm 2025.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757544932/"
+        },
+        {
+          "label": "Square Enix — ngoại truyện",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757597754/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Chivalry of a Failed Knight",
+          "series": "Chivalry of a Failed Knight",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "片田舎のおっさん、剣聖になる外伝 はじまりの魔法剣士",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757597754/"
+        }
+      ]
+    },
+    "keita-iizuka": {
+      "name": "Keita Iizuka",
+      "jp": "イイヅカケイタ",
+      "bio": "Mangaka thực hiện tranh cho ngoại truyện GANTZ:G, có tập đầu xuất bản tháng 9/2016.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08890513876105315501"
+        },
+        {
+          "label": "Shueisha — tập đầu",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08890395876105315501"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gantz",
+          "series": "Gantz",
+          "role": "Họa sĩ GANTZ:G",
+          "url": null
+        }
+      ]
+    },
+    "tomohito-osaki": {
+      "name": "Tomohito Ōsaki",
+      "jp": "大崎知仁",
+      "bio": "Nhà viết kịch bản được Shueisha ghi nhận ở GANTZ:G, cùng nguyên án của Hiroya Oku và tranh Keita Iizuka.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08890513876105315501"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gantz",
+          "series": "Gantz",
+          "role": "Kịch bản GANTZ:G",
+          "url": null
+        }
+      ]
+    },
+    "jin-kagetsu": {
+      "name": "Jin Kagetsu",
+      "jp": "花月仁",
+      "bio": "Mangaka phụ trách tranh ngoại truyện GANTZ:E, dựa trên nguyên tác Hiroya Oku.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000069273700"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gantz",
+          "series": "Gantz",
+          "role": "Họa sĩ GANTZ:E",
+          "url": null
+        }
+      ]
+    },
+    "hirukuma": {
+      "name": "Hirukuma",
+      "jp": "昼熊",
+      "bio": "Nhà văn light novel, tác giả ngoại truyện KonoSuba về Dust và Reborn as a Vending Machine, I Now Wander the Dungeon.",
+      "sources": [
+        {
+          "label": "KADOKAWA — KonoSuba",
+          "url": "https://promo.kadokawa.co.jp/sneakerbunko/konosuba/books/"
+        },
+        {
+          "label": "KADOKAWA — Vending Machine",
+          "url": "https://www.kadokawa.co.jp/product/322106001164/"
+        }
+      ],
+      "works": [
+        {
+          "title": "KonoSuba",
+          "series": "KonoSuba",
+          "role": "Nguyên tác ngoại truyện Dust",
+          "url": null
+        },
+        {
+          "title": "自動販売機に生まれ変わった俺は迷宮を彷徨う",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/322106001164/"
+        }
+      ]
+    },
+    "kasumi-morino": {
+      "name": "Kasumi Morino",
+      "jp": "森野カスミ",
+      "bio": "Mangaka thực hiện manga KonoSuba Fantastic Days thuộc MF Comics Alive, tập đầu xuất bản năm 2022.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322203001257/"
+        }
+      ],
+      "works": [
+        {
+          "title": "KonoSuba",
+          "series": "KonoSuba",
+          "role": "Họa sĩ manga Fantastic Days",
+          "url": null
+        }
+      ]
+    },
+    "tsugumi-nanamiya": {
+      "name": "Tsugumi Nanamiya",
+      "jp": "七宮つぐ実",
+      "bio": "Họa sĩ thực hiện phiên bản manga Bunny Girl Senpai trong series Rascal Does Not Dream, từ nguyên tác của Hajime Kamoshida. NXB xác nhận vai trò trong ấn phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321607000737/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Họa sĩ manga Bunny Girl Senpai",
+          "url": null
+        }
+      ]
+    },
+    "tsukumo-asakusa": {
+      "name": "Tsukumo Asakusa",
+      "jp": "浅草九十九",
+      "bio": "Họa sĩ thực hiện phiên bản manga Petite Devil Kohai trong series Rascal Does Not Dream, từ nguyên tác của Hajime Kamoshida. NXB xác nhận vai trò trong ấn phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321805000407/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Họa sĩ manga Petite Devil Kohai",
+          "url": null
+        }
+      ]
+    },
+    "tsukako-akina": {
+      "name": "Tsukako Akina",
+      "jp": "秋奈つかこ",
+      "bio": "Họa sĩ thực hiện phiên bản manga Logical Witch trong series Rascal Does Not Dream, từ nguyên tác của Hajime Kamoshida. NXB xác nhận vai trò trong ấn phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://store.kadokawa.co.jp/shop/g/g322008000473/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Họa sĩ manga Logical Witch",
+          "url": null
+        }
+      ]
+    },
+    "jun-miyazaki": {
+      "name": "Jun Miyazaki",
+      "jp": "宮崎順",
+      "bio": "Họa sĩ thực hiện phiên bản manga Siscon Idol trong series Rascal Does Not Dream, từ nguyên tác của Hajime Kamoshida. NXB xác nhận vai trò trong ấn phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://store.kadokawa.co.jp/shop/g/g322504000039/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Họa sĩ manga Siscon Idol",
+          "url": null
+        }
+      ]
+    },
+    "akuro-kichibe": {
+      "name": "Akuro Kichibe",
+      "jp": "吉辺あくろ",
+      "bio": "Họa sĩ thực hiện phiên bản manga Sister Home Alone trong series Rascal Does Not Dream, từ nguyên tác của Hajime Kamoshida. NXB xác nhận vai trò trong ấn phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322307000040/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Họa sĩ manga Sister Home Alone",
+          "url": null
+        }
+      ]
+    },
+    "eranto": {
+      "name": "Eranto",
+      "jp": "えらんと",
+      "bio": "Họa sĩ thực hiện phiên bản manga Dreaming Girl trong series Rascal Does Not Dream, từ nguyên tác của Hajime Kamoshida. NXB xác nhận vai trò trong ấn phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://store.kadokawa.co.jp/shop/g/g322307000039/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Họa sĩ manga Dreaming Girl",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -5732,10 +6452,13 @@
       "naoki-urasawa"
     ],
     "Pluto": [
-      "naoki-urasawa"
+      "naoki-urasawa",
+      "osamu-tezuka",
+      "takashi-nagasaki"
     ],
     "Billy Bat": [
-      "naoki-urasawa"
+      "naoki-urasawa",
+      "takashi-nagasaki"
     ],
     "Parasyte": [
       "hitoshi-iwaaki"
@@ -5787,7 +6510,8 @@
       "one"
     ],
     "Bug Ego": [
-      "one"
+      "one",
+      "kiyoto-shitara"
     ],
     "Yu Yu Hakusho": [
       "yoshihiro-togashi"
@@ -5796,13 +6520,18 @@
       "yoshihiro-togashi"
     ],
     "Monogatari": [
-      "nisioisin"
+      "nisioisin",
+      "vofan"
     ],
     "Death Note": [
-      "takeshi-obata"
+      "takeshi-obata",
+      "tsugumi-ohba"
     ],
     "All You Need Is Kill": [
-      "takeshi-obata"
+      "takeshi-obata",
+      "hiroshi-sakurazaka",
+      "ryosuke-takeuchi",
+      "yoshitoshi-abe"
     ],
     "Ranma 1/2": [
       "rumiko-takahashi"
@@ -5832,7 +6561,9 @@
       "masashi-kishimoto"
     ],
     "Boruto": [
-      "masashi-kishimoto"
+      "masashi-kishimoto",
+      "ukyo-kodachi",
+      "mikio-ikemoto"
     ],
     "Attack on Titan": [
       "hajime-isayama"
@@ -5916,7 +6647,10 @@
       "katsuhiro-otomo"
     ],
     "Gantz": [
-      "hiroya-oku"
+      "hiroya-oku",
+      "keita-iizuka",
+      "tomohito-osaki",
+      "jin-kagetsu"
     ],
     "Neon Genesis Evangelion": [
       "yoshiyuki-sadamoto"
@@ -5944,7 +6678,9 @@
       "kiyohiko-azuma"
     ],
     "Crows Zero": [
-      "hiroshi-takahashi"
+      "hiroshi-takahashi",
+      "shogo-muto",
+      "kenichiro-naito"
     ],
     "Hellsing": [
       "kota-hirano"
@@ -5995,7 +6731,13 @@
     ],
     "Rascal Does Not Dream": [
       "hajime-kamoshida",
-      "keji-mizoguchi"
+      "keji-mizoguchi",
+      "tsugumi-nanamiya",
+      "tsukumo-asakusa",
+      "tsukako-akina",
+      "jun-miyazaki",
+      "akuro-kichibe",
+      "eranto"
     ],
     "Fate/Zero": [
       "gen-urobuchi",
@@ -6016,10 +6758,17 @@
     ],
     "Date A Live": [
       "koshi-tachibana",
-      "tsunako"
+      "tsunako",
+      "yuichiro-higashide",
+      "noco",
+      "sekihiko-inui",
+      "ringo",
+      "kakashi-oniyazu"
     ],
     "Chivalry of a Failed Knight": [
-      "riku-misora"
+      "riku-misora",
+      "won",
+      "megumu-soramichi"
     ],
     "The Promised Neverland": [
       "kaiu-shirai",
@@ -6033,7 +6782,9 @@
     "KonoSuba": [
       "natsume-akatsuki",
       "kurone-mishima",
-      "masahito-watari"
+      "masahito-watari",
+      "hirukuma",
+      "kasumi-morino"
     ],
     "Mashle": [
       "hajime-komoto"
