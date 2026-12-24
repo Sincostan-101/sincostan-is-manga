@@ -15,7 +15,7 @@ async function loadCatalog(){
  catalogPromise=(async()=>{
   const manifest=await fetchJSON('data/manifest.json');
   const loadOverlayGroup=async (files,bundles,count)=>{files=files||[];bundles=bundles||[];if(!bundles.length)return fetchJSONBatch(files);if(!Number.isInteger(count)||count<0||count>files.length)throw Error('Invalid overlay bundle count');const [packed,tail]=await Promise.all([fetchJSONBatch(bundles),fetchJSONBatch(files.slice(count))]);const prefix=packed.flat();if(prefix.length!==count)throw Error('Incomplete overlay bundle');return prefix.concat(tail);};
-  const [all,patches,coverPatches]=await Promise.all([fetchJSON(manifest.base),loadOverlayGroup(manifest.updates,manifest.updateBundles,manifest.bundledUpdateCount),loadOverlayGroup(manifest.coverUpdates,manifest.coverBundles,manifest.bundledCoverCount)]);const profiles={},profileNotes={},evidence={};
+  const [all,patches,coverPatches,authorData]=await Promise.all([fetchJSON(manifest.base),loadOverlayGroup(manifest.updates,manifest.updateBundles,manifest.bundledUpdateCount),loadOverlayGroup(manifest.coverUpdates,manifest.coverBundles,manifest.bundledCoverCount),manifest.authorProfiles?fetchJSON(manifest.authorProfiles).catch(()=>({authors:{},bySeries:{}})):Promise.resolve({authors:{},bySeries:{}})]);const profiles={},profileNotes={},evidence={};
   if(!Array.isArray(all.seed)||!Array.isArray(all.sales)||!all.images||!all.mal)throw Error('Invalid base catalog');
   for(const patch of patches){
    if(!patch.series||!Array.isArray(patch.rows)||!Array.isArray(patch.sales)||patch.rows.some(r=>r.series!==patch.series||r.market!=='JP')||patch.sales.some(r=>r.series!==patch.series||r.market!=='JP'))throw Error('Invalid title patch');
@@ -40,7 +40,7 @@ async function loadCatalog(){
     row.cover=item.cover;row.artSource=item.artSource;row.noCover=false;row.noFallback=true;
    }
   }
-  return {catalog:viewRows(all.seed),sales:viewRows(all.sales),images:all.images,mal:all.mal,profiles,profileNotes,evidence};
+  return {catalog:viewRows(all.seed),sales:viewRows(all.sales),images:all.images,mal:all.mal,profiles,profileNotes,evidence,authorData};
  })().catch(e=>{catalogPromise=null;throw e});
  return catalogPromise;
 }
@@ -77,7 +77,7 @@ window.mkApi=async function(options={}){
  }
  let saved={},history=[],syncError='';
  if(session?.user){try{await ensureLegacy();[saved,history]=await Promise.all([readAllRecords(),currentHistory()]);for(const d of data.catalog)if(d.legacyId&&!Object.hasOwn(saved,'s'+d.id)&&saved['s'+d.legacyId])saved['s'+d.id]=saved['s'+d.legacyId];}catch(e){syncError='Chưa kết nối được cơ sở dữ liệu đồng bộ.';status(syncError);}}
- return json({state:{...saved,catalog:data.catalog,sales:data.sales},images:data.images,profiles:data.profiles,profileNotes:data.profileNotes,evidence:data.evidence,history,today:date,...(syncError?{error:syncError}:{})});
+ return json({state:{...saved,catalog:data.catalog,sales:data.sales},images:data.images,profiles:data.profiles,profileNotes:data.profileNotes,evidence:data.evidence,authorData:data.authorData,history,today:date,...(syncError?{error:syncError}:{})});
  }catch(e){return json({error:e.message},503)}
 };
 el('mk-sync-backup').addEventListener('click',async()=>{if(!session?.user){status('Đăng nhập để xuất sao lưu.');return;}try{const records=await readAllRecords(),history=await currentHistory();const blob=new Blob([JSON.stringify({records,history,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='MangaKe-suu-tam.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}catch(e){status(e.message);}});

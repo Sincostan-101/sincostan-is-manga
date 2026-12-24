@@ -437,5 +437,6 @@
     "data/bundles/coverUpdates-20261224-02.json.gz",
     "data/bundles/coverUpdates-20261224-03.json.gz"
   ],
-  "bundledCoverCount": 172
+  "bundledCoverCount": 172,
+  "authorProfiles": "data/author-profiles.json"
 }

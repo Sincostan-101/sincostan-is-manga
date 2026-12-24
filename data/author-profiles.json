@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "authors": {
+    "paru-itagaki": {
+      "name": "Paru Itagaki",
+      "jp": "板垣巴留",
+      "bio": "Mangaka Nhật Bản, tác giả BEASTARS, bắt đầu đăng trên Weekly Shōnen Champion năm 2016. Bộ truyện kết thúc ở tập 22. BEAST COMPLEX là tập hợp các câu chuyện trong thế giới động vật của tác giả.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/series/8012"
+        },
+        {
+          "label": "Tập 22",
+          "url": "https://arc.akitashoten.co.jp/comics/beastars/22"
+        }
+      ],
+      "works": [
+        {
+          "title": "Beastars",
+          "series": "Beastars",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "keigo-shinzo": {
+      "name": "Keigo Shinzo",
+      "jp": "真造圭伍",
+      "bio": "Sinh ngày 23/01/1987 tại tỉnh Ishikawa. Tác giả nổi bật với những câu chuyện đời thường; danh mục của Shogakukan gồm Hirayasumi, Moriyama-chū Kyōshūjo, Tokyo Alien Brothers và Nora to Zassō.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/storage/files/article/2026/%E7%AC%AC71%E5%9B%9E%E5%B0%8F%E5%AD%A6%E9%A4%A8%E6%BC%AB%E7%94%BB%E8%B3%9E%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf#page=5"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hirayasumi",
+          "series": "Hirayasumi",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "森山中教習所",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shogakukan.co.jp/books/09183380"
+        }
+      ]
+    },
+    "takehiko-inoue": {
+      "name": "Takehiko Inoue",
+      "jp": "井上雄彦",
+      "bio": "Sinh năm 1967 tại Kagoshima. Năm 1988, Kaede Purple giành giải Tezuka; sau đó ông sáng tác Slam Dunk, Vagabond và Real, kết hợp manga thể thao với chính kịch nhân vật.",
+      "sources": [
+        {
+          "label": "Japan Media Arts Festival",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/inoue-takehiko/index.html"
+        },
+        {
+          "label": "Trang chính thức",
+          "url": "https://itplanning.co.jp/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Slam Dunk",
+          "series": "Slam Dunk",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Vagabond",
+          "series": "Vagabond",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Real",
+          "series": "Real",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "naoki-urasawa": {
+      "name": "Naoki Urasawa",
+      "jp": "浦沢直樹",
+      "bio": "Sinh năm 1960 tại Tokyo. Tác giả của Monster, 20th Century Boys và Pluto; được ghi nhận qua nhiều giải thưởng manga. Billy Bat có sự đồng sáng tác của Takashi Nagasaki.",
+      "sources": [
+        {
+          "label": "Japan Media Arts Festival",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/urasawa-naoki/index.html"
+        },
+        {
+          "label": "Kodansha — Billy Bat",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000013938"
+        }
+      ],
+      "works": [
+        {
+          "title": "Monster",
+          "series": "Monster",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "20th Century Boys",
+          "series": "20th Century Boys",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Pluto",
+          "series": "Pluto",
+          "role": "Manga, dựa trên tác phẩm của Osamu Tezuka",
+          "url": null
+        },
+        {
+          "title": "Billy Bat",
+          "series": "Billy Bat",
+          "role": "Đồng sáng tác",
+          "url": null
+        },
+        {
+          "title": "YAWARA!",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/urasawa-naoki/index.html"
+        },
+        {
+          "title": "Pineapple Army",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/urasawa-naoki/index.html"
+        }
+      ]
+    },
+    "hitoshi-iwaaki": {
+      "name": "Hitoshi Iwaaki",
+      "jp": "岩明均",
+      "bio": "Ra mắt với Gomi no Umi năm 1985. Parasyte nhận giải Manga Kodansha năm 1993; Historie cũng được vinh danh tại Japan Media Arts Festival. Các tác phẩm trải rộng từ khoa học viễn tưởng đến lịch sử.",
+      "sources": [
+        {
+          "label": "Kodansha Afternoon",
+          "url": "https://afternoon.kodansha.co.jp/a/iwaakihitoshi.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Parasyte",
+          "series": "Parasyte",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Historie",
+          "series": "Historie",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Vương Quốc Thất Tịch",
+          "series": "Vương Quốc Thất Tịch",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ヘウレーカ (Hēureka)",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/iwaakihitoshi.html"
+        }
+      ]
+    },
+    "inio-asano": {
+      "name": "Inio Asano",
+      "jp": "浅野いにお",
+      "bio": "Sinh ngày 22/09/1980, ra mắt manga năm 1998. Nổi tiếng với Solanin và Oyasumi Punpun, thường khắc họa đời sống, mối quan hệ và sự trưởng thành.",
+      "sources": [
+        {
+          "label": "Hồ sơ tác giả Shogakukan",
+          "url": "https://bigcomicbros.net/author/6718/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Oyasumi Punpun",
+          "series": "Oyasumi Punpun",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Solanin",
+          "series": "Solanin",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Dead Dead Demon's Dededede Destruction",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://bigcomicbros.net/author/6718/"
+        },
+        {
+          "title": "A Girl on the Shore",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://bigcomicbros.net/author/6718/"
+        },
+        {
+          "title": "Nijigahara Holograph",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://bigcomicbros.net/author/6718/"
+        }
+      ]
+    },
+    "tatsuki-fujimoto": {
+      "name": "Tatsuki Fujimoto",
+      "jp": "藤本タツキ",
+      "bio": "Tác giả manga Nhật Bản của Fire Punch (ấn bản tập đầu năm 2016), Chainsaw Man và các manga một tập như Goodbye, Eri. Tác phẩm thường sử dụng nhịp kể giàu chất điện ảnh.",
+      "sources": [
+        {
+          "label": "Shueisha — Fire Punch",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880731-7"
+        },
+        {
+          "label": "Shueisha — Goodbye, Eri",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-883167-1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Chainsaw Man",
+          "series": "Chainsaw Man",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Tạm Biệt Eri",
+          "series": "Tạm Biệt Eri",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Fire Punch",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-880731-7"
+        }
+      ]
+    },
+    "hiromu-arakawa": {
+      "name": "Hiromu Arakawa",
+      "jp": "荒川弘",
+      "bio": "Mangaka Nhật Bản, tác giả Fullmetal Alchemist, Hyakushō Kizoku và Silver Spoon. Silver Spoon được trao giải Manga Taishō năm 2012 và giải manga của Shogakukan.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/st/files/20130123pressrelease.pdf#page=2"
+        },
+        {
+          "label": "Shinshokan — Hyakushō Kizoku",
+          "url": "https://www.shinshokan.co.jp/book/b565859.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Fullmetal Alchemist",
+          "series": "Fullmetal Alchemist",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Quý Tộc Nhà Nông",
+          "series": "Quý Tộc Nhà Nông",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Silver Spoon",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shogakukan.co.jp/st/files/20130123pressrelease.pdf#page=2"
+        }
+      ]
+    },
+    "kazuhiro-fujita": {
+      "name": "Kazuhiro Fujita",
+      "jp": "藤田和日郎",
+      "bio": "Tác giả Ushio & Tora, Karakuri Circus và Souboutei Kowasubeshi. Ushio & Tora nhận giải manga Shogakukan năm 1991; ông còn sáng tác các câu chuyện kinh dị và kỳ ảo như Black Museum.",
+      "sources": [
+        {
+          "label": "Kodansha Morning",
+          "url": "https://morning.kodansha.co.jp/a/fujitakazuhiro.html"
+        },
+        {
+          "label": "Shogakukan Sunday",
+          "url": "https://websunday.net/author/675/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Karakuri Circus",
+          "series": "Karakuri Circus",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Souboutei Kowasubeshi",
+          "series": "Souboutei Kowasubeshi",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Ushio & Tora",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/675/"
+        },
+        {
+          "title": "Black Museum",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://morning.kodansha.co.jp/a/fujitakazuhiro.html"
+        },
+        {
+          "title": "Moonlight Act",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/675/"
+        }
+      ]
+    },
+    "kaoru-mori": {
+      "name": "Kaoru Mori",
+      "jp": "森薫",
+      "bio": "Ra mắt năm 2002 với Emma, nổi bật nhờ nghiên cứu và minh họa chi tiết đời sống lịch sử. Emma đặt tại Anh thời Victoria; A Bride's Story khai thác Trung Á thế kỷ XIX.",
+      "sources": [
+        {
+          "label": "Kitakyushu Manga Museum",
+          "url": "https://www.ktqmm.jp/kikaku_info/81195"
+        },
+        {
+          "label": "Kyoto International Manga Museum",
+          "url": "https://kyotomm.jp/ee/otoyomegatari/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Emma",
+          "series": "Emma",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "A Bride’s Story (Cô Dâu Thảo Nguyên)",
+          "series": "A Bride’s Story (Cô Dâu Thảo Nguyên)",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Shirley",
+          "series": "Shirley",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "one": {
+      "name": "ONE",
+      "jp": "ONE",
+      "bio": "Tác giả manga nổi tiếng với One Punch Man và Mob Psycho 100, bắt đầu đăng Mob Psycho 100 năm 2012. Trong Bug Ego, ONE viết nguyên tác và Kiyoto Shitara vẽ.",
+      "sources": [
+        {
+          "label": "Shogakukan license",
+          "url": "https://www.shopro.co.jp/license/title/206/"
+        },
+        {
+          "label": "Shueisha Ultra Jump",
+          "url": "https://ultra.shueisha.co.jp/manga/manga-7504/"
+        }
+      ],
+      "works": [
+        {
+          "title": "One Punch Man",
+          "series": "One Punch Man",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "Mob Psycho 100",
+          "series": "Mob Psycho 100",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Bug Ego",
+          "series": "Bug Ego",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "yoshihiro-togashi": {
+      "name": "Yoshihiro Togashi",
+      "jp": "冨樫義博",
+      "bio": "Bắt đầu hoạt động manga vào cuối thập niên 1980. Tác giả Yu Yu Hakusho, Level E và Hunter × Hunter (bắt đầu năm 1998).",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65aa14e28ce115927200065a"
+        },
+        {
+          "label": "Shōnen Jump",
+          "url": "https://www.shonenjump.com/j/rensai/hunter/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Yu Yu Hakusho",
+          "series": "Yu Yu Hakusho",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Hunter x Hunter",
+          "series": "Hunter x Hunter",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Level E",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65aa14e28ce115927200065a"
+        }
+      ]
+    },
+    "nisioisin": {
+      "name": "NISIOISIN",
+      "jp": "西尾維新",
+      "bio": "Tiểu thuyết gia Nhật Bản, ra mắt năm 2002 với Kubikiri Cycle, tác phẩm giành giải Mephisto. Được biết đến với Monogatari, Zaregoto, Bōkyaku Tantei và Pretty Boy Detective Club.",
+      "sources": [
+        {
+          "label": "Kodansha Taiga",
+          "url": "https://taiga.kodansha.co.jp/author/i-nishio.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Monogatari",
+          "series": "Monogatari",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        },
+        {
+          "title": "Zaregoto",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://taiga.kodansha.co.jp/author/i-nishio.html"
+        },
+        {
+          "title": "Bōkyaku Tantei",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://taiga.kodansha.co.jp/author/i-nishio.html"
+        },
+        {
+          "title": "Pretty Boy Detective Club",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://taiga.kodansha.co.jp/author/i-nishio.html"
+        }
+      ]
+    },
+    "takeshi-obata": {
+      "name": "Takeshi Obata",
+      "jp": "小畑健",
+      "bio": "Họa sĩ manga Nhật Bản, nổi tiếng với các tác phẩm hợp tác cùng tác giả kịch bản, trong đó có Hikaru no Go và Death Note.",
+      "sources": [
+        {
+          "label": "Hồ sơ tác giả — Thành phố Niigata",
+          "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/mangaanime_mati/creator-meikan.files/agyou.pdf#page=10"
+        }
+      ],
+      "works": [
+        {
+          "title": "Death Note",
+          "series": "Death Note",
+          "role": "Họa sĩ",
+          "url": null
+        },
+        {
+          "title": "All You Need Is Kill",
+          "series": "All You Need Is Kill",
+          "role": "Họa sĩ chuyển thể manga",
+          "url": null
+        },
+        {
+          "title": "Hikaru no Go",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/mangaanime_mati/creator-meikan.files/agyou.pdf#page=10"
+        }
+      ]
+    },
+    "rumiko-takahashi": {
+      "name": "Rumiko Takahashi",
+      "jp": "高橋留美子",
+      "bio": "Mangaka Nhật Bản với sự nghiệp kéo dài nhiều thập kỷ, tác giả của Urusei Yatsura, Maison Ikkoku, Ranma ½, Inuyasha và nhiều bộ manga khác.",
+      "sources": [
+        {
+          "label": "Shogakukan Sunday",
+          "url": "https://websunday.net/author/659/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ranma 1/2",
+          "series": "Ranma 1/2",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Maison Ikkoku",
+          "series": "Maison Ikkoku",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Urusei Yatsura",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/659/"
+        },
+        {
+          "title": "Inuyasha",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/659/"
+        },
+        {
+          "title": "RINNE",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://websunday.net/author/659/"
+        }
+      ]
+    }
+  },
+  "bySeries": {
+    "Beastars": [
+      "paru-itagaki"
+    ],
+    "Hirayasumi": [
+      "keigo-shinzo"
+    ],
+    "Slam Dunk": [
+      "takehiko-inoue"
+    ],
+    "Vagabond": [
+      "takehiko-inoue"
+    ],
+    "Real": [
+      "takehiko-inoue"
+    ],
+    "Monster": [
+      "naoki-urasawa"
+    ],
+    "20th Century Boys": [
+      "naoki-urasawa"
+    ],
+    "Pluto": [
+      "naoki-urasawa"
+    ],
+    "Billy Bat": [
+      "naoki-urasawa"
+    ],
+    "Parasyte": [
+      "hitoshi-iwaaki"
+    ],
+    "Historie": [
+      "hitoshi-iwaaki"
+    ],
+    "Vương Quốc Thất Tịch": [
+      "hitoshi-iwaaki"
+    ],
+    "Oyasumi Punpun": [
+      "inio-asano"
+    ],
+    "Solanin": [
+      "inio-asano"
+    ],
+    "Chainsaw Man": [
+      "tatsuki-fujimoto"
+    ],
+    "Tạm Biệt Eri": [
+      "tatsuki-fujimoto"
+    ],
+    "Fullmetal Alchemist": [
+      "hiromu-arakawa"
+    ],
+    "Quý Tộc Nhà Nông": [
+      "hiromu-arakawa"
+    ],
+    "Karakuri Circus": [
+      "kazuhiro-fujita"
+    ],
+    "Souboutei Kowasubeshi": [
+      "kazuhiro-fujita"
+    ],
+    "Emma": [
+      "kaoru-mori"
+    ],
+    "A Bride’s Story (Cô Dâu Thảo Nguyên)": [
+      "kaoru-mori"
+    ],
+    "Shirley": [
+      "kaoru-mori"
+    ],
+    "One Punch Man": [
+      "one"
+    ],
+    "Mob Psycho 100": [
+      "one"
+    ],
+    "Bug Ego": [
+      "one"
+    ],
+    "Yu Yu Hakusho": [
+      "yoshihiro-togashi"
+    ],
+    "Hunter x Hunter": [
+      "yoshihiro-togashi"
+    ],
+    "Monogatari": [
+      "nisioisin"
+    ],
+    "Death Note": [
+      "takeshi-obata"
+    ],
+    "All You Need Is Kill": [
+      "takeshi-obata"
+    ],
+    "Ranma 1/2": [
+      "rumiko-takahashi"
+    ],
+    "Maison Ikkoku": [
+      "rumiko-takahashi"
+    ]
+  },
+  "updated": "2026-12-24"
+}
