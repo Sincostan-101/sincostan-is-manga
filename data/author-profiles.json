@@ -2394,6 +2394,787 @@
           "url": "https://www.shogakukan.co.jp/books/09158203"
         }
       ]
+    },
+    "kazuma-kamachi": {
+      "name": "Kazuma Kamachi",
+      "jp": "鎌池和馬",
+      "bio": "Nhà văn light novel, tác giả A Certain Magical Index và các ngoại truyện trong cùng thế giới. Danh mục Dengeki Bunko còn ghi nhận nhiều loạt kỳ ảo khác, như Shinkaku Gikō to 11-nin no Hakaisha.",
+      "sources": [
+        {
+          "label": "Dengeki Bunko — Index",
+          "url": "https://promo.kadokawa.co.jp/dengekibunko/special/index/"
+        },
+        {
+          "label": "Dengeki Bunko — danh mục",
+          "url": "https://dengekibunko.jp/product/shinkakugikou/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Index",
+          "series": "Index",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "神角技巧と11人の破壊者",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://dengekibunko.jp/product/shinkakugikou/"
+        }
+      ]
+    },
+    "kiyotaka-haimura": {
+      "name": "Kiyotaka Haimura",
+      "jp": "はいむらきよたか",
+      "bio": "Họa sĩ minh họa light novel, nổi tiếng với minh họa A Certain Magical Index. KADOKAWA ghi nhận sự hợp tác của họa sĩ với Kazuma Kamachi ở các tác phẩm khác.",
+      "sources": [
+        {
+          "label": "KADOKAWA — New Testament",
+          "url": "https://www.kadokawa.co.jp/product/201011000415/"
+        },
+        {
+          "label": "KADOKAWA — Shinkaku Gikō",
+          "url": "https://www.kadokawa.co.jp/product/322011000011/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Index",
+          "series": "Index",
+          "role": "Minh họa tiểu thuyết",
+          "url": null
+        }
+      ]
+    },
+    "chuya-kogino": {
+      "name": "Chuya Kogino",
+      "jp": "近木野中哉",
+      "bio": "Mangaka phụ trách bản manga chính A Certain Magical Index trên Monthly Shōnen Gangan, dựa trên nguyên tác của Kazuma Kamachi.",
+      "sources": [
+        {
+          "label": "Square Enix — hồ sơ truyện",
+          "url": "https://magazine.jp.square-enix.com/gangan/introduction/index/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Index",
+          "series": "Index",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "hajime-kamoshida": {
+      "name": "Hajime Kamoshida",
+      "jp": "鴨志田一",
+      "bio": "Nhà văn light novel Nhật Bản, tác giả Rascal Does Not Dream và The Pet Girl of Sakurasou. Dengeki Bunko cũng phát hành loạt Kaminaki Sekai no Eiyūden của ông.",
+      "sources": [
+        {
+          "label": "Dengeki Bunko",
+          "url": "https://promo.kadokawa.co.jp/dengekibunko/special/aobuta/"
+        },
+        {
+          "label": "Dengeki Bunko — danh mục",
+          "url": "https://dengekibunko.jp/product/sakurasou/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "さくら荘のペットな彼女",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://dengekibunko.jp/product/sakurasou/"
+        },
+        {
+          "title": "神無き世界の英雄伝",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://dengekibunko.jp/product/sakurasou/"
+        }
+      ]
+    },
+    "keji-mizoguchi": {
+      "name": "Keji Mizoguchi",
+      "jp": "溝口ケージ",
+      "bio": "Họa sĩ minh họa, được Dengeki Bunko ghi nhận là họa sĩ của loạt light novel Rascal Does Not Dream do Hajime Kamoshida sáng tác. Thông tin tiểu sử chi tiết chưa có nguồn chính thức trong hồ sơ này.",
+      "sources": [
+        {
+          "label": "Dengeki Bunko",
+          "url": "https://promo.kadokawa.co.jp/dengekibunko/special/aobuta/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rascal Does Not Dream",
+          "series": "Rascal Does Not Dream",
+          "role": "Minh họa tiểu thuyết",
+          "url": null
+        }
+      ]
+    },
+    "gen-urobuchi": {
+      "name": "Gen Urobuchi",
+      "jp": "虚淵玄",
+      "bio": "Nhà văn và biên kịch thuộc Nitroplus; viết tiểu thuyết Fate/Zero, kể tiền truyện của Fate/stay night. Ông cũng tham gia giám sát sách ngoại truyện Thunderbolt Fantasy.",
+      "sources": [
+        {
+          "label": "Seikaisha",
+          "url": "https://seikaisha.co.jp/books/bunko/7o2zunz135/"
+        },
+        {
+          "label": "Nitroplus — danh mục sách",
+          "url": "https://www.nitroplus.co.jp/works/book"
+        }
+      ],
+      "works": [
+        {
+          "title": "Fate/Zero",
+          "series": "Fate/Zero",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        },
+        {
+          "title": "Thunderbolt Fantasy 東離劍遊紀 外伝",
+          "series": null,
+          "role": "Giám sát",
+          "url": "https://www.nitroplus.co.jp/works/book"
+        }
+      ]
+    },
+    "takashi-takeuchi": {
+      "name": "Takashi Takeuchi",
+      "jp": "武内崇",
+      "bio": "Họa sĩ thuộc TYPE-MOON, được Seikaisha ghi tên minh họa tiểu thuyết Fate/Zero cùng TYPE-MOON.",
+      "sources": [
+        {
+          "label": "Seikaisha",
+          "url": "https://seikaisha.co.jp/books/bunko/7o2zunz135/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Fate/Zero",
+          "series": "Fate/Zero",
+          "role": "Minh họa tiểu thuyết",
+          "url": null
+        }
+      ]
+    },
+    "shinjiro": {
+      "name": "Shinjirō",
+      "jp": "真じろう",
+      "bio": "Mangaka thực hiện bản manga Fate/Zero của KADOKAWA từ tiểu thuyết Gen Urobuchi và TYPE-MOON. Tập đầu phát hành năm 2012.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/201177000628/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Fate/Zero",
+          "series": "Fate/Zero",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "shinji-kajio": {
+      "name": "Shinji Kajio",
+      "jp": "梶尾真治",
+      "bio": "Nhà văn khoa học viễn tưởng Nhật Bản, tác giả loạt Emanon. Tác phẩm Onshū Seiiki nhận giải Seiun; Mitō Wakusei Key Largo nhận giải Kumamoto và Salamander Senmetsu nhận giải SF Nhật Bản.",
+      "sources": [
+        {
+          "label": "Tokuma Shoten — hồ sơ",
+          "url": "https://www.tokuma.jp/news/n63636.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Emanon",
+          "series": "Emanon",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        },
+        {
+          "title": "地球はプレイン・ヨーグルト",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/news/n63636.html"
+        },
+        {
+          "title": "怨讐星域",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/news/n63636.html"
+        },
+        {
+          "title": "未踏惑星キー・ラーゴ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/news/n63636.html"
+        },
+        {
+          "title": "サラマンダー殲滅",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.tokuma.jp/news/n63636.html"
+        }
+      ]
+    },
+    "kenji-tsuruta": {
+      "name": "Kenji Tsuruta",
+      "jp": "鶴田謙二",
+      "bio": "Họa sĩ manga và minh họa, hợp tác với Shinji Kajio trong Emanon. Đồng thời là tác giả manga Bōken Elekite-tō trên Afternoon của Kodansha.",
+      "sources": [
+        {
+          "label": "Tokuma Shoten",
+          "url": "https://www.tokuma.jp/news/n63636.html"
+        },
+        {
+          "label": "Kodansha",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000044867"
+        }
+      ],
+      "works": [
+        {
+          "title": "Emanon",
+          "series": "Emanon",
+          "role": "Họa sĩ manga, minh họa",
+          "url": null
+        },
+        {
+          "title": "冒険エレキテ島",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://cstation.kodansha.co.jp/mangaip/database/0000044867"
+        }
+      ]
+    },
+    "tsukumizu": {
+      "name": "Tsukumizu",
+      "jp": "つくみず",
+      "bio": "Ra mắt truyện dài năm 2014 với Girls’ Last Tour, kết thúc ở tập 6 năm 2018. Sau đó sáng tác Shimeji Simulation, manga bốn khung mang phong cách siêu thực.",
+      "sources": [
+        {
+          "label": "Shinchosha — hồ sơ",
+          "url": "https://www.shinchosha.co.jp/writer/5015/"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321909000379/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Girls' Last Tour",
+          "series": "Girls' Last Tour",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "シメジ シミュレーション",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/321909000379/"
+        }
+      ]
+    },
+    "soichiro-yamamoto": {
+      "name": "Soichiro Yamamoto",
+      "jp": "山本崇一朗",
+      "bio": "Tác giả manga Teasing Master Takagi-san, loạt truyện dài đầu tiên và tác phẩm đoạt giải Shogakukan lần thứ 66. Ông còn sáng tác When Will Ayumu Make His Move? và In the Heart of Kunoichi Tsubaki.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/8c40a6d264e529987be355b303cb08181b8595753e3ef3c8f4bdc29859ac5605/"
+        },
+        {
+          "label": "Kodansha",
+          "url": "https://cstation.kodansha.co.jp/article/914"
+        }
+      ],
+      "works": [
+        {
+          "title": "Teasing Master Takagi-san",
+          "series": "Teasing Master Takagi-san",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "それでも歩は寄せてくる",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://cstation.kodansha.co.jp/article/914"
+        },
+        {
+          "title": "くノ一ツバキの胸の内",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://adpocket.shogakukan.co.jp/mangaplanning/detail/41332273b0913dad65df2ba070dd6406dacff6636e0eccfa267e8d35a6ba6209/"
+        }
+      ]
+    },
+    "mifumi-inaba": {
+      "name": "Mifumi Inaba",
+      "jp": "稲葉光史",
+      "bio": "Mangaka sáng tác Karakai Jōzu no (Moto) Takagi-san, ngoại truyện dựa trên nguyên tác Yamamoto. Loạt manga hoàn tất ở tập 23 tháng 10/2024.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09853652"
+        }
+      ],
+      "works": [
+        {
+          "title": "Teasing Master Takagi-san",
+          "series": "Teasing Master Takagi-san",
+          "role": "Mangaka ngoại truyện Moto Takagi-san",
+          "url": null
+        }
+      ]
+    },
+    "yuma-suzu": {
+      "name": "Yuma Suzu",
+      "jp": "寿々ゆうま",
+      "bio": "Mangaka thực hiện Koi ni Koisuru Yukari-chan, ngoại truyện của Teasing Master Takagi-san, dựa trên các nhân vật do Yamamoto sáng tạo.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/books/091281870000d0000000?rcmd=a3"
+        }
+      ],
+      "works": [
+        {
+          "title": "Teasing Master Takagi-san",
+          "series": "Teasing Master Takagi-san",
+          "role": "Mangaka ngoại truyện Yukari-chan",
+          "url": null
+        }
+      ]
+    },
+    "koshi-tachibana": {
+      "name": "Kōshi Tachibana",
+      "jp": "橘公司",
+      "bio": "Nhà văn light novel, tác giả Date A Live. Tiếp tục hợp tác với họa sĩ Tsunako trong loạt King’s Proposal, được Fantasia Bunko phát hành từ 2021.",
+      "sources": [
+        {
+          "label": "Date A Live — sách",
+          "url": "https://date-a-live5th-anime.com/book/"
+        },
+        {
+          "label": "Fantasia Bunko",
+          "url": "https://promo.kadokawa.co.jp/fantasiabunko/special/202109propose/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "王様のプロポーズ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://promo.kadokawa.co.jp/fantasiabunko/special/202109propose/"
+        }
+      ]
+    },
+    "tsunako": {
+      "name": "Tsunako",
+      "jp": "つなこ",
+      "bio": "Họa sĩ minh họa, hợp tác cùng Kōshi Tachibana trong Date A Live và King’s Proposal. Hai series được KADOKAWA phát hành thuộc Fantasia Bunko.",
+      "sources": [
+        {
+          "label": "Date A Live — sách",
+          "url": "https://date-a-live5th-anime.com/book/"
+        },
+        {
+          "label": "Fantasia Bunko",
+          "url": "https://promo.kadokawa.co.jp/fantasiabunko/special/202109propose/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Date A Live",
+          "series": "Date A Live",
+          "role": "Minh họa light novel",
+          "url": null
+        },
+        {
+          "title": "王様のプロポーズ",
+          "series": null,
+          "role": "Minh họa",
+          "url": "https://promo.kadokawa.co.jp/fantasiabunko/special/202109propose/"
+        }
+      ]
+    },
+    "riku-misora": {
+      "name": "Riku Misora",
+      "jp": "海空りく",
+      "bio": "Nhà văn light novel Nhật Bản, tác giả Chivalry of a Failed Knight. GA Bunko cũng phát hành loạt High School Prodigies Have It Easy Even in Another World! của ông.",
+      "sources": [
+        {
+          "label": "GA Bunko — Chivalry",
+          "url": "https://ga.sbcr.jp/sp/cavalry/books.html"
+        },
+        {
+          "label": "GA Bunko — High School Prodigies",
+          "url": "https://ga.sbcr.jp/product/9784797385052/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Chivalry of a Failed Knight",
+          "series": "Chivalry of a Failed Knight",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "超人高校生たちは異世界でも余裕で生き抜くようです！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://ga.sbcr.jp/product/9784797385052/"
+        }
+      ]
+    },
+    "kaiu-shirai": {
+      "name": "Kaiu Shirai",
+      "jp": "白井カイウ",
+      "bio": "Nhà viết nguyên tác manga, hợp tác cùng Posuka Demizu sáng tác The Promised Neverland. Năm 2021, Shueisha phát hành tuyển tập truyện ngắn do hai người cùng thực hiện.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880872-7"
+        },
+        {
+          "label": "Shueisha — tuyển tập",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000016342700"
+        }
+      ],
+      "works": [
+        {
+          "title": "The Promised Neverland",
+          "series": "The Promised Neverland",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "posuka-demizu": {
+      "name": "Posuka Demizu",
+      "jp": "出水ぽすか",
+      "bio": "Họa sĩ minh họa và mangaka, phụ trách tranh The Promised Neverland. Tuyển tập tranh PON được PIE International phát hành năm 2016; cũng có tuyển tập truyện ngắn chung với Kaiu Shirai.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880872-7"
+        },
+        {
+          "label": "PIE International",
+          "url": "https://pie.co.jp/book/i/4847/?lang=ja%2F"
+        }
+      ],
+      "works": [
+        {
+          "title": "The Promised Neverland",
+          "series": "The Promised Neverland",
+          "role": "Họa sĩ",
+          "url": null
+        },
+        {
+          "title": "出水ぽすかアートブック ポ〜ン",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://pie.co.jp/book/i/4847/?lang=ja%2F"
+        }
+      ]
+    },
+    "mei-hachimoku": {
+      "name": "Mei Hachimoku",
+      "jp": "八目迷",
+      "bio": "Nhà văn Nhật Bản. The Tunnel to Summer, the Exit of Goodbyes nhận giải Gagaga và giải đặc biệt của ban giám khảo tại giải light novel Shogakukan lần thứ 13. Ông viết loạt Bốn mùa và tiểu thuyết tiền truyện Frieren dưới giám sát của Kanehito Yamada.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/authors/3067"
+        },
+        {
+          "label": "Shogakukan — Frieren",
+          "url": "https://www.shogakukan.co.jp/books/09853236"
+        },
+        {
+          "label": "Shogakukan — giải thưởng",
+          "url": "https://e-comi.shogakukan.co.jp/books/094518020000d0000000"
+        }
+      ],
+      "works": [
+        {
+          "title": "Thời gian và Bốn mùa",
+          "series": "Thời gian và Bốn mùa",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        },
+        {
+          "title": "Frieren",
+          "series": "Frieren",
+          "role": "Tác giả tiểu thuyết tiền truyện",
+          "url": null
+        }
+      ]
+    },
+    "kukka": {
+      "name": "Kukka",
+      "jp": "くっか",
+      "bio": "Họa sĩ minh họa các light novel thuộc nhóm Thời gian và Bốn mùa của Mei Hachimoku. Nhà xuất bản Shogakukan ghi nhận họa sĩ trong danh mục loạt sách và manga chuyển thể.",
+      "sources": [
+        {
+          "label": "Shogakukan — hồ sơ",
+          "url": "https://e-comi.shogakukan.co.jp/authors/3068"
+        }
+      ],
+      "works": [
+        {
+          "title": "Thời gian và Bốn mùa",
+          "series": "Thời gian và Bốn mùa",
+          "role": "Minh họa",
+          "url": null
+        }
+      ]
+    },
+    "koudon": {
+      "name": "Koudon",
+      "jp": "小うどん",
+      "bio": "Họa sĩ manga chuyển thể The Tunnel to Summer, the Exit of Goodbyes: Ultramarine, 4 tập, dựa trên nguyên tác Mei Hachimoku và minh họa Kukka.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/books/091576190000d0000000?rcmd=b"
+        }
+      ],
+      "works": [
+        {
+          "title": "Thời gian và Bốn mùa",
+          "series": "Thời gian và Bốn mùa",
+          "role": "Họa sĩ manga Tunnel to Summer",
+          "url": null
+        }
+      ]
+    },
+    "takayoshi-kuroda": {
+      "name": "Takayoshi Kuroda",
+      "jp": "黒田高祥",
+      "bio": "Mangaka phụ trách tranh Alice on Border Road, ngoại truyện của Alice in Borderland, dựa trên nguyên tác Haro Aso.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09157505"
+        }
+      ],
+      "works": [
+        {
+          "title": "Alice in Borderland",
+          "series": "Alice in Borderland",
+          "role": "Họa sĩ ngoại truyện",
+          "url": null
+        }
+      ]
+    },
+    "natsume-akatsuki": {
+      "name": "Natsume Akatsuki",
+      "jp": "暁なつめ",
+      "bio": "Nhà văn light novel, tác giả KonoSuba. Sau thành công của series này, KADOKAWA phát hành loạt Combatants Will Be Dispatched! năm 2017.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/pr/konosuba_novel/"
+        },
+        {
+          "label": "KADOKAWA — Combatants",
+          "url": "https://www.kadokawa.co.jp/product/321706000263/"
+        }
+      ],
+      "works": [
+        {
+          "title": "KonoSuba",
+          "series": "KonoSuba",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "戦闘員、派遣します！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/321706000263/"
+        }
+      ]
+    },
+    "kurone-mishima": {
+      "name": "Kurone Mishima",
+      "jp": "三嶋くろね",
+      "bio": "Họa sĩ minh họa light novel KonoSuba; cũng minh họa Akashic Records of Bastard Magic Instructor và xuất bản tập tranh riêng cho tác phẩm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/pr/konosuba_novel/"
+        },
+        {
+          "label": "KADOKAWA — sách tranh",
+          "url": "https://www.kadokawa.co.jp/product/322101000753/"
+        }
+      ],
+      "works": [
+        {
+          "title": "KonoSuba",
+          "series": "KonoSuba",
+          "role": "Minh họa light novel",
+          "url": null
+        },
+        {
+          "title": "ロクでなし魔術講師と絵画回想 三嶋くろね画集 vol.1",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.kadokawa.co.jp/product/322101000753/"
+        }
+      ]
+    },
+    "masahito-watari": {
+      "name": "Masahito Watari",
+      "jp": "渡真仁",
+      "bio": "Mangaka thực hiện bản manga KonoSuba thuộc Dragon Comics Age của KADOKAWA, có tập đầu năm 2015.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321412000220/"
+        }
+      ],
+      "works": [
+        {
+          "title": "KonoSuba",
+          "series": "KonoSuba",
+          "role": "Họa sĩ manga chính",
+          "url": null
+        }
+      ]
+    },
+    "minoru-sasaki": {
+      "name": "Minoru Sasaki",
+      "jp": "佐々木ミノル",
+      "bio": "Mangaka thực hiện Salaryman Exorcist: The Sorrows of Yukio Okumura, ngoại truyện 4 tập của Blue Exorcist, có Kazue Kato phụ trách nguyên án và giám sát.",
+      "sources": [
+        {
+          "label": "Jump SQ",
+          "url": "https://jumpsq.shueisha.co.jp/rensai/okumurayukio/index.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Blue Exorcist",
+          "series": "Blue Exorcist",
+          "role": "Mangaka ngoại truyện",
+          "url": null
+        }
+      ]
+    },
+    "aya-yajima": {
+      "name": "Aya Yajima",
+      "jp": "矢島綾",
+      "bio": "Nhà văn phụ trách chuyển thể tiểu thuyết Blue Exorcist: The Movie và các sách tiểu thuyết thuộc series Blue Exorcist.",
+      "sources": [
+        {
+          "label": "JUMP j BOOKS",
+          "url": "https://j-books.shueisha.co.jp/books/aonoexorcist_movie.html"
+        },
+        {
+          "label": "JUMP j BOOKS — danh mục",
+          "url": "https://j-books.shueisha.co.jp/books/search_%E9%9D%92%E3%81%AE%E7%A5%93%E9%AD%94%E5%B8%AB.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Blue Exorcist",
+          "series": "Blue Exorcist",
+          "role": "Tác giả tiểu thuyết chuyển thể",
+          "url": null
+        }
+      ]
+    },
+    "hajime-komoto": {
+      "name": "Hajime Komoto",
+      "jp": "甲本一",
+      "bio": "Mangaka Nhật Bản, tác giả Mashle: Magic and Muscles, manga hài kỳ ảo đăng trên Weekly Shōnen Jump. Tập đầu xuất bản tháng 6/2020.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08882329882329315501"
+        }
+      ],
+      "works": [
+        {
+          "title": "Mashle",
+          "series": "Mashle",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "aki-hamaji": {
+      "name": "Aki Hamaji",
+      "jp": "はまじあき",
+      "bio": "Mangaka của Houbunsha, từng sáng tác Kirari Books Meisōchū! trước Bocchi the Rock!, manga bốn khung theo chân một nhóm nhạc trẻ.",
+      "sources": [
+        {
+          "label": "Houbunsha — Bocchi",
+          "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA"
+        },
+        {
+          "label": "Houbunsha — Kirari",
+          "url": "https://houbunsha.co.jp/magazine/detail.php?p=113201"
+        }
+      ],
+      "works": [
+        {
+          "title": "Bocchi the Rock!",
+          "series": "Bocchi the Rock!",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "きらりブックス迷走中！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://krr.cherry-takuan.org/comics_detail/?cid=1220"
+        }
+      ]
+    },
+    "kakifly": {
+      "name": "kakifly",
+      "jp": "かきふらい",
+      "bio": "Mangaka sáng tác K-ON!, bộ manga bốn khung về câu lạc bộ nhạc nhẹ. Sau bộ chính, tác giả tiếp tục loạt K-ON! Shuffle với dàn nhân vật mới.",
+      "sources": [
+        {
+          "label": "Houbunsha",
+          "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A4%25B1%25A4%25A4%25AA%25A4%25F3%25A1%25AA%25A3%25D3%25E8%25A3%25F5%25A3%25E6%25A3%25EC%25A3%25E5"
+        }
+      ],
+      "works": [
+        {
+          "title": "K-ON!",
+          "series": "K-ON!",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -2616,7 +3397,8 @@
     ],
     "Frieren": [
       "kanehito-yamada",
-      "tsukasa-abe"
+      "tsukasa-abe",
+      "mei-hachimoku"
     ],
     "Gachiakuta": [
       "kei-urana",
@@ -2663,13 +3445,72 @@
       "yana-toboso"
     ],
     "Blue Exorcist": [
-      "kazue-kato"
+      "kazue-kato",
+      "minoru-sasaki",
+      "aya-yajima"
     ],
     "Fly Me to the Moon": [
       "kenjiro-hata"
     ],
     "Alice in Borderland": [
-      "haro-aso"
+      "haro-aso",
+      "takayoshi-kuroda"
+    ],
+    "Index": [
+      "kazuma-kamachi",
+      "kiyotaka-haimura",
+      "chuya-kogino"
+    ],
+    "Rascal Does Not Dream": [
+      "hajime-kamoshida",
+      "keji-mizoguchi"
+    ],
+    "Fate/Zero": [
+      "gen-urobuchi",
+      "takashi-takeuchi",
+      "shinjiro"
+    ],
+    "Emanon": [
+      "shinji-kajio",
+      "kenji-tsuruta"
+    ],
+    "Girls' Last Tour": [
+      "tsukumizu"
+    ],
+    "Teasing Master Takagi-san": [
+      "soichiro-yamamoto",
+      "mifumi-inaba",
+      "yuma-suzu"
+    ],
+    "Date A Live": [
+      "koshi-tachibana",
+      "tsunako"
+    ],
+    "Chivalry of a Failed Knight": [
+      "riku-misora"
+    ],
+    "The Promised Neverland": [
+      "kaiu-shirai",
+      "posuka-demizu"
+    ],
+    "Thời gian và Bốn mùa": [
+      "mei-hachimoku",
+      "kukka",
+      "koudon"
+    ],
+    "KonoSuba": [
+      "natsume-akatsuki",
+      "kurone-mishima",
+      "masahito-watari"
+    ],
+    "Mashle": [
+      "hajime-komoto"
+    ],
+    "Bocchi the Rock!": [
+      "aki-hamaji"
+    ],
+    "K-ON!": [
+      "kakifly"
     ]
   },
   "updated": "2026-12-24"
