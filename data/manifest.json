@@ -169,7 +169,8 @@
     "data/updates/masamune-bao-thu-cover-audit-20261224.json",
     "data/updates/neon-genesis-evangelion-cover-audit-20261224.json",
     "data/updates/rosen-garten-saga-cover-audit-20261224.json",
-    "data/updates/mikadono-sanshimai-cover-audit-20261224.json"
+    "data/updates/mikadono-sanshimai-cover-audit-20261224.json",
+    "data/updates/another-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -295,6 +296,7 @@
     "data/updates/cover-repair-20261224-masamune-bao-thu.json",
     "data/updates/cover-repair-20261224-neon-genesis-evangelion.json",
     "data/updates/cover-repair-20261224-rosen-garten-saga.json",
-    "data/updates/cover-repair-20261224-mikadono-sanshimai.json"
+    "data/updates/cover-repair-20261224-mikadono-sanshimai.json",
+    "data/updates/cover-repair-20261224-another.json"
   ]
 }
