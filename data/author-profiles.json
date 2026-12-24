@@ -3175,6 +3175,832 @@
           "url": null
         }
       ]
+    },
+    "asato-asato": {
+      "name": "Asato Asato",
+      "jp": "安里アサト",
+      "bio": "Nhà văn light novel, nhận giải lớn tại cuộc thi tiểu thuyết Dengeki lần thứ 23 với Eighty-Six. Tập đầu được KADOKAWA xuất bản tháng 3/2017.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321611000297/"
+        },
+        {
+          "label": "Dengeki Bunko",
+          "url": "https://dengekibunko.jp/product/86/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "shirabii": {
+      "name": "Shirabii",
+      "jp": "しらび",
+      "bio": "Họa sĩ minh họa light novel, phụ trách tranh Eighty-Six và The Ryuo’s Work is Never Done! của Shirow Shiratori.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321611000297/"
+        },
+        {
+          "label": "GA Bunko",
+          "url": "https://ga.sbcr.jp/product/9784797384840/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Minh họa",
+          "url": null
+        },
+        {
+          "title": "りゅうおうのおしごと！",
+          "series": null,
+          "role": "Minh họa",
+          "url": "https://ga.sbcr.jp/product/9784797384840/"
+        }
+      ]
+    },
+    "kenji-inoue": {
+      "name": "Kenji Inoue",
+      "jp": "井上堅二",
+      "bio": "Nhà văn light novel và nguyên tác manga, từng đạt giải đặc biệt của ban biên tập Entame lần thứ 8 với Baka and Test. Sau đó viết nguyên tác Grand Blue, hợp tác cùng Kimitake Yoshioka.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://afternoon.kodansha.co.jp/comics/2023/04/0000375446.html"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/301302002911/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Grand Blue",
+          "series": "Grand Blue",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "バカとテストと召喚獣",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/301302002911/"
+        }
+      ]
+    },
+    "kimitake-yoshioka": {
+      "name": "Kimitake Yoshioka",
+      "jp": "吉岡公威",
+      "bio": "Mangaka từng thực hiện nhiều chuyển thể từ nguyên tác khác. Phụ trách tranh Grand Blue, sau đó sáng tác manga TenPuru.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://afternoon.kodansha.co.jp/comics/2023/04/0000375446.html"
+        },
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://www.kodansha.co.jp/comic/products/0000322987"
+        }
+      ],
+      "works": [
+        {
+          "title": "Grand Blue",
+          "series": "Grand Blue",
+          "role": "Họa sĩ",
+          "url": null
+        },
+        {
+          "title": "てんぷる",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000322987"
+        }
+      ]
+    },
+    "tappei-nagatsuki": {
+      "name": "Tappei Nagatsuki",
+      "jp": "長月達平",
+      "bio": "Nhà văn light novel, tác giả Re:Zero, có tập đầu xuất bản tháng 1/2014. Ông cũng viết tiểu thuyết thuộc Warlords of Sigrdrifa.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/301312000335/"
+        },
+        {
+          "label": "KADOKAWA — Sigrdrifa",
+          "url": "https://www.kadokawa.co.jp/product/322001000120/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Re:Zero",
+          "series": "Re:Zero",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "戦翼のシグルドリーヴァ Sakura",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/322001000120/"
+        }
+      ]
+    },
+    "shinichiro-otsuka": {
+      "name": "Shinichirō Otsuka",
+      "jp": "大塚真一郎",
+      "bio": "Họa sĩ minh họa Re:Zero, cộng tác cùng Tappei Nagatsuki. KADOKAWA công bố sách tranh đầu tiên của họa sĩ năm 2017, gồm minh họa series cùng sách tiểu thuyết kèm.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/301312000335/"
+        },
+        {
+          "label": "KADOKAWA — sách tranh",
+          "url": "https://www.kadokawa.co.jp/topics/640/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Re:Zero",
+          "series": "Re:Zero",
+          "role": "Minh họa",
+          "url": null
+        }
+      ]
+    },
+    "natsu-hyuga": {
+      "name": "Natsu Hyūga",
+      "jp": "日向夏",
+      "bio": "Nhà văn Nhật Bản, tác giả The Apothecary Diaries, tiểu thuyết trinh thám cung đình xuất bản bởi Hero Bunko từ năm 2014. Tác phẩm đã được chuyển thể thành hai phiên bản manga riêng.",
+      "sources": [
+        {
+          "label": "Hero Bunko",
+          "url": "https://herobunko.com/book/926/"
+        },
+        {
+          "label": "Hero Bunko — các phiên bản",
+          "url": "https://herobunko.com/news/14876/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kusuriya no Hitorigoto",
+          "series": "Kusuriya no Hitorigoto",
+          "role": "Nguyên tác tiểu thuyết",
+          "url": null
+        }
+      ]
+    },
+    "touco-shino": {
+      "name": "Touco Shino",
+      "jp": "しのとうこ",
+      "bio": "Họa sĩ minh họa light novel The Apothecary Diaries. Hero Bunko xuất bản sách tranh đầu tiên của họa sĩ năm 2024, tổng hợp minh họa của 14 tập nguyên tác.",
+      "sources": [
+        {
+          "label": "Hero Bunko",
+          "url": "https://herobunko.com/news/14876/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kusuriya no Hitorigoto",
+          "series": "Kusuriya no Hitorigoto",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "nekokurage": {
+      "name": "Nekokurage",
+      "jp": "ねこクラゲ",
+      "bio": "Họa sĩ manga chuyển thể The Apothecary Diaries do Square Enix phát hành trên Big Gangan. Hợp tác với Itsuki Nanao trong bản chuyển thể này.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/kusuriya/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kusuriya no Hitorigoto",
+          "series": "Kusuriya no Hitorigoto",
+          "role": "Họa sĩ manga Square Enix",
+          "url": null
+        }
+      ]
+    },
+    "itsuki-nanao": {
+      "name": "Itsuki Nanao",
+      "jp": "七緒一綺",
+      "bio": "Tác giả phụ trách bố cục và chuyển thể kịch bản manga The Apothecary Diaries trên Big Gangan, cùng họa sĩ Nekokurage.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/kusuriya/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kusuriya no Hitorigoto",
+          "series": "Kusuriya no Hitorigoto",
+          "role": "Kịch bản manga Square Enix",
+          "url": null
+        }
+      ]
+    },
+    "minoji-kurata": {
+      "name": "Minoji Kurata",
+      "jp": "倉田三ノ路",
+      "bio": "Họa sĩ thực hiện phiên bản manga The Apothecary Diaries: Maomao no Kōkyū Nazotoki Techō thuộc Sunday GX của Shogakukan, khác bản Square Enix.",
+      "sources": [
+        {
+          "label": "Hero Bunko",
+          "url": "https://herobunko.com/news/14876/"
+        },
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/books/091575150000d0000000?rcmd=a1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kusuriya no Hitorigoto",
+          "series": "Kusuriya no Hitorigoto",
+          "role": "Họa sĩ manga Shogakukan",
+          "url": null
+        }
+      ]
+    },
+    "taiyo-kuzumi": {
+      "name": "Taiyō Kuzumi",
+      "jp": "久住太陽",
+      "bio": "Mangaka phụ trách tranh Uma Musume Cinderella Gray, dựa trên thương hiệu của Cygames. Tập đầu được Shueisha xuất bản tháng 1/2021.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891705-4&title=books.shueisha.co.jp"
+        }
+      ],
+      "works": [
+        {
+          "title": "Uma Musume Cinderella Gray",
+          "series": "Uma Musume Cinderella Gray",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "masafumi-sugiura": {
+      "name": "Masafumi Sugiura",
+      "jp": "杉浦理史",
+      "bio": "Biên kịch được Shueisha ghi nhận trong ấn phẩm Uma Musume Cinderella Gray, hợp tác với Taiyō Kuzumi và Shunnosuke Ito.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891705-4&title=books.shueisha.co.jp"
+        }
+      ],
+      "works": [
+        {
+          "title": "Uma Musume Cinderella Gray",
+          "series": "Uma Musume Cinderella Gray",
+          "role": "Kịch bản",
+          "url": null
+        }
+      ]
+    },
+    "shunnosuke-ito": {
+      "name": "Shunnosuke Ito",
+      "jp": "伊藤隼之介",
+      "bio": "Được Shueisha ghi nhận phụ trách lên ý tưởng và cấu trúc manga Uma Musume Cinderella Gray.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891705-4&title=books.shueisha.co.jp"
+        }
+      ],
+      "works": [
+        {
+          "title": "Uma Musume Cinderella Gray",
+          "series": "Uma Musume Cinderella Gray",
+          "role": "Lên ý tưởng, cấu trúc manga",
+          "url": null
+        }
+      ]
+    },
+    "toshio-sako": {
+      "name": "Toshio Sako",
+      "jp": "迫稔雄",
+      "bio": "Mangaka Nhật Bản, tác giả manga đấu trí Usogui và manga võ thuật capoeira Batuque, có tập đầu xuất bản tháng 1/2019.",
+      "sources": [
+        {
+          "label": "Shueisha — Usogui",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08890115877146315501"
+        },
+        {
+          "label": "Shueisha — Batuque",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891144-1&mode=1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Usogui",
+          "series": "Usogui",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "バトゥーキ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891144-1&mode=1"
+        }
+      ]
+    },
+    "katarina": {
+      "name": "Katarina",
+      "jp": "硬梨菜",
+      "bio": "Tác giả nguyên tác Shangri-La Frontier, tác phẩm truyện mạng chuyển thể thành manga. Bản manga nhận giải Kodansha lần thứ 47 hạng mục thiếu niên.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000404204"
+        }
+      ],
+      "works": [
+        {
+          "title": "Shangri-La Frontier",
+          "series": "Shangri-La Frontier",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "ryosuke-fuji": {
+      "name": "Ryosuke Fuji",
+      "jp": "不二涼介",
+      "bio": "Mangaka thực hiện bản manga Shangri-La Frontier từ nguyên tác của Katarina. Manga nhận giải Kodansha lần thứ 47 hạng mục thiếu niên.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000404204"
+        }
+      ],
+      "works": [
+        {
+          "title": "Shangri-La Frontier",
+          "series": "Shangri-La Frontier",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "masao-ohtake": {
+      "name": "Masao Ohtake",
+      "jp": "大武政夫",
+      "bio": "Mangaka sáng tác Hinamatsuri, được chuyển thể thành anime năm 2018, và manga J⇔M thuộc Harta của KADOKAWA.",
+      "sources": [
+        {
+          "label": "KADOKAWA — Hinamatsuri",
+          "url": "https://license.kadokawa.co.jp/anime/2018spring/entry-738.html"
+        },
+        {
+          "label": "KADOKAWA — J⇔M",
+          "url": "https://www.kadokawa.co.jp/product/322305001006/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hinamatsuri",
+          "series": "Hinamatsuri",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "J⇔M",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/322305001006/"
+        }
+      ]
+    },
+    "hari-tokeino": {
+      "name": "Hari Tokeino",
+      "jp": "時計野はり",
+      "bio": "Mangaka Nhật Bản của Hakusensha. Tập đầu Onii-chan to Issho xuất bản năm 2004, School Babysitters bắt đầu ra tập sách năm 2010.",
+      "sources": [
+        {
+          "label": "Hakusensha — School Babysitters",
+          "url": "https://www.hakusensha.co.jp/comicslist/45173/"
+        },
+        {
+          "label": "Hakusensha — Onii-chan",
+          "url": "https://www.hakusensha.co.jp/comicslist/41450/"
+        }
+      ],
+      "works": [
+        {
+          "title": "School Babysitters",
+          "series": "School Babysitters",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "お兄ちゃんと一緒",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.hakusensha.co.jp/comicslist/41450/"
+        }
+      ]
+    },
+    "ayumi-ishii": {
+      "name": "Ayumi Ishii",
+      "jp": "石井あゆみ",
+      "bio": "Mangaka sáng tác Nobunaga Concerto, truyện lịch sử du hành thời gian được chuyển thể thành anime, phim truyền hình và điện ảnh. Shogakukan xác nhận series hoàn tất ở tập 24.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09854867"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nobunaga Concerto",
+          "series": "Nobunaga Concerto",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "norihiro-yagi": {
+      "name": "Norihiro Yagi",
+      "jp": "八木教広",
+      "bio": "Mangaka Nhật Bản, tác giả Angel Densetsu rồi Claymore, manga kỳ ảo hoàn chỉnh 27 tập được Shueisha phát hành.",
+      "sources": [
+        {
+          "label": "Shueisha — Claymore",
+          "url": "https://jumpsq.shueisha.co.jp/rensai/claymore/"
+        },
+        {
+          "label": "Shueisha — Angel Densetsu",
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08618604871105315501"
+        }
+      ],
+      "works": [
+        {
+          "title": "Claymore",
+          "series": "Claymore",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "エンジェル伝説",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08618604871105315501"
+        }
+      ]
+    },
+    "naoshi-komi": {
+      "name": "Naoshi Komi",
+      "jp": "古味直志",
+      "bio": "Mangaka Nhật Bản, từng sáng tác Double Arts và sau đó Nisekoi, loạt hài lãng mạn học đường được chuyển thể anime và phim.",
+      "sources": [
+        {
+          "label": "Shueisha — Nisekoi",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-619798-4"
+        },
+        {
+          "label": "Shueisha — Double Arts",
+          "url": "https://zebrack-comic.shueisha.co.jp/title/65"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nisekoi",
+          "series": "Nisekoi",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ダブルアーツ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://zebrack-comic.shueisha.co.jp/title/65"
+        }
+      ]
+    },
+    "yura-urushibara": {
+      "name": "Yura Urushibara",
+      "jp": "漆原侑来",
+      "bio": "Mangaka sáng tác Tougen Anki, manga hành động kỳ ảo do Akita Shoten xuất bản. Thông tin sự nghiệp khác chưa được xác minh trong hồ sơ này.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://arc.akitashoten.co.jp/comics/tougenanki/30"
+        }
+      ],
+      "works": [
+        {
+          "title": "Tougen Anki",
+          "series": "Tougen Anki",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "aya-nakahara": {
+      "name": "Aya Nakahara",
+      "jp": "中原アヤ",
+      "bio": "Mangaka Nhật Bản, tác giả Lovely Complex đăng trên Bessatsu Margaret từ 2001 đến 2006. Còn tham gia minh họa sách chuyển thể Dame na Watashi ni Koishite Kudasai của Shueisha.",
+      "sources": [
+        {
+          "label": "Bessatsu Margaret",
+          "url": "https://betsuma.shueisha.co.jp/memories/series/author/nakahara/lovecom.html"
+        },
+        {
+          "label": "Shueisha — tiểu thuyết",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08680062943821000000"
+        }
+      ],
+      "works": [
+        {
+          "title": "Lovely Complex",
+          "series": "Lovely Complex",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "小説 ダメな私に恋してください",
+          "series": null,
+          "role": "Minh họa",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08680062943821000000"
+        }
+      ]
+    },
+    "asato-mizu": {
+      "name": "Asato Mizu",
+      "jp": "水あさと",
+      "bio": "Mangaka sáng tác Denki-gai no Honya-san, có tập đầu xuất bản năm 2011, và Aharen-san wa Hakarenai của Shueisha.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000015669700"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/301404000233/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Aharen-san wa Hakarenai",
+          "series": "Aharen-san wa Hakarenai",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "デンキ街の本屋さん",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/301404000233/"
+        }
+      ]
+    },
+    "mokumokuren": {
+      "name": "Mokumokuren",
+      "jp": "モクモクれん",
+      "bio": "Mangaka sáng tác The Summer Hikaru Died, manga kinh dị tuổi trẻ phát hành tập đầu tháng 3/2022. Không suy đoán thông tin cá nhân ngoài bút danh công khai.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322110000778/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hikaru Đã Chết",
+          "series": "Hikaru Đã Chết",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "satoshi-wagahara": {
+      "name": "Satoshi Wagahara",
+      "jp": "和ヶ原聡司",
+      "bio": "Nhà văn light novel Nhật Bản, tác giả The Devil Is a Part-Timer! do Dengeki Bunko xuất bản. Danh mục của nhà xuất bản còn có series Dracula Yakin!",
+      "sources": [
+        {
+          "label": "Dengeki Bunko",
+          "url": "https://dengekibunko.jp/product/maousama/201010000473.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ma Vương Đi Làm!",
+          "series": "Ma Vương Đi Làm!",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "ドラキュラやきん！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://dengekibunko.jp/product/maousama/201010000473.html"
+        }
+      ]
+    },
+    "oniku-029": {
+      "name": "029 (Oniku)",
+      "jp": "029",
+      "bio": "Họa sĩ minh họa nguyên tác The Devil Is a Part-Timer! của Satoshi Wagahara, được Dengeki Bunko ghi nhận dưới bút danh 029.",
+      "sources": [
+        {
+          "label": "Dengeki Bunko",
+          "url": "https://dengekibunko.jp/product/maousama/201010000473.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ma Vương Đi Làm!",
+          "series": "Ma Vương Đi Làm!",
+          "role": "Minh họa light novel",
+          "url": null
+        }
+      ]
+    },
+    "akio-hiiragi": {
+      "name": "Akio Hiiragi",
+      "jp": "柊暁生",
+      "bio": "Mangaka phụ trách bản chuyển thể manga chính The Devil Is a Part-Timer! thuộc Dengeki Comics. Tập đầu phát hành tháng 6/2012.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/201203000787/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ma Vương Đi Làm!",
+          "series": "Ma Vương Đi Làm!",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "hazuki-takeoka": {
+      "name": "Hazuki Takeoka",
+      "jp": "竹岡葉月",
+      "bio": "Nhà văn và nguyên tác manga Nhật Bản, hợp tác với Tiv trong Masamune-kun’s Revenge. Sáng tác nhiều tiểu thuyết cho Shueisha Orange Bunko, gồm Yanaka Binzume Café Takezen.",
+      "sources": [
+        {
+          "label": "Ichijinsha",
+          "url": "https://data.ichijinsha.co.jp/detail/75804509"
+        },
+        {
+          "label": "Shueisha — hồ sơ",
+          "url": "https://orangebunko.shueisha.co.jp/authors/%E7%AB%B9%E5%B2%A1-%E8%91%89%E6%9C%88"
+        }
+      ],
+      "works": [
+        {
+          "title": "Masamune Báo Thù",
+          "series": "Masamune Báo Thù",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "谷中びんづめカフェ竹善",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://orangebunko.shueisha.co.jp/authors/%E7%AB%B9%E5%B2%A1-%E8%91%89%E6%9C%88"
+        }
+      ]
+    },
+    "tiv": {
+      "name": "Tiv",
+      "jp": "Tiv",
+      "bio": "Họa sĩ manga và minh họa, hợp tác cùng Hazuki Takeoka sáng tác Masamune-kun’s Revenge; cũng minh họa bản tiểu thuyết xuất bản năm 2013.",
+      "sources": [
+        {
+          "label": "Ichijinsha",
+          "url": "https://data.ichijinsha.co.jp/detail/75804509"
+        }
+      ],
+      "works": [
+        {
+          "title": "Masamune Báo Thù",
+          "series": "Masamune Báo Thù",
+          "role": "Họa sĩ manga, minh họa",
+          "url": null
+        }
+      ]
+    },
+    "jinushi": {
+      "name": "Jinushi",
+      "jp": "地主",
+      "bio": "Mangaka sáng tác Smoking Behind the Supermarket with You, được Square Enix xuất bản trên Big Gangan. Thông tin tiểu sử chi tiết chưa được xác minh.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/yanisuu/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hẻm Sau Siêu Thị",
+          "series": "Hẻm Sau Siêu Thị",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "yasuki-tanaka": {
+      "name": "Yasuki Tanaka",
+      "jp": "田中靖規",
+      "bio": "Mangaka ra mắt khi nhận giải manga Tenkaichi với Baku. Tác giả Summer Time Rendering, được chuyển thể anime và có tiểu thuyết ngoại truyện do Hanta Han viết.",
+      "sources": [
+        {
+          "label": "JUMP j BOOKS — hồ sơ",
+          "url": "https://j-books.shueisha.co.jp/books/summertimerendering2026.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Summer Time Render",
+          "series": "Summer Time Render",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "you-chiba": {
+      "name": "You Chiba",
+      "jp": "千葉侑生",
+      "bio": "Mangaka sáng tác Kindergarten Wars, loạt manga hành động hài hước do Shueisha phát hành, có tập sách đầu tháng 3/2023.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000026974500"
+        }
+      ],
+      "works": [
+        {
+          "title": "Youchien Wars",
+          "series": "Youchien Wars",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "taizan-5": {
+      "name": "Taizan 5",
+      "jp": "タイザン5",
+      "bio": "Mangaka Nhật Bản, tác giả Takopi’s Original Sin, tác phẩm hai tập được Shueisha xuất bản năm 2022.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000020244700"
+        }
+      ],
+      "works": [
+        {
+          "title": "Takopi",
+          "series": "Takopi",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "ichigo-takano": {
+      "name": "Ichigo Takano",
+      "jp": "高野苺",
+      "bio": "Mangaka ra mắt khi còn học trung học. Sau nhiều tác phẩm shōjo, Takano sáng tác Orange, một câu chuyện tình cảm khoa học viễn tưởng được Futabasha phát hành.",
+      "sources": [
+        {
+          "label": "Futabasha — hồ sơ",
+          "url": "https://www.futabasha.co.jp/book/97845758432310000000?type=1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Orange",
+          "series": "Orange",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -3511,6 +4337,88 @@
     ],
     "K-ON!": [
       "kakifly"
+    ],
+    "86": [
+      "asato-asato",
+      "shirabii"
+    ],
+    "Grand Blue": [
+      "kenji-inoue",
+      "kimitake-yoshioka"
+    ],
+    "Re:Zero": [
+      "tappei-nagatsuki",
+      "shinichiro-otsuka"
+    ],
+    "Kusuriya no Hitorigoto": [
+      "natsu-hyuga",
+      "touco-shino",
+      "nekokurage",
+      "itsuki-nanao",
+      "minoji-kurata"
+    ],
+    "Uma Musume Cinderella Gray": [
+      "taiyo-kuzumi",
+      "masafumi-sugiura",
+      "shunnosuke-ito"
+    ],
+    "Usogui": [
+      "toshio-sako"
+    ],
+    "Shangri-La Frontier": [
+      "katarina",
+      "ryosuke-fuji"
+    ],
+    "Hinamatsuri": [
+      "masao-ohtake"
+    ],
+    "School Babysitters": [
+      "hari-tokeino"
+    ],
+    "Nobunaga Concerto": [
+      "ayumi-ishii"
+    ],
+    "Claymore": [
+      "norihiro-yagi"
+    ],
+    "Nisekoi": [
+      "naoshi-komi"
+    ],
+    "Tougen Anki": [
+      "yura-urushibara"
+    ],
+    "Lovely Complex": [
+      "aya-nakahara"
+    ],
+    "Aharen-san wa Hakarenai": [
+      "asato-mizu"
+    ],
+    "Hikaru Đã Chết": [
+      "mokumokuren"
+    ],
+    "Ma Vương Đi Làm!": [
+      "satoshi-wagahara",
+      "oniku-029",
+      "akio-hiiragi"
+    ],
+    "Masamune Báo Thù": [
+      "hazuki-takeoka",
+      "tiv"
+    ],
+    "Hẻm Sau Siêu Thị": [
+      "jinushi"
+    ],
+    "Summer Time Render": [
+      "yasuki-tanaka"
+    ],
+    "Youchien Wars": [
+      "you-chiba"
+    ],
+    "Takopi": [
+      "taizan-5"
+    ],
+    "Orange": [
+      "ichigo-takano"
     ]
   },
   "updated": "2026-12-24"
