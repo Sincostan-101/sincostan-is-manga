@@ -48216,18 +48216,34 @@
       ],
       "works": [
         {
-          "title": "Kizetsu Yuusha to Ansatsu Hime",
+          "title": "気絶勇者と暗殺姫",
+          "type": "Manga",
           "series": "Kizetsu Yuusha to Ansatsu Hime",
-          "role": "Nguyên tác",
-          "url": null
+          "url": "https://www.akitashoten.co.jp/comics/4253280862",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42532/4253280862.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784253280860",
+          "commercial": true,
+          "role": "Tác giả nguyên tác, kịch bản; họa sĩ 雪田幸路",
+          "previousTitle": "Kizetsu Yuusha to Ansatsu Hime"
         },
         {
           "title": "オタクに優しいギャルはいない!?",
+          "type": "Manga",
+          "role": "Tác giả nguyên tác, kịch bản; họa sĩ 魚住さかな",
           "series": null,
-          "role": "Nguyên tác",
-          "url": "https://catalog.coamix.co.jp/otagal/"
+          "url": "https://catalog.coamix.co.jp/otagal/",
+          "cover": "https://catalog.coamix.co.jp/static/0e71001ff090849fe96c974221926d48/z_R0186_001.jpg",
+          "coverSource": "https://catalog.coamix.co.jp/otagal/",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Hai bìa đúng tập 1 HTTP 200/PIL/soi trực quan, lần lượt 644×1000 và 1440×2048. NXB xác nhận role: https://arc.akitashoten.co.jp/comics/kizetsu/1 ; https://www.coamix.co.jp/topics/eqnpemjvvg . スキだらけです、リーダーさん！ là truyện web ngắn 3 chương, chưa có sách giấy bán riêng: https://kuragebunch.com/episode/3269754496454445998 ; https://kuragebunch.com/info/entry/2021/08/19/161641 . なよ竹のナル chỉ đọc một lần tại tạp chí Weekly Shonen Champion 2022 số 19, chưa tìm thấy tuyển tập hoặc sách giấy riêng: https://www.akitashoten.co.jp/w-champion/2022/19 . Không tính tạp chí, quà, web, ebook hoặc fan doujin. 昼はバイトリーダー、夜はスパイのおじさんがJKに疑われる話 là bản web và Kindle tự xuất bản, chưa có chứng cứ bán giấy độc lập. Các truyện web trước đây không tìm được bản in. ニコ動見てただけなのに mới bắt đầu web 27/11/2026, không thấy sách phát hành (https://realsound.jp/book/2026/11/post-2595186.html). Danh mục tác giả https://norishirooo.jimdofree.com/%E5%95%86%E6%A5%AD%E9%80%A3%E8%BC%89/ ; https://bookwalker.jp/author/196364/ ; không có chứng cứ doujin gốc mọi lứa tuổi bán bản giấy."
+      }
     },
     "yukiji-setsuda": {
       "name": "Yukiji Setsuda",
@@ -48241,13 +48257,24 @@
       ],
       "works": [
         {
-          "title": "Kizetsu Yuusha to Ansatsu Hime",
+          "title": "気絶勇者と暗殺姫",
+          "type": "Manga",
           "series": "Kizetsu Yuusha to Ansatsu Hime",
-          "role": "Họa sĩ manga",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.akitashoten.co.jp/comics/4253280862",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42532/4253280862.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784253280860",
+          "commercial": true,
+          "role": "Họa sĩ manga; nguyên tác/kịch bản của のりしろちゃん",
+          "previousTitle": "Kizetsu Yuusha to Ansatsu Hime"
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Bìa đúng tập 1 HTTP200/PIL 644×1000 và soi trực quan. NXB xác nhận role https://arc.akitashoten.co.jp/comics/kizetsu/1 . スキだらけです、リーダーさん！ là truyện web ngắn 3 chương, chưa có sách giấy bán riêng: https://kuragebunch.com/episode/3269754496454445998 ; https://kuragebunch.com/info/entry/2021/08/19/161641 . なよ竹のナル chỉ đọc một lần tại tạp chí Weekly Shonen Champion 2022 số 19, chưa tìm thấy tuyển tập hoặc sách giấy riêng: https://www.akitashoten.co.jp/w-champion/2022/19 . Không tính tạp chí, quà, web, ebook hoặc fan doujin. Đã kiểm danh mục https://manba.co.jp/authors/33002 và https://bookwalker.jp/author/202226/ . Không tìm thấy sách in khác, LN hoặc doujin gốc mọi lứa tuổi bán giấy độc lập."
+      }
     },
     "coolkyousinnjya": {
       "name": "Coolkyousinnjya",
@@ -48266,17 +48293,355 @@
       "works": [
         {
           "title": "Miss Kobayashi’s Dragon Maid",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
           "series": "Miss Kobayashi’s Dragon Maid",
-          "role": "Tác giả",
-          "url": null
+          "url": "https://www.futabasha.co.jp/book/97845758440540000000?type=1",
+          "cover": "https://tshop.r10s.jp/book/cabinet/4054/9784575844054.jpg",
+          "coverSource": "https://books.rakuten.co.jp/rb/12724521/",
+          "notes": "HTTP 200, PIL và kiểm tra trực quan đúng tên, bìa phù hợp.",
+          "commercial": true
         },
         {
           "title": "旦那が何を言っているかわからない件",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
           "series": null,
-          "role": "Tác giả",
-          "url": "https://data.ichijinsha.co.jp/detail/75801261"
+          "url": "https://data.ichijinsha.co.jp/detail/75801261",
+          "cover": "https://tshop.r10s.jp/book/cabinet/2614/9784758012614.jpg",
+          "coverSource": "https://data.ichijinsha.co.jp/detail/75801261",
+          "notes": "HTTP 200, PIL và kiểm tra trực quan đúng tên, bìa phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "小森さんは断れない！",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034119448",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "おじょじょじょ",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10075620.html",
+          "cover": "https://tshop.r10s.jp/book/cabinet/4012/9784812484012.jpg",
+          "coverSource": "https://books.rakuten.co.jp/rb/12417316/",
+          "notes": "HTTP 200, PIL và kiểm tra trực quan đúng tên, bìa phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "滅子に夜露死苦",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.ichijinsha.co.jp/stories/comic-rex/%E6%BB%85%E5%AD%90%E3%81%AB%E5%A4%9C%E9%9C%B2%E6%AD%BB%E8%8B%A6/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "さび抜きカノジョ",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75801408",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "チチチチ",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.akitashoten.co.jp/comics/4253256023",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "ぱらのいあけ～じ",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://prtimes.jp/main/html/rd/p/000000379.000043696.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "もののけ◇しぇありんぐ",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000015523",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "ピーチボーイリバーサイド",
+          "type": "Manga",
+          "role": "Nguyên tác/kịch bản (họa sĩ ヨハネ)",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000047916",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000047916/bMxXm3x9DJRA8jQGRQThCb2lFxjOQ5YenFVTg3qk.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000047916",
+          "notes": "HTTP 200, PIL và kiểm tra trực quan đúng tên, bìa phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "ふるまぷら",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://comic-walker.com/detail/KC_002674_S",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "ホロビクラブ～クール教信者短編集～",
+          "type": "Tuyển tập manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.akitashoten.co.jp/series/3918",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "でぃおてぃまにゅある ～神様たちの恋愛代行～",
+          "type": "Manga",
+          "role": "Nguyên tác/kịch bản (họa sĩ ヤス)",
+          "series": null,
+          "url": "https://mediaarts-db.artmuseums.go.jp/id/C416714",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "平穏世代の韋駄天達",
+          "type": "Manga",
+          "role": "Họa sĩ manga (nguyên tác 天原)",
+          "series": null,
+          "url": "https://www.hakusensha.co.jp/comicslist/53456/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "ふくまでん",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.akitashoten.co.jp/series/6691",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "ふたりぼっちのオタサーの姫",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000024397800",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "小林さんちのメイドラゴン画集 MAIDRACOLLECTION",
+          "type": "Artbook",
+          "role": "Họa sĩ/tác giả",
+          "series": null,
+          "url": "https://www.futabasha.co.jp/book/97845753198800000000",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "小林さんちのメイドラゴン公式ガイドブック メイドラ大全",
+          "type": "Sách manga / sách thông tin chính thức",
+          "role": "Tác giả (gồm truyện mới, bản thảo và minh họa)",
+          "series": null,
+          "url": "https://www.hanmoto.com/bd/isbn/9784575856064",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "小林さんちのメイドラゴン公式ファンブック まるごとカンナ",
+          "type": "Sách manga / fanbook",
+          "role": "Đồng tác giả (góp manga mới)",
+          "series": null,
+          "url": "https://www.futabasha.co.jp/book/97845758611050000000",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "キングオブギャグ4コマ",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (truyện 最後のしつもん)",
+          "series": null,
+          "url": "https://micromagazine.co.jp/book/?book_no=954",
+          "cover": "https://microgrouplibrary.com/web/img/uploads/book/954.jpg",
+          "coverSource": "https://micromagazine.co.jp/book/?book_no=954",
+          "notes": "HTTP 200, PIL và kiểm tra trực quan đúng tên, bìa phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "モンスター娘のいる日常 4コマアンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (góp manga, xác minh tập 1)",
+          "series": null,
+          "url": "https://www.tokuma.jp/book/b496193.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "うちのメイドがウザすぎる！公式アンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (góp manga)",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029314118",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "手品先輩 コミックアンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (góp manga)",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75802047",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "異種族レビュアーズコミックアンソロジー ～ダークネス～",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (góp manga)",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321909000351/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "お兄ちゃんはおしまい！公式アンソロジーコミック",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (góp manga tập 2–8)",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75808402",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "宇崎ちゃんは遊びたい！ If 宇崎家コミックアンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (góp manga)",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322308000340/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "クールなメイドさんにねっとり甘やかされちゃうアンソロジーコミック",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (truyện 最後の夏とメイドさん)",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10132672.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "小林さんちのメイドラゴン オフィシャルパロディ本 エクストリーム・スポーツ",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (ấn phẩm thương mại trực tiếp NXB)",
+          "series": null,
+          "url": "https://shop.futabasha.co.jp/item_Detail.php?%40DB_ID%40=233",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
+        },
+        {
+          "title": "小林さんちのメイドラゴン オフィシャルパロディ本 ～もしも、一緒の青春だったら～",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả (ấn phẩm thương mại trực tiếp NXB)",
+          "series": null,
+          "url": "https://shop.futabasha.co.jp/item_Detail.php?%40DB_ID%40=234",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "notes": "Chỉ lưu metadata; chưa dùng bìa do nguy cơ hình ảnh nhạy cảm hoặc nhân vật vị thành niên.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu trang tác giả coolist, Media Arts DB (có danh sách theo series qua content eater), MangaSeek, Mangapedia, danh mục NXB Futabasha, Houbunsha, Takeshobo, Ichijinsha, Akita Shoten, Kodansha, KADOKAWA, Hakusensha, Shueisha, GOT, Micro Magazine, Tokuma, NDL indexed, BookWalker, eBookJapan, Rakuten, và nhà sách. NDL API timeout, không coi đã rà toàn bộ NDL. 16 series manga trực tiếp, 1 artbook, 2 sách chính thức không phải game guide có manga trực tiếp, 9 tuyển tập/truyện đóng góp (7 anthology + 2 sách parody chính thức NXB). キングオブギャグ4コマ xác minh credit qua https://www.itmedia.co.jp/ebook/articles/1505/12/news034.html và nhà sách; モンスター娘のいる日常 xác minh chính xác tập 1 qua https://ebookjapan.yahoo.co.jp/books/366178/A001648431/; không xem toàn bộ 6 tập đều có đóng góp. お兄ちゃんはおしまい tập 2–8: tác giả xác nhận đã góp từ tập 2, NXB và NDL xác minh tập 3–8. Hai official parody C98 2020 được bán bản giấy trực tiếp qua Futabasha; nguồn xác nhận cả hai: https://alert.shop-bell.com/news/66343/ và https://ebookstore.sony.jp/title/10650318/ ghi COVER ILLUSTRATION & COMIC do tác giả thực hiện. Đây là sách tuyển tập thương mại chính thức của NXB trên nguyên tác của chính tác giả, không phải fanwork tự xuất bản; không lấy ảnh vì chưa xác minh phù hợp. Loại 3 ebook-only official doujin sets; 2018/2019 C94/C96 paper originals có credit tác giả chỉ nguyên tác/cover, nội dung tác giả mới là ebook-only, không thêm. Loại 5 spin-off Dragon Maid (カンナの日常, エルマのOL日記, ルコアは僕の××です。, お篭りぐらしのファフニール, イルルは恋とかわかりません！) và 2 series anthology chính thức (公式アンソロジー, All Stars!) vì credit gốc IP/cover chứ không có đủ chứng cứ tạo nội dung trực tiếp. Color selection gộp main. Các one-shot ホロビクラブ, うさぎのフラウ, ハッピーデイズ, キリのいいところで。 gộp tuyển tập; 最後の夏とメイドさん chỉ anthology in, phân phối riêng ebook không tính. Tạp chí/bonus, art/endcard, web unpublished và doujin 18+ bị loại. Không xác nhận được doujin gốc all-ages do chính tác giả bán ngoài tuyển tập chính thức Futabasha. Chỉ 5 bìa đã tải và kiểm an toàn, đúng tên. Các bìa còn lại metadata-only, không truy ảnh có nguy cơ. Không sử dụng link ảnh nhạy cảm."
+      }
     },
     "hiroshi-noda": {
       "name": "Hiroshi Noda",
@@ -48295,23 +48660,92 @@
       "works": [
         {
           "title": "Love After World Domination",
+          "type": "Manga",
+          "role": "Tác giả nguyên tác, viết kịch bản manga; họa sĩ 若松卓宏.",
           "series": "Love After World Domination",
-          "role": "Nguyên tác",
-          "url": null
+          "url": "https://www.kodansha.co.jp/comic/products/0000335693",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000335693/g2k9TIzO4JwLRqiDEPtkmKLfejTZuZX2Q1Ollw1P.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000335693",
+          "commercial": true
         },
         {
           "title": "異世界失格",
+          "type": "Manga",
+          "role": "Tác giả nguyên tác, viết kịch bản manga; họa sĩ 若松卓宏.",
           "series": null,
-          "role": "Nguyên tác",
-          "url": "https://www.shogakukan.co.jp/books/09861832"
+          "url": "https://www.shogakukan.co.jp/books/09860560",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09860560",
+          "coverSource": "https://www.shogakukan.co.jp/books/09860560",
+          "commercial": true
         },
         {
           "title": "人魚姫のごめんねごはん",
+          "type": "Manga",
+          "role": "Tác giả nguyên tác, viết kịch bản manga; họa sĩ 若松卓宏.",
           "series": null,
-          "role": "Nguyên tác",
-          "url": "https://www.shogakukan.co.jp/books/09861832"
+          "url": "https://bigcomicbros.net/comics/30850/",
+          "cover": "https://bigcomicbros.net/wp-content/uploads/2020/04/9784091895547.png",
+          "coverSource": "https://bigcomicbros.net/comics/30850/",
+          "commercial": true
+        },
+        {
+          "title": "くまぐらし",
+          "type": "Manga",
+          "role": "Tác giả nguyên tác, viết kịch bản manga; họa sĩ 若松卓宏.",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322411001353/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322411/322411001353.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322411001353/",
+          "commercial": true
+        },
+        {
+          "title": "サムライナンバー11",
+          "type": "Manga",
+          "role": "Tác giả, kịch bản và minh họa manga, 2 tập.",
+          "series": null,
+          "url": "https://www.shogakukan.co.jp/books/09121883",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09121883",
+          "coverSource": "https://www.shogakukan.co.jp/books/09121883",
+          "commercial": true
+        },
+        {
+          "title": "拝啓、旧人類様。",
+          "type": "Manga",
+          "role": "Tác giả, kịch bản và minh họa manga, 3 tập.",
+          "series": null,
+          "url": "https://www.shogakukan.co.jp/books/09184557",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09184557",
+          "coverSource": "https://www.shogakukan.co.jp/books/09184557",
+          "commercial": true
+        },
+        {
+          "title": "偉人住宅 ツバキヒルズ",
+          "type": "Manga",
+          "role": "Tác giả, kịch bản và minh họa manga, 4 tập.",
+          "series": null,
+          "url": "https://www.shogakukan.co.jp/books/09185880",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09185880",
+          "coverSource": "https://www.shogakukan.co.jp/books/09185880",
+          "commercial": true
+        },
+        {
+          "title": "魔王がずっと見ている",
+          "type": "Manga",
+          "role": "Tác giả nguyên tác, kịch bản manga; họa sĩ ふくしま正保, 5 tập.",
+          "series": null,
+          "url": "https://www.shogakukan.co.jp/books/09861313",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09861313",
+          "coverSource": "https://www.shogakukan.co.jp/books/09861313",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Các tác phẩm ứng tuyển DEVIL BLADE, 格言侍, 美の住人 立花花音 và đọc một kỳ 殿連れ狼, 一日一善! ゼンノスケ, ヒッチハイカー chưa có chứng cứ sách giấy thương mại độc lập. Không tìm thấy light novel, artbook hoặc doujin gốc all-ages bán độc lập. Gộp các bản và tập sau vào từng series, không tạo bản điện tử phân册/bonus. Đối chiếu Shogakukan, Kodansha, KADOKAWA, NDL, Rakuten, Bookwalker, Mangal, Mangapedia, Mangaseek. 8/8 bìa HTTP 200, giải mã PIL, trực quan đúng. Ảnh trước có banner OG nhưng đã thay thế bằng bìa đứng của NXB."
+      }
     },
     "takahiro-wakamatsu": {
       "name": "Takahiro Wakamatsu",
@@ -48330,23 +48764,82 @@
       "works": [
         {
           "title": "Love After World Domination",
+          "type": "Manga",
+          "role": "Họa sĩ manga, vẽ nội dung; nguyên tác 野田宏.",
           "series": "Love After World Domination",
-          "role": "Họa sĩ",
-          "url": null
+          "url": "https://www.kodansha.co.jp/comic/products/0000335693",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000335693/g2k9TIzO4JwLRqiDEPtkmKLfejTZuZX2Q1Ollw1P.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000335693",
+          "commercial": true
         },
         {
           "title": "異世界失格",
+          "type": "Manga",
+          "role": "Họa sĩ manga, vẽ nội dung; nguyên tác 野田宏.",
           "series": null,
-          "role": "Họa sĩ",
-          "url": "https://www.shogakukan.co.jp/books/09861832"
+          "url": "https://www.shogakukan.co.jp/books/09860560",
+          "cover": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09860560",
+          "coverSource": "https://www.shogakukan.co.jp/books/09860560",
+          "commercial": true
         },
         {
           "title": "人魚姫のごめんねごはん",
+          "type": "Manga",
+          "role": "Họa sĩ manga, vẽ nội dung; nguyên tác 野田宏.",
           "series": null,
-          "role": "Họa sĩ",
-          "url": "https://www.shogakukan.co.jp/books/09861832"
+          "url": "https://bigcomicbros.net/comics/30850/",
+          "cover": "https://bigcomicbros.net/wp-content/uploads/2020/04/9784091895547.png",
+          "coverSource": "https://bigcomicbros.net/comics/30850/",
+          "commercial": true
+        },
+        {
+          "title": "くまぐらし",
+          "type": "Manga",
+          "role": "Họa sĩ manga, vẽ nội dung; nguyên tác 野田宏.",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322411001353/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322411/322411001353.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322411001353/",
+          "commercial": true
+        },
+        {
+          "title": "盤上のポラリス",
+          "type": "Manga",
+          "role": "Họa sĩ manga; nguyên tác 木口糧, 4 tập, tập cuối có ギャンビット・オン・ガール.",
+          "series": null,
+          "url": "https://books.rakuten.co.jp/rb/13204724/",
+          "cover": "https://tshop.r10s.jp/book/cabinet/4715/9784063714715.jpg?downsize=600:*",
+          "coverSource": "https://books.rakuten.co.jp/rb/13204724/",
+          "commercial": true
+        },
+        {
+          "title": "コミック版 日本の歴史 戦国人物伝 前田利家",
+          "type": "Manga",
+          "role": "Vẽ manga tiểu sử học tập; nguyên tác すぎたとおる, giám sát 加来耕三; tập 36 của bộ nhiều tác giả.",
+          "series": null,
+          "url": "https://www.poplar.co.jp/book/search/result/archive/7047036.html",
+          "cover": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-13480-1.jpg",
+          "coverSource": "https://www.poplar.co.jp/book/search/result/archive/7047036.html",
+          "commercial": true
+        },
+        {
+          "title": "コミック版 日本の歴史 幕末・維新人物伝 徳川慶喜",
+          "type": "Manga",
+          "role": "Vẽ manga tiểu sử học tập; nguyên tác 井手窪剛, giám sát 加来耕三; tập 41 của bộ nhiều tác giả.",
+          "series": null,
+          "url": "https://www.poplar.co.jp/book/search/result/archive/7047041.html",
+          "cover": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-14063-5.jpg",
+          "coverSource": "https://www.poplar.co.jp/book/search/result/archive/7047041.html",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "ギャンビット・オン・ガール xuất hiện trong 盤上のポラリス tập 4, không đếm thành sách độc lập. Hai manga tiểu sử thuộc bộ sách đa tác giả 日本の歴史, từng cuốn bán độc lập với chủ đề, tên và ê-kíp riêng; không gắn toàn bộ bộ sách cho Wakamatsu. NDL xác nhận credit 作画 từng cuốn (https://ndlsearch.ndl.go.jp/books/R100000002-I024529482 và https://ndlsearch.ndl.go.jp/books/R100000002-I025594301). Không có chứng cứ light novel, artbook, doujin gốc thương mại khác. Đối chiếu Shogakukan, Kodansha, KADOKAWA, Poplar, NDL, Rakuten, Bookwalker, Mangapedia, Mangaseek. 7/7 bìa HTTP 200, PIL, trực quan đúng."
+      }
     },
     "akihito-tsukushi": {
       "name": "Akihito Tsukushi",
@@ -48360,12 +48853,48 @@
       ],
       "works": [
         {
-          "title": "Made in Abyss",
+          "title": "Made in Abyss（メイドインアビス）",
+          "type": "Manga",
+          "role": "Tác giả / họa sĩ",
           "series": "Made in Abyss",
-          "role": "Tác giả",
-          "url": null
+          "url": "https://www.takeshobo.co.jp/book/b10075007.html",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48124/4812483808.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784812483800",
+          "notes": "15 tập hiện có theo https://www.takeshobo.co.jp/author/a10048077.html . HTTP 200, PIL JPEG 707×1000; bìa trước tập 1, cảnh khám phá phiêu lưu, đúng bản Nhật và không tình dục hóa nhân vật.",
+          "commercial": true,
+          "previousTitle": "Made in Abyss"
+        },
+        {
+          "title": "スターストリングスより",
+          "type": "Manga / doujin gốc",
+          "role": "Tác giả / họa sĩ",
+          "series": null,
+          "url": "https://www.comitia.co.jp/history/121_creators.html",
+          "cover": "https://alice-books.com/images/38b1b726cbe2f72c6fd7f422911dff0212053-f.jpg",
+          "coverSource": "https://alice-books.com/item/show/5819-3",
+          "notes": "Comitia phỏng vấn tác giả xác nhận sách tự xuất bản 2011; Alice xác nhận original, 全年齢, B5, C80, 1018円, bản tái in ấn phẩm hoàn chỉnh 2011-08-14 đã bán hết. Bản điện tử sau này không tính thêm; gộp 前編/完結編. HTTP 200, PIL JPEG 732×1024; trực quan bìa giấy Nhật có đúng tên, minh họa phiêu lưu không tình dục hóa. Chỉ dùng ảnh bìa trước, không lấy trang trong.",
+          "commercial": true
+        },
+        {
+          "title": "ドアビートルマニ",
+          "type": "Artbook / doujin gốc",
+          "role": "Họa sĩ / tác giả",
+          "series": "Made in Abyss",
+          "url": "https://shop.comiczin.jp/products/detail.php?product_id=40900",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chưa lấy ảnh do sách minh họa nhân vật, không có bằng chứng độc lập bìa phù hợp. Giữ thông tin thư mục an toàn.",
+          "notes": "COMIC ZIN xác nhận 660円, 2019-12-30, B5, 全年齢; tuyển tranh gốc của chính tác giả, gồm Made in Abyss và các sáng tác khác; 16 trang, C97 theo thư mục nhà sách cũ. Chưa lấy ảnh do sách minh họa nhân vật, không có bằng chứng độc lập bìa phù hợp. Giữ thông tin thư mục an toàn.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đã đối chiếu NXB Takeshobo, NDL, Comitia, thư mục Alice Books/Comic ZIN theo văn bản, thư mục các nhà sách Nhật. 限定版, bonus, ebook-only, phân冊, tạp chí không tính. 公式アンソロジー chỉ ghi credit nguyên tác/bìa và các tác giả khác làm nội dung, không có bằng chứng đóng góp tác phẩm riêng của Tsukushi; 図説 メイドインアビス 探窟記録 gồm tài liệu anime của đội sản xuất và phỏng vấn tác giả, không xác minh tác phẩm sáng tác/minh họa nội dung mới của ông nên không thêm. Một số doujin cũ có chứng cứ tồn tại sách giấy nhưng chủ yếu chỉ thị trường thứ cấp: のこぎり怪獣と少女 (2008), 風のサナギ (2009), 千年墓所の守り人 / ギアーズメイデン (2010), ヒャッカにできること (2012), DOORBEETLE REPORT (2011). Chưa có xác minh đáng tin cậy đợt bán giấy ban đầu độc lập và toàn bộ nội dung phù hợp, không công khai các mục và không lấy hình. Chỉ kể tên để ghi nhận đã khảo cứu. Các game/OVA/chuyển thể anime おとぎ銃士 赤ずきん, MOKURI, puzzle, merchandise và tranh đấu giá không thuộc sách tác giả trực tiếp sáng tác. Không tìm thấy sách in thương mại khác đủ chứng cứ. Không đưa các ấn phẩm có yếu tố hình ảnh nhạy cảm chưa xác minh phù hợp lên trang tác giả; không tải hình hoặc liên kết mẫu."
+      }
     },
     "tenya-yabuno": {
       "name": "Tenya Yabuno",
@@ -48384,18 +48913,231 @@
       "works": [
         {
           "title": "Inazuma Eleven",
+          "type": "Manga",
+          "role": "Tác giả manga (nguyên tác Level-5)",
           "series": "Inazuma Eleven",
-          "role": "Họa sĩ manga",
-          "url": null,
-          "type": "Manga"
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009632862",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40914/4091406998.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091406996",
+          "commercial": true
         },
         {
           "title": "ポケットモンスター ホライズン",
-          "series": null,
+          "type": "Manga",
           "role": "Tác giả",
-          "url": "https://e-comi.shogakukan.co.jp/authors/1004"
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027996738",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40914/4091423094.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091423092",
+          "commercial": true
+        },
+        {
+          "title": "イナズマイレブン GO",
+          "type": "Manga",
+          "role": "Tác giả manga (nguyên tác Level-5)",
+          "series": "Inazuma Eleven",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023376739",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40914/4091413889.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091413888",
+          "commercial": true
+        },
+        {
+          "title": "イナズマイレブン～ペンギンを継ぐ者～",
+          "type": "Manga",
+          "role": "Tác giả manga (nguyên tác Level-5)",
+          "series": "Inazuma Eleven",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029161469",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40912/4091286100.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091286109",
+          "commercial": true
+        },
+        {
+          "title": "イナズマイレブン外伝集",
+          "type": "Manga / Tuyển tập",
+          "role": "Tác giả manga (nguyên tác Level-5)",
+          "series": "Inazuma Eleven",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011112747",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40914/4091410987.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091410986",
+          "commercial": true
+        },
+        {
+          "title": "イナズマイレブン SELECTION : Road to アレスの天秤",
+          "type": "Manga / Tuyển tập",
+          "role": "Tác giả manga (nguyên tác Level-5)",
+          "series": "Inazuma Eleven",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029161445",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40914/4091427952.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091427953",
+          "notes": "Tuyển tập có chương Reloaded trước đó chỉ in tạp chí và tư liệu mới riêng; không phải chỉ tái bản.",
+          "commercial": true
+        },
+        {
+          "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+          "type": "Manga",
+          "role": "Tác giả manga (nguyên tác Level-5)",
+          "series": "Inazuma Eleven",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091542564",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40915/4091542565.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091542564",
+          "commercial": true
+        },
+        {
+          "title": "ボッチ わいわい岬へ",
+          "type": "Manga",
+          "role": "Tác giả",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026037215",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40914/4091418805.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091418807",
+          "commercial": true
+        },
+        {
+          "title": "ベンケイのナキドコロ",
+          "type": "Manga",
+          "role": "Tác giả",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091540317",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40915/4091540317.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784091540317",
+          "commercial": true
+        },
+        {
+          "title": "うるとら☆イレブン",
+          "type": "Manga",
+          "role": "Tác giả manga (薮野てんや)",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002383698",
+          "cover": "https://static.mercdn.net/item/detail/orig/photos/m71749721010_1.jpg?1740440373",
+          "coverSource": "https://jp.mercari.com/item/m71749721010",
+          "notes": "Ảnh bìa sách giấy 1995 thực tế do người bán chụp.",
+          "commercial": true
+        },
+        {
+          "title": "デジモンアドベンチャー Vテイマー01",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002846905",
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/503030778.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503030778",
+          "notes": "Bìa đại diện tập 7 sách giấy Nhật, ảnh thật nhà sách Suruga-ya.",
+          "commercial": true
+        },
+        {
+          "title": "バトローラーX（バトローラーエックス）",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007414717",
+          "cover": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6907/9784088736907.jpg?_ex=500x500",
+          "coverSource": "https://mangal-db.com/manga/vattroller-x",
+          "notes": "Bìa tập 1 2004, nguồn ảnh Rakuten trên hồ sơ MANGAL; HTTP 200/PIL 127×200, đọc được tên.",
+          "commercial": true
+        },
+        {
+          "title": "デジモンドリーマーズ",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032509753",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40888/4088833201.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088833200",
+          "commercial": true
+        },
+        {
+          "title": "ねんどん（ねんどんときょうりゅう）",
+          "type": "Sách tranh",
+          "role": "Tác giả / Minh họa",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031563160",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40972/4097251198.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784097251194",
+          "notes": "Hai sách tranh cùng series: ねんどん và ねんどんときょうりゅう; không tính thành hai tác phẩm.",
+          "commercial": true
+        },
+        {
+          "title": "ポチ崎ポチ夫（転校生ポチ崎ポチ夫 / ミラクルへんてこ小学生ポチ崎ポチ夫）",
+          "type": "Tiểu thuyết thiếu nhi",
+          "role": "Minh họa",
+          "series": null,
+          "url": "https://juniorbunko.jp/2767",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40923/4092313411.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784092313415",
+          "notes": "Hai đầu sách cùng nhân vật/series, gộp.",
+          "commercial": true
+        },
+        {
+          "title": "大根性",
+          "type": "Tiểu thuyết / Sách",
+          "role": "Minh họa (薮野てんや; đồng tác giả trong NDL)",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002452770",
+          "cover": "https://www.netoff.co.jp/ebimage/cmdty/0000310887.jpg",
+          "coverSource": "https://www.netoff.co.jp/detail/0000310887/",
+          "commercial": true
+        },
+        {
+          "title": "世界史探偵コナン 4 マルコ・ポーロの真実",
+          "type": "Manga giáo dục",
+          "role": "Đồng tác giả manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030778511",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40929/4092967004.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784092967007",
+          "commercial": true
+        },
+        {
+          "title": "Dr.ちゅーぐるの事件簿 / 名探偵はハムスター！",
+          "type": "Manga giáo dục",
+          "role": "Minh họa",
+          "series": null,
+          "url": "https://www.poplar.co.jp/book/search/result/archive/4900299.html",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45911/4591171574.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784591171578",
+          "notes": "名探偵はハムスター! tập 1–2 là đổi tên, tái biên tập và bổ sung từ Dr.ちゅーぐるの事件簿, tập 3 tiếp tục nội dung mới, gộp một series. NXB/NDL xác nhận https://ndlsearch.ndl.go.jp/books/R100000002-I033811572.",
+          "commercial": true
+        },
+        {
+          "title": "レーシング！ZOO キャッ飛ばしレーサー登場！",
+          "type": "Sách thiếu nhi",
+          "role": "Minh họa",
+          "series": null,
+          "url": "https://hon.gakken.jp/book/1020602200",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40520/4052060229.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784052060229",
+          "commercial": true
+        },
+        {
+          "title": "桃太郎秘伝 ゲームデザイナー入門",
+          "type": "Manga / Sách giáo dục thiết kế game",
+          "role": "Vẽ manga (薮野てんや; sách do さくまあきら＆桃太郎チーム biên soạn)",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002159296",
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/wn938.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/WN938",
+          "notes": "Bìa tập dưới từ hồ sơ bộ 2 cuốn giấy Suruga-ya; NDL ghi giá gốc 650 yen/cuốn. Vai trò vẽ manga ghi ở tiểu sử tác giả, đối chiếu sách hướng dẫn làm RPG qua manga, không phải hướng dẫn chơi game.",
+          "commercial": true
+        },
+        {
+          "title": "めざせ漫画家！手塚・赤塚賞受賞作品集",
+          "type": "Manga / Tuyển tập",
+          "role": "Tác giả truyện ngắn (tập 7 情熱のクリッパー, tập 11 もののけサンタ; 薮野てんや)",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002153522",
+          "cover": "https://cdn-ak.f.st-hatena.com/images/fotolife/s/shadowofjump/20260805/20260805122455.jpg",
+          "coverSource": "https://shadowofjump.hatenablog.com/entry/2026/08/10/222512",
+          "notes": "Bìa tập 7 sách giấy; 2 truyện ngắn được đăng trong tập 7 (1991) và tập 11 (1993), không tính riêng.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Rà NDL OpenSearch dưới alias 薮野てんや/やぶの てんや/藪野てんや (NDL authority 00374515, https://id.ndl.go.jp/auth/ndlna/00374515), danh mục Shogakukan https://shogakukan-comic.jp/author?cd=6803, Shueisha, Gakken, Poplar, Bunkyosha, manga database, thư mục nhà sách. Truy vấn chính bị 429 nhưng hai tên biến thể thành công. Gộp manga cùng series, không tạo mục riêng cho 2026 完全版 / bản My First Big reprint, manga C'mon デジモン nằm trong Vテイマー01 vol.2. SELECTION được giữ riêng vì có Reloaded (lần đầu sách giấy) và nội dung độc quyền: https://shogakukan-comic.jp/book?jdcn=091427950000d0000000. 情熱のクリッパー và もののけサンタ đã có trong tuyển tập giải thưởng tập 7,11 theo mục lục https://kuraken.ninja-web.net/tezuka_jcdx.html và NDL/ISBN 9784088583075, 9784088583815; không tính riêng. FORZA!!, それ行けダンジョン!チョコボ&モーグリ, 爆食冒拳ロンポー không tìm thấy sách thương mại riêng. ひらがなでじもん・ろいやるないつ物語 web-only; tập DIGIMON COMIC in giấy là quà nhập hội triển lãm, không bán riêng https://prtimes.jp/main/html/rd/p/000000038.000076045.html. Loại うんこそうり: chỉ 監修・ネーム協力 và NXB ghi người khác viết/vẽ https://bunkyosha.com/books/9784866515984. ドクターニッシー・ブック có ghi やぶの☆てんや 漫画 ở MADB/NDL nhưng chưa xác minh bán thương mại độc lập; không thêm. 桃太郎秘伝 giữ vì sách hướng nghiệp thiết kế game 2 cuốn giấy, không hướng dẫn chơi; NDL giá 650 yen mỗi cuốn, https://www.suruga-ya.jp/product/detail/WN938. Tiểu sử https://ja.wikipedia.org/wiki/やぶのてんや ghi vai trò vẽ manga, người đọc xác nhận sách dạng manga dạy làm RPG https://sekigames.gg-blog.com/Entry/232/; chưa xác minh credit chi tiết trực tiếp qua trang colophon. Các ảnh đính kèm kiểm HTTP 200/PIL và đúng sách giấy qua trực quan; không lấy ảnh không phù hợp."
+      }
     },
     "yuto": {
       "name": "Yuto",
@@ -48414,17 +49156,192 @@
       "works": [
         {
           "title": "Hanamaru Kindergarten",
+          "type": "Manga",
+          "role": "Tác giả manga",
           "series": "Hanamaru Kindergarten",
-          "role": "Tác giả",
-          "url": null
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757519992/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757519992.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757519992/",
+          "notes": "ISBN 9784757519992, bìa tập 1 đúng và HTTP/PIL, trực quan phù hợp.",
+          "commercial": true
         },
         {
           "title": "シスプラス",
+          "type": "Manga",
+          "role": "Tác giả manga",
           "series": null,
-          "role": "Tác giả",
-          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536807/"
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757535114/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "ISBN 9784757535114, truyện giấy 6 tập. Bìa thấy nguy cơ tình dục hóa nhân vật trẻ theo mô tả series nên không tải hoặc gắn ảnh.",
+          "notes": "ISBN 9784757535114, truyện giấy 6 tập. Bìa thấy nguy cơ tình dục hóa nhân vật trẻ theo mô tả series nên không tải hoặc gắn ảnh.",
+          "commercial": true
+        },
+        {
+          "title": "はなまる幼稚園 7.5 きゃらくたぁふぁんぶっく",
+          "type": "Fanbook",
+          "role": "Sáng tác manga 4-koma riêng cho sách",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757528147/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757528147.jpg?t=20250207124355",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757528147/",
+          "commercial": true
+        },
+        {
+          "title": "いろは坂、上がってすぐ。",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536791/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757536791.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536791/",
+          "commercial": true
+        },
+        {
+          "title": "うしろのご先祖さま",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10068244.html",
+          "cover": "https://hondana-image.s3.amazonaws.com/book/image/10068244/064c51a4-3704-4330-9510-537e53ff3d5e.jpg",
+          "coverSource": "https://www.takeshobo.co.jp/book/b10068244.html",
+          "commercial": true
+        },
+        {
+          "title": "プリンセスビヨリ",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757549302/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757549302.jpg?t=20250207124355",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757549302/",
+          "commercial": true
+        },
+        {
+          "title": "アスモデウスはあきらめない",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10048210.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "notes": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "commercial": true
+        },
+        {
+          "title": "プリティマイティドール",
+          "type": "Manga",
+          "role": "Họa sĩ manga",
+          "series": null,
+          "url": "https://bushiroad-store.com/collections/%E3%82%B3%E3%83%9F%E3%83%96%E3%82%B72%E5%91%A8%E5%B9%B4_%E3%82%B5%E3%82%A4%E3%83%B3/products/2000129570789",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "notes": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "commercial": true
+        },
+        {
+          "title": "だから勝手に勇者とか覇王に認定すんのやめろよ！～エルフ族も国王様もひれ伏すほど俺は偉大な役割らしい～",
+          "type": "Manga",
+          "role": "Họa sĩ manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/302404005647/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "notes": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "commercial": true
+        },
+        {
+          "title": "キスからはじまる異世界ハーレム ～一夫多妻の世界に転生したので神が決めた運命の人を探します～",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10085866.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "notes": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "commercial": true
+        },
+        {
+          "title": "幼馴染たちが人気アイドルになった ～甘々な彼女たちは俺に貢いでくれている～",
+          "type": "Manga",
+          "role": "Họa sĩ manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/302607000244/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "notes": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "commercial": true
+        },
+        {
+          "title": "おそ松さん 公式コミックアンソロジー～スクエニセンバツ～",
+          "type": "Tuyển tập manga",
+          "role": "Minh họa nội dung và manga ngắn",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554924/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757554924.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554924/",
+          "notes": "Bìa tập 2; tập 1 minh họa màu, tập 2 manga ngắn, đều có credit.",
+          "commercial": true
+        },
+        {
+          "title": "どんなおっぱいがお好きですか？ キミの好きなおっぱいがきっと見つかるアンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Vẽ manga đóng góp",
+          "series": null,
+          "url": "https://prtimes.jp/main/html/rd/p/000007067.000014827.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "notes": "Giữ dữ liệu thư mục thương mại; chưa có bìa xác nhận an toàn với yêu cầu, không gắn hoặc tải ảnh có nguy cơ.",
+          "commercial": true
+        },
+        {
+          "title": "ドラゴンクエストIX 星空の守り人 4コマ劇場",
+          "type": "Tuyển tập manga",
+          "role": "Vẽ manga 4-koma đóng góp",
+          "series": null,
+          "url": "https://blog.square-enix.com/dqix/2009/12/ix_5.html",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757527454.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757527454/",
+          "notes": "NXB xác nhận tên 勇人 trong 54 họa sĩ; ISBN 9784757527454, bìa HTTP 200/PIL và đúng tên.",
+          "commercial": true
+        },
+        {
+          "title": "「ぱにぽに」似コミック『ぽにぱに』",
+          "type": "Tuyển tập manga",
+          "role": "Vẽ manga ngắn trong tập 1–3",
+          "series": null,
+          "url": "https://120en.net/ponipani.html",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757515826.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757515826/",
+          "notes": "Mục lục ghi 池魚の殃, 姫子とベホイミの冒険, 柚子いきます！ do 勇人 vẽ; tập 1 ISBN 9784757515826.",
+          "commercial": true
+        },
+        {
+          "title": "公式ガイドブックぱにぽに（2・3）",
+          "type": "Fanbook",
+          "role": "Vẽ manga phóng sự hậu trường anime",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757515710/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Nguồn NXB xác nhận manga hậu trường và sách giấy: https://magazine.jp.square-enix.com/top/comics/detail/9784757516649/; credit tác giả https://120en.net/panisyoseki.html. Không gắn bìa vì có nhân vật nhỏ tuổi và trang phục chưa đủ rõ tính phù hợp.",
+          "notes": "Nguồn NXB xác nhận manga hậu trường và sách giấy: https://magazine.jp.square-enix.com/top/comics/detail/9784757516649/; credit tác giả https://120en.net/panisyoseki.html. Không gắn bìa vì có nhân vật nhỏ tuổi và trang phục chưa đủ rõ tính phù hợp.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL API trả 429; không retry dồn. Đối chiếu NXB Square Enix, Takeshobo, Kadokawa/Bushiroad, BookWalker, LINE Manga, mangaseek, blog tác giả và mục lục tuyển tập Pani Poni. Danh mục game anthology thời kỳ đầu không có credit thêm chính xác ngoài Dragon Quest IX. Các manga コスちゃ, 山田モラトリアム, 充実野性生活, パロメディア, 石田三成は友達が少ない chưa thấy ấn bản bán độc lập; không tính. K-ON! みんなでうん☆たん! là phụ bản tạp chí, không thương mại độc lập. Pani Poni guide 3.5 là quà gửi phiếu, không bán riêng. Không trộn với manga chỉ xuất hiện web/bonus, anime endcards, ebook-only; だから勝手に勇者 tập 3 ebook không tính vào bản giấy. Không thấy chứng cứ doujin gốc all-ages bán giấy ban đầu dưới tên xác định. Các bìa không phù hợp hoặc có rủi ro được để null. Ảnh bìa có link đều đã xác nhận HTTP 200/PIL và chính xác trực quan."
+      }
     },
     "fuji-sakimori": {
       "name": "Fuji Sakimori",
@@ -48440,10 +49357,23 @@
         {
           "title": "Rosen Garten Saga",
           "series": "Rosen Garten Saga",
+          "type": "Manga",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031233615",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Ấn phẩm giấy ISBN 9784864687805 xác minh; chưa chọn được ảnh bìa phù hợp để hiển thị.",
           "role": "Nguyên tác",
-          "url": null
+          "notes": "Ấn phẩm giấy ISBN 9784864687805 xác minh; chưa chọn được ảnh bìa phù hợp để hiển thị.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu NDL, dữ liệu xuất bản, BookWalker, Manba và Rakuten. Không tính riêng từng tập; không có ấn phẩm thương mại khác xác minh được ngoài các mục ghi nhận."
+      }
     },
     "bakotsu-tonooka": {
       "name": "Bakotsu Tonooka",
@@ -48459,11 +49389,34 @@
         {
           "title": "Rosen Garten Saga",
           "series": "Rosen Garten Saga",
+          "type": "Manga",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031233615",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Ấn phẩm giấy ISBN 9784864687805 xác minh; chưa chọn được ảnh bìa phù hợp để hiển thị.",
           "role": "Họa sĩ manga",
-          "url": null,
-          "type": "Manga"
+          "notes": "Ấn phẩm giấy ISBN 9784864687805 xác minh; chưa chọn được ảnh bìa phù hợp để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "ジャドウ・シーズン",
+          "type": "Manga",
+          "role": "Họa sĩ manga",
+          "series": null,
+          "url": "https://www.books.or.jp/book-details/9784868051671",
+          "cover": "https://img.hanmoto.com/bd/img/9784868051671_600.jpg",
+          "coverSource": "https://www.books.or.jp/book-details/9784868051671",
+          "notes": "ISBN 9784868051671, bìa tập 1 xác minh HTTP 200, 600×853, tiêu đề và tác giả đúng.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu NDL, dữ liệu xuất bản, BookWalker, Manba và Rakuten. Không tính riêng từng tập; không có ấn phẩm thương mại khác xác minh được ngoài các mục ghi nhận."
+      }
     },
     "takahiro": {
       "name": "Takahiro",
