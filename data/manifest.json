@@ -220,7 +220,8 @@
     "data/updates/tam-biet-eri-cover-audit-20261224.json",
     "data/updates/vagabond-cover-audit-20261224.json",
     "data/updates/vung-dat-xa-xam-cover-audit-20261224.json",
-    "data/updates/vuong-quoc-that-tich-cover-audit-20261224.json"
+    "data/updates/vuong-quoc-that-tich-cover-audit-20261224.json",
+    "data/updates/youchien-wars-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -397,6 +398,7 @@
     "data/updates/cover-repair-20261224-tam-biet-eri.json",
     "data/updates/cover-repair-20261224-vagabond.json",
     "data/updates/cover-repair-20261224-vung-dat-xa-xam.json",
-    "data/updates/cover-repair-20261224-vuong-quoc-that-tich.json"
+    "data/updates/cover-repair-20261224-vuong-quoc-that-tich.json",
+    "data/updates/cover-repair-20261224-youchien-wars.json"
   ]
 }
