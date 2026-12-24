@@ -52128,9 +52128,10 @@
           "role": "Vẽ tranh minh họa nội dung; văn bản C.W. Nicol và đối thoại với Nicol",
           "series": null,
           "url": "https://books.rakuten.co.jp/rb/455378/",
-          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41966/4196696430.jpg",
-          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784196696438",
-          "commercial": true
+          "cover": "https://m.media-amazon.com/images/P/4196696430.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4196696430",
+          "commercial": true,
+          "notes": "Bìa thay thế cùng ISBN đã xác minh HTTP/PIL và trực quan."
         },
         {
           "title": "小説 天空の城ラピュタ",
@@ -52264,9 +52265,10 @@
           "role": "Tự vẽ storyboard",
           "series": null,
           "url": "https://ci.nii.ac.jp/ncid/BA70071710",
-          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41986/4198619549.jpg",
-          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784198619541",
-          "commercial": true
+          "cover": "https://m.media-amazon.com/images/P/4198619549.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4198619549",
+          "commercial": true,
+          "notes": "Bìa thay thế cùng ISBN đã xác minh HTTP/PIL và trực quan."
         },
         {
           "title": "スタジオジブリ絵コンテ全集 崖の上のポニョ",
@@ -52376,9 +52378,10 @@
           "role": "Đồng tác giả, đối thoại với 司馬遼太郎 và 堀田善衛",
           "series": null,
           "url": "https://publications.asahi.com/product/3875.html",
-          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40226/4022641398.jpg",
-          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784022641397",
-          "commercial": true
+          "cover": "https://m.media-amazon.com/images/P/4022641398.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4022641398",
+          "commercial": true,
+          "notes": "Bìa thay thế cùng ISBN đã xác minh HTTP/PIL và trực quan."
         },
         {
           "title": "模型雑誌の中の宮﨑 駿",
