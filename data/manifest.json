@@ -190,7 +190,8 @@
     "data/updates/grand-blue-cover-audit-20261224.json",
     "data/updates/love-after-world-domination-cover-audit-20261224.json",
     "data/updates/aharen-san-wa-hakarenai-cover-audit-20261224.json",
-    "data/updates/boruto-cover-audit-20261224.json"
+    "data/updates/boruto-cover-audit-20261224.json",
+    "data/updates/chanto-suenai-kyuuketsuki-chan-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -337,6 +338,7 @@
     "data/updates/cover-repair-20261224-grand-blue.json",
     "data/updates/cover-repair-20261224-love-after-world-domination.json",
     "data/updates/cover-repair-20261224-aharen-san-wa-hakarenai.json",
-    "data/updates/cover-repair-20261224-boruto.json"
+    "data/updates/cover-repair-20261224-boruto.json",
+    "data/updates/cover-repair-20261224-chanto-suenai-kyuuketsuki-chan.json"
   ]
 }
