@@ -195,7 +195,8 @@
     "data/updates/hikaru-da-chet-cover-audit-20261224.json",
     "data/updates/nhoc-miko-cover-audit-20261224.json",
     "data/updates/shachisaretai-cover-audit-20261224.json",
-    "data/updates/shinigami-bocchan-to-kuro-maid-cover-audit-20261224.json"
+    "data/updates/shinigami-bocchan-to-kuro-maid-cover-audit-20261224.json",
+    "data/updates/souboutei-kowasubeshi-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -347,6 +348,7 @@
     "data/updates/cover-repair-20261224-hikaru-da-chet.json",
     "data/updates/cover-repair-20261224-nhoc-miko.json",
     "data/updates/cover-repair-20261224-shachisaretai.json",
-    "data/updates/cover-repair-20261224-shinigami-bocchan-to-kuro-maid.json"
+    "data/updates/cover-repair-20261224-shinigami-bocchan-to-kuro-maid.json",
+    "data/updates/cover-repair-20261224-souboutei-kowasubeshi.json"
   ]
 }
