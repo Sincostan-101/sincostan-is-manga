@@ -883,6 +883,318 @@
           "url": null
         }
       ]
+    },
+    "yasuhisa-hara": {
+      "name": "Yasuhisa Hara",
+      "jp": "原泰久",
+      "bio": "Khi còn học đại học, Hara đã nhận giải dành cho tác phẩm dự thi Chiba Tetsuya. Năm 2003 ông được ghi nhận tại MANGA Grand Prix của Young Jump; Kingdom bắt đầu đăng năm 2006, nhận giải manga lớn Tezuka Osamu năm 2013.",
+      "sources": [
+        {
+          "label": "Shueisha — hồ sơ tác giả",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-333174-9"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kingdom",
+          "series": "Kingdom",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "yoshitoki-oima": {
+      "name": "Yoshitoki Ōima",
+      "jp": "大今良時",
+      "bio": "Năm 2008, bản thảo A Silent Voice nhận giải tân binh Weekly Shōnen Magazine. Ōima ra mắt với manga chuyển thể Mardock Scramble năm 2009, rồi đăng A Silent Voice năm 2013. To Your Eternity nhận giải manga Kodansha năm 2019.",
+      "sources": [
+        {
+          "label": "Kodansha — tiểu sử",
+          "url": "https://www.kodansha.co.jp/comic/products/0000019901"
+        },
+        {
+          "label": "Kodansha — giải thưởng",
+          "url": "https://www.kodansha.co.jp/titles/1000028914"
+        }
+      ],
+      "works": [
+        {
+          "title": "Koe no Katachi",
+          "series": "Koe no Katachi",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "To Your Eternity",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/titles/1000028914"
+        },
+        {
+          "title": "Mardock Scramble",
+          "series": null,
+          "role": "Họa sĩ manga chuyển thể",
+          "url": "https://www.kodansha.co.jp/comic/products/0000019901"
+        }
+      ]
+    },
+    "aka-akasaka": {
+      "name": "Aka Akasaka",
+      "jp": "赤坂アカ",
+      "bio": "Mangaka và tác giả kịch bản Nhật Bản. Kaguya-sama được chuyển sang Weekly Young Jump năm 2016 và kết thúc tháng 11/2022. Năm 2020 Akasaka bắt đầu Oshi no Ko với họa sĩ Mengo Yokoyari.",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65aa0bfd8ce1151a0b000f31"
+        },
+        {
+          "label": "Young Jump — Oshi no Ko",
+          "url": "https://youngjump.jp/oshinoko/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kaguya-sama",
+          "series": "Kaguya-sama",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Oshi no Ko",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://youngjump.jp/oshinoko/"
+        }
+      ]
+    },
+    "satoru-noda": {
+      "name": "Satoru Noda",
+      "jp": "野田サトル",
+      "bio": "Ra mắt năm 2003 bằng truyện ngắn đăng trên Bessatsu Young Magazine; năm 2006 nhận giải Chiba Tetsuya. Golden Kamuy (2014–2022) được trao Manga Taishō 2016 và giải manga lớn Tezuka Osamu. Sau đó tác giả thực hiện Dogsred.",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65a70fe08ce11528ad00005b"
+        }
+      ],
+      "works": [
+        {
+          "title": "Golden Kamuy",
+          "series": "Golden Kamuy",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Dogsred",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65a70fe08ce11528ad00005b"
+        }
+      ]
+    },
+    "hideaki-sorachi": {
+      "name": "Hideaki Sorachi",
+      "jp": "空知英秋",
+      "bio": "Tác giả Gintama, bắt đầu đăng trên Weekly Shōnen Jump từ số 2 năm 2004. Bộ truyện nổi bật với sự kết hợp bối cảnh Edo giả tưởng, khoa học viễn tưởng và hài châm biếm.",
+      "sources": [
+        {
+          "label": "Shōnen Jump",
+          "url": "https://www.shonenjump.com/j/rensai/gintama/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gintama",
+          "series": "Gintama",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "yusuke-murata": {
+      "name": "Yusuke Murata",
+      "jp": "村田雄介",
+      "bio": "Họa sĩ manga Nhật Bản, vẽ Eyeshield 21 theo kịch bản Riichiro Inagaki và manga One Punch Man theo nguyên tác ONE.",
+      "sources": [
+        {
+          "label": "Shueisha — Eyeshield 21",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-873370-3"
+        },
+        {
+          "label": "Shueisha — One Punch Man",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-881815-3"
+        }
+      ],
+      "works": [
+        {
+          "title": "One Punch Man",
+          "series": "One Punch Man",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "Eyeshield 21",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-873370-3"
+        }
+      ]
+    },
+    "riichiro-inagaki": {
+      "name": "Riichiro Inagaki",
+      "jp": "稲垣理一郎",
+      "bio": "Tác giả kịch bản manga Nhật Bản, viết Eyeshield 21 cùng họa sĩ Yusuke Murata và Dr. Stone cùng Boichi. Dr. Stone bắt đầu đăng trên Weekly Shōnen Jump năm 2017.",
+      "sources": [
+        {
+          "label": "Shueisha — Eyeshield 21",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-873370-3"
+        },
+        {
+          "label": "Shōnen Jump — Dr. Stone",
+          "url": "https://sp.shonenjump.com/j/rensai/drstone/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Dr. Stone",
+          "series": "Dr. Stone",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "Eyeshield 21",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-873370-3"
+        }
+      ]
+    },
+    "boichi": {
+      "name": "Boichi",
+      "jp": "Boichi",
+      "bio": "Họa sĩ và tác giả manga hoạt động dưới bút danh Boichi. Vẽ Dr. Stone theo nguyên tác Riichiro Inagaki; đồng thời tự viết và vẽ ngoại truyện Dr. Stone reboot: Byakuya.",
+      "sources": [
+        {
+          "label": "Shōnen Jump — Dr. Stone",
+          "url": "https://sp.shonenjump.com/j/rensai/drstone/"
+        },
+        {
+          "label": "Shōnen Jump — Reboot",
+          "url": "https://www.shonenjump.com/j/rensai/drstone-re/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Dr. Stone",
+          "series": "Dr. Stone",
+          "role": "Họa sĩ, tác giả manga ngoại truyện Reboot: Byakuya",
+          "url": null
+        }
+      ]
+    },
+    "yuki-tabata": {
+      "name": "Yūki Tabata",
+      "jp": "田畠裕基",
+      "bio": "Mangaka Nhật Bản, tác giả Black Clover. Bộ truyện bắt đầu trên Weekly Shōnen Jump số 12 năm 2015; tập sách đầu được Shueisha phát hành 4/6/2015.",
+      "sources": [
+        {
+          "label": "Shōnen Jump",
+          "url": "https://www.shonenjump.com/j/rensai/bclover/"
+        },
+        {
+          "label": "Shueisha — tập 1",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880416-3"
+        }
+      ],
+      "works": [
+        {
+          "title": "Black Clover",
+          "series": "Black Clover",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "gamon-sakurai": {
+      "name": "Gamon Sakurai",
+      "jp": "桜井画門",
+      "bio": "Nhận giải lớn Afternoon Shiki Award năm 2008. Tác giả manga Ajin, kết thúc ở tập 17, và manga khoa học viễn tưởng THE POOL.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://afternoon.kodansha.co.jp/a/sakuraigamon.html"
+        },
+        {
+          "label": "Kodansha — THE POOL",
+          "url": "https://afternoon.kodansha.co.jp/c/thepool.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ajin",
+          "series": "Ajin",
+          "role": "Họa sĩ, tác giả manga chính",
+          "url": null
+        },
+        {
+          "title": "THE POOL",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/c/thepool.html"
+        }
+      ]
+    },
+    "tsuina-miura": {
+      "name": "Tsuina Miura",
+      "jp": "三浦追儺",
+      "bio": "Tác giả kịch bản manga; được Kodansha ghi công nguyên tác Ajin ở tập đầu và High-Rise Invasion (cùng họa sĩ Takahiro Ōba).",
+      "sources": [
+        {
+          "label": "Kodansha — Ajin tập 1",
+          "url": "https://www.kodansha.co.jp/book/products/0000190886"
+        },
+        {
+          "label": "Kodansha — High-Rise Invasion",
+          "url": "https://www.kodansha.co.jp/comic/products/0000015447"
+        }
+      ],
+      "works": [
+        {
+          "title": "Ajin",
+          "series": "Ajin",
+          "role": "Nguyên tác tập 1",
+          "url": null
+        },
+        {
+          "title": "High-Rise Invasion",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://www.kodansha.co.jp/titles/1000006705"
+        }
+      ]
+    },
+    "tsubasa-yamaguchi": {
+      "name": "Tsubasa Yamaguchi",
+      "jp": "山口つばさ",
+      "bio": "Mangaka nhận giải khuyến khích Afternoon Shiki Award mùa hè 2014. Tác giả Blue Period, bộ truyện về quá trình học mỹ thuật và lựa chọn con đường nghệ thuật.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://afternoon.kodansha.co.jp/a/yamaguchitsubasa.html"
+        },
+        {
+          "label": "Kodansha — Blue Period",
+          "url": "https://afternoon.kodansha.co.jp/c/blueperiod/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Blue Period",
+          "series": "Blue Period",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -956,7 +1268,8 @@
       "kaoru-mori"
     ],
     "One Punch Man": [
-      "one"
+      "one",
+      "yusuke-murata"
     ],
     "Mob Psycho 100": [
       "one"
@@ -1026,6 +1339,35 @@
     ],
     "Fire Force": [
       "atsushi-ohkubo"
+    ],
+    "Kingdom": [
+      "yasuhisa-hara"
+    ],
+    "Koe no Katachi": [
+      "yoshitoki-oima"
+    ],
+    "Kaguya-sama": [
+      "aka-akasaka"
+    ],
+    "Golden Kamuy": [
+      "satoru-noda"
+    ],
+    "Gintama": [
+      "hideaki-sorachi"
+    ],
+    "Dr. Stone": [
+      "riichiro-inagaki",
+      "boichi"
+    ],
+    "Black Clover": [
+      "yuki-tabata"
+    ],
+    "Ajin": [
+      "gamon-sakurai",
+      "tsuina-miura"
+    ],
+    "Blue Period": [
+      "tsubasa-yamaguchi"
     ]
   },
   "updated": "2026-12-24"
