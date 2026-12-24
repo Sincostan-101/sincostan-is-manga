@@ -549,6 +549,340 @@
           "url": "https://websunday.net/author/659/"
         }
       ]
+    },
+    "kentaro-miura": {
+      "name": "Kentaro Miura",
+      "jp": "三浦建太郎",
+      "bio": "Tác giả Berserk, bộ truyện kỳ ảo đen tối được Hakusensha xuất bản từ năm 1990 dưới dạng tập sách. Ông còn tham gia nguyên tác và sản xuất Duranki. Miura qua đời ngày 6/5/2021.",
+      "sources": [
+        {
+          "label": "Hakusensha — thông báo",
+          "url": "https://www.hakusensha.co.jp/information/60696/"
+        },
+        {
+          "label": "Berserk tập 1",
+          "url": "https://www.hakusensha.co.jp/comicslist/40773/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Berserk",
+          "series": "Berserk",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Duranki",
+          "series": null,
+          "role": "Nguyên tác, sản xuất",
+          "url": "https://www.hakusensha.co.jp/comicslist/61962/"
+        },
+        {
+          "title": "王狼・王狼伝",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.hakusensha.co.jp/comicslist/65980/"
+        }
+      ]
+    },
+    "makoto-yukimura": {
+      "name": "Makoto Yukimura",
+      "jp": "幸村誠",
+      "bio": "Sinh ngày 4/5/1976 tại Yokohama, Kanagawa. Ra mắt với Planetes trên Morning, sau đó sáng tác Vinland Saga, lấy bối cảnh Bắc Âu thời Viking và tập trung vào hành trình tìm kiếm hòa bình.",
+      "sources": [
+        {
+          "label": "Kodansha Afternoon",
+          "url": "https://afternoon.kodansha.co.jp/a/yukimuramakoto.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Vinland Saga",
+          "series": "Vinland Saga",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Planetes",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000007603"
+        }
+      ]
+    },
+    "eiichiro-oda": {
+      "name": "Eiichiro Oda",
+      "jp": "尾田栄一郎",
+      "bio": "Mangaka Nhật Bản, tác giả One Piece. Theo hồ sơ Shueisha, bộ truyện đạt chương 1000 và tập sách thứ 100 vào năm 2021; là một trong các tác phẩm dài kỳ tiêu biểu của Weekly Shōnen Jump.",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65a9cdde8ce11503df000464"
+        }
+      ],
+      "works": [
+        {
+          "title": "One Piece",
+          "series": "One Piece",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "ryoko-kui": {
+      "name": "Ryoko Kui",
+      "jp": "九井諒子",
+      "bio": "Mangaka nổi tiếng với Dungeon Meshi, tập đầu phát hành tháng 1/2015 và tập cuối (14) tháng 12/2023. Tác giả xây dựng thế giới kỳ ảo thông qua ẩm thực và sinh thái của các loài quái vật, đồng thời xuất bản sách tranh Daydream Hour.",
+      "sources": [
+        {
+          "label": "KADOKAWA — tập đầu",
+          "url": "https://www.kadokawa.co.jp/product/301412001073/"
+        },
+        {
+          "label": "KADOKAWA — tập cuối",
+          "url": "https://www.kadokawa.co.jp/product/322308000857/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Dungeon Meshi",
+          "series": "Dungeon Meshi",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "hirohiko-araki": {
+      "name": "Hirohiko Araki",
+      "jp": "荒木飛呂彦",
+      "bio": "Sinh năm 1960 tại Sendai, Miyagi. Ra mắt năm 1980 với Busō Poker; năm 1983 bắt đầu loạt Ma Shōnen B.T. Ông nổi tiếng với JoJo’s Bizarre Adventure và viết sách về kỹ thuật sáng tác manga.",
+      "sources": [
+        {
+          "label": "Shueisha — hồ sơ tác giả",
+          "url": "https://shinsho.shueisha.co.jp/kikan/0780-f/"
+        },
+        {
+          "label": "Shueisha — các tác phẩm khác",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-720595-4"
+        }
+      ],
+      "works": [
+        {
+          "title": "JoJo",
+          "series": "JoJo",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "魔少年ビーティー",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-617485-5"
+        },
+        {
+          "title": "荒木飛呂彦の漫画術",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shinsho.shueisha.co.jp/kikan/0780-f/"
+        },
+        {
+          "title": "バオー来訪者",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-720595-4"
+        }
+      ]
+    },
+    "tite-kubo": {
+      "name": "Tite Kubo",
+      "jp": "久保帯人",
+      "bio": "Mangaka Nhật Bản, nổi tiếng với Bleach (tập đầu xuất bản tháng 1/2002). Ông cũng sáng tác Burn the Witch, một manga kỳ ảo đặt tại London, với tập đầu xuất bản tháng 10/2020.",
+      "sources": [
+        {
+          "label": "Shueisha — BLEACH",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-873213-8"
+        },
+        {
+          "label": "Shueisha — BURN THE WITCH",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08882428873213315501"
+        }
+      ],
+      "works": [
+        {
+          "title": "Bleach",
+          "series": "Bleach",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "BURN THE WITCH",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08882428873213315501"
+        }
+      ]
+    },
+    "masashi-kishimoto": {
+      "name": "Masashi Kishimoto",
+      "jp": "岸本斉史",
+      "bio": "Mangaka Nhật Bản, tác giả Naruto, đồng thời tham gia nguyên tác và giám sát Boruto. Sau Naruto, ông viết nguyên tác Samurai 8: Hachimaruden với họa sĩ Akira Ōkubo.",
+      "sources": [
+        {
+          "label": "Thông cáo Samurai 8",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000044661.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Naruto",
+          "series": "Naruto",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Boruto",
+          "series": "Boruto",
+          "role": "Nguyên tác, giám sát",
+          "url": null
+        },
+        {
+          "title": "Samurai 8: Hachimaruden",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000044661.html"
+        }
+      ]
+    },
+    "hajime-isayama": {
+      "name": "Hajime Isayama",
+      "jp": "諫山創",
+      "bio": "Sinh ngày 29/8/1986, bắt đầu đăng Attack on Titan trên Bessatsu Shōnen Magazine năm 2009. Năm 2011 tác phẩm nhận giải manga Kodansha hạng mục thiếu niên; năm 2023 Isayama nhận giải đặc biệt của Liên hoan truyện tranh Angoulême.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://www.kodansha.co.jp/comic/products/0000015420"
+        },
+        {
+          "label": "Thông cáo Kodansha",
+          "url": "https://www.kodansha.co.jp/upload/pr.kodansha.co.jp/files/pdf/2023/20230129_HajimeIsayama.pdf#page=1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Attack on Titan",
+          "series": "Attack on Titan",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "kohei-horikoshi": {
+      "name": "Kōhei Horikoshi",
+      "jp": "堀越耕平",
+      "bio": "Ra mắt năm 2007 với Tenko, đăng trên Akamaru Jump. Ông sáng tác Ōmagadoki Zoo, Barrage và My Hero Academia; bộ sau bắt đầu đăng năm 2014.",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65aa13bb8ce11592720003eb"
+        }
+      ],
+      "works": [
+        {
+          "title": "My Hero Academia",
+          "series": "My Hero Academia",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Ōmagadoki Zoo",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65aa13bb8ce11592720003eb"
+        },
+        {
+          "title": "Barrage",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65aa13bb8ce11592720003eb"
+        }
+      ]
+    },
+    "gege-akutami": {
+      "name": "Gege Akutami",
+      "jp": "芥見下々",
+      "bio": "Mangaka sử dụng bút danh Gege Akutami, tác giả của Jujutsu Kaisen. Shueisha phát hành tập đầu năm 2018 và tập cuối (30) tháng 12/2024.",
+      "sources": [
+        {
+          "label": "Shueisha — tập 1",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-881516-9"
+        },
+        {
+          "label": "Shueisha — tập 30",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-884378-0"
+        }
+      ],
+      "works": [
+        {
+          "title": "Jujutsu Kaisen",
+          "series": "Jujutsu Kaisen",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "haruichi-furudate": {
+      "name": "Haruichi Furudate",
+      "jp": "古舘春一",
+      "bio": "Sinh ngày 7/3/1983 tại Iwate, ra mắt năm 2009 với Asobiba. Sau loạt Kiben Gakuha, Yotsuya-senpai no Kaidan (2010), Furudate sáng tác Haikyuu!! từ 2012 đến 2020.",
+      "sources": [
+        {
+          "label": "Shueisha Online",
+          "url": "https://shueisha.online/list/persons/65aa12178ce1159272000063"
+        }
+      ],
+      "works": [
+        {
+          "title": "Haikyuu",
+          "series": "Haikyuu",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "詭弁学派、四ッ谷先輩の怪談。",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://shueisha.online/list/persons/65aa12178ce1159272000063"
+        }
+      ]
+    },
+    "atsushi-ohkubo": {
+      "name": "Atsushi Ohkubo",
+      "jp": "大久保篤",
+      "bio": "Mangaka Nhật Bản, tác giả Soul Eater và Fire Force. Hai bộ thuộc các thế giới kỳ ảo và phiêu lưu, Fire Force được Kodansha phát hành trong 34 tập.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ tác giả",
+          "url": "https://www.kodansha.co.jp/book/products/0000349693"
+        },
+        {
+          "label": "Kodansha — tập 34",
+          "url": "https://www.kodansha.co.jp/comic/products/0000366323"
+        }
+      ],
+      "works": [
+        {
+          "title": "Soul Eater",
+          "series": "Soul Eater",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "Fire Force",
+          "series": "Fire Force",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -650,6 +984,48 @@
     ],
     "Maison Ikkoku": [
       "rumiko-takahashi"
+    ],
+    "Berserk": [
+      "kentaro-miura"
+    ],
+    "Vinland Saga": [
+      "makoto-yukimura"
+    ],
+    "One Piece": [
+      "eiichiro-oda"
+    ],
+    "Dungeon Meshi": [
+      "ryoko-kui"
+    ],
+    "JoJo": [
+      "hirohiko-araki"
+    ],
+    "Bleach": [
+      "tite-kubo"
+    ],
+    "Naruto": [
+      "masashi-kishimoto"
+    ],
+    "Boruto": [
+      "masashi-kishimoto"
+    ],
+    "Attack on Titan": [
+      "hajime-isayama"
+    ],
+    "My Hero Academia": [
+      "kohei-horikoshi"
+    ],
+    "Jujutsu Kaisen": [
+      "gege-akutami"
+    ],
+    "Haikyuu": [
+      "haruichi-furudate"
+    ],
+    "Soul Eater": [
+      "atsushi-ohkubo"
+    ],
+    "Fire Force": [
+      "atsushi-ohkubo"
     ]
   },
   "updated": "2026-12-24"
