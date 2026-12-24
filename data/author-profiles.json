@@ -43333,10 +43333,91 @@
         {
           "title": "Kusuriya no Hitorigoto",
           "series": "Kusuriya no Hitorigoto",
-          "role": "Minh họa nguyên tác",
-          "url": null
+          "role": "Minh họa nội dung nguyên tác light novel của 日向夏 (Hero Bunko, từ năm 2014)",
+          "url": "https://herobunko.com/book/926/",
+          "type": "Light novel",
+          "cover": "https://herobunko.com/wp-content/uploads/2014/08/kusuriya_shoei-1.jpg",
+          "coverSource": "https://herobunko.com/book/926/",
+          "commercial": true
+        },
+        {
+          "title": "薬屋のひとりごと画集",
+          "series": "Kusuriya no Hitorigoto",
+          "role": "Tác giả tranh; 302 tác phẩm, bao gồm toàn bộ bìa, tranh màu và minh họa nội dung 14 tập đầu và tranh mới (2024)",
+          "type": "Artbook",
+          "url": "https://herobunko.com/news/14814/",
+          "cover": "https://herobunko.com/wp-content/uploads/2024/01/kusuriya_cover_obi-212x300.jpg",
+          "coverSource": "https://herobunko.com/news/14814/",
+          "commercial": true
+        },
+        {
+          "title": "ウロボロス・レコード",
+          "series": null,
+          "role": "Minh họa nội dung tiểu thuyết của 山下湊 (3 tập, 2015–2016)",
+          "type": "Light novel",
+          "url": "https://herobunko.com/book/2889/",
+          "cover": "https://herobunko.com/wp-content/uploads/2015/11/ouroboros1_shoei.jpg",
+          "coverSource": "https://herobunko.com/book/2889/",
+          "commercial": true
+        },
+        {
+          "title": "いらないスキル買い取ります",
+          "series": null,
+          "role": "Minh họa nội dung tiểu thuyết của 昼熊 (2 tập, 2017–2018)",
+          "type": "Light novel",
+          "url": "https://over-lap.co.jp/Form/Product/ProductDetail.aspx?cat=NVL&pid=9784865542936&shop=0",
+          "cover": "https://over-lap.co.jp/Contents/ProductImages/0/9784865542936_LL.jpg",
+          "coverSource": "https://over-lap.co.jp/Form/Product/ProductDetail.aspx?cat=NVL&pid=9784865542936&shop=0",
+          "commercial": true
+        },
+        {
+          "title": "百花宮のお掃除係 転生した新米宮女、後宮のお悩み解決します。",
+          "series": null,
+          "role": "Minh họa nội dung tiểu thuyết của 黒辺あゆみ (2020–)",
+          "type": "Light novel",
+          "url": "https://www.kadokawa.co.jp/product/321908000174/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321908/321908000174.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321908000174/",
+          "commercial": true
+        },
+        {
+          "title": "きくち駄菓子屋",
+          "series": null,
+          "role": "Họa sĩ minh họa ruột sách thiếu nhi; lời かさいまり (2018)",
+          "type": "Sách thiếu nhi",
+          "url": "https://www.alicekan.com/books/2279",
+          "cover": "https://www.alicekan.com/cms/wp-content/uploads/2018/01/9784752008248-205x300.jpg",
+          "coverSource": "https://www.alicekan.com/books/2279",
+          "commercial": true
+        },
+        {
+          "title": "小説 薬屋のひとりごと 亡妃の秘宝",
+          "series": "Kusuriya no Hitorigoto",
+          "type": "Light novel",
+          "role": "Tác giả tranh thiết kế nhân vật và ghi chú sáng tác in ở cuối sách; tiểu thuyết do 日向夏 viết (9/12/2026). NXB xác nhận: https://herobunko.com/news/18746/.",
+          "url": "https://herobunko.com/book/18722/",
+          "cover": "https://herobunko.com/wp-content/uploads/2026/11/book_kusuriya_bouhi_cover_New-1.jpg",
+          "coverSource": "https://herobunko.com/book/18722/",
+          "commercial": true
+        },
+        {
+          "title": "カレイド・メモリーズ",
+          "series": null,
+          "type": "Doujinshi / Tuyển tập sách tranh và văn học",
+          "role": "Đồng sáng tác cùng 7 tác giả, 30 trang B5 toàn màu. Bản giấy phát hành COMITIA126 (2018), được nhóm bán độc lập 800円 tại 文学フリマ東京40 (2025).",
+          "url": "https://c.bunfree.net/p/tokyo40/47654?via=circle_history",
+          "cover": "https://assets-c.bunfree.net/paperclip/products/pictures/3210b45f90008d6973c2791ed7d3d4cc576cc7be_large_2x.png?1744716948=",
+          "coverSource": "https://c.bunfree.net/p/tokyo40/47654?via=circle_history",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu các danh mục Ranobelist, Ranobe DB, NonaLabo, BOOK☆WALKER, MangaSeek, NDL Authorities, nhà xuất bản Hero Bunko/Imagica Infos/KADOKAWA/Overlap/Alice-kan/Poplar/Shueisha Orange Bunko, Animate và danh mục hội chợ Bunfree/BOOTH. Gộp các tập một series. 8/8 ảnh bìa đúng ấn bản giấy, HTTP 200, PIL giải mã và kiểm tra trực quan. Không tính các manga chuyển thể chỉ ghi công キャラクター原案: 薬屋のひとりごと (hai manga chính và manga ngoại truyện), ぼんくら陰陽師の鬼嫁, 百花宮のお掃除係, 宮廷医の娘, 百華後宮鬼譚, いらないスキル買い取ります. Không tính rulebook, replay, fanbook/supplement TRPG của ダブルクロス, 天下繚乱RPG, アルシャードff, game/ebook/magazine/bonus. Không xác minh sách in riêng của MonsterZ Mate. Không tính tiểu thuyết おやつカフェでひとやすみ (NXB Orange Bunko ghi 装画), 陽湖幻燈記 (Poplar ghi 装画), 百華後宮鬼譚 (chưa có xác nhận minh họa nội dung trực tiếp), 宮廷医の娘 (Renta ghi không có tranh ruột, chỉ có nguồn bìa), ぼんくら陰陽師の鬼嫁 (Renta https://renta.papy.co.jp/renta/sc/frm/item/356441/title/2457362/ ghi không có tranh trong bản ebook; NXB ghi イラスト nhưng không chứng minh ruột bản giấy, bản thử bị 403), バー・コントレイルの相談事 (chưa xác minh được tranh nội dung), 猫猫の調合書 (NXB chỉ ghi tranh bìa mới). Các mục này có giấy bán, nhưng không đủ chứng cứ minh họa ruột theo phạm vi nghiêm ngặt; không khẳng định bản giấy tuyệt đối không có tranh. カレイド・メモリーズ là doujin gốc đồng tác giả: NXB nhóm xác nhận giá 800円 bản in B5 30 trang full-color bán tại hội chợ 文学フリマ東京40 năm 2025, nguồn https://c.bunfree.net/p/tokyo40/47654?via=circle_history. カレイド・ミニスケープ không ghi Shino trong danh sách tác giả; 其達図鑑PDF là fanbook TRPG miễn phí/không độc lập, loại. Không thấy thêm doujin gốc giấy đủ chứng cứ bán. 小説 薬屋のひとりごと 亡妃の秘宝 là một trường hợp khác với ghi công thiết kế đơn thuần: NXB xác nhận in riêng các tranh nguyên gốc và ghi chú sản xuất của Shino trong ruột sách, ấn bản giấy bán độc lập; vai trò ghi rõ không phải tác giả tiểu thuyết."
+      }
     },
     "nekokurage": {
       "name": "Nekokurage",
@@ -43350,13 +43431,74 @@
       ],
       "works": [
         {
-          "title": "Kusuriya no Hitorigoto",
+          "title": "薬屋のひとりごと（Square Enix manga）",
           "series": "Kusuriya no Hitorigoto",
-          "role": "Họa sĩ manga Square Enix",
-          "url": null,
-          "type": "Manga"
+          "role": "Họa sĩ manga chuyển thể; nguyên tác 日向夏, cấu thành 七緒一綺 (2017–)",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554894/",
+          "type": "Manga",
+          "commercial": true,
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757554894.jpg?t=20241201000850",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554894/",
+          "previousTitle": "Kusuriya no Hitorigoto"
+        },
+        {
+          "title": "曹植系男子",
+          "type": "Manga",
+          "role": "Tác giả manga gốc (2 tập, 2011–2012)",
+          "series": null,
+          "commercial": true,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757534216/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757534216.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757534216/"
+        },
+        {
+          "title": "革命機ヴァルヴレイヴ アンソロジーコミック",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả, đóng góp manga vẽ mới, không phải minh họa bìa (2013)",
+          "series": null,
+          "commercial": true,
+          "url": "https://www.sunrise-inc.co.jp/work/news.php?id=6859",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47575/4757540809.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784757540804"
+        },
+        {
+          "title": "青鬼 闇蘇露（アンソロ）編",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả manga chính thức (2014)",
+          "series": null,
+          "commercial": true,
+          "url": "https://www.php.co.jp/books/detail.php?isbn=978-4-569-82015-6",
+          "cover": "https://www.php.co.jp/atch/books/9784569820156.jpg",
+          "coverSource": "https://www.php.co.jp/books/detail.php?isbn=978-4-569-82015-6"
+        },
+        {
+          "title": "月刊少女野崎くん アンソロジー 1",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả manga (2014), NXB phân biệt rõ với nhóm minh họa",
+          "series": null,
+          "commercial": true,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757544055/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757544055.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757544055/"
+        },
+        {
+          "title": "私がモテないのはどう考えてもお前らが悪い！ アンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đồng tác giả manga; tự liệt kê trong danh mục thương mại (2013)",
+          "series": null,
+          "commercial": true,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757539815/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757539815.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757539815/"
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "6 tác phẩm thương mại giấy; 6/6 bìa đúng, HTTP200/PIL/trực quan. Đối chiếu Square Enix/PHP/Sunrise, NDL, Kinokuniya, mangaseek, BookWalker, ABEMA và tự khai tác phẩm thương mại https://twpf.jp/nekokurage_ . Không tính manga ngắn 剣の詩 筆の詩 chỉ thấy Gangan ONLINE 2010, U-cafeX là tạp chí văn nghệ bán giấy 1500 yên có minh họa 仮葬の街 (https://ashikure.masa-mune.jp/bungakufurima.html), không có sách độc lập của tác giả. Không tính 青鬼 我畏怒編 vì game guide ngoài scope, tác giả tự ghi việc tham gia và sách có 3 manga anthology mới (https://books.rakuten.co.jp/rb/13138726/); chưa rõ tên truyện riêng do Nekokurage. Loại card game, bonus tập sách không bán riêng, trial digest, bìa-only/guest-only illustration & message trong 画集 của しのとうこ (https://herobunko.com/news/14876/)."
+      }
     },
     "itsuki-nanao": {
       "name": "Itsuki Nanao",
@@ -43370,13 +43512,65 @@
       ],
       "works": [
         {
-          "title": "Kusuriya no Hitorigoto",
+          "title": "薬屋のひとりごと（Square Enix manga）",
           "series": "Kusuriya no Hitorigoto",
-          "role": "Kịch bản manga Square Enix",
-          "url": null,
-          "type": "Manga"
+          "role": "Cấu thành, phân cảnh manga (構成); nguyên tác 日向夏, họa sĩ ねこクラゲ (2017–)",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554894/",
+          "type": "Manga",
+          "commercial": true,
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757554894.jpg?t=20241201000850",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554894/",
+          "previousTitle": "Kusuriya no Hitorigoto"
+        },
+        {
+          "title": "魔女の旅々（Manga）",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể; nguyên tác 白石定規 (6 tập, 2019–2024)",
+          "series": null,
+          "commercial": true,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757560932/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757560932.jpg?t=20240329150206",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757560932/"
+        },
+        {
+          "title": "薬屋のひとりごと外伝 小蘭回想録",
+          "type": "Manga",
+          "role": "Tác giả manga chuyển thể ngoại truyện chính thức; nguyên tác 日向夏 (2025–)",
+          "series": null,
+          "commercial": true,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784301001959/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784301001959.jpg?t=20251117162050",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784301001959/"
+        },
+        {
+          "title": "峰月譚 -幽水ノ契-",
+          "type": "Doujinshi manga (mọi lứa tuổi; nguyên tác)",
+          "role": "Tác giả và họa sĩ doujin gốc mọi lứa tuổi, B5 92 trang; J.GARDEN58 2025-10-12; tự xuất bản circle ななぶんのいち",
+          "series": null,
+          "commercial": true,
+          "url": "https://ecs.toranoana.jp/joshi/ec/item/040031274038/",
+          "cover": "https://booth.pximg.net/c/620x620/ef520884-76a7-451e-bcb9-b6875b914ea1/i/7446259/47c6c595-1bdc-4409-941e-7bb4e1b72f64_base_resized.jpg",
+          "coverSource": "https://booth.pm/ja/items/7446259"
+        },
+        {
+          "title": "羽深と羽汐",
+          "type": "Doujinshi manga (mọi lứa tuổi; nguyên tác)",
+          "role": "Tác giả và họa sĩ doujin gốc mọi lứa tuổi, B5 72 trang, vol.1 COMITIA156 2026-06-07; circle ななぶんのいち",
+          "series": null,
+          "commercial": true,
+          "url": "https://ecs.toranoana.jp/joshi/ec/item/040031319313/",
+          "cover": "https://booth.pximg.net/c/620x620/ef520884-76a7-451e-bcb9-b6875b914ea1/i/8440188/9fb774c4-2a33-4f67-92fa-88b98ed89927_base_resized.jpg",
+          "coverSource": "https://booth.pm/ja/items/8440188",
+          "notes": "Ảnh bìa trải trước/sau chính thức từ BOOTH; đúng sách giấy, hình hai chân dung không nhạy cảm."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "3 manga thương mại NXB Square Enix + 2 doujin gốc tự xuất bản bán giấy mọi lứa tuổi; 5/5 bìa HTTP200/PIL và kiểm trực quan đúng sách. Đối chiếu Square Enix, NDL, MangaPedia, BookWalker, BOOTH, Toranoana, ChiltChil, tự khai tác giả; https://3bun-no-2.booth.pm/ có đúng 2 series doujin hiện bán. うみとうしお là lối đọc 羽深と羽汐, không đếm riêng. Không tính 夏にふる雪のような (giải 四季賞, Afternoon 2017-01 chỉ tạp chí), manga bonus trong tập đặc biệt, trial digest ebook, đóng góp hình/nhắn gửi đơn lẻ trong 画集 của しのとうこ; manga 亡妃の秘宝 là tác phẩm họa sĩ khác. Tác giả mới thông báo quyển 闇鍋双子ポエム本 ngày 10/12/2026 cho sự kiện tới, chưa có chứng cứ đã phát hành/bán hoặc title đầy đủ, không tạo mục chưa xuất bản."
+      }
     },
     "minoji-kurata": {
       "name": "Minoji Kurata",
@@ -43396,11 +43590,66 @@
         {
           "title": "Kusuriya no Hitorigoto",
           "series": "Kusuriya no Hitorigoto",
-          "role": "Họa sĩ manga Shogakukan",
-          "url": null,
-          "type": "Manga"
+          "role": "Vẽ manga chuyển thể bản 小学館 (猫猫の後宮謎解き手帳); nguyên tác 日向夏",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091575159",
+          "type": "Manga",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091575159.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091575159",
+          "notes": "Bìa tập 1 đúng bản giấy, HTTP 200, PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "書生葛木信二郎の日常",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091572776",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091572776.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091572776",
+          "notes": "Bìa tập 1 đúng bản giấy, HTTP 200, PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "天穹は遥か -景月伝-",
+          "type": "Manga",
+          "role": "Tác giả kiêm họa sĩ",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091574244",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091574244.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091574244",
+          "notes": "Bìa tập 1 đúng bản giấy, HTTP 200, PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "アサシン クリード チャイナ",
+          "type": "Manga",
+          "role": "Vẽ manga chuyển thể; nguyên tác Ubisoft (không phải sách hướng dẫn game)",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091575890",
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091575890.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091575890",
+          "notes": "Bìa tập 1 đúng bản giấy, HTTP 200, PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ヘルマンさんかく語りき",
+          "type": "Manga",
+          "role": "Vẽ manga; nguyên tác さやわか",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322306000764/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322306/322306000764.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322306000764/",
+          "notes": "Bìa tập 1 đúng bản giấy, HTTP 200, PIL và kiểm trực quan.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đã đối chiếu danh mục 44 hồ sơ NDL Search, Shogakukan, KADOKAWA, CiNii, trang tự giới thiệu của tác giả https://note.com/rich_lotus967/n/n08c7ba0c57d4, MangaSeek, Mangapedia, BookWalker, BookLive, Yuubii shop/Gamers và các chợ cũ. NDL có một mục 錯 liên kết bản Big Gangan 薬屋のひとりごと tập 8, nhưng mangaka bản đó là ねこクラゲ; chỉ giữ bản 猫猫の後宮謎解き手帳. Anthology 没落令嬢ですが、幸せになってみせますわ！ tập 2 có tác giả viết nguyên tác, nhưng NXB ghi rõ digital-only nên loại. 悪魔なおじいちゃん (giải新人賞) và 来来！屍与道士 là truyện ngắn, chưa chứng minh ISBN/sách thương mại độc lập. Circle 海底医務院 được J.GARDEN, Surugaya và Mangapedia xác nhận liên hệ với 倉田三ノ路, tên cũ 倉田三柏 và 山田明治 xuất hiện trong danh mục. Đã rà 14 mục chợ cũ loại general-original https://www.suruga-ya.jp/search?category=11000101&search_word=%E6%B5%B7%E5%BA%95%E5%8C%BB%E5%8B%99%E9%99%A2 và các mục ngoài danh mục (クガラキ, 蓮ト魚ハ池ニ遊ブ～想ノ段～), cùng Mercari, Toranoana, Melonbooks, BOOTH và dữ liệu hội chợ. Các bản general như キョンシー＆マスター, 絵仏師通と祓い屋三蔵, RECON world’s error, Someday!, 甜甜的日常, ひみつの料理人, 隠聲, クガラキ có dấu vết giấy/chợ cũ, nhưng chưa có chứng cứ giá bán bản giấy lần đầu từ circle/hội chợ/nhà sách. Không tính vì giá chợ cũ hoặc bản điện tử không chứng minh thương mại giấy ban đầu. Nguồn tuổi của Deeper,Deeper mâu thuẫn (một nguồn R18), không tính và không lấy ảnh. Toranoana xác nhận bán giấy một số sách nhưng 18+ ngoài phạm vi. Trang tác giả cũ lingzi.jp không truy cập được (403/503); tìm kiếm nguồn công khai không tìm được bảng bán giấy all-ages. Sách võ hiệp năm 2005 ghi vai trò biên tập/企画, không xác nhận đóng góp truyện trực tiếp. Không tính fanbook, quà, tạp chí, ebook. 5/5 bìa đúng đã kiểm HTTP/PIL/visual."
+      }
     },
     "taiyo-kuzumi": {
       "name": "Taiyō Kuzumi",
@@ -43414,13 +43663,25 @@
       ],
       "works": [
         {
-          "title": "Uma Musume Cinderella Gray",
+          "title": "ウマ娘 シンデレラグレイ (Uma Musume Cinderella Gray)",
           "series": "Uma Musume Cinderella Gray",
-          "role": "Họa sĩ manga",
-          "url": null,
-          "type": "Manga"
+          "role": "Họa sĩ manga; kịch bản 杉浦理史＆Pita, cấu trúc 伊藤隼之介, nguyên tác Cygames",
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08891705891705315501",
+          "type": "Manga",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088917054/1200/9784088917054.jpg",
+          "coverSource": "https://books.shueisha.co.jp/items/contents.html?jdcn=08891705891705315501",
+          "notes": "Bìa tập 1 ISBN 9784088917054; HTTP 200, JPEG 844×1200, đối chiếu hình thật. 24 tập gồm 24 外伝集 phát hành 17/12/2026 ISBN 9784088944586 (https://books.rakuten.co.jp/rb/18867736/); không tách tập lẻ thành tác phẩm.",
+          "commercial": true,
+          "previousTitle": "Uma Musume Cinderella Gray"
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NXB Shueisha / Young Jump, NXB/Cygames, Mangapedia, Rakuten, Tower Records, BookWalker, Manba, ABEMA, danh mục tác giả và trang triển lãm chính thức được rà. Chỉ một series manga thương mại xác minh. Các truyện 2000年後の世界征服 (giải 2015), 仇霧のエデン (tạp chí 2016) và ヒロイン事情 (tạp chí 2018; có bản web) chưa có sách thương mại độc lập; nguồn: https://youngjump.jp/manga/umamusume/. Triển lãm 19/12/2026–11/01/2027 đã công bố hàng hóa nhưng không tìm thấy mục sách/図録/画集 trong danh sách https://cinderellagray-gengaten.event-tenjikai.com/goods/. Không tính postcard, tập bìa rời chiến dịch, tạp chí, tranh SNS, đĩa và sản phẩm game. Tập ngoại truyện 24 là cùng series, không tách. NDL OpenSearch trả 29/29 kết quả, đều là Cinderella Gray (gồm 豪華版 và bản phát hành lại), không có bộ độc lập khác. Bản giấy tập 1 NDL https://ndlsearch.ndl.go.jp/books/R100000002-I031214519."
+      }
     },
     "masafumi-sugiura": {
       "name": "Masafumi Sugiura",
@@ -43434,12 +43695,36 @@
       ],
       "works": [
         {
-          "title": "Uma Musume Cinderella Gray",
+          "title": "ウマ娘 シンデレラグレイ",
           "series": "Uma Musume Cinderella Gray",
-          "role": "Kịch bản",
-          "url": null
+          "role": "Kịch bản manga (脚本：杉浦理史 & Pita)",
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08891705891705315501",
+          "type": "Manga",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088917054/1200/9784088917054.jpg",
+          "coverSource": "https://books.shueisha.co.jp/items/contents.html?jdcn=08891705891705315501",
+          "notes": "Bìa tập 1 khớp ISBN 9784088917054, HTTP 200, PIL 844 × 1200; kiểm tra hình trực quan do root xác nhận. Giữ series link hiện có. Tập 24 là ngoại truyện trong số tập chính, không tách thành tác phẩm.",
+          "commercial": true,
+          "previousTitle": "Uma Musume Cinderella Gray"
+        },
+        {
+          "title": "構成／松永きなこ",
+          "type": "Manga",
+          "role": "Nguyên tác, kịch bản (原作：ピエール杉浦); 4 tập",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757550537/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757550537.jpg?t=20230131103223",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757550537/",
+          "notes": "HTTP 200, PIL 400 × 569, kiểm tra trực quan đúng tên, tập 1, tác giả. NXB ghi B6, 628 yên, 12/07/2016. Tác giả tự xác nhận nguyên tác https://www.pita-inc.com/post/mangaplanning.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu công ty quản lý chính thức https://www.pita-inc.com/pierresugiura, phỏng vấn tác giả, NXB, danh mục manga và NDL qua tìm kiếm. NDL SRU với 杉浦理史 bị HTTP 429; alias ピエール杉浦 trả 4 bản ghi, tương ứng quy mô 4 tập được NXB xác nhận. Không dồn truy vấn. Các tác phẩm anime, phim, kịch sân khấu, nhạc, truyền hình, các chuyển thể IP do người khác viết không tính. Không tìm thấy đầu mối thương mại sách giấy sáng tạo khác sau đối chiếu các nguồn trên; không khẳng định tuyệt đối toàn bộ."
+      }
     },
     "shunnosuke-ito": {
       "name": "Shunnosuke Ito",
@@ -43453,13 +43738,36 @@
       ],
       "works": [
         {
-          "title": "Uma Musume Cinderella Gray",
+          "title": "ウマ娘 シンデレラグレイ",
           "series": "Uma Musume Cinderella Gray",
-          "role": "Lên ý tưởng, cấu trúc manga",
-          "url": null,
-          "type": "Manga"
+          "role": "Đề án và cấu trúc manga (漫画企画構成)",
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08891705891705315501",
+          "type": "Manga",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088917054/1200/9784088917054.jpg",
+          "coverSource": "https://books.shueisha.co.jp/items/contents.html?jdcn=08891705891705315501",
+          "notes": "Bìa tập 1 khớp ISBN 9784088917054, HTTP 200, PIL 844 × 1200; kiểm tra hình trực quan do root xác nhận. Giữ series link hiện có. Tập 24 là ngoại truyện trong số tập chính, không tách thành tác phẩm.",
+          "commercial": true,
+          "previousTitle": "Uma Musume Cinderella Gray"
+        },
+        {
+          "title": "実存アンプラグド",
+          "type": "Manga",
+          "role": "Đề án và ý tưởng nguyên tác (企画・原案); 2 tập",
+          "series": null,
+          "url": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-884199-1",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088841991/1200/9784088841991.jpg",
+          "coverSource": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-884199-1",
+          "notes": "HTTP 200, PIL 842 × 1200, hình trực quan đúng tập 1, tiêu đề và tên 伊藤隼之介. NXB 770 yên, 02/08/2024, B6. Đồng tác giả xác nhận Ito phát triển ý tưởng về triết gia và góp ý dựng cảnh trực tiếp, không chỉ quản trị https://realsound.jp/book/2024/09/post-1782402_2.html; JPRO xác nhận credit 企画・原案 https://www.books.or.jp/book-details/9784088841991.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL SRU tên 伊藤隼之介 bị HTTP 429; NDL bản ghi https://ndlsearch.ndl.go.jp/books/R100000002-I033967219, nguồn Shueisha/JPRO và lời đồng tác giả xác nhận manga. NDL tìm kiếm web, danh mục Daycomi, BookLive và profile chính thức https://note.com/j_itoh không cho đầu mối manga/sách sáng tạo khác. Các phim/anime/game sản xuất, bài viết online, bài phỏng vấn/đối thoại trong sách đua ngựa không tính."
+      }
     },
     "toshio-sako": {
       "name": "Toshio Sako",
@@ -43479,16 +43787,55 @@
         {
           "title": "Usogui",
           "series": "Usogui",
-          "role": "Tác giả",
-          "url": null
+          "role": "Tác giả / họa sĩ",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-877146-5",
+          "type": "Manga",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40887/408877146X.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088771465",
+          "notes": "Tên Nhật 嘘喰い. Bộ chính 49 tập sách giấy, 2006–2018. 短編 異形賭博者 嘘喰い, 特別読切 夜行さん, ngoại truyện ngắn 取り立て人夜行妃古壱, 密葬課, TP物語 và minh họa được thu trong các tập chính nên không tách thành sách độc lập. NXB xác nhận 夜行さん trong tập 25: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879351-1 . HTTP 200, PIL JPEG 800×1000; kiểm trực quan đúng bìa tập 1 / ấn bản sách giấy Nhật."
         },
         {
           "title": "バトゥーキ",
           "series": null,
-          "role": "Tác giả",
-          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891144-1&mode=1"
+          "role": "Tác giả / họa sĩ",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891144-1",
+          "type": "Manga",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40889/408891144X.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088911441",
+          "notes": "18 tập giấy hoàn tất 2024; tập cuối https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893134-0 . HTTP 200, PIL JPEG 724×1000; kiểm trực quan đúng bìa tập 1 / ấn bản sách giấy Nhật."
+        },
+        {
+          "title": "嘘喰いと賭郎立会人",
+          "type": "Manga",
+          "role": "Tác giả / họa sĩ",
+          "series": "Usogui",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-892211-9",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40889/4088922115.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088922119",
+          "notes": "Ngoại truyện chính tác giả, trước đây đăng với tên 嘘喰い -立会人 夜行妃古壱-. Sách giấy độc lập 2022/02/04, 208 trang ISBN 9784088922119; không đếm thêm tên đăng kỳ. HTTP 200, PIL JPEG 700×1000; kiểm trực quan đúng bìa tập 1 / ấn bản sách giấy Nhật."
+        },
+        {
+          "title": "げにかすり",
+          "type": "Manga",
+          "role": "Tác giả / họa sĩ",
+          "series": null,
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893697-0",
+          "commercial": true,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40889/4088936973.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784088936970",
+          "notes": "Bộ boxing mới từ năm 2025, ít nhất 5 tập giấy đến 2026/11/18: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-894312-1 . HTTP 200, PIL JPEG 700×1000; kiểm trực quan đúng bìa tập 1 / ấn bản sách giấy Nhật."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đã rà NXB Shueisha (hồ sơ sự nghiệp và tác phẩm https://shueisha-mangaexpo.jp/memory/017.html), Young Jump, NDL, BookWalker và nhánh triển lãm/doujin. Không tìm thấy artbook đóng tập hoặc doujin tự xuất bản mọi lứa tuổi có chứng cứ bán độc lập; triển lãm gốc chỉ bán bản sao tranh/merch, không phải sách: https://usogui.base.ec/about và https://www.medicos-e.net/newsdetail/usogui/ . 刃牙D区 có tác giả trực tiếp, nhưng chỉ tạp chí 2016 (https://www.akitashoten.co.jp/w-champion/2016/43), không có sách giấy độc lập đã xác minh. キングダム magazine 2026 là mook kỷ niệm, chỉ tranh chúc mừng Sako trang 116 (https://www.s-manga.net/items/contents.html?jdcn=08X10000000073529900), loại theo phạm vi không tạp chí/không đóng góp lẻ nhỏ vào sách khác. Loại tác phẩm chuyển thể phim ghi công nguyên tác, ebook sample, reprint và phụ kiện."
+      }
     },
     "katarina": {
       "name": "Katarina",
@@ -43504,10 +43851,31 @@
         {
           "title": "Shangri-La Frontier",
           "series": "Shangri-La Frontier",
-          "role": "Nguyên tác",
-          "url": null
+          "role": "Nguyên tác; tác giả truyện mạng và truyện ngắn in trong bản manga",
+          "url": "https://www.kodansha.co.jp/comic/products/0000345557",
+          "type": "Manga",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000345557/CqelICeNsrBeBsgW6CuDv1Mp2TlmOVdj6ciTfsec.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000345557",
+          "commercial": true
+        },
+        {
+          "title": "るるぶ シャングリラ・フロンティア",
+          "type": "Sách hướng dẫn thế giới hư cấu",
+          "role": "Đóng góp nguyên稿 viết mới (ngoài phỏng vấn); biên tập JTB Publishing",
+          "series": null,
+          "url": "https://books.jtbpublishing.co.jp/book/60001-20249151580-000/",
+          "cover": "https://img.hanmoto.com/bd/img/9784533160073_600.jpg?lastupdated=2024-10-02T16%3A11%3A29%2B09%3A00",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784533160073",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Rà danh mục chính tác giả https://mypage.syosetu.com/mypage/novellist/userid/474038/ (chỉ 2 đầu mục web: Shangri-La Frontier và 設定鍵インベントリア：シャンフロの諸々), Kodansha, NDL, Bookwalker, Booklive, nhà sách và trang chính thức. Chưa có tiểu thuyết chính Shenfuro bản giấy độc lập; xác nhận từ nhà phát hành anime https://online.aniplex.co.jp/itemqLzmxXAe.html và lời tác giả về quá trình phát hành của manga, cập nhật tới 2026 https://blog.syosetu.com/?06251421=&p=1 . Bản manga thương mại là một work, không tách booklet Expansion Pass hay tập đặc trang. るるぶ シャングリラ・フロンティア là sách in độc lập 88 trang, 1375 JPY, ISBN 9784533160073; NXB xác nhận nguyên稿 viết mới của Katarina ngoài phỏng vấn tại https://jtbpublishing.co.jp/topics/CL000676 . Không gán tác giả toàn sách, không tính Fuji (chỉ phỏng vấn). Không phải guide trò chơi thật mà là sách mô phỏng du lịch thế giới hư cấu. Truyện ngắn あるいは銀剣に映る泡影 do tác giả viết in trong 杖と剣のウィストリア tập 2: https://www.kodansha.co.jp/comic/products/0000354469 ; thông báo chính thức https://twitter.com/ShanFro_Comic/status/1419646290401452037 được lưu tham chiếu ở https://wikiwiki.jp/syanhuro/%E6%9B%B8%E7%B1%8D%E6%83%85%E5%A0%B1 ; không tính vì chỉ đóng góp phụ vào manga khác, không phải tuyển tập hay ấn phẩm độc lập. Loại manga 超合本版 ebook-only https://www.kodansha.co.jp/comic/products/0000423290 ; trial pack điện tử miễn phí, phụ bản Blu-ray, tiểu thuyết collab Duel Masters kèm Expansion Pass 17–18, 転スラ17 bonus giấy, web-only, mini-book tặng thưởng 日常的非日常体験; không có sách bán riêng. SAO IF anthology không có tên Katarina trong 9 tác giả theo https://dengekibunko.jp/product/sao/322306000875.html . Bìa cả 2 đã HTTP 200, PIL decode và xem trực quan đúng sách."
+      }
     },
     "ryosuke-fuji": {
       "name": "Ryosuke Fuji",
@@ -43523,11 +43891,51 @@
         {
           "title": "Shangri-La Frontier",
           "series": "Shangri-La Frontier",
-          "role": "Họa sĩ manga",
-          "url": null,
-          "type": "Manga"
+          "role": "Họa sĩ manga; nguyên tác 硬梨菜",
+          "url": "https://www.kodansha.co.jp/comic/products/0000345557",
+          "type": "Manga",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000345557/CqelICeNsrBeBsgW6CuDv1Mp2TlmOVdj6ciTfsec.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000345557",
+          "commercial": true
+        },
+        {
+          "title": "進撃の巨人 LOST GIRLS",
+          "type": "Manga",
+          "role": "Họa sĩ manga; nguyên tác 諫山創, tiểu thuyết 瀬古浩司",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000019699",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000019699/9eTS2HVbpVn1Xji6KBJdQwsO0LU0LfAFmwIpUGeQ.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000019699",
+          "commercial": true
+        },
+        {
+          "title": "ワールドエンドクルセイダーズ",
+          "type": "Manga",
+          "role": "Họa sĩ manga; nguyên tác biki",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000023079",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000023079/XZvoac5ZpLAEz3XMwjQ3GNIwX4JdqsPBx2pb9BIs.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000023079",
+          "commercial": true
+        },
+        {
+          "title": "Fairy gone フェアリー ゴーン",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể; nguyên tác Five fairy scholars",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000322971",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000322971/wGliRRADQCManIMTENJ66K4DqQ0cTnULMit1qziX.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000322971",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu danh mục Kodansha, NDL/Hanmoto, MangaPedia https://mangapedia.com/%E4%B8%8D%E4%BA%8C%E6%B6%BC%E4%BB%8B-9ivb8j06e , Bookwalker, Booklive và danh sách magazine-index https://morizaru.net/indexindex/creator.php?creator_id=796 . Có 4 manga series in thương mại kể trên. Không cộng manga 超合本版 chỉ ebook, trial pack, tập manga đặc trang, tạp chí, bìa đĩa/cartons, crossover chỉ vẽ minh họa. ポナンザ -人類vs.最強将棋ソフト- là one-shot đăng 週刊少年マガジン ngày 05/04/2017, pp.79–118 (MADB:S1916622), có đăng web nhưng chưa thấy tankobon/tuyển tập bán riêng. Không cộng. https://www.mangazukan.com/work.php?id=15528 ; https://morizaru.net/indexindex/creator.php?creator_id=796 . るるぶ シャングリラ・フロンティア chỉ có phỏng vấn của Fuji, nguyên稿 viết mới được ghi cho Katarina; không tính cho Fuji. https://jtbpublishing.co.jp/topics/CL000676 . Không gán tiểu thuyết LOST GIRLS cho Fuji, chỉ bản manga. 4/4 bìa chính diện tập 1 của manga đã tải HTTP 200, PIL decode, nhìn trực quan đúng series."
+      }
     },
     "masao-ohtake": {
       "name": "Masao Ohtake",
