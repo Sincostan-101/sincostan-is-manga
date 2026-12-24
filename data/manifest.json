@@ -137,7 +137,8 @@
     "data/updates/slam-dunk-cover-audit-20261224.json",
     "data/updates/miss-kobayashis-dragon-maid-cover-audit-20261224.json",
     "data/updates/nobunaga-concerto-cover-audit-20261224.json",
-    "data/updates/uma-musume-cinderella-gray-cover-audit-20261224.json"
+    "data/updates/uma-musume-cinderella-gray-cover-audit-20261224.json",
+    "data/updates/hem-sau-sieu-thi-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -231,6 +232,7 @@
     "data/updates/cover-repair-20261224-slam-dunk.json",
     "data/updates/cover-repair-20261224-miss-kobayashis-dragon-maid.json",
     "data/updates/cover-repair-20261224-nobunaga-concerto.json",
-    "data/updates/cover-repair-20261224-uma-musume-cinderella-gray.json"
+    "data/updates/cover-repair-20261224-uma-musume-cinderella-gray.json",
+    "data/updates/cover-repair-20261224-hem-sau-sieu-thi.json"
   ]
 }
