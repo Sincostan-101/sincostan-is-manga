@@ -171,7 +171,8 @@
     "data/updates/rosen-garten-saga-cover-audit-20261224.json",
     "data/updates/mikadono-sanshimai-cover-audit-20261224.json",
     "data/updates/another-cover-audit-20261224.json",
-    "data/updates/teasing-master-takagi-san-cover-audit-20261224.json"
+    "data/updates/teasing-master-takagi-san-cover-audit-20261224.json",
+    "data/updates/tro-choi-tien-hoa-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -299,6 +300,7 @@
     "data/updates/cover-repair-20261224-rosen-garten-saga.json",
     "data/updates/cover-repair-20261224-mikadono-sanshimai.json",
     "data/updates/cover-repair-20261224-another.json",
-    "data/updates/cover-repair-20261224-teasing-master-takagi-san.json"
+    "data/updates/cover-repair-20261224-teasing-master-takagi-san.json",
+    "data/updates/cover-repair-20261224-tro-choi-tien-hoa.json"
   ]
 }
