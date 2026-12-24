@@ -176,7 +176,8 @@
     "data/updates/yondemasu-yo-azazel-san-cover-audit-20261224.json",
     "data/updates/cheat-fuyo-majutsushi-cover-audit-20261224.json",
     "data/updates/emma-cover-audit-20261224.json",
-    "data/updates/hinamatsuri-cover-audit-20261224.json"
+    "data/updates/hinamatsuri-cover-audit-20261224.json",
+    "data/updates/lv1-maou-to-one-room-yuusha-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -309,6 +310,7 @@
     "data/updates/cover-repair-20261224-yondemasu-yo-azazel-san.json",
     "data/updates/cover-repair-20261224-cheat-fuyo-majutsushi.json",
     "data/updates/cover-repair-20261224-emma.json",
-    "data/updates/cover-repair-20261224-hinamatsuri.json"
+    "data/updates/cover-repair-20261224-hinamatsuri.json",
+    "data/updates/cover-repair-20261224-lv1-maou-to-one-room-yuusha.json"
   ]
 }
