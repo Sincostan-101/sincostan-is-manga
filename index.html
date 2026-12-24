@@ -128,7 +128,7 @@ const date=d=>d?d.slice(0,10).split('-').reverse().join('/'):'Chưa rõ',time=t=
 function binding(n,d){
 if(!d?.format){
  const rows=all.filter(r=>r.series===n&&r.market==='JP'&&r.format&&r.cover&&!r.noCover);
- const rank=r=>{const kind=String(r.kind||''),cap=String(r.caption||'');return (/Bản thường|Light novel/i.test(kind)?0:/Ngoại truyện|Artbook|Fanbook/i.test(kind)?20:40)+(+r.vol===1?0:5)+(cap?15:0)+Math.min(9,Math.max(0,(+r.vol||1)-1));};
+ const rank=r=>{const kind=String(r.kind||''),cap=String(r.caption||'');const ancillary=/ngoại truyện|tiền truyện|hậu truyện|spin.off|doujin|artbook|fanbook|guidebook|booklet|pamphlet|anime comic|sách |hộp đĩa|blu-ray|dvd|box|mook|tạp chí|quà|bách khoa/i.test(kind);const main=/bản thường|manga gốc|manga chính|^manga$|light novel|chính truyện|jump comics|big comics|afternoon kc|comics original/i.test(kind)&&!ancillary;return (main?0:ancillary?60:20)+(+r.vol===1?0:5)+(cap?15:0)+Math.min(9,Math.max(0,(+r.vol||1)-1));};
  rows.sort((a,b)=>rank(a)-rank(b));
  return [Array.from(new Set(rows.map(r=>r.cover))).slice(0,4),''];
 }
