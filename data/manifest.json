@@ -142,7 +142,8 @@
     "data/updates/bokurano-cover-audit-20261224.json",
     "data/updates/real-cover-audit-20261224.json",
     "data/updates/a-brides-story-cover-audit-20261224.json",
-    "data/updates/koe-no-katachi-cover-audit-20261224.json"
+    "data/updates/koe-no-katachi-cover-audit-20261224.json",
+    "data/updates/kotaro-lives-alone-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -241,6 +242,7 @@
     "data/updates/cover-repair-20261224-bokurano.json",
     "data/updates/cover-repair-20261224-real.json",
     "data/updates/cover-repair-20261224-a-brides-story.json",
-    "data/updates/cover-repair-20261224-koe-no-katachi.json"
+    "data/updates/cover-repair-20261224-koe-no-katachi.json",
+    "data/updates/cover-repair-20261224-kotaro-lives-alone.json"
   ]
 }
