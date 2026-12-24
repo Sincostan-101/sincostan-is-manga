@@ -6298,18 +6298,22 @@
     "kasumi-morino": {
       "name": "Kasumi Morino",
       "jp": "森野カスミ",
-      "bio": "Mangaka thực hiện manga KonoSuba Fantastic Days thuộc MF Comics Alive, tập đầu xuất bản năm 2022.",
+      "bio": "Mangaka thực hiện các manga KonoSuba: An Explosion on This Wonderful World! (2016) và Fantastic Days (2022), thuộc MF Comics Alive.",
       "sources": [
         {
           "label": "KADOKAWA",
           "url": "https://www.kadokawa.co.jp/product/322203001257/"
+        },
+        {
+          "label": "KADOKAWA — Explosion",
+          "url": "https://www.kadokawa.co.jp/product/321608000320/"
         }
       ],
       "works": [
         {
           "title": "KonoSuba",
           "series": "KonoSuba",
-          "role": "Họa sĩ manga Fantastic Days",
+          "role": "Họa sĩ manga Explosion, Fantastic Days",
           "url": null
         }
       ]
@@ -6427,6 +6431,476 @@
           "url": null
         }
       ]
+    },
+    "oh-great": {
+      "name": "Oh! Great",
+      "jp": "大暮維人",
+      "bio": "Mangaka Nhật Bản, tác giả Air Gear. Từ năm 2018, Kodansha phát hành bản manga Bakemonogatari do ông thực hiện dựa trên nguyên tác NISIOISIN.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000310196"
+        }
+      ],
+      "works": [
+        {
+          "title": "Monogatari",
+          "series": "Monogatari",
+          "role": "Họa sĩ manga Bakemonogatari",
+          "url": null
+        }
+      ]
+    },
+    "motoki-yoshihara": {
+      "name": "Motoki Yoshihara",
+      "jp": "吉原基貴",
+      "bio": "Mangaka thực hiện bản manga Eighty-Six, do Square Enix phát hành từ năm 2018.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://orig-magazine.jp.square-enix.com/top/comics/detail/9784757558700/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Họa sĩ manga chính",
+          "url": null
+        }
+      ]
+    },
+    "takuya-shinjo": {
+      "name": "Takuya Shinjo",
+      "jp": "シンジョウタクヤ",
+      "bio": "Mangaka thực hiện ngoại truyện Eighty-Six Fragmental Neoteny; tập đầu được KADOKAWA phát hành tháng 9/2021.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322107001102/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Họa sĩ manga Fragmental Neoteny",
+          "url": null
+        }
+      ]
+    },
+    "suzume-somemiya": {
+      "name": "Suzume Somemiya",
+      "jp": "染宮すずめ",
+      "bio": "Mangaka phụ trách các ngoại truyện KonoSuba về sinh hoạt đời thường và Vanir, đồng thời thực hiện manga Eighty-Six Operation High School và Magical Girl Regina Lena.",
+      "sources": [
+        {
+          "label": "KADOKAWA — High School",
+          "url": "https://www.kadokawa.co.jp/product/322007000662/"
+        },
+        {
+          "label": "KADOKAWA — Regina Lena",
+          "url": "https://www.kadokawa.co.jp/product/322403000365"
+        },
+        {
+          "label": "KADOKAWA — KonoSuba",
+          "url": "https://www.kadokawa.co.jp/product/321803001254/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Họa sĩ manga ngoại truyện",
+          "url": null
+        },
+        {
+          "title": "KonoSuba",
+          "series": "KonoSuba",
+          "role": "Họa sĩ manga ngoại truyện",
+          "url": null
+        }
+      ]
+    },
+    "hakuya-yamazaki": {
+      "name": "Hakuya Yamazaki",
+      "jp": "山﨑博也",
+      "bio": "Mangaka thực hiện Eighty-Six Run Through the Battlefront, bản manga chuyển thể do Square Enix xuất bản.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://orig-magazine.jp.square-enix.com/top/comics/detail/9784757573086/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Họa sĩ manga Run Through the Battlefront",
+          "url": null
+        }
+      ]
+    },
+    "i-iv": {
+      "name": "I-IV",
+      "jp": "I-IV",
+      "bio": "Họa sĩ thiết kế cơ khí hư cấu cho Eighty-Six; credit chính thức xuất hiện trong bản light novel và các bản manga.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321611000297/"
+        }
+      ],
+      "works": [
+        {
+          "title": "86",
+          "series": "86",
+          "role": "Thiết kế cơ khí hư cấu",
+          "url": null
+        }
+      ]
+    },
+    "hideaki-anno": {
+      "name": "Hideaki Anno",
+      "jp": "庵野秀明",
+      "bio": "Đạo diễn và nhà sáng tạo hoạt hình, tổng đạo diễn loạt Rebuild of Evangelion do Khara sản xuất. Trong catalog, vai trò này thuộc nguyên tác anime và các ấn phẩm liên quan, không phải người vẽ manga chính.",
+      "sources": [
+        {
+          "label": "Khara — lịch sử",
+          "url": "https://www.khara.co.jp/history/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Đạo diễn anime",
+          "url": null
+        }
+      ]
+    },
+    "osamu-takahashi": {
+      "name": "Osamu Takahashi",
+      "jp": "高橋脩",
+      "bio": "Mangaka thực hiện Evangelion: The Shinji Ikari Raising Project, ngoại truyện phát hành tập đầu tháng 3/2006.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/200511000092/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Họa sĩ manga Shinji Ikari Raising Project",
+          "url": null
+        }
+      ]
+    },
+    "minmin": {
+      "name": "Min Min",
+      "jp": "眠民",
+      "bio": "Mangaka thực hiện Evangelion: Campus Apocalypse, manga ngoại truyện do KADOKAWA phát hành.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/200711000023/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Họa sĩ Campus Apocalypse",
+          "url": null
+        }
+      ]
+    },
+    "fumino-hayashi": {
+      "name": "Fumino Hayashi",
+      "jp": "林ふみの",
+      "bio": "Mangaka thực hiện Evangelion: Angelic Days, bản manga Kōtetsu no Girlfriend 2nd của KADOKAWA.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/200756000604/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Họa sĩ manga Angelic Days",
+          "url": null
+        }
+      ]
+    },
+    "takumi-yoshimura": {
+      "name": "Takumi Yoshimura",
+      "jp": "吉村工",
+      "bio": "Mangaka sáng tác Evangelion: The Shinji Ikari Detective Diary, dựa trên nguyên tác GAINAX và Khara; tập đầu phát hành tháng 6/2010.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/201004000062/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Họa sĩ manga Detective Diary",
+          "url": null
+        }
+      ]
+    },
+    "ikuto-yamashita": {
+      "name": "Ikuto Yamashita",
+      "jp": "山下いくと",
+      "bio": "Tác giả và họa sĩ liên quan đến Evangelion ANIMA, tiểu thuyết ngoại truyện của Evangelion, được KADOKAWA phát hành thành tập sách từ 2017.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321706000104/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Tác giả ANIMA",
+          "url": null
+        }
+      ]
+    },
+    "yushi-kawata": {
+      "name": "Yūshi Kawata",
+      "jp": "河田雄志",
+      "bio": "Đồng tác giả manga Evangelion: Pico Pico Middle School Students Legend, hợp tác với Yukito và nguyên tác Khara.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321510000290/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Đồng tác giả Pico Pico",
+          "url": null
+        }
+      ]
+    },
+    "yukito": {
+      "name": "Yukito",
+      "jp": "行徒",
+      "bio": "Đồng tác giả manga Evangelion: Pico Pico Middle School Students Legend cùng Yūshi Kawata; được KADOKAWA ghi nhận trong sách.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321510000290/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Đồng tác giả Pico Pico",
+          "url": null
+        }
+      ]
+    },
+    "daichi-matsuse": {
+      "name": "Daichi Matsuse",
+      "jp": "マツセダイチ",
+      "bio": "Mangaka thực hiện phần manga đầu tiên Re:Zero: A Day in the Capital, xuất bản năm 2014.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/301408000855/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Re:Zero",
+          "series": "Re:Zero",
+          "role": "Họa sĩ manga chương 1",
+          "url": null
+        }
+      ]
+    },
+    "haruno-atori": {
+      "name": "Haruno Atori",
+      "jp": "花鶏ハルノ",
+      "bio": "Mangaka thực hiện phần manga Re:Zero Chương 4: Sanctuary and Witch of Greed cùng Yu Aikawa, được KADOKAWA phát hành.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322102000343/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Re:Zero",
+          "series": "Re:Zero",
+          "role": "Họa sĩ manga chương 4",
+          "url": null
+        }
+      ]
+    },
+    "yu-aikawa": {
+      "name": "Yu Aikawa",
+      "jp": "相川有",
+      "bio": "Đồng tác giả manga Re:Zero Chương 4: Sanctuary and Witch of Greed, cùng Haruno Atori.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322102000343/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Re:Zero",
+          "series": "Re:Zero",
+          "role": "Đồng tác giả manga chương 4",
+          "url": null
+        }
+      ]
+    },
+    "motoi-fuyukawa": {
+      "name": "Motoi Fuyukawa",
+      "jp": "冬川基",
+      "bio": "Mangaka thực hiện A Certain Scientific Railgun, ngoại truyện của Index, đăng trên Dengeki Daioh từ 2007 và hoàn thành ở tập 21 năm 2026.",
+      "sources": [
+        {
+          "label": "KADOKAWA — thông cáo",
+          "url": "https://www.kadokawa.co.jp/topics/18217/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Index",
+          "series": "Index",
+          "role": "Họa sĩ manga Railgun",
+          "url": null
+        }
+      ]
+    },
+    "arata-yamaji": {
+      "name": "Arata Yamaji",
+      "jp": "山路新",
+      "bio": "Mangaka và đồng nguyên tác của A Certain Scientific Accelerator cùng Kazuma Kamachi; tham gia thiết kế nhân vật nguyên gốc.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://license.kadokawa.co.jp/anime/2019summer/entry-684.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Index",
+          "series": "Index",
+          "role": "Họa sĩ manga Accelerator",
+          "url": null
+        }
+      ]
+    },
+    "yasuhito-nogi": {
+      "name": "Yasuhito Nogi",
+      "jp": "乃木康仁",
+      "bio": "Mangaka thực hiện A Certain Scientific Mental Out, ngoại truyện Index do KADOKAWA xuất bản từ năm 2022.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322109000714/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Index",
+          "series": "Index",
+          "role": "Họa sĩ manga Mental Out",
+          "url": null
+        }
+      ]
+    },
+    "kento-sakaeda": {
+      "name": "Kento Sakaeda",
+      "jp": "栄田健人",
+      "bio": "Mangaka thực hiện ngoại truyện Goblin Slayer: Year One, đăng trên Young Gangan của Square Enix.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/yg/introduction/goblin/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Họa sĩ manga Year One",
+          "url": null
+        }
+      ]
+    },
+    "shogo-aoki": {
+      "name": "Shōgo Aoki",
+      "jp": "青木翔吾",
+      "bio": "Mangaka thực hiện ngoại truyện Goblin Slayer: Daikatana, được Square Enix phát hành dưới nhãn Gangan Comics UP!.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757565227/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Họa sĩ manga Daikatana",
+          "url": null
+        }
+      ]
+    },
+    "masahiro-ikeno": {
+      "name": "Masahiro Ikeno",
+      "jp": "池野雅博",
+      "bio": "Mangaka thực hiện Goblin Slayer: Brand New Day, chuyển thể từ tập 4 nguyên tác light novel của Kumo Kagyu.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/goblin_slayer-bnd/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Họa sĩ manga Brand New Day",
+          "url": null
+        }
+      ]
+    },
+    "shingo-adachi": {
+      "name": "Shingo Adachi",
+      "jp": "足立慎吾",
+      "bio": "Họa sĩ minh họa ngoại truyện tiểu thuyết Goblin Slayer: Year One, được GA Bunko phát hành từ năm 2018.",
+      "sources": [
+        {
+          "label": "GA Bunko",
+          "url": "https://ga.sbcr.jp/product/9784797390414/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Goblin Slayer",
+          "series": "Goblin Slayer",
+          "role": "Minh họa light novel Year One",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -6521,7 +6995,8 @@
     ],
     "Monogatari": [
       "nisioisin",
-      "vofan"
+      "vofan",
+      "oh-great"
     ],
     "Death Note": [
       "takeshi-obata",
@@ -6653,7 +7128,15 @@
       "jin-kagetsu"
     ],
     "Neon Genesis Evangelion": [
-      "yoshiyuki-sadamoto"
+      "yoshiyuki-sadamoto",
+      "hideaki-anno",
+      "osamu-takahashi",
+      "minmin",
+      "fumino-hayashi",
+      "takumi-yoshimura",
+      "ikuto-yamashita",
+      "yushi-kawata",
+      "yukito"
     ],
     "Dandadan": [
       "yukinobu-tatsu"
@@ -6727,7 +7210,10 @@
     "Index": [
       "kazuma-kamachi",
       "kiyotaka-haimura",
-      "chuya-kogino"
+      "chuya-kogino",
+      "motoi-fuyukawa",
+      "arata-yamaji",
+      "yasuhito-nogi"
     ],
     "Rascal Does Not Dream": [
       "hajime-kamoshida",
@@ -6784,7 +7270,8 @@
       "kurone-mishima",
       "masahito-watari",
       "hirukuma",
-      "kasumi-morino"
+      "kasumi-morino",
+      "suzume-somemiya"
     ],
     "Mashle": [
       "hajime-komoto"
@@ -6797,7 +7284,12 @@
     ],
     "86": [
       "asato-asato",
-      "shirabii"
+      "shirabii",
+      "motoki-yoshihara",
+      "takuya-shinjo",
+      "suzume-somemiya",
+      "hakuya-yamazaki",
+      "i-iv"
     ],
     "Grand Blue": [
       "kenji-inoue",
@@ -6805,7 +7297,10 @@
     ],
     "Re:Zero": [
       "tappei-nagatsuki",
-      "shinichiro-otsuka"
+      "shinichiro-otsuka",
+      "daichi-matsuse",
+      "haruno-atori",
+      "yu-aikawa"
     ],
     "Kusuriya no Hitorigoto": [
       "natsu-hyuga",
@@ -6948,7 +7443,11 @@
     "Goblin Slayer": [
       "kumo-kagyu",
       "noboru-kannatsuki",
-      "kosuke-kurose"
+      "kosuke-kurose",
+      "kento-sakaeda",
+      "shogo-aoki",
+      "masahiro-ikeno",
+      "shingo-adachi"
     ],
     "Ikigami": [
       "motoro-mase"
