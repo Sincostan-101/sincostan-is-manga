@@ -4001,6 +4001,722 @@
           "url": null
         }
       ]
+    },
+    "asa-rokushima": {
+      "name": "Asa Rokushima",
+      "jp": "六志麻あさ",
+      "bio": "Nhà văn light novel bắt đầu đăng truyện trên các nền tảng trực tuyến năm 2017, chủ yếu viết kỳ ảo. Là nguyên tác Cheat Fuyo Majutsushi được chuyển thể manga bởi Gyōmuyō Mochi.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://www.kodansha.co.jp/comic/products/0000426570"
+        }
+      ],
+      "works": [
+        {
+          "title": "Cheat Fuyo Majutsushi",
+          "series": "Cheat Fuyo Majutsushi",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "gyomuyo-mochi": {
+      "name": "Gyōmuyō Mochi",
+      "jp": "業務用餅",
+      "bio": "Mangaka thực hiện bản manga Cheat Fuyo Majutsushi dựa trên tiểu thuyết của Asa Rokushima; nhà xuất bản Kodansha ghi nhận họa sĩ là tác giả manga.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000426570"
+        }
+      ],
+      "works": [
+        {
+          "title": "Cheat Fuyo Majutsushi",
+          "series": "Cheat Fuyo Majutsushi",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "hifumi-asakura": {
+      "name": "Hifumi Asakura",
+      "jp": "朝倉一二三",
+      "bio": "Nhà văn, tác giả Around 40 Otoko no Isekai Tsuuhan, tiểu thuyết do Tsugikuru Books phát hành, sau được chuyển thể manga trên G Fantasy từ tháng 5/2019.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://orig-magazine.jp.square-enix.com/gfantasy/story/arafo_isekaitsuhan/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Around 40 Otoko no Isekai Tsuuhan",
+          "series": "Around 40 Otoko no Isekai Tsuuhan",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "umiharu": {
+      "name": "Umiharu",
+      "jp": "うみハル",
+      "bio": "Mangaka chuyển thể Around 40 Otoko no Isekai Tsuuhan, đăng trên G Fantasy của Square Enix từ tháng 5/2019.",
+      "sources": [
+        {
+          "label": "Square Enix",
+          "url": "https://orig-magazine.jp.square-enix.com/gfantasy/story/arafo_isekaitsuhan/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Around 40 Otoko no Isekai Tsuuhan",
+          "series": "Around 40 Otoko no Isekai Tsuuhan",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "kyosuke-nishiki": {
+      "name": "Kyosuke Nishiki",
+      "jp": "二式恭介",
+      "bio": "Mangaka Nhật Bản, tác giả Chanto Suenai Kyuuketsuki-chan, được KADOKAWA xuất bản thuộc Dragon Comics Age.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322111000707/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Chanto Suenai Kyuuketsuki-chan",
+          "series": "Chanto Suenai Kyuuketsuki-chan",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "kamio-fukuchi": {
+      "name": "Kamio Fukuchi",
+      "jp": "福地カミオ",
+      "bio": "Mangaka sáng tác Nekogami Jarashi! (4 tập, 2016–2017) và Yowayowa Sensei, có tập đầu xuất bản tháng 3/2023.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000374543"
+        },
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/series/6571"
+        }
+      ],
+      "works": [
+        {
+          "title": "Yowayowa Sensei",
+          "series": "Yowayowa Sensei",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "猫神じゃらし！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.akitashoten.co.jp/series/6571"
+        }
+      ]
+    },
+    "tsukikage": {
+      "name": "Tsukikage",
+      "jp": "槻影",
+      "bio": "Nhà văn light novel Nhật Bản, tác giả Daraku no Ō và Let This Grieving Soul Retire. Tập đầu Grieving Soul được GC Novels phát hành năm 2018.",
+      "sources": [
+        {
+          "label": "GC Novels",
+          "url": "https://gcnovels.jp/book/135"
+        },
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321509000783/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Let This Grieving Soul Retire",
+          "series": "Let This Grieving Soul Retire",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "堕落の王",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/321509000783/"
+        }
+      ]
+    },
+    "rai-hebino": {
+      "name": "Rai Hebino",
+      "jp": "蛇野らい",
+      "bio": "Mangaka chuyển thể Let This Grieving Soul Retire, thuộc Dengeki Comics NEXT, tập đầu phát hành tháng 10/2019.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321906000523/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Let This Grieving Soul Retire",
+          "series": "Let This Grieving Soul Retire",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "chyko": {
+      "name": "Chyko",
+      "jp": "チーコ",
+      "bio": "Họa sĩ minh họa tiểu thuyết Let This Grieving Soul Retire; được ghi nhận trong ấn phẩm chuyển thể manga của KADOKAWA.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/321906000523/"
+        },
+        {
+          "label": "GC Novels",
+          "url": "https://gcnovels.jp/book/135"
+        }
+      ],
+      "works": [
+        {
+          "title": "Let This Grieving Soul Retire",
+          "series": "Let This Grieving Soul Retire",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "daisuke-aizawa": {
+      "name": "Daisuke Aizawa",
+      "jp": "逢沢大介",
+      "bio": "Nhà văn Nhật Bản sáng tác The Eminence in Shadow, light novel được chuyển thể manga bởi Anri Sakano.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322606001250/"
+        }
+      ],
+      "works": [
+        {
+          "title": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+          "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "anri-sakano": {
+      "name": "Anri Sakano",
+      "jp": "坂野杏梨",
+      "bio": "Mangaka thực hiện bản chuyển thể The Eminence in Shadow, xuất bản dưới nhãn Kadokawa Comics Ace.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322606001250/"
+        }
+      ],
+      "works": [
+        {
+          "title": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+          "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "tozai": {
+      "name": "Tōzai",
+      "jp": "東西",
+      "bio": "Họa sĩ minh họa nguyên tác light novel The Eminence in Shadow, được KADOKAWA ghi nhận trong bản manga chuyển thể.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322606001250/"
+        }
+      ],
+      "works": [
+        {
+          "title": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+          "series": "The Eminence in Shadow (Chúa Tể Bóng Tối)",
+          "role": "Minh họa nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "norishiro-chan": {
+      "name": "Norishiro-chan",
+      "jp": "のりしろちゃん",
+      "bio": "Nhà viết nguyên tác manga Kizetsu Yuusha to Ansatsu Hime. Cũng tham gia sáng tác Otaku ni Yasashii Gal wa Inai!? của Coamix.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/comics/4253280862"
+        },
+        {
+          "label": "Coamix",
+          "url": "https://catalog.coamix.co.jp/otagal/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kizetsu Yuusha to Ansatsu Hime",
+          "series": "Kizetsu Yuusha to Ansatsu Hime",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "オタクに優しいギャルはいない!?",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://catalog.coamix.co.jp/otagal/"
+        }
+      ]
+    },
+    "yukiji-setsuda": {
+      "name": "Yukiji Setsuda",
+      "jp": "雪田幸路",
+      "bio": "Họa sĩ manga Kizetsu Yuusha to Ansatsu Hime, hợp tác với Norishiro-chan, phát hành bởi Akita Shoten.",
+      "sources": [
+        {
+          "label": "Akita Shoten",
+          "url": "https://www.akitashoten.co.jp/comics/4253280862"
+        }
+      ],
+      "works": [
+        {
+          "title": "Kizetsu Yuusha to Ansatsu Hime",
+          "series": "Kizetsu Yuusha to Ansatsu Hime",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "coolkyousinnjya": {
+      "name": "Coolkyousinnjya",
+      "jp": "クール教信者",
+      "bio": "Mangaka Nhật Bản, được biết đến với manga hài đời thường I Can’t Understand What My Husband Is Saying! (bản sách năm 2011) và Miss Kobayashi’s Dragon Maid (tập đầu năm 2014).",
+      "sources": [
+        {
+          "label": "Futabasha",
+          "url": "https://www.futabasha.co.jp/book/97845758440540000000?type=1"
+        },
+        {
+          "label": "Ichijinsha",
+          "url": "https://data.ichijinsha.co.jp/detail/75801261"
+        }
+      ],
+      "works": [
+        {
+          "title": "Miss Kobayashi’s Dragon Maid",
+          "series": "Miss Kobayashi’s Dragon Maid",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "旦那が何を言っているかわからない件",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://data.ichijinsha.co.jp/detail/75801261"
+        }
+      ]
+    },
+    "hiroshi-noda": {
+      "name": "Hiroshi Noda",
+      "jp": "野田宏",
+      "bio": "Nhà viết nguyên tác manga, hợp tác với Takahiro Wakamatsu trong Love After World Domination, No Longer Allowed in Another World và Ningyo-hime no Gomen ne Gohan.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://news.kodansha.co.jp/comics/8221"
+        },
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09861832"
+        }
+      ],
+      "works": [
+        {
+          "title": "Love After World Domination",
+          "series": "Love After World Domination",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "異世界失格",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://www.shogakukan.co.jp/books/09861832"
+        },
+        {
+          "title": "人魚姫のごめんねごはん",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://www.shogakukan.co.jp/books/09861832"
+        }
+      ]
+    },
+    "takahiro-wakamatsu": {
+      "name": "Takahiro Wakamatsu",
+      "jp": "若松卓宏",
+      "bio": "Mangaka phụ trách tranh trong các dự án cùng Hiroshi Noda, gồm Love After World Domination, No Longer Allowed in Another World và Ningyo-hime no Gomen ne Gohan.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://news.kodansha.co.jp/comics/8221"
+        },
+        {
+          "label": "Shogakukan",
+          "url": "https://www.shogakukan.co.jp/books/09861832"
+        }
+      ],
+      "works": [
+        {
+          "title": "Love After World Domination",
+          "series": "Love After World Domination",
+          "role": "Họa sĩ",
+          "url": null
+        },
+        {
+          "title": "異世界失格",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.shogakukan.co.jp/books/09861832"
+        },
+        {
+          "title": "人魚姫のごめんねごはん",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.shogakukan.co.jp/books/09861832"
+        }
+      ]
+    },
+    "akihito-tsukushi": {
+      "name": "Akihito Tsukushi",
+      "jp": "つくしあきひと",
+      "bio": "Mangaka Nhật Bản, tác giả Made in Abyss, manga phiêu lưu kỳ ảo của Takeshobo. Tập đầu xuất bản tháng 7/2013.",
+      "sources": [
+        {
+          "label": "Takeshobo",
+          "url": "https://www.takeshobo.co.jp/book/b10075007.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Made in Abyss",
+          "series": "Made in Abyss",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "tenya-yabuno": {
+      "name": "Tenya Yabuno",
+      "jp": "やぶのてんや",
+      "bio": "Mangaka chuyển thể Inazuma Eleven cho CoroCoro Comic từ năm 2008. Shogakukan còn ghi nhận bản Inazuma Eleven: Victory Road và manga Pokémon Horizon trong danh mục tác giả.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/books/091427950000d0000000"
+        },
+        {
+          "label": "Shogakukan — danh mục",
+          "url": "https://e-comi.shogakukan.co.jp/authors/1004"
+        }
+      ],
+      "works": [
+        {
+          "title": "Inazuma Eleven",
+          "series": "Inazuma Eleven",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "ポケットモンスター ホライズン",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://e-comi.shogakukan.co.jp/authors/1004"
+        }
+      ]
+    },
+    "yuto": {
+      "name": "Yuto",
+      "jp": "勇人",
+      "bio": "Mangaka Nhật Bản, tác giả Hanamaru Kindergarten (tập đầu năm 2007) và Sis Plus (xuất bản thuộc Big Gangan).",
+      "sources": [
+        {
+          "label": "Square Enix — Hanamaru",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757519992/"
+        },
+        {
+          "label": "Square Enix — Sis Plus",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536807/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hanamaru Kindergarten",
+          "series": "Hanamaru Kindergarten",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "シスプラス",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536807/"
+        }
+      ]
+    },
+    "fuji-sakimori": {
+      "name": "Fuji Sakimori",
+      "jp": "富士防人",
+      "bio": "Nhà viết nguyên tác manga Rosen Garten Saga, hợp tác với họa sĩ Bakotsu Tonooka. Hồ sơ công khai hiện mới xác minh được vai trò sáng tác.",
+      "sources": [
+        {
+          "label": "HERO’S Web",
+          "url": "https://viewer.heros-web.com/episode/12207421983510366553"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rosen Garten Saga",
+          "series": "Rosen Garten Saga",
+          "role": "Nguyên tác",
+          "url": null
+        }
+      ]
+    },
+    "bakotsu-tonooka": {
+      "name": "Bakotsu Tonooka",
+      "jp": "外岡馬骨",
+      "bio": "Mangaka phụ trách tranh Rosen Garten Saga, được HERO’S ghi nhận là họa sĩ của loạt manga này.",
+      "sources": [
+        {
+          "label": "HERO’S Web",
+          "url": "https://viewer.heros-web.com/episode/12207421983510366553"
+        }
+      ],
+      "works": [
+        {
+          "title": "Rosen Garten Saga",
+          "series": "Rosen Garten Saga",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "takahiro": {
+      "name": "Takahiro",
+      "jp": "タカヒロ",
+      "bio": "Nhà sáng tác kịch bản và nguyên tác manga. Viết Akame ga Kill! cùng họa sĩ Tetsuya Tashiro, sau đó hợp tác với Yōhei Takemura trong Mato Seihei no Slave.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000026182800"
+        },
+        {
+          "label": "Square Enix",
+          "url": "https://magazine.jp.square-enix.com/joker/series/akame/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Mato Seihei no Slave",
+          "series": "Mato Seihei no Slave",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "アカメが斬る！",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://magazine.jp.square-enix.com/joker/series/akame/"
+        }
+      ]
+    },
+    "yohei-takemura": {
+      "name": "Yōhei Takemura",
+      "jp": "竹村洋平",
+      "bio": "Mangaka từng thực hiện bản manga Listen to Me, Girls. I Am Your Father! trên Jump SQ, sau đó phụ trách tranh Mato Seihei no Slave.",
+      "sources": [
+        {
+          "label": "Shueisha",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000026182800"
+        },
+        {
+          "label": "Jump SQ",
+          "url": "https://jumpsq.shueisha.co.jp/rensai/papanoiukoto/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Mato Seihei no Slave",
+          "series": "Mato Seihei no Slave",
+          "role": "Họa sĩ manga",
+          "url": null
+        },
+        {
+          "title": "パパのいうことを聞きなさい!",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://jumpsq.shueisha.co.jp/rensai/papanoiukoto/"
+        }
+      ]
+    },
+    "aya-hirakawa": {
+      "name": "Aya Hirakawa",
+      "jp": "ひらかわあや",
+      "bio": "Mangaka của Shogakukan, sáng tác Kunisaki Izumo no Jijō và Mikadono Sanshimai wa Angai, Choroi.",
+      "sources": [
+        {
+          "label": "Shogakukan — Mikadono",
+          "url": "https://www.shogakukan.co.jp/books/09855026"
+        },
+        {
+          "label": "Shogakukan — Kunisaki",
+          "url": "https://e-comi.shogakukan.co.jp/books/091222700000d0000000"
+        }
+      ],
+      "works": [
+        {
+          "title": "Mikadono Sanshimai wa Angai, Choroi.",
+          "series": "Mikadono Sanshimai wa Angai, Choroi.",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "國崎出雲の事情",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://e-comi.shogakukan.co.jp/books/091222700000d0000000"
+        }
+      ]
+    },
+    "taichi-nagaoka": {
+      "name": "Taichi Nagaoka",
+      "jp": "長岡太一",
+      "bio": "Mangaka Nhật Bản, tác giả manga hài lãng mạn Please Go Home, Miss Akutsu!, thuộc Kadokawa Comics Ace.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://www.kadokawa.co.jp/product/322605000901/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Please Go Home, Miss Akutsu!",
+          "series": "Please Go Home, Miss Akutsu!",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "inoue": {
+      "name": "INOUE",
+      "jp": "イノウエ",
+      "bio": "Mangaka Nhật Bản sáng tác The Duke of Death and His Maid; sau đó thực hiện Kimi no Katana ga Oreru made, được Shogakukan giới thiệu là tác phẩm kế tiếp.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://e-comi.shogakukan.co.jp/books/091280990000d0000000"
+        },
+        {
+          "label": "Shogakukan — tác phẩm mới",
+          "url": "https://e-comi.shogakukan.co.jp/books/098527780000d0000000?rcmd=b"
+        }
+      ],
+      "works": [
+        {
+          "title": "Shinigami Bocchan to Kuro Maid",
+          "series": "Shinigami Bocchan to Kuro Maid",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "君の刀が折れるまで 〜月宮まつりの恋難き〜",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://e-comi.shogakukan.co.jp/books/098527780000d0000000?rcmd=b"
+        }
+      ]
+    },
+    "shinya-murata": {
+      "name": "Shinya Murata",
+      "jp": "村田真哉",
+      "bio": "Nhà viết nguyên tác manga, sáng tác Arachnid cùng Ifuji Shinsen và Killing Bites cùng Kazasa Sumita.",
+      "sources": [
+        {
+          "label": "HERO’S Web",
+          "url": "https://viewer.heros-web.com/episode/10834108156632483702"
+        },
+        {
+          "label": "Square Enix",
+          "url": "https://orig-magazine.jp.square-enix.com/joker/series/arachnid/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Killing Bites",
+          "series": "Killing Bites",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "アラクニド",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://orig-magazine.jp.square-enix.com/joker/series/arachnid/"
+        }
+      ]
+    },
+    "kazasa-sumita": {
+      "name": "Kazasa Sumita",
+      "jp": "隅田かずあさ",
+      "bio": "Mangaka phụ trách tranh Killing Bites dựa trên nguyên tác Shinya Murata, được HERO’S Web ghi nhận.",
+      "sources": [
+        {
+          "label": "HERO’S Web",
+          "url": "https://viewer.heros-web.com/episode/10834108156632483702"
+        }
+      ],
+      "works": [
+        {
+          "title": "Killing Bites",
+          "series": "Killing Bites",
+          "role": "Họa sĩ manga",
+          "url": null
+        }
+      ]
+    },
+    "siu": {
+      "name": "SIU",
+      "jp": "SIU",
+      "bio": "Tác giả webtoon Hàn Quốc Tower of God. WEBTOON ghi tên công khai SIU; chỉ các bản sách in Nhật được xác minh mới thuộc kho sưu tập MangaKệ.",
+      "sources": [
+        {
+          "label": "WEBTOON",
+          "url": "https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95"
+        }
+      ],
+      "works": [
+        {
+          "title": "Tower of God",
+          "series": "Tower of God",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
     }
   },
   "bySeries": {
@@ -4419,6 +5135,74 @@
     ],
     "Orange": [
       "ichigo-takano"
+    ],
+    "Cheat Fuyo Majutsushi": [
+      "asa-rokushima",
+      "gyomuyo-mochi"
+    ],
+    "Around 40 Otoko no Isekai Tsuuhan": [
+      "hifumi-asakura",
+      "umiharu"
+    ],
+    "Chanto Suenai Kyuuketsuki-chan": [
+      "kyosuke-nishiki"
+    ],
+    "Yowayowa Sensei": [
+      "kamio-fukuchi"
+    ],
+    "Let This Grieving Soul Retire": [
+      "tsukikage",
+      "rai-hebino",
+      "chyko"
+    ],
+    "The Eminence in Shadow (Chúa Tể Bóng Tối)": [
+      "daisuke-aizawa",
+      "anri-sakano",
+      "tozai"
+    ],
+    "Kizetsu Yuusha to Ansatsu Hime": [
+      "norishiro-chan",
+      "yukiji-setsuda"
+    ],
+    "Miss Kobayashi’s Dragon Maid": [
+      "coolkyousinnjya"
+    ],
+    "Love After World Domination": [
+      "hiroshi-noda",
+      "takahiro-wakamatsu"
+    ],
+    "Made in Abyss": [
+      "akihito-tsukushi"
+    ],
+    "Inazuma Eleven": [
+      "tenya-yabuno"
+    ],
+    "Hanamaru Kindergarten": [
+      "yuto"
+    ],
+    "Rosen Garten Saga": [
+      "fuji-sakimori",
+      "bakotsu-tonooka"
+    ],
+    "Mato Seihei no Slave": [
+      "takahiro",
+      "yohei-takemura"
+    ],
+    "Mikadono Sanshimai wa Angai, Choroi.": [
+      "aya-hirakawa"
+    ],
+    "Please Go Home, Miss Akutsu!": [
+      "taichi-nagaoka"
+    ],
+    "Shinigami Bocchan to Kuro Maid": [
+      "inoue"
+    ],
+    "Killing Bites": [
+      "shinya-murata",
+      "kazasa-sumita"
+    ],
+    "Tower of God": [
+      "siu"
     ]
   },
   "updated": "2026-12-24"
