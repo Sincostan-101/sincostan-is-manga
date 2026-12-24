@@ -127,7 +127,8 @@
     "data/updates/fire-force-cover-audit-20261224.json",
     "data/updates/tougen-anki-cover-audit-20261224.json",
     "data/updates/twentieth-century-boys-cover-audit-20261224.json",
-    "data/updates/vinland-saga-cover-audit-20261224.json"
+    "data/updates/vinland-saga-cover-audit-20261224.json",
+    "data/updates/golden-kamuy-cover-audit-20261224.json"
   ],
   "source": "MangaKe local verified active 4d30de83 plus Hikaru JP audit",
   "baseSha256": "5b1a7f364b5ebe0d365db0b418015874c9cc27553e65ad5998c87b4577fd74b7",
@@ -211,6 +212,7 @@
     "data/updates/cover-repair-20261224-fire-force.json",
     "data/updates/cover-repair-20261224-tougen-anki.json",
     "data/updates/cover-repair-20261224-twentieth-century-boys.json",
-    "data/updates/cover-repair-20261224-vinland-saga.json"
+    "data/updates/cover-repair-20261224-vinland-saga.json",
+    "data/updates/cover-repair-20261224-golden-kamuy.json"
   ]
 }
