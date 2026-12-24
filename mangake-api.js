@@ -14,7 +14,8 @@ async function loadCatalog(){
  if(catalogPromise)return catalogPromise;
  catalogPromise=(async()=>{
   const manifest=await fetchJSON('data/manifest.json');
-  const [all,patches,coverPatches]=await Promise.all([fetchJSON(manifest.base),fetchJSONBatch(manifest.updates||[]),fetchJSONBatch(manifest.coverUpdates||[])]);const profiles={},profileNotes={},evidence={};
+  const loadOverlayGroup=async (files,bundles,count)=>{files=files||[];bundles=bundles||[];if(!bundles.length)return fetchJSONBatch(files);if(!Number.isInteger(count)||count<0||count>files.length)throw Error('Invalid overlay bundle count');const [packed,tail]=await Promise.all([fetchJSONBatch(bundles),fetchJSONBatch(files.slice(count))]);const prefix=packed.flat();if(prefix.length!==count)throw Error('Incomplete overlay bundle');return prefix.concat(tail);};
+  const [all,patches,coverPatches]=await Promise.all([fetchJSON(manifest.base),loadOverlayGroup(manifest.updates,manifest.updateBundles,manifest.bundledUpdateCount),loadOverlayGroup(manifest.coverUpdates,manifest.coverBundles,manifest.bundledCoverCount)]);const profiles={},profileNotes={},evidence={};
   if(!Array.isArray(all.seed)||!Array.isArray(all.sales)||!all.images||!all.mal)throw Error('Invalid base catalog');
   for(const patch of patches){
    if(!patch.series||!Array.isArray(patch.rows)||!Array.isArray(patch.sales)||patch.rows.some(r=>r.series!==patch.series||r.market!=='JP')||patch.sales.some(r=>r.series!==patch.series||r.market!=='JP'))throw Error('Invalid title patch');

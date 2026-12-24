@@ -400,5 +400,42 @@
     "data/updates/cover-repair-20261224-vung-dat-xa-xam.json",
     "data/updates/cover-repair-20261224-vuong-quoc-that-tich.json",
     "data/updates/cover-repair-20261224-youchien-wars.json"
-  ]
+  ],
+  "updateBundles": [
+    "data/bundles/updates-20261224-01.json.gz",
+    "data/bundles/updates-20261224-02.json.gz",
+    "data/bundles/updates-20261224-03.json.gz",
+    "data/bundles/updates-20261224-04.json.gz",
+    "data/bundles/updates-20261224-05.json.gz",
+    "data/bundles/updates-20261224-06.json.gz",
+    "data/bundles/updates-20261224-07.json.gz",
+    "data/bundles/updates-20261224-08.json.gz",
+    "data/bundles/updates-20261224-09.json.gz",
+    "data/bundles/updates-20261224-10.json.gz",
+    "data/bundles/updates-20261224-11.json.gz",
+    "data/bundles/updates-20261224-12.json.gz",
+    "data/bundles/updates-20261224-13.json.gz",
+    "data/bundles/updates-20261224-14.json.gz",
+    "data/bundles/updates-20261224-15.json.gz",
+    "data/bundles/updates-20261224-16.json.gz",
+    "data/bundles/updates-20261224-17.json.gz",
+    "data/bundles/updates-20261224-18.json.gz",
+    "data/bundles/updates-20261224-19.json.gz",
+    "data/bundles/updates-20261224-20.json.gz",
+    "data/bundles/updates-20261224-21.json.gz",
+    "data/bundles/updates-20261224-22.json.gz",
+    "data/bundles/updates-20261224-23.json.gz",
+    "data/bundles/updates-20261224-24.json.gz",
+    "data/bundles/updates-20261224-25.json.gz",
+    "data/bundles/updates-20261224-26.json.gz",
+    "data/bundles/updates-20261224-27.json.gz",
+    "data/bundles/updates-20261224-28.json.gz"
+  ],
+  "bundledUpdateCount": 220,
+  "coverBundles": [
+    "data/bundles/coverUpdates-20261224-01.json.gz",
+    "data/bundles/coverUpdates-20261224-02.json.gz",
+    "data/bundles/coverUpdates-20261224-03.json.gz"
+  ],
+  "bundledCoverCount": 172
 }
