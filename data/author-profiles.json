@@ -1658,6 +1658,742 @@
           "url": "https://shinsho.shueisha.co.jp/specials/gantz/"
         }
       ]
+    },
+    "yoshiyuki-sadamoto": {
+      "name": "Yoshiyuki Sadamoto",
+      "jp": "貞本義行",
+      "bio": "Họa sĩ manga và nhà thiết kế nhân vật anime. Ông ra mắt manga từ thời sinh viên, thiết kế nhân vật cho Evangelion và trực tiếp thực hiện manga 14 tập, sau đó được tái bản thành 7 tập khổ A5.",
+      "sources": [
+        {
+          "label": "KADOKAWA",
+          "url": "https://store.kadokawa.co.jp/shop/g/g321912000621/"
+        },
+        {
+          "label": "ILC Supporters — hồ sơ",
+          "url": "https://ilcsupporters.jp/portfolio/supporters_006/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Neon Genesis Evangelion",
+          "series": "Neon Genesis Evangelion",
+          "role": "Họa sĩ manga, thiết kế nhân vật",
+          "url": null
+        },
+        {
+          "title": "Summer Wars (漫画版)",
+          "series": null,
+          "role": "Thiết kế nhân vật",
+          "url": "https://www.kadokawa.co.jp/product/321304000049/"
+        }
+      ]
+    },
+    "yukinobu-tatsu": {
+      "name": "Yukinobu Tatsu",
+      "jp": "龍幸伸",
+      "bio": "Tác giả ra mắt với 正義の禄号, từng sáng tác FIRE BALL! trước khi đăng Dandadan từ tháng 4/2021. Dandadan nhận giải manga Shogakukan lần thứ 71.",
+      "sources": [
+        {
+          "label": "Shogakukan — giải manga",
+          "url": "https://www.shogakukan.co.jp/storage/files/article/2026/%E7%AC%AC71%E5%9B%9E%E5%B0%8F%E5%AD%A6%E9%A4%A8%E6%BC%AB%E7%94%BB%E8%B3%9E%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf#page=4"
+        },
+        {
+          "label": "Shueisha",
+          "url": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-882599-1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Dandadan",
+          "series": "Dandadan",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "george-morikawa": {
+      "name": "George Morikawa",
+      "jp": "森川ジョージ",
+      "bio": "Ra mắt năm 1983 với Silhouette Night. Sau hai loạt truyện trên Weekly Shōnen Magazine, ông sáng tác Hajime no Ippo, nhận giải Kodansha manga lần thứ 15 cho bộ truyện này.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000012336"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hajime no Ippo",
+          "series": "Hajime no Ippo",
+          "role": "Tác giả",
+          "url": null
+        }
+      ]
+    },
+    "kanehito-yamada": {
+      "name": "Kanehito Yamada",
+      "jp": "山田鐘人",
+      "bio": "Nhà sáng tác manga. Sau Bōcchi Hakase to Robot Shōjo no Zetsubōteki Utopia, Yamada viết nguyên tác Frieren, đăng từ năm 2020 trên Weekly Shōnen Sunday.",
+      "sources": [
+        {
+          "label": "Shogakukan — hồ sơ tác phẩm",
+          "url": "https://adpocket.shogakukan.co.jp//mangaplanning/detail/b8aed072d29403ece56ae9641638ddd50d420f950bde0eefc092ee8879554141"
+        }
+      ],
+      "works": [
+        {
+          "title": "Frieren",
+          "series": "Frieren",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "ぼっち博士とロボット少女の絶望的ユートピア",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://adpocket.shogakukan.co.jp//mangaplanning/detail/b8aed072d29403ece56ae9641638ddd50d420f950bde0eefc092ee8879554141"
+        }
+      ]
+    },
+    "tsukasa-abe": {
+      "name": "Tsukasa Abe",
+      "jp": "アベツカサ",
+      "bio": "Họa sĩ manga Nhật Bản. Frieren là loạt truyện dài kỳ đầu tiên của Abe; họa sĩ làm việc cùng nguyên tác Kanehito Yamada từ năm 2020.",
+      "sources": [
+        {
+          "label": "Shogakukan",
+          "url": "https://adpocket.shogakukan.co.jp//mangaplanning/detail/b8aed072d29403ece56ae9641638ddd50d420f950bde0eefc092ee8879554141"
+        }
+      ],
+      "works": [
+        {
+          "title": "Frieren",
+          "series": "Frieren",
+          "role": "Họa sĩ",
+          "url": null
+        }
+      ]
+    },
+    "kei-urana": {
+      "name": "Kei Urana",
+      "jp": "裏那圭",
+      "bio": "Mangaka sáng tác Gachiakuta, hợp tác với nhà thiết kế graffiti Hideyoshi Ando để xây dựng phong cách hình ảnh riêng của bộ truyện.",
+      "sources": [
+        {
+          "label": "Kodansha",
+          "url": "https://www.kodansha.co.jp/comic/products/0000365342"
+        },
+        {
+          "label": "Anime chính thức",
+          "url": "https://gachiakuta-anime.com/news/detail/?id=1117628"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gachiakuta",
+          "series": "Gachiakuta",
+          "role": "Tác giả manga",
+          "url": null
+        }
+      ]
+    },
+    "hideyoshi-ando": {
+      "name": "Hideyoshi Ando",
+      "jp": "晏童秀吉",
+      "bio": "Nhà thiết kế graffiti, hợp tác cùng Kei Urana trong Gachiakuta. Nguồn chính thức ghi nhận vai trò thiết kế graffiti, không phải nguyên tác riêng.",
+      "sources": [
+        {
+          "label": "Anime chính thức",
+          "url": "https://gachiakuta-anime.com/news/detail/?id=1117628"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gachiakuta",
+          "series": "Gachiakuta",
+          "role": "Thiết kế graffiti",
+          "url": null
+        }
+      ]
+    },
+    "muneyuki-kaneshiro": {
+      "name": "Muneyuki Kaneshiro",
+      "jp": "金城宗幸",
+      "bio": "Nhà viết nguyên tác manga, hợp tác với Akeji Fujimura trong As the Gods Will và Yusuke Nomura trong manga bóng đá Blue Lock.",
+      "sources": [
+        {
+          "label": "Kodansha — Blue Lock",
+          "url": "https://www.kodansha.co.jp/comic/products/0000429942"
+        },
+        {
+          "label": "Kodansha — As the Gods Will",
+          "url": "https://www.kodansha.co.jp/comic/products/0000017300"
+        }
+      ],
+      "works": [
+        {
+          "title": "Blue Lock",
+          "series": "Blue Lock",
+          "role": "Nguyên tác",
+          "url": null
+        },
+        {
+          "title": "神さまの言うとおり",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://www.kodansha.co.jp/comic/products/0000017300"
+        }
+      ]
+    },
+    "yusuke-nomura": {
+      "name": "Yusuke Nomura",
+      "jp": "ノ村優介",
+      "bio": "Họa sĩ manga. Từng vẽ Dolly Kill Kill cùng tác giả nguyên tác Yukiaki Kurando, sau đó phụ trách tranh Blue Lock với nguyên tác Muneyuki Kaneshiro.",
+      "sources": [
+        {
+          "label": "Kodansha — Blue Lock",
+          "url": "https://www.kodansha.co.jp/comic/products/0000429942"
+        },
+        {
+          "label": "Kodansha — Dolly Kill Kill",
+          "url": "https://www.kodansha.co.jp/comic/products/0000019369"
+        }
+      ],
+      "works": [
+        {
+          "title": "Blue Lock",
+          "series": "Blue Lock",
+          "role": "Họa sĩ",
+          "url": null
+        },
+        {
+          "title": "ドリィ キルキル",
+          "series": null,
+          "role": "Họa sĩ",
+          "url": "https://www.kodansha.co.jp/comic/products/0000019369"
+        }
+      ]
+    },
+    "kiyohiko-azuma": {
+      "name": "Kiyohiko Azuma",
+      "jp": "あずまきよひこ",
+      "bio": "Mangaka Nhật Bản, sáng tác Azumanga Daioh và Yotsuba&!, hai bộ truyện hài đời thường. Ông còn xuất bản sách tranh Yotsuba và các động vật đen trắng.",
+      "sources": [
+        {
+          "label": "KADOKAWA — Azumanga",
+          "url": "https://www.kadokawa.co.jp/product/312165700000/"
+        },
+        {
+          "label": "KADOKAWA — Yotsuba",
+          "url": "https://www.kadokawa.co.jp/product/200611000244/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Yotsuba",
+          "series": "Yotsuba",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "あずまんが大王",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/312165700000/"
+        }
+      ]
+    },
+    "hiroshi-takahashi": {
+      "name": "Hiroshi Takahashi",
+      "jp": "髙橋ヒロシ",
+      "bio": "Tác giả manga Crows và Worst, các bộ truyện học đường về thanh thiếu niên. Crows Zero phát triển từ thế giới Crows; ông còn sáng tác Junk Rank Family và Dust Land.",
+      "sources": [
+        {
+          "label": "Akita Shoten — Crows Zero",
+          "url": "https://www.akitashoten.co.jp/series/2398"
+        },
+        {
+          "label": "Akita Shoten — Dust Land",
+          "url": "https://arc.akitashoten.co.jp/comics/dustland/1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Crows Zero",
+          "series": "Crows Zero",
+          "role": "Nguyên tác thế giới Crows",
+          "url": null
+        },
+        {
+          "title": "クローズ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://arc.akitashoten.co.jp/comics/dustland/1"
+        },
+        {
+          "title": "WORST",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://arc.akitashoten.co.jp/comics/dustland/1"
+        },
+        {
+          "title": "ジャンク・ランク・ファミリー",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://arc.akitashoten.co.jp/comics/jank/1"
+        },
+        {
+          "title": "ダストランド",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://arc.akitashoten.co.jp/comics/dustland/1"
+        }
+      ]
+    },
+    "kota-hirano": {
+      "name": "Kōta Hirano",
+      "jp": "平野耕太",
+      "bio": "Tác giả manga Hellsing, có tập đầu năm 1998. Sau đó ông sáng tác Drifters, manga kỳ ảo với các nhân vật lịch sử, có tập đầu năm 2010.",
+      "sources": [
+        {
+          "label": "Shōnen Gahōsha — Hellsing",
+          "url": "https://www.shonengahosha.co.jp/book_Info.php?id=7291"
+        },
+        {
+          "label": "Shōnen Gahōsha — Drifters",
+          "url": "https://www.shonengahosha.co.jp/book_Info.php?id=6358"
+        }
+      ],
+      "works": [
+        {
+          "title": "Hellsing",
+          "series": "Hellsing",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ドリフターズ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shonengahosha.co.jp/book_Info.php?id=6358"
+        }
+      ]
+    },
+    "motoka-murakami": {
+      "name": "Motoka Murakami",
+      "jp": "村上もとか",
+      "bio": "Mangaka Nhật Bản. Sáng tác Akai Pegasus năm 1977 và Musashi no Ken năm 1981, bộ sau nhận giải Shogakukan manga lần thứ 29. RON nhận giải ưu tú tại Japan Media Arts Festival; JIN là một tác phẩm lịch sử y khoa tiêu biểu.",
+      "sources": [
+        {
+          "label": "Cục Văn hóa Nhật Bản",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/murakami-motoka/index.html"
+        },
+        {
+          "label": "Shueisha",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-619154-8&mode=1"
+        }
+      ],
+      "works": [
+        {
+          "title": "JIN",
+          "series": "JIN",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "赤いペガサス",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/murakami-motoka/index.html"
+        },
+        {
+          "title": "六三四の剣",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/murakami-motoka/index.html"
+        },
+        {
+          "title": "龍 -RON-",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/murakami-motoka/index.html"
+        }
+      ]
+    },
+    "masami-kurumada": {
+      "name": "Masami Kurumada",
+      "jp": "車田正美",
+      "bio": "Mangaka nổi tiếng với manga quyền Anh Ring ni Kakero rồi Saint Seiya lấy cảm hứng từ thần thoại Hy Lạp, bắt đầu đăng năm 1985. Sự nghiệp còn có Fūma no Kojirō, Otoko Zaka và B’T X.",
+      "sources": [
+        {
+          "label": "Trang tác giả chính thức",
+          "url": "https://kurumadapro.com/profile/"
+        },
+        {
+          "label": "Shueisha — Manga Expo",
+          "url": "https://shueisha-mangaexpo.jp/memory/033.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Saint Seiya",
+          "series": "Saint Seiya",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "リングにかけろ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://kurumadapro.com/profile/"
+        },
+        {
+          "title": "風魔の小次郎",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://kurumadapro.com/profile/"
+        },
+        {
+          "title": "男坂",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-883608-9"
+        },
+        {
+          "title": "B’T X",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://kurumadapro.com/profile/"
+        }
+      ]
+    },
+    "go-nagai": {
+      "name": "Go Nagai",
+      "jp": "永井豪",
+      "bio": "Sinh năm 1945 ở Wajima, từng làm trợ lý cho Shōtarō Ishinomori và ra mắt manga năm 1967. Nổi tiếng với Devilman, Mazinger Z và Cutie Honey. Nhận giải Kodansha manga cho Susano Ō năm 1980.",
+      "sources": [
+        {
+          "label": "Tỉnh Ishikawa — hồ sơ",
+          "url": "https://www.pref.ishikawa.lg.jp/kisya/r6-1/documents/0527_10_kankousenryaku.pdf#page=1"
+        },
+        {
+          "label": "Bảo tàng Văn hóa Kyoto",
+          "url": "https://www.bunpaku.or.jp/exhi_special_post/20261128-20270111/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Devilman",
+          "series": "Devilman",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "マジンガーZ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.pref.ishikawa.lg.jp/kisya/r6-1/documents/0527_10_kankousenryaku.pdf#page=1"
+        },
+        {
+          "title": "キューティーハニー",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.pref.ishikawa.lg.jp/kisya/r6-1/documents/0527_10_kankousenryaku.pdf#page=1"
+        },
+        {
+          "title": "凄ノ王",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.pref.ishikawa.lg.jp/kisya/r6-1/documents/0527_10_kankousenryaku.pdf#page=1"
+        }
+      ]
+    },
+    "yuki-urushibara": {
+      "name": "Yuki Urushibara",
+      "jp": "漆原友紀",
+      "bio": "Ra mắt với Mushishi, phát triển từ truyện ngắn đoạt giải lớn Afternoon Shiki mùa đông 1998. Mushishi giành giải Kodansha manga lần thứ 30 hạng mục phổ thông. Các tác phẩm sau gồm Suiiki và Neko ga Nishi Mukya.",
+      "sources": [
+        {
+          "label": "Kodansha Afternoon",
+          "url": "https://afternoon.kodansha.co.jp/a/urushibarayuki.html"
+        }
+      ],
+      "works": [
+        {
+          "title": "Mushishi",
+          "series": "Mushishi",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "フィラメント",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kodansha.co.jp/comic/products/0000030266"
+        },
+        {
+          "title": "水域",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/urushibarayuki.html"
+        },
+        {
+          "title": "猫が西向きゃ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/urushibarayuki.html"
+        }
+      ]
+    },
+    "kozueko-morimoto": {
+      "name": "Kozueko Morimoto",
+      "jp": "森本梢子",
+      "bio": "Ra mắt truyện tranh năm 1985 với 抱き寄せてプロポーズ trên VIVID YOU. Nổi tiếng với Gokusen, đồng thời sáng tác các tác phẩm hài kỳ ảo như Ashi Girl và Janome no Me.",
+      "sources": [
+        {
+          "label": "Shueisha — hồ sơ",
+          "url": "https://cocohana.shueisha.co.jp/story/morimoto/janomenome/"
+        },
+        {
+          "label": "Shueisha — Gokusen",
+          "url": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-619141-8"
+        }
+      ],
+      "works": [
+        {
+          "title": "Gokusen",
+          "series": "Gokusen",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "じゃのめのめ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://cocohana.shueisha.co.jp/story/morimoto/janomenome/"
+        },
+        {
+          "title": "たまのこしいれ-アシガールEDO-",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://cocohana.shueisha.co.jp/story/morimoto/tamano/"
+        }
+      ]
+    },
+    "shinobu-kaitani": {
+      "name": "Shinobu Kaitani",
+      "jp": "甲斐谷忍",
+      "bio": "Mangaka Nhật Bản, tác giả Liar Game và One Outs. Cả hai tác phẩm khai thác chiến thuật, tâm lý và các cuộc đấu trí; tập đầu One Outs xuất bản năm 1999.",
+      "sources": [
+        {
+          "label": "Shueisha — Liar Game",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-619475-4"
+        },
+        {
+          "label": "Shueisha — One Outs",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08875799875799315501"
+        }
+      ],
+      "works": [
+        {
+          "title": "Liar Game",
+          "series": "Liar Game",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ONE OUTS",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08875799875799315501"
+        }
+      ]
+    },
+    "kamome-shirahama": {
+      "name": "Kamome Shirahama",
+      "jp": "白浜鴎",
+      "bio": "Tốt nghiệp ngành thiết kế Đại học Nghệ thuật Tokyo, sau đó làm họa sĩ tự do và mangaka. Tác giả Witch Hat Atelier, từng thiết kế bìa cho Marvel, DC và Star Wars.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://morning.kodansha.co.jp/a/shirahamakamome.html"
+        },
+        {
+          "label": "KADOKAWA — Enidewi",
+          "url": "https://www.kadokawa.co.jp/product/201302000123/"
+        }
+      ],
+      "works": [
+        {
+          "title": "Witch Hat Atelier",
+          "series": "Witch Hat Atelier",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "エニデヴィ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.kadokawa.co.jp/product/201302000123/"
+        }
+      ]
+    },
+    "misaki-takamatsu": {
+      "name": "Misaki Takamatsu",
+      "jp": "高松美咲",
+      "bio": "Đạt giải khuyến khích Afternoon Shiki mùa thu 2012 với Hakoniwa no Kodomo. Ra mắt truyện dài với Canaria-tachi no Fune, sau đó bắt đầu Skip and Loafer năm 2018; bộ này đoạt giải Kodansha manga lần thứ 47.",
+      "sources": [
+        {
+          "label": "Kodansha — hồ sơ",
+          "url": "https://afternoon.kodansha.co.jp/a/takamatsumisaki.html"
+        },
+        {
+          "label": "Kodansha — giải thưởng",
+          "url": "https://www.kodansha.co.jp/comic/products/0000318780"
+        }
+      ],
+      "works": [
+        {
+          "title": "Skip and Loafer",
+          "series": "Skip and Loafer",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "カナリアたちの舟",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://afternoon.kodansha.co.jp/a/takamatsumisaki.html"
+        }
+      ]
+    },
+    "yana-toboso": {
+      "name": "Yana Toboso",
+      "jp": "枢やな",
+      "bio": "Mangaka Nhật Bản, ra mắt truyện dài trên G Fantasy với RustBlaster rồi sáng tác Black Butler. Black Butler được Square Enix tổ chức triển lãm kỷ niệm 15 năm vào 2021.",
+      "sources": [
+        {
+          "label": "Square Enix — RustBlaster",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757516922/"
+        },
+        {
+          "label": "Square Enix — triển lãm",
+          "url": "https://www.jp.square-enix.com/company/ja/news/files/91a1301179f2f6a7ca5b703a6bd9b262.pdf#page=1"
+        }
+      ],
+      "works": [
+        {
+          "title": "Black Butler",
+          "series": "Black Butler",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "RustBlaster",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757516922/"
+        }
+      ]
+    },
+    "kazue-kato": {
+      "name": "Kazue Kato",
+      "jp": "加藤和恵",
+      "bio": "Mangaka Nhật Bản, tác giả Blue Exorcist. Các tác phẩm khác xuất hiện trong tuyển tập tranh Iroiro năm 2017 gồm Robo to Usakichi, Hoshiota và Jinrō.",
+      "sources": [
+        {
+          "label": "Jump SQ",
+          "url": "https://jumpsq.shueisha.co.jp/rensai/aonoexorcist/index.html"
+        },
+        {
+          "label": "Shueisha — Iroiro",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792518-0&title=books.shueisha.co.jp"
+        }
+      ],
+      "works": [
+        {
+          "title": "Blue Exorcist",
+          "series": "Blue Exorcist",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ロボとうさ吉",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792518-0&title=books.shueisha.co.jp"
+        },
+        {
+          "title": "ホシオタ",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792518-0&title=books.shueisha.co.jp"
+        },
+        {
+          "title": "人狼〜メフィストの戯れ〜",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-792518-0&title=books.shueisha.co.jp"
+        }
+      ]
+    },
+    "kenjiro-hata": {
+      "name": "Kenjiro Hata",
+      "jp": "畑健二郎",
+      "bio": "Mangaka Nhật Bản, sáng tác Hayate the Combat Butler trước khi viết Fly Me to the Moon, manga hài lãng mạn về cuộc sống vợ chồng.",
+      "sources": [
+        {
+          "label": "Shogakukan — danh mục",
+          "url": "https://e-comi.shogakukan.co.jp/authors/32"
+        },
+        {
+          "label": "Shogakukan — Tonikaku Kawaii",
+          "url": "https://e-comi.shogakukan.co.jp/books/091282630000d0000000"
+        }
+      ],
+      "works": [
+        {
+          "title": "Fly Me to the Moon",
+          "series": "Fly Me to the Moon",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ハヤテのごとく！",
+          "series": null,
+          "role": "Tác giả",
+          "url": "https://e-comi.shogakukan.co.jp/authors/32"
+        }
+      ]
+    },
+    "haro-aso": {
+      "name": "Haro Aso",
+      "jp": "麻生羽呂",
+      "bio": "Mangaka và nhà viết nguyên tác Nhật Bản, sáng tác Alice in Borderland. Ông viết Zom 100: Bucket List of the Dead, hợp tác với họa sĩ Kotaro Takata.",
+      "sources": [
+        {
+          "label": "Shogakukan — tác giả",
+          "url": "https://www.shogakukan.co.jp/author/205?num=40&sort=asc"
+        },
+        {
+          "label": "Shogakukan — Zom 100",
+          "url": "https://www.shogakukan.co.jp/books/09158203"
+        }
+      ],
+      "works": [
+        {
+          "title": "Alice in Borderland",
+          "series": "Alice in Borderland",
+          "role": "Tác giả",
+          "url": null
+        },
+        {
+          "title": "ゾン100",
+          "series": null,
+          "role": "Nguyên tác",
+          "url": "https://www.shogakukan.co.jp/books/09158203"
+        }
+      ]
     }
   },
   "bySeries": {
@@ -1868,6 +2604,72 @@
     ],
     "Gantz": [
       "hiroya-oku"
+    ],
+    "Neon Genesis Evangelion": [
+      "yoshiyuki-sadamoto"
+    ],
+    "Dandadan": [
+      "yukinobu-tatsu"
+    ],
+    "Hajime no Ippo": [
+      "george-morikawa"
+    ],
+    "Frieren": [
+      "kanehito-yamada",
+      "tsukasa-abe"
+    ],
+    "Gachiakuta": [
+      "kei-urana",
+      "hideyoshi-ando"
+    ],
+    "Blue Lock": [
+      "muneyuki-kaneshiro",
+      "yusuke-nomura"
+    ],
+    "Yotsuba": [
+      "kiyohiko-azuma"
+    ],
+    "Crows Zero": [
+      "hiroshi-takahashi"
+    ],
+    "Hellsing": [
+      "kota-hirano"
+    ],
+    "JIN": [
+      "motoka-murakami"
+    ],
+    "Saint Seiya": [
+      "masami-kurumada"
+    ],
+    "Devilman": [
+      "go-nagai"
+    ],
+    "Mushishi": [
+      "yuki-urushibara"
+    ],
+    "Gokusen": [
+      "kozueko-morimoto"
+    ],
+    "Liar Game": [
+      "shinobu-kaitani"
+    ],
+    "Witch Hat Atelier": [
+      "kamome-shirahama"
+    ],
+    "Skip and Loafer": [
+      "misaki-takamatsu"
+    ],
+    "Black Butler": [
+      "yana-toboso"
+    ],
+    "Blue Exorcist": [
+      "kazue-kato"
+    ],
+    "Fly Me to the Moon": [
+      "kenjiro-hata"
+    ],
+    "Alice in Borderland": [
+      "haro-aso"
     ]
   },
   "updated": "2026-12-24"
