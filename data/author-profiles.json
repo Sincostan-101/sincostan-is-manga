@@ -65420,6 +65420,464 @@
         "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
         "limitations": "NDL OpenSearch trả 429, đối chiếu GA/SB Creative, KADOKAWA, Kodansha, Aniplex. Bốn bìa đạt HTTP 200/PIL/trực quan. Artbook chính thức bán 05/07/2019, không cần ISBN, ảnh 817×1000. ガリレイドンナ 月光の女神たち: NXB Asahi https://publications.asahi.com/product/15660.html không ghi tác giả minh họa ruột, bài giới thiệu xác nhận Adachi vẽ bìa riêng. Không có chứng cứ minh họa nội dung nên không tính. リコリス・リコイル ヒロインアーカイブ 千束＆たきな có lời bình luận của đạo diễn trong phần tóm lược từng tập và phỏng vấn, NXB https://data.ichijinsha.co.jp/detail/75801795 không xác định văn bản do Adachi trực tiếp viết hay phỏng vấn ghi lại nên chưa tính. Các manga/LN Lycoris do người khác sáng tác, không tính riêng. 飯塚晴子画集 ハレハレ chỉ có đối thoại với Adachi. SAOのはなし。 và Working!!のはなし là tuyển tập nguyên họa/tư liệu anime tự xuất bản từ IP do người khác sáng tác, không phải doujin nguyên tác độc lập. 流星のキズナ là fan art Rockman. Không có doujin all-ages nguyên tác độc lập có chứng cứ bán lần đầu; không tính."
       }
+    },
+    "mitsuru-adachi": {
+      "name": "Mitsuru Adachi",
+      "jp": "あだち充",
+      "bio": "Mangaka Nhật Bản, tên thật 安達充 (đọc Adachi Mitsuru), sinh ngày 9/2/1951 tại tỉnh Gunma. Ra mắt năm 1970 với truyện 消えた爆音 tại Deluxe Shōnen Sunday. Nổi tiếng với manga thể thao, tình cảm và đời sống học đường như Touch, H2 và Cross Game. Touch và Miyuki cùng giành Giải Manga Shogakukan lần thứ 28; Cross Game giành giải lần thứ 54.",
+      "sources": [
+        "https://websunday.net/author/641/",
+        "https://gekkansunday.net/category/a1026w10027/",
+        "https://id.ndl.go.jp/auth/ndlna/00119060",
+        "https://e-comi.shogakukan.co.jp/authors/430",
+        "https://mangaseek.net/person/71.html",
+        "https://adachi.didabi.cloud/timeline/",
+        "https://www.hechima.co.jp/~jori/room6/sakusya/M-adati.htm",
+        "https://paar.kh.edu.tw/adachi.tw/work_Japanese_Edition/index.htm",
+        "https://shogakukan-comic.jp/book?isbn=9784091990907",
+        "https://shogakukan-comic.jp/book?isbn=9784091990914",
+        "https://adachimitsuru55th-ex.jp/goods/",
+        "https://ci.nii.ac.jp/author/DA12541711?p=2",
+        "https://kotobank.jp/word/%E3%81%82%E3%81%A0%E3%81%A1%E5%85%85-425224",
+        "https://mangapedia.com/%E3%81%82%E3%81%A0%E3%81%A1%E5%85%85-0i5xbq3mn",
+        "https://ci.nii.ac.jp/author/DA12541711"
+      ],
+      "works": [
+        {
+          "title": "タッチ (Touch)",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": "Touch",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091932518",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/4091932517.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091932518"
+        },
+        {
+          "title": "MIX",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091238672",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091238672.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091238672"
+        },
+        {
+          "title": "H2",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091938718",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091938718.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091938718"
+        },
+        {
+          "title": "みゆき",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091930040",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/4091930042.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091930040"
+        },
+        {
+          "title": "KATSU!",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091930194",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091930194.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091930194"
+        },
+        {
+          "title": "クロスゲーム",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091933881",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091933881.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091933881"
+        },
+        {
+          "title": "QあんどA",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091934208",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091934208.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091934208"
+        },
+        {
+          "title": "陽あたり良好！",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091910653",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/4091910653.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091910653"
+        },
+        {
+          "title": "ショート・プログラム",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091933683",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091933683.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091933683"
+        },
+        {
+          "title": "スローステップ",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784091325211",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/digital/091325210000d0000000.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?jdcn=091325210000d0000000",
+          "coverNote": "Bìa phục khắc sách gốc Flower Comics, từ NXB."
+        },
+        {
+          "title": "いつも美空",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.shogakukan.co.jp/books/volume/12937",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/4091260713.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4091260713"
+        },
+        {
+          "title": "虹色とうがらし",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091932655",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/4091932657.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091932655"
+        },
+        {
+          "title": "ナイン",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://books.rakuten.co.jp/rb/848054/",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/4091930018.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4091930018"
+        },
+        {
+          "title": "ラフ",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091933614",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/4091933610.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091933614"
+        },
+        {
+          "title": "SHORT GAME ～あだち充が短編で紡ぐ高校野球～",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091867254",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091867254.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091867254"
+        },
+        {
+          "title": "ショート・プログラム ガールズタイプ",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091933836",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091933836.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091933836"
+        },
+        {
+          "title": "冒険少年",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091961907",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091961907.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091961907"
+        },
+        {
+          "title": "じんべえ",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.maruzenjunkudo.co.jp/products/9784091961112",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091961112.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091961112"
+        },
+        {
+          "title": "アイドルA",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091232755",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091232755.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091232755"
+        },
+        {
+          "title": "夕陽よ昇れ!!",
+          "role": "Họa sĩ manga (nguyên tác やまさき十三)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/news/12940",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/digital/091305510000d0000000.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?jdcn=091305510000d0000000"
+        },
+        {
+          "title": "初恋甲子園",
+          "role": "Họa sĩ manga (nguyên tác やまさき十三)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784091912619",
+          "commercial": true,
+          "cover": "https://dip6t338iqjb9.cloudfront.net/upload/save_image/306/SHOGAKU02996.jpg?1",
+          "coverSource": "https://www.mangazenkan.com/items/17306/"
+        },
+        {
+          "title": "泣き虫甲子園",
+          "role": "Họa sĩ manga (nguyên tác やまさき十三)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.mangazenkan.com/items/13254/",
+          "commercial": true,
+          "cover": "https://dip6t338iqjb9.cloudfront.net/upload/save_image/254/NA-96.jpg?3",
+          "coverSource": "https://www.mangazenkan.com/items/13254/"
+        },
+        {
+          "title": "ああ！青春の甲子園",
+          "role": "Họa sĩ manga; nguyên tác やまさき十三; gồm 初恋甲子園, 泣き虫甲子園 và các truyện khác",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/news/12940",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/digital/091302610000d0000000.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?jdcn=091302610000d0000000"
+        },
+        {
+          "title": "リトルボーイ",
+          "role": "Họa sĩ manga (nguyên tác 佐々木守)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://babuodou.stores.jp/items/69e838d2117e116c40c23d2b",
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Sách giấy Futabasha 1975 và 1981 xác nhận; ảnh cửa hàng sách cũ và trang sưu tầm không tải được/không xác minh chính xác."
+        },
+        {
+          "title": "ヒラヒラくん青春仁義",
+          "role": "Họa sĩ manga (nguyên tác 佐々木守)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.suruga-ya.jp/product/detail/501005061",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/501005061.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/501005061"
+        },
+        {
+          "title": "ヒラヒラくん青春日記",
+          "role": "Họa sĩ manga (nguyên tác 佐々木守)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://yutopiya.theshop.jp/items/2345865",
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác nhận sách giấy 1982, nhưng chưa có ảnh bìa đại diện được xác minh an toàn."
+        },
+        {
+          "title": "がむしゃら－もうひとつの甲子園",
+          "role": "Họa sĩ manga (nguyên tác やまさき十三)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008366427",
+          "commercial": true,
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/wg12056.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/WG12056"
+        },
+        {
+          "title": "ハートのA（エース）",
+          "role": "Họa sĩ manga (nguyên án 才賀明)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.fukkan.com/fk/VoteDetail?no=16578",
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Sách giấy xuất bản 1981, sau in trong 初期傑作集 3 NDL xác minh; chỉ thấy ảnh giữ chỗ, không dùng."
+        },
+        {
+          "title": "おいら放課後若大将",
+          "role": "Tác giả manga (kịch bản và tranh)",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/WK5289",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/503023740.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503023740",
+          "coverNote": "Bìa bản tuyển tập 初期傑作集 2 có tiêu đề và nội dung おいら放課後若大将."
+        },
+        {
+          "title": "あだち充初期傑作集",
+          "role": "Tác giả / họa sĩ manga (tuyển tập 3 cuốn; có tác phẩm từng bán riêng)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002815312",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/503023740.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503023740"
+        },
+        {
+          "title": "がんばれ女のコ！",
+          "role": "Tác giả tản văn (3 cuốn, 1984–1988)",
+          "type": "Tản văn",
+          "series": null,
+          "url": "https://www.fukkan.com/fk/VoteDetail?no=4696",
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "3 tập sách giấy Gakken xác minh qua ISBN; ảnh giữ chỗ/thiếu trên nhà sách và Fukkan."
+        },
+        {
+          "title": "おあとがよろしいようで",
+          "role": "Tác giả manga, nhận xét và phỏng vấn",
+          "type": "Tuyển tập manga / sách",
+          "series": null,
+          "url": "https://www.hanmoto.com/bd/isbn/9784091227164",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/4091227163.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4091227163"
+        },
+        {
+          "title": "あだち充イラスト集 Season’s Album",
+          "role": "Họa sĩ và tác giả tư liệu: quyển 1 (2002, tái bản 2025), quyển 2 (2025), mỗi quyển có nội dung riêng.",
+          "type": "Artbook",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091990914",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091990914.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091990914"
+        },
+        {
+          "title": "毎日あだち充",
+          "role": "Tác giả manga tiểu luận おくち汚し và minh họa",
+          "type": "Sách / manga",
+          "series": null,
+          "url": "https://www.shogakukan-cr.co.jp/book/b10107852.html",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784778033675.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784778033675"
+        },
+        {
+          "title": "漫画家本 vol.6 あだち充本",
+          "role": "Tác giả và họa sĩ manga, phỏng vấn và tư liệu",
+          "type": "Sách / manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091284495",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784091284495.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784091284495"
+        },
+        {
+          "title": "１９８３年の「ラブコメ青春」少年サンデー",
+          "role": "Đóng góp truyện manga タッチ và phỏng vấn",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://ci.nii.ac.jp/ncid/BD08238249",
+          "commercial": true,
+          "cover": "https://shogakukan-comic.jp/book-images/w400/books/9784778033576.jpg",
+          "coverSource": "https://shogakukan-comic.jp/book?isbn=9784778033576"
+        },
+        {
+          "title": "日本短編漫画傑作集（第6巻）",
+          "role": "Một trong các tác giả manga (tập 6)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091793553",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/409179355X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/409179355X"
+        },
+        {
+          "title": "ビッグコミックセレクション名作短編集",
+          "role": "Một trong các họa sĩ/tác giả manga (天使のハンマー)",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://www.ehonnavi.net/ehon00.asp?no=277738",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/4091825362.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4091825362"
+        },
+        {
+          "title": "TIME CAPSULE",
+          "role": "Tác giả / họa sĩ, hộp ba sách kỷ niệm 30 năm",
+          "type": "Hộp sách / artbook",
+          "series": null,
+          "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/185029086",
+          "commercial": true,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/185029086.jpg",
+          "coverSource": "https://www.suruga-ya.jp/kaitori/kaitori_detail/185029086"
+        },
+        {
+          "title": "小説 陽あたり良好！",
+          "role": "Tác giả theo thư mục, có manga ngoại truyện của ông trong sách; nguồn phục刊 cũng ghi 9784091307163 và 9784094205114",
+          "type": "Tiểu thuyết / manga",
+          "series": null,
+          "url": "https://mediaarts-db.artmuseums.go.jp/id/C254306",
+          "commercial": true,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Ấn phẩm 1983/1994 và truyện ngoại truyện có nguồn xác minh, nhưng chưa tìm được ảnh bìa đúng tại các nguồn ISBN."
+        },
+        {
+          "title": "TOUCH UP! 片岡安祐美写真集",
+          "role": "Đồng sáng tạo: vẽ minh họa mới, chọn ảnh, dựng và đạo diễn mẩu truyện ảnh theo storyboard của mình; ảnh 矢西誠二",
+          "type": "Sách ảnh / truyện ảnh",
+          "series": null,
+          "url": "https://ci.nii.ac.jp/ncid/BA87924410",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/4093637199.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4093637199"
+        },
+        {
+          "title": "さいとう・たかを少年劇画傑作選",
+          "role": "Tuyển chọn và viết lời bình giải nội dung cuối sách; manga do さいとう・たかを sáng tác",
+          "type": "Tuyển tập manga / bình luận",
+          "series": null,
+          "url": "https://www.saito-pro.co.jp/archives/3273",
+          "commercial": true,
+          "cover": "https://m.media-amazon.com/images/P/4098608863.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4098608863"
+        }
+      ],
+      "audit": {
+        "commercialReviewed": true,
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "scope": "Manga và sách in thương mại tiếng Nhật; tác phẩm sáng tác/vẽ nội dung trực tiếp, gộp series và tái bản; giữ tuyển tập thực có nội dung.",
+        "limitations": "Không tính tác phẩm chỉ đăng tạp chí như 消えた爆音, レインボーマン, 牙戦, các truyện ngắn nằm trong tuyển tập, nguyên tác phim, anime/game guide và あだち勉物語 chỉ ghi 協力. Giữ tuyển tập độc lập có nội dung chồng lấn nếu đã bán dạng sách riêng. Các bìa sách cổ không có hình đúng hoặc chưa xác minh được để null; chưa coi thiếu bìa là thiếu tác phẩm. Các bộ tranh rời/tờ poster タッチ・H2, thẻ trò chơi và đồ lưu niệm triển lãm 55 năm không phải sách in nên loại. Tác phẩm 夕陽よ昇れ!! và ああ！青春の甲子園 dùng ảnh phục khắc từ NXB, NXB xác nhận bản sách giấy cũ trong thông báo tháng 7/2018. Loại chuyển thể tiểu thuyết chỉ ghi nguyên tác, Daisuke Ōizumi essay chỉ vẽ bìa. TOUCH UP! là sách ảnh có truyện ảnh do Adachi trực tiếp biên kịch/bố cục và minh họa, không chỉ giám sát. Tuyển tập Saito có phần bình giải do Adachi viết, không coi ông là tác giả manga của Saito. Bìa 37/42 kiểm ảnh trực tiếp mã HTTP 200, PIL giải mã và quan sát tiêu đề; 5 sách cũ có bìa để null vì chưa xác minh được ảnh hợp lệ. Không dùng logo/placeholder. Nguồn hình bìa được ghi theo chính ấn phẩm; một vài ảnh phục khắc NXB khớp bản in đã chứng minh."
+      }
     }
   },
   "bySeries": {
@@ -66046,6 +66504,9 @@
       "shiokonbu",
       "soken-haga",
       "ken-nagao"
+    ],
+    "Touch": [
+      "mitsuru-adachi"
     ]
   },
   "updated": "2026-12-25"
