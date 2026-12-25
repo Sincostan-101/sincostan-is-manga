@@ -65426,21 +65426,66 @@
       "jp": "あだち充",
       "bio": "Mangaka Nhật Bản, tên thật 安達充 (đọc Adachi Mitsuru), sinh ngày 9/2/1951 tại tỉnh Gunma. Ra mắt năm 1970 với truyện 消えた爆音 tại Deluxe Shōnen Sunday. Nổi tiếng với manga thể thao, tình cảm và đời sống học đường như Touch, H2 và Cross Game. Touch và Miyuki cùng giành Giải Manga Shogakukan lần thứ 28; Cross Game giành giải lần thứ 54.",
       "sources": [
-        "https://websunday.net/author/641/",
-        "https://gekkansunday.net/category/a1026w10027/",
-        "https://id.ndl.go.jp/auth/ndlna/00119060",
-        "https://e-comi.shogakukan.co.jp/authors/430",
-        "https://mangaseek.net/person/71.html",
-        "https://adachi.didabi.cloud/timeline/",
-        "https://www.hechima.co.jp/~jori/room6/sakusya/M-adati.htm",
-        "https://paar.kh.edu.tw/adachi.tw/work_Japanese_Edition/index.htm",
-        "https://shogakukan-comic.jp/book?isbn=9784091990907",
-        "https://shogakukan-comic.jp/book?isbn=9784091990914",
-        "https://adachimitsuru55th-ex.jp/goods/",
-        "https://ci.nii.ac.jp/author/DA12541711?p=2",
-        "https://kotobank.jp/word/%E3%81%82%E3%81%A0%E3%81%A1%E5%85%85-425224",
-        "https://mangapedia.com/%E3%81%82%E3%81%A0%E3%81%A1%E5%85%85-0i5xbq3mn",
-        "https://ci.nii.ac.jp/author/DA12541711"
+        {
+          "label": "Shōnen Sunday — tiểu sử",
+          "url": "https://websunday.net/author/641/"
+        },
+        {
+          "label": "Gessan — tác giả",
+          "url": "https://gekkansunday.net/category/a1026w10027/"
+        },
+        {
+          "label": "NDL — hồ sơ tên tác giả",
+          "url": "https://id.ndl.go.jp/auth/ndlna/00119060"
+        },
+        {
+          "label": "Shogakukan — danh mục",
+          "url": "https://e-comi.shogakukan.co.jp/authors/430"
+        },
+        {
+          "label": "MangaSeek — tác phẩm",
+          "url": "https://mangaseek.net/person/71.html"
+        },
+        {
+          "label": "Dòng thời gian tác giả",
+          "url": "https://adachi.didabi.cloud/timeline/"
+        },
+        {
+          "label": "Thư mục tác giả",
+          "url": "https://www.hechima.co.jp/~jori/room6/sakusya/M-adati.htm"
+        },
+        {
+          "label": "Thư mục ấn bản Nhật",
+          "url": "https://paar.kh.edu.tw/adachi.tw/work_Japanese_Edition/index.htm"
+        },
+        {
+          "label": "Season’s Album 1 — NXB",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091990907"
+        },
+        {
+          "label": "Season’s Album 2 — NXB",
+          "url": "https://shogakukan-comic.jp/book?isbn=9784091990914"
+        },
+        {
+          "label": "Triển lãm 55 năm — hàng in",
+          "url": "https://adachimitsuru55th-ex.jp/goods/"
+        },
+        {
+          "label": "CiNii — thư mục 2",
+          "url": "https://ci.nii.ac.jp/author/DA12541711?p=2"
+        },
+        {
+          "label": "Kotobank — tiểu sử",
+          "url": "https://kotobank.jp/word/%E3%81%82%E3%81%A0%E3%81%A1%E5%85%85-425224"
+        },
+        {
+          "label": "Mangapedia — hồ sơ",
+          "url": "https://mangapedia.com/%E3%81%82%E3%81%A0%E3%81%A1%E5%85%85-0i5xbq3mn"
+        },
+        {
+          "label": "CiNii — thư mục",
+          "url": "https://ci.nii.ac.jp/author/DA12541711"
+        }
       ],
       "works": [
         {
