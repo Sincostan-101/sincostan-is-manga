@@ -642,6 +642,14 @@ function sumCost(a){
 }
 function dedup(a){
  a=preferredCopies(a)
+ // Media packages can be distinct catalog rows yet have the same printed booklet.
+ // Only the preferred (higher rank) selected package enters the budget.
+ const byBudgetCopy=new Map()
+ for(const d of a){
+  const k=d.budgetCopy||d.id, old=byBudgetCopy.get(k)
+  if(!old||Number(d.collectionLine?.rank||0)>Number(old.collectionLine?.rank||0))byBudgetCopy.set(k,d)
+ }
+ a=[...byBudgetCopy.values()]
  a=a.filter(x=>!(/^(?:Box set|Boxset|Boxset theo mùa anime|Omnibus 4-in-1|Combo)$/i.test(x.kind)&&covers(x).length&&a.some(y=>y.series===x.series&&y.market===x.market&&(x.boxMemberGroup?groupKey(y)===x.boxMemberGroup&&covers(x).includes(Number(y.vol)):y.kind==='Bản thường'&&covers(x).includes(y.vol)))))
  a=a.filter(x=>!(x.series==='Dungeon Meshi'&&['Box set','Combo'].includes(x.kind)&&a.some(y=>y.series===x.series&&x.market===y.market&&y.kind==='Bản thường')))
  a=a.filter(x=>!(x.series==="Neon Genesis Evangelion"&&x.kind==="Combo"&&a.some(y=>y.series===x.series&&y.market===x.market&&y.vol)))
