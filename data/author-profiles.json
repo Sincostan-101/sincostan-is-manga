@@ -64613,13 +64613,69 @@
       ],
       "works": [
         {
-          "title": "Re:Zero",
+          "title": "Re:ゼロから始める異世界生活 第四章 聖域と強欲の魔女",
+          "type": "Manga",
+          "role": "Họa sĩ manga (作画), nguyên tác 長月達平, cấu thành 相川有",
           "series": "Re:Zero",
-          "role": "Họa sĩ manga chương 4",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/321910000267/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321910/321910000267.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321910000267/",
+          "previousTitle": "Re:Zero",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子 Seven prince of the thousand years Labyrinth",
+          "type": "Manga",
+          "role": "Họa sĩ manga (作画), nguyên tác 相川有",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75805990",
+          "cover": "https://m.media-amazon.com/images/P/475805990X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/475805990X",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子 -永久回廊の騎士-",
+          "type": "Manga",
+          "role": "Họa sĩ manga (作画), nguyên tác 相川有",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75803287",
+          "cover": "https://m.media-amazon.com/images/P/4758032874.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758032874",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子外伝 －暁の王者－",
+          "type": "Manga / tuyển tập ngoại truyện",
+          "role": "Họa sĩ manga (作画), nguyên tác 相川有",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75803288",
+          "cover": "https://m.media-amazon.com/images/P/4758032882.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758032882",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子クロニクル",
+          "type": "Fanbook / sách tư liệu",
+          "role": "Đồng tác giả fanbook của bộ manga, ghi công cùng 相川有",
+          "series": null,
+          "url": "https://mangaseek.net/work/36839.html",
+          "cover": "https://m.media-amazon.com/images/P/475803222X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/475803222X",
+          "notes": "Sách giấy ISBN 9784758032223, tác giả xác nhận fanbook https://note.com/eager_hyena1906/n/n5efc87ab2a69; bìa HTTP/PIL và kiểm trực quan.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu Kadokawa, Ichijinsha, MANGAL, Mangapedia, MangaSeek, BookWalker. Năm đầu sách độc lập, gộp tập cùng series; ngoại truyện riêng bán độc lập được giữ. Các truyện ngắn về マルグリット do tác giả vẽ, đăng web/tạp chí, chưa có chứng cứ xuất bản sách giấy độc lập hay tuyển tập giấy riêng. Không thấy LN hoặc doujin gốc thương mại giấy khác được xác minh."
+      }
     },
     "yu-aikawa": {
       "name": "Yu Aikawa",
@@ -64633,13 +64689,280 @@
       ],
       "works": [
         {
-          "title": "Re:Zero",
+          "title": "Re:ゼロから始める異世界生活 第四章 聖域と強欲の魔女",
+          "type": "Manga",
+          "role": "Cấu thành manga (構成), nguyên tác 長月達平, họa sĩ 花鶏ハルノ",
           "series": "Re:Zero",
-          "role": "Đồng tác giả manga chương 4",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/321910000267/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321910/321910000267.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321910000267/",
+          "previousTitle": "Re:Zero",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子 Seven prince of the thousand years Labyrinth",
+          "type": "Manga",
+          "role": "Nguyên tác manga, họa sĩ 花鶏ハルノ",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75805990",
+          "cover": "https://m.media-amazon.com/images/P/475805990X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/475805990X",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子 -永久回廊の騎士-",
+          "type": "Manga",
+          "role": "Nguyên tác manga, họa sĩ 花鶏ハルノ",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75803287",
+          "cover": "https://m.media-amazon.com/images/P/4758032874.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758032874",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子外伝 －暁の王者－",
+          "type": "Manga / tuyển tập ngoại truyện",
+          "role": "Nguyên tác manga; viết tiểu thuyết 亡国のシャハル trong tập này, họa sĩ 花鶏ハルノ",
+          "series": null,
+          "url": "https://data.ichijinsha.co.jp/detail/75803288",
+          "cover": "https://m.media-amazon.com/images/P/4758032882.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758032882",
+          "notes": "Bìa giấy Nhật chính xác, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "聖痕のジョカ",
+          "type": "Manga",
+          "role": "Họa sĩ manga, nguyên tác 大塚英志",
+          "url": "https://www.kadokawa.co.jp/product/199978301055/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chưa tìm được bìa đại diện phù hợp để hiển thị.",
+          "notes": "Chưa tìm được bìa đại diện phù hợp để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "新・聖痕のジョカ",
+          "type": "Manga",
+          "role": "Họa sĩ manga, nguyên tác 大塚英志",
+          "url": "https://www.kadokawa.co.jp/product/199978304935/",
+          "series": null,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/503031845.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503031845",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "DARK EDGE",
+          "type": "Manga",
+          "role": "Tác giả manga; 15 tập gốc, gộp văn khố 5 tập",
+          "url": "https://www.netoff.co.jp/detail/0000554866/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4344827260.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4344827260",
+          "notes": "Bìa tập 1 bản văn khố thương mại; HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "極楽丸",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "url": "https://books.rakuten.co.jp/rb/1467409/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4344801083.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4344801083",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "バタフライ",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-15284",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4344802616.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4344802616",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "WIZARDS NATION",
+          "type": "Manga",
+          "role": "Tác giả manga, 4 tập",
+          "url": "https://www.netoff.co.jp/detail/0010591905/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4344812492.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4344812492",
+          "notes": "Bìa đại diện tập 2 đúng series; HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ミミツキ",
+          "type": "Manga",
+          "role": "Tác giả manga, 6 tập",
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784344818002",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4344818008.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4344818008",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "CHRONOS-DEEP-",
+          "type": "Manga",
+          "role": "Tác giả manga, 3 tập",
+          "url": "https://data.ichijinsha.co.jp/detail/75805582",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758055823.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758055823",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "無関心探偵AGATHA",
+          "type": "Manga",
+          "role": "Tác giả manga, 2 tập",
+          "url": "https://mangal-db.com/manga/mukanshin-tantei-agasa",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4344829158.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4344829158",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "人外さんの嫁",
+          "type": "Manga",
+          "role": "Nguyên tác manga, họa sĩ 八坂アキヲ; 14 tập",
+          "url": "https://data.ichijinsha.co.jp/detail/75803230",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758032300.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758032300",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "人外さんの嫁はいない",
+          "type": "Manga / tuyển tập",
+          "role": "Đồng tác giả manga với 八坂アキヲ",
+          "url": "https://mangal-db.com/manga/jingai-san-no-yome-wa-inai",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758033978.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758033978",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "人外さんの嫁 宵町の巫女",
+          "type": "Manga",
+          "role": "Tác giả manga; 八坂アキヲ hỗ trợ nguyên án",
+          "url": "https://ameblo.jp/comiczerosum/entry-12420599242.html",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758034044.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758034044",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "闇メイドが支配する！",
+          "type": "Manga",
+          "role": "Nguyên tác manga; họa sĩ 八坂アキヲ",
+          "url": "https://ameblo.jp/comiczerosum/entry-12779005171.html",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758038325.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758038325",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "死んでも恋は演じない",
+          "type": "Manga",
+          "role": "Nguyên tác manga; họa sĩ Jicco",
+          "url": "https://ameblo.jp/comiczerosum/entry-12794594377.html",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/475803866X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/475803866X",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "とある町でおきた百の怪異について",
+          "type": "Manga",
+          "role": "Đồng tác giả nội dung với 八坂アキヲ; 2 tập",
+          "url": "https://ameblo.jp/comiczerosum/entry-12976095124.html",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4825100422.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4825100422",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "異種恋愛物語集",
+          "type": "Tuyển tập manga",
+          "role": "Tác giả truyện ngắn 魔女のなりたち ở tập 1, đồng tác giả với 八坂アキヲ ở tập 4 và 5",
+          "url": "https://data.ichijinsha.co.jp/detail/75803335",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758033358.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758033358",
+          "notes": "Bìa tập 5 có đóng góp; HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "悪役令嬢ですが、幸せになってみせますわ！ アンソロジーコミック",
+          "type": "Tuyển tập manga",
+          "role": "Tác giả サバイバルゲーマーですが乙女ゲームに転生してしまいました～悪役令嬢は神エイム ở tập 6; đồng tác giả 追放された私が、どうやら国宝のようです!? ở tập 11",
+          "url": "https://data.ichijinsha.co.jp/detail/75803694",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4758036942.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4758036942",
+          "notes": "Bìa tập 6 có truyện của tác giả; HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "聖痕のジョカ＜上・下＞",
+          "type": "Light novel",
+          "role": "Minh họa nội dung (挿絵); tác giả 関口準, nguyên tác ひらりん",
+          "url": "https://www.kadokawa.co.jp/product/199978310775/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bìa tập trên chưa phù hợp để hiển thị. Chưa tìm được bìa thay thế an toàn. Vai trò minh họa bên trong được ghi tại https://ranobe-mori.net/db/label/dengeki-bunko/1999, ấn bản giấy NXB xác nhận.",
+          "notes": "Bìa tập trên chưa phù hợp để hiển thị. Chưa tìm được bìa thay thế an toàn. Vai trò minh họa bên trong được ghi tại https://ranobe-mori.net/db/label/dengeki-bunko/1999, ấn bản giấy NXB xác nhận.",
+          "commercial": true
+        },
+        {
+          "title": "Hyper Hybrid Organization",
+          "type": "Light novel",
+          "role": "Minh họa (イラスト); tác giả 高畑京一郎; 6 tập gồm 01 và 00",
+          "url": "https://www.kadokawa.co.jp/product/200104000199/",
+          "series": null,
+          "cover": "https://cdn.kdkw.jp/cover_1000/200104/200104000199.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/200104000199/",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "千年迷宮の七王子クロニクル",
+          "type": "Fanbook / sách tư liệu",
+          "role": "Đồng tác giả fanbook của bộ manga, ghi công cùng 花鶏ハルノ",
+          "series": null,
+          "url": "https://mangaseek.net/work/36839.html",
+          "cover": "https://m.media-amazon.com/images/P/475803222X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/475803222X",
+          "notes": "Bìa giấy Nhật đúng ấn phẩm, HTTP/PIL và kiểm trực quan.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu từng đầu sách với Kadokawa/Dengeki, Ichijinsha, blog biên tập Zero-Sum, bài của chính tác giả https://note.com/eager_hyena1906/n/n5efc87ab2a69, sách giấy Kinokuniya/NetOff/CDJapan/Rakuten, MANGAL, MangaSeek, BookWalker. Gộp bản tái phát hành và tập trong một series, giữ ngoại truyện/sách fanbook bán riêng. Không tính MADARA四神編 (MangaSeek xác nhận tập đầu làm xong nhưng chưa công bố https://mangaseek.net/work/25251.html); 私のキレイの魔法 chỉ có bằng chứng đăng tạp chí; các truyện web マルグリット và nối tiếp 千年迷宮 dạng pixiv chưa có bằng chứng sách giấy độc lập. Truyện 亡国のシャハル nằm trong 暁の王者, hai truyện 悪役令嬢 tập 6 và 11 có trong tuyển tập, không đếm thêm single ebook. 異種恋愛物語集 xác minh trực tiếp tập 1 (魔女のなりたち), 4 và 5; một số truyện được in lại trong 人外さんの嫁はいない nhưng tuyển tập độc lập có nội dung khác, giữ cả hai sách. Hyper Hybrid Organization gộp 6 tập, 聖痕のジョカ light novel 2 tập khác với manga và 新・聖痕のジョカ. Không xác nhận thêm doujin nguyên tác giấy bán độc lập. NDL OpenSearch trả 429 ở lượt này, kiểm thêm hồ sơ tác giả NDL https://id.ndl.go.jp/auth/ndlna/00343744 và nguồn nhà xuất bản/nhà sách. Chưa khẳng định tuyệt đối không có ấn phẩm hiếm khác."
+      }
     },
     "motoi-fuyukawa": {
       "name": "Motoi Fuyukawa",
@@ -64653,13 +64976,48 @@
       ],
       "works": [
         {
-          "title": "Index",
+          "title": "A Certain Scientific Railgun",
+          "type": "Manga",
+          "role": "Vẽ manga spin-off",
           "series": "Index",
-          "role": "Họa sĩ manga Railgun",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/312003600000/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/312003/312003600000.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/312003600000/",
+          "previousTitle": "Index",
+          "commercial": true
+        },
+        {
+          "title": "とある科学の超電磁砲（小説）",
+          "type": "Light novel",
+          "role": "Đồng minh họa nội dung",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322202000061/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh hình phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "とある魔術の禁書目録 外典書庫",
+          "type": "Light novel",
+          "role": "Minh họa nội dung tập 2",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322002000146/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh hình phù hợp.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu KADOKAWA, Dengeki Bunko, MangaSeek, BookWalker và Manba. Hai tập tuyển tập 2013 公式コミックアンソロジー とある科学の超電磁砲 featuring とある魔術の禁書目録 chỉ ghi công thiết kế nhân vật, không phải người vẽ nội dung. Light novel 外典書庫 tập 2 là tuyển tập thương mại hóa các tiểu thuyết bonus trước đó, không tính từng bonus. Loại 冬川 基 ILLUSTRATIONS là quà chiến dịch tạp chí, không bán độc lập. Loại 一番くじ限定電撃鎌池和馬10周年記念文庫 là phần thưởng xổ số. Bút danh 将司 (circle ハウスオブKARSEA) đối chiếu Mandarake: các doujin tìm thấy là parody hoặc người lớn, không xác minh bản giấy nguyên tác mọi lứa tuổi bán ban đầu. Bìa manga HTTP 200, Pillow, hình đúng tập 1; độ phân giải 180×259. Các bìa light novel chưa dùng vì có nguy cơ không phù hợp."
+      }
     },
     "arata-yamaji": {
       "name": "Arata Yamaji",
@@ -64673,13 +65031,66 @@
       ],
       "works": [
         {
-          "title": "Index",
+          "title": "A Certain Scientific Accelerator",
+          "type": "Manga",
+          "role": "Vẽ manga spin-off",
           "series": "Index",
-          "role": "Họa sĩ manga Accelerator",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/312110600000/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/312110/312110600000.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/312110600000/",
+          "previousTitle": "Index",
+          "commercial": true
+        },
+        {
+          "title": "怪物少年",
+          "type": "Manga",
+          "role": "Sáng tác manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322205000451/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322205/322205000451.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322205000451/",
+          "commercial": true
+        },
+        {
+          "title": "星喰い殺しのイグナロ",
+          "type": "Manga",
+          "role": "Sáng tác manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322404001258/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322404/322404001258.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322404001258/",
+          "commercial": true
+        },
+        {
+          "title": "リュウツヘグイ",
+          "type": "Manga",
+          "role": "Sáng tác manga",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000429275",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000429275/OupL7bvNO02RVpp2mUdzOShVqo3yyIuxdaEOjcyK.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000429275",
+          "commercial": true
+        },
+        {
+          "title": "とある科学の超電磁砲（小説）",
+          "type": "Light novel",
+          "role": "Đồng minh họa nội dung",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322202000061/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh hình phù hợp.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu Kadokawa, Dengeki, Kodansha, BookWalker, Manba và MangaPedia. とある偶像の一方通行さま do 舘津テト vẽ; Yamaji chỉ được ghi công thiết kế nhân vật nên không tính riêng. Không xác minh thêm doujin nguyên tác all-ages bán giấy ban đầu. Bốn bìa manga đã kiểm HTTP 200, Pillow, hình trực quan đúng tên và tác giả; không dùng bìa light novel vì chưa xác minh phù hợp."
+      }
     },
     "yasuhito-nogi": {
       "name": "Yasuhito Nogi",
@@ -64693,13 +65104,56 @@
       ],
       "works": [
         {
-          "title": "Index",
+          "title": "とある魔術の禁書目録外伝 とある科学の心理掌握",
+          "type": "Manga",
+          "role": "Họa sĩ manga ngoại truyện (原作 鎌池和馬)",
           "series": "Index",
-          "role": "Họa sĩ manga Mental Out",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/322109000714/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322109/322109000714.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322109000714/",
+          "previousTitle": "Index",
+          "commercial": true
+        },
+        {
+          "title": "とある科学の超電磁砲外伝 アストラル・バディ",
+          "type": "Manga",
+          "role": "Họa sĩ manga ngoại truyện (原作 鎌池和馬)",
+          "series": "Index",
+          "url": "https://www.kadokawa.co.jp/product/321707000226/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321707/321707000226.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321707000226/",
+          "commercial": true
+        },
+        {
+          "title": "とある科学の超電磁砲",
+          "type": "Light novel",
+          "role": "Một trong các họa sĩ minh họa màu mới cho tuyển tập LN kỷ niệm 15 năm (著者 鎌池和馬)",
+          "series": "Index",
+          "url": "https://dengekibunko.jp/product/index/322202000061.html",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322202/322202000061.webp",
+          "coverSource": "https://dengekibunko.jp/product/index/322202000061.html",
+          "commercial": true
+        },
+        {
+          "title": "とある魔術の禁書目録外伝 エース御坂美琴 対 クイーン食蜂操祈!!",
+          "type": "Light novel",
+          "role": "Họa sĩ minh họa (著者 鎌池和馬)",
+          "series": "Index",
+          "url": "https://dengekibunko.jp/product/index/322310000917.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Sách giấy đã xác minh; chưa xác nhận được bìa phù hợp để hiển thị.",
+          "notes": "Sách giấy đã xác minh; chưa xác nhận được bìa phù hợp để hiển thị.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu NXB KADOKAWA/電撃文庫, https://mangaseek.net/person/18333.html, https://bookwalker.jp/author/99879/ và tác giả https://booklive.jp/focus/author/a_id/251949. 2 manga thương mại riêng: Mental Out từ 2022 và Astral Buddy (4 tập 2017–2020); 2 LN có minh họa trực tiếp Nogi. LN とある科学の超電磁砲 2022 được NXB xác nhận đồng minh họa màu mới của bảy tác giả tại https://promo.kadokawa.co.jp/dengekidaioh/title/railgun15th/ (không chỉ bìa); LN Ace v Queen (2024) ghi công Nogi minh họa. Loại じょおうのおしばい chỉ là tiểu thuyết khoảng 100 trang đi kèm Mental Out tập 3 đặc biệt https://www.kadokawa.co.jp/product/322311000712/; đặc bản CD/phụ lục gộp manga, không tính độc lập; phân冊 ebook, anime, hàng hóa và doujin IP người khác không tính. Chưa thấy all-ages original doujin giấy bán độc lập hay đầu sách khác."
+      }
     },
     "kento-sakaeda": {
       "name": "Kento Sakaeda",
@@ -64713,13 +65167,25 @@
       ],
       "works": [
         {
-          "title": "Goblin Slayer",
+          "title": "ゴブリンスレイヤー外伝：イヤーワン",
+          "type": "Manga",
+          "role": "Họa sĩ manga ngoại truyện (原作 蝸牛くも)",
           "series": "Goblin Slayer",
-          "role": "Họa sĩ manga Year One",
-          "url": null,
-          "type": "Manga"
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757556539/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784301002406.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784301002406/",
+          "previousTitle": "Goblin Slayer",
+          "notes": "Bìa đại diện tập 14 đúng series đã kiểm HTTP/PIL và trực quan.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu Square Enix https://magazine.jp.square-enix.com/yg/introduction/goblin/, NDL https://ndlsearch.ndl.go.jp/books/R100000002-I035038710, danh mục tác giả https://mangaseek.net/person/19080.html, https://booklive.jp/focus/author/a_id/249565 và https://manba.co.jp/authors/19673/boards. Chỉ xác minh được series manga Year One (tập 1–15 đã bán giấy đến 25/11/2026). Loại 『ゴブリンスレイヤー』ラノベ＆コミックス 無料コラボ試読版 (ebook mẫu miễn phí), tạp chí ヤングガンガン, truyện/lời văn bonus của nguyên tác; không nhầm credit nguyên tác LN, manga main hoặc Dai Katana. Không tìm chứng cứ sáng tác manga/LN hoặc doujin gốc thương mại all-ages giấy khác."
+      }
     },
     "shogo-aoki": {
       "name": "Shōgo Aoki",
@@ -64733,13 +65199,71 @@
       ],
       "works": [
         {
-          "title": "Goblin Slayer",
+          "title": "ゴブリンスレイヤー外伝2 鍔鳴の太刀《ダイ・カタナ》",
+          "type": "Manga",
+          "role": "Họa sĩ",
           "series": "Goblin Slayer",
-          "role": "Họa sĩ manga Daikatana",
-          "url": null,
-          "type": "Manga"
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757565227/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47575/4757565224.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784757565227",
+          "commercial": true,
+          "notes": "9 tập giấy; tập 9 phát hành 2025-12-25, chính thức https://magazine.jp.square-enix.com/top/comics/detail/9784301002413/ . HTTP/PIL 702×1000; đã đối chiếu trực quan nhan đề bìa Nhật.",
+          "previousTitle": "Goblin Slayer"
+        },
+        {
+          "title": "懲役マイナス",
+          "type": "Manga",
+          "role": "Họa sĩ",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000317772",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40651/4065138973.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784065138977",
+          "commercial": true,
+          "notes": "2 tập giấy, nguyên tác 熊谷純. HTTP/PIL 716×1000; đã đối chiếu trực quan nhan đề bìa Nhật."
+        },
+        {
+          "title": "ブラッド・ドゥーム",
+          "type": "Manga",
+          "role": "Tác giả - họa sĩ",
+          "series": null,
+          "url": "https://dragonage-comic.com/product/bla/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Không sử dụng bìa khi chưa xác nhận phù hợp; giữ metadata thư mục.",
+          "commercial": true,
+          "notes": "2 tập giấy; giữ metadata, không chọn ảnh bìa chưa chắc phù hợp. Không sử dụng bìa khi chưa xác nhận phù hợp; giữ metadata thư mục."
+        },
+        {
+          "title": "ゼロゼロワン",
+          "type": "Manga",
+          "role": "Tác giả - họa sĩ",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/titles/1000045163",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40653/4065337364.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784065337363",
+          "commercial": true,
+          "notes": "2 tập giấy. HTTP/PIL 702×1000; đã đối chiếu trực quan nhan đề bìa Nhật."
+        },
+        {
+          "title": "デスマーチからはじまる異世界狂想曲 コミックアンソロジー",
+          "type": "Tuyển tập",
+          "role": "Họa sĩ tham gia",
+          "series": null,
+          "url": "https://dragonage-comic.com/product/death_ma/death_ma_comicanthology/322110000881.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Không sử dụng bìa khi chưa xác nhận phù hợp; giữ metadata thư mục.",
+          "commercial": true,
+          "notes": "Giấy KADOKAWA, ISBN 9784040744360 năm 2022; đóng góp manga trực tiếp được đối chiếu danh sách người viết https://alert.shop-bell.com/news/?s=%E5%89%A3%E5%BA%B7%E4%B9%8B . Không đếm truyện ngắn riêng. Không sử dụng bìa khi chưa xác nhận phù hợp; giữ metadata thư mục."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "ミナ・ハーカー chỉ đăng Good! Afternoon 2015, không tìm thấy sách giấy bán riêng. MARVEL Amazing Spider-Man #12 chỉ variant cover, ngoài phạm vi. Artbook 100 trang Tokyo Comic Con 2026 giá 5.000 yên có chứng cứ bán độc lập nhưng là tuyển commission/IP khác, chưa có chứng cứ nguyên tác gốc all-ages, không thêm. Không tính game/tạp chí/bonus hoặc fan doujin. Hai bìa chưa phù hợp không gắn."
+      }
     },
     "masahiro-ikeno": {
       "name": "Masahiro Ikeno",
@@ -64753,13 +65277,86 @@
       ],
       "works": [
         {
-          "title": "Goblin Slayer",
+          "title": "ゴブリンスレイヤー：ブランニュー・デイ",
+          "type": "Manga",
+          "role": "Họa sĩ manga ngoại truyện",
           "series": "Goblin Slayer",
-          "role": "Họa sĩ manga Brand New Day",
-          "url": null,
-          "type": "Manga"
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757558625/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Hai tập giấy đã xác minh; không truy/gắn ảnh khi chưa có bìa đại diện phù hợp an toàn cho tác phẩm nhạy cảm.",
+          "previousTitle": "Goblin Slayer",
+          "notes": "Hai tập giấy đã xác minh; không truy/gắn ảnh khi chưa có bìa đại diện phù hợp an toàn cho tác phẩm nhạy cảm.",
+          "commercial": true
+        },
+        {
+          "title": "シュガードッグ",
+          "role": "Tác giả manga",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027283025",
+          "cover": "https://www.hanmoto.com/bd/img/9784063910094.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784063910094",
+          "commercial": true
+        },
+        {
+          "title": "レッドドラゴン",
+          "role": "Tác giả manga",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321602000536/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321602/321602000536.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321602000536/",
+          "commercial": true
+        },
+        {
+          "title": "真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました",
+          "role": "Họa sĩ manga chuyển thể",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321808000537/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321808/321808000537.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321808000537/",
+          "commercial": true
+        },
+        {
+          "title": "シンキロウプロジェクト",
+          "role": "Minh họa nội dung tiểu thuyết",
+          "type": "Tiểu thuyết",
+          "series": null,
+          "url": "https://www.php.co.jp/books/detail.php?isbn=978-4-569-81472-8",
+          "cover": "https://www.hanmoto.com/bd/img/9784569814728.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784569814728",
+          "commercial": true
+        },
+        {
+          "title": "マリシャスコード",
+          "role": "Tác giả manga",
+          "type": "Manga",
+          "series": null,
+          "url": "https://manga-republic.com/product/product_page_2085021.html",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48401/4840144095.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784840144094",
+          "commercial": true
+        },
+        {
+          "title": "DIVE!!",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể (bản Shogakukan 2007)",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009149872",
+          "cover": "https://st.cdjapan.co.jp/pictures/l/08/43/NEOBK-46194.jpg",
+          "coverSource": "https://www.cdjapan.co.jp/product/NEOBK-46194",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL OpenSearch theo 池野雅博 và 池野 雅博 trả 5 nhóm giấy; xác minh thêm マリシャスコード qua KADOKAWA (ComicWalker), manga-republic sách giấy 2012 và bìa ISBN 9784840144094, シンキロウプロジェクト qua PHP Research 2013-10-30 ISBN 9784569814728, thông cáo nhà xuất bản https://prtimes.jp/main/html/rd/p/000000111.000005007.html cùng https://natalie.mu/comic/news/102424 (minh họa nhân vật và tranh nội dung). Các truyện ngắn 美也子 (giải), CRIMSON〜クリムゾン〜 (2003), アキュラ, ハッピーベクトル, ボクとネコ, 暁のヴァルキリー chỉ thấy giải/tạp chí, không có bản in độc lập. カドコミ2019 là booklet tặng; collaboration スーパーコラボ・オンライン chỉ thấy bonus. Không tìm thấy doujin nguyên tác all-ages bán giấy đủ chứng cứ. DIVE!! bản KADOKAWA 2017 là họa sĩ khác 紅柴るづる nên không tính, chỉ giữ bản Shogakukan 2007 5 tập. Bìa DIVE là hình minh họa thể thao trong trang phục thi đấu, không tình dục hóa. 黄昏ノ器神 là 山本晋, Ikeno chỉ chia sẻ thông tin; không đưa vào hồ sơ."
+      }
     },
     "shingo-adachi": {
       "name": "Shingo Adachi",
@@ -64773,13 +65370,56 @@
       ],
       "works": [
         {
-          "title": "Goblin Slayer",
+          "title": "ゴブリンスレイヤー外伝：イヤーワン",
+          "type": "Light novel",
+          "role": "Minh họa tập 1–3",
           "series": "Goblin Slayer",
-          "role": "Minh họa light novel Year One",
-          "url": null,
-          "type": "Light novel"
+          "url": "https://ga.sbcr.jp/product/9784815612832/",
+          "cover": "https://tshop.r10s.jp/book/cabinet/2832/9784815612832.jpg",
+          "coverSource": "https://ga.sbcr.jp/product/9784815612832/",
+          "previousTitle": "Goblin Slayer",
+          "notes": "Bìa tập 3, đúng ISBN; chọn hình phù hợp hơn tập 1.",
+          "commercial": true
+        },
+        {
+          "title": "のけもの王子とバケモノ姫",
+          "type": "Light novel",
+          "role": "Minh họa light novel",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321901000622/",
+          "cover": "https://img.hanmoto.com/bd/img/9784040731780_600.jpg",
+          "coverSource": "https://www.kadokawa.co.jp/product/321901000622/",
+          "commercial": true
+        },
+        {
+          "title": "パラミリタリ・カンパニー 萌える侵略者",
+          "type": "Light novel (3 tập)",
+          "role": "Minh họa light novel",
+          "series": null,
+          "url": "https://www.kodansha.co.jp/comic/products/0000224316",
+          "cover": "https://dvs-cover.kodansha.co.jp/0000224316/dz0KRQQ9BQE1hLMwCTVwf4EOHbJmrExRVjUAMOvd.jpg",
+          "coverSource": "https://www.kodansha.co.jp/comic/products/0000224316",
+          "notes": "Bìa tập 3, đúng ISBN 9784063816358; chọn hình phù hợp hơn tập 1.",
+          "commercial": true
+        },
+        {
+          "title": "足立慎吾 アートワークス",
+          "type": "Artbook",
+          "role": "Tác giả minh họa và bình luận từng tranh",
+          "series": null,
+          "url": "https://online.aniplex.co.jp/itemyjgddakS.html",
+          "cover": "https://online.aniplex.co.jp/on/demandware.static/-/Library-Sites-ANXSharedLibrary/ja_JP/dw8dc5ce91/contents/category_ShingoAdachi/cover.jpg",
+          "coverSource": "https://online.aniplex.co.jp/ShingoAdachi",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL OpenSearch trả 429, đối chiếu GA/SB Creative, KADOKAWA, Kodansha, Aniplex. Bốn bìa đạt HTTP 200/PIL/trực quan. Artbook chính thức bán 05/07/2019, không cần ISBN, ảnh 817×1000. ガリレイドンナ 月光の女神たち: NXB Asahi https://publications.asahi.com/product/15660.html không ghi tác giả minh họa ruột, bài giới thiệu xác nhận Adachi vẽ bìa riêng. Không có chứng cứ minh họa nội dung nên không tính. リコリス・リコイル ヒロインアーカイブ 千束＆たきな có lời bình luận của đạo diễn trong phần tóm lược từng tập và phỏng vấn, NXB https://data.ichijinsha.co.jp/detail/75801795 không xác định văn bản do Adachi trực tiếp viết hay phỏng vấn ghi lại nên chưa tính. Các manga/LN Lycoris do người khác sáng tác, không tính riêng. 飯塚晴子画集 ハレハレ chỉ có đối thoại với Adachi. SAOのはなし。 và Working!!のはなし là tuyển tập nguyên họa/tư liệu anime tự xuất bản từ IP do người khác sáng tác, không phải doujin nguyên tác độc lập. 流星のキズナ là fan art Rockman. Không có doujin all-ages nguyên tác độc lập có chứng cứ bán lần đầu; không tính."
+      }
     }
   },
   "bySeries": {
