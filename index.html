@@ -204,8 +204,8 @@ try{let r=await mkApi({method:'POST',headers:{'Content-Type':'application/json'}
 function go(m,n='',t=0){const changed=m!==mode||n!==name||tab!==t||layer;saveView();layer=null;resetBooks();mode=m;name=n;tab=t;excluded.clear();group=0;limit=10;f={};filters=m==='calendar';$('suggest').hidden=true;$('query').value='';$('modal').close();render();window.scrollTo(0,0);if(m==='profile')waveInfo();if(changed)pushView();else saveView()}
 function jsArg(value){return esc(JSON.stringify(String(value??'')))}
 function search(){
-let q=normalize($('query').value),a=names.filter(n=>normalize(n+' '+info[n].slice(0,3).join(' ')+' '+info[n][7]).includes(q)),b=q?all.filter(d=>normalize([d.title,d.code,d.isbn,d.kind,d.note,d.publisher,reference.find(x=>x.language==='Nhật'&&x.id===referenceId(d))?.title].join(' ')).includes(q)):[]
-$('suggest').innerHTML=(/retake|リテイク|kimigabuchi|きみまる/.test(q)?'<button class="suggestion" onclick="goRetake()">Evangelion RE-TAKE · Tất cả ấn bản</button>':'')+a.map(n=>`<button class="suggestion" onclick="go('profile',${jsArg(n)})">${thumb(n)}<div>${n} · ${info[n][0]}<small>${info[n][1]} · ${info[n][2]}</small></div></button>`).join('')+sets(b).slice(0,12).map(v=>v.length>1?`<button class="suggestion" onclick="showLine(${idx(v[0])})">${esc(groupLabel(v[0]))} · ${v[0].market} · ${v.length} ${editionWord(v[0])}</button>`:`<button class="suggestion" onclick="openItem(${idx(v[0])})">${esc(v[0].title)} · ${v[0].market} · ${v[0].format||v[0].kind}</button>`).join('')||'Chưa tìm thấy trong danh mục.'
+let q=normalize($('query').value),a=names.filter(n=>normalize(n+' '+info[n][0]+' '+primaryAuthorSearch(n,info[n][1])+' '+info[n][2]+' '+info[n][7]).includes(q)),b=q?all.filter(d=>normalize([d.title,d.code,d.isbn,d.kind,d.note,d.publisher,reference.find(x=>x.language==='Nhật'&&x.id===referenceId(d))?.title].join(' ')).includes(q)):[]
+$('suggest').innerHTML=(/retake|リテイク|kimigabuchi|きみまる/.test(q)?'<button class="suggestion" onclick="goRetake()">Evangelion RE-TAKE · Tất cả ấn bản</button>':'')+a.map(n=>`<button class="suggestion" onclick="go('profile',${jsArg(n)})">${thumb(n)}<div>${n} · ${info[n][0]}<small>${esc(primaryAuthorNames(n,info[n][1]))} · ${info[n][2]}</small></div></button>`).join('')+sets(b).slice(0,12).map(v=>v.length>1?`<button class="suggestion" onclick="showLine(${idx(v[0])})">${esc(groupLabel(v[0]))} · ${v[0].market} · ${v.length} ${editionWord(v[0])}</button>`:`<button class="suggestion" onclick="openItem(${idx(v[0])})">${esc(v[0].title)} · ${v[0].market} · ${v[0].format||v[0].kind}</button>`).join('')||'Chưa tìm thấy trong danh mục.'
 $('suggest').hidden=false
 }
 $('lens').innerHTML=icon('search',23)
@@ -215,7 +215,7 @@ document.onclick=e=>{if(!e.target.closest('#finder'))$('suggest').hidden=true}
 document.onkeydown=e=>{if(e.key==='/'&&!$('modal').open&&e.target.tagName!=='INPUT'){e.preventDefault();if($('bookQuery')&&!folded)$('bookQuery').focus();else{window.scrollTo(0,0);setFinder(true)}}}
 $('quick')?.remove?.()
 function follow(n,long=false){let yes=S['f'+n];return `<button class="${long?'btn':'square'} ${yes?'yes':''}" title="${yes?'Bỏ theo dõi':'Theo dõi bộ truyện'} ${n}" onclick="action('follow',${jsArg(n)},${!yes})">${icon(yes?'yes':'add')}${long?yes?'Đang theo dõi':'Theo dõi bộ truyện':''}</button>`}
-function shelf(a){return a.map(n=>`<div class="row">${thumb(n)}<div class="copy"><button onclick="go('profile',${jsArg(n)})">${n}</button><small>${info[n][1]}</small></div>${follow(n)}</div>`).join('')}
+function shelf(a){return a.map(n=>`<div class="row">${thumb(n)}<div class="copy"><button onclick="go('profile',${jsArg(n)})">${n}</button><small>${esc(primaryAuthorNames(n,info[n][1]))}</small></div>${follow(n)}</div>`).join('')}
 function row(d){
 let i=idx(d),n=d.series
 return `<div class="row">${thumb(n,d)}<div class="copy"><button onclick="openItem(${i})">${esc(d.format?d.title:n+' · '+d.title)}</button><small>${d.kind} ${d.kind==='Boxset Blu-ray'?'· '+priceText(d):d.format?'· '+d.format:''} · ${markets[d.market]} · Tiếng ${lang(d.market)}</small><small>${link(d.url,d.publisher)}${S['s'+d.id]?' · '+S['s'+d.id]:''}</small></div><div class="when"><span class="badge ${future(d)?'pre':''}">${status(d)}</span><small>${date(d.date)}</small></div>${d.format?`<button class="square ${S['s'+d.id]?'yes':''}" onclick="openItem(${i})" title="Lưu vào bộ sưu tập">${icon(S['s'+d.id]?'yes':'save')}</button>`:''}</div>`
@@ -407,7 +407,7 @@ function budgetSnapshot(n){
 }
 for (const [n,p] of Object.entries(info)){if(!profileNotes[n])profileNotes[n]={facts:'',chap:'',genre:p[5]||'',team:p[1]||'',en:n,vn:null,circulation:'',source:p[8]||'',credit:'Nguồn',anime:'',collect:'',caveat:''};} if(info['Saint Seiya'])info['Saint Seiya'][7]+=' Thần Thoại Minh Vương The Lost Canvas'; function guide(n){
  let x=profileNotes[n]
- if(newSeries.has(n))return `<b>${esc(x.chap)}</b><details class="guide"><summary>Hồ sơ tác phẩm</summary><p>${esc(info[n][1])}</p><p>${esc(x.genre)}</p><h4>Lượng phát hành</h4><p>${esc(x.circulation)} ${link(x.source,x.credit)}</p><h4>Anime</h4><p>${esc(x.anime)}</p><p class="muted">${esc(x.caveat)}</p><button class="btn solid" onclick="setTab(9)">Đối chiếu ấn phẩm và chi phí</button></details>`
+ if(newSeries.has(n))return `<b>${esc(x.chap)}</b><details class="guide"><summary>Hồ sơ tác phẩm</summary><p>${esc(primaryAuthorNames(n,info[n][1]))}</p><p>${esc(x.genre)}</p><h4>Lượng phát hành</h4><p>${esc(x.circulation)} ${link(x.source,x.credit)}</p><h4>Anime</h4><p>${esc(x.anime)}</p><p class="muted">${esc(x.caveat)}</p><button class="btn solid" onclick="setTab(9)">Đối chiếu ấn phẩm và chi phí</button></details>`
  return `<b>${x.facts}</b><details class="guide"><summary>Hồ sơ tác phẩm</summary><p>${x.team}</p><p>${x.genre}</p><h4>Lượng phát hành</h4><p>${x.circulation} ${link(x.source,x.credit)}</p><h4>Anime</h4><p>${x.anime}</p><p class="muted">${x.caveat}</p><button class="btn solid" onclick="setTab(9)">Đối chiếu ấn phẩm và chi phí</button></details>`
 }
 function refEntry(r){
@@ -472,13 +472,26 @@ function bookResults(){
 function authorLink(id,label){
  return '<a class="author-link" href="#author='+encodeURIComponent(id)+'" onclick="if(event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){event.preventDefault();go(\'author\','+jsArg(id)+')}">'+esc(label)+'</a>';
 }
+// Primary author links are maintained separately from archival work/edition credits.
+function primaryAuthorIds(n){
+ const ad=data.authorData||{};
+ return [...new Set(ad.bySeries?.[n]||[])].filter(id=>ad.authors?.[id]);
+}
+function primaryAuthorNames(n,fallback='Chưa xác minh'){
+ const ids=primaryAuthorIds(n), authors=data.authorData?.authors||{};
+ return ids.length?ids.map(id=>authors[id].name).join(' · '):String(fallback||'Chưa xác minh');
+}
+function primaryAuthorSearch(n,fallback=''){
+ const ids=primaryAuthorIds(n), authors=data.authorData?.authors||{};
+ return ids.length?ids.flatMap(id=>[authors[id].name,authors[id].jp||'']).join(' '):String(fallback||'');
+}
+function isPrimaryAuthor(id){
+ const ad=data.authorData||{};
+ return Object.values(ad.bySeries||{}).some(ids=>Array.isArray(ids)&&ids.includes(id));
+}
 function authorCredits(n,credits){
- const ad=data.authorData||{}, ids=(ad.bySeries?.[n]||[]).filter(id=>ad.authors?.[id]);
- if(!ids.length)return esc(credits);
- const norm=normalize(String(credits||''));
- const matched=ids.filter(id=>[ad.authors[id].name,ad.authors[id].jp].some(v=>v&&norm.includes(normalize(v))));
- const main=matched.length?matched:ids.slice(0,1);
- return main.map(id=>authorLink(id,ad.authors[id].name)).join(' · ')+(ids.length>main.length?' <button class="author-more" onclick="setTab(10)" title="Xem các đồng tác giả và người tham gia">+'+(ids.length-main.length)+'</button>':'');
+ const ids=primaryAuthorIds(n), authors=data.authorData?.authors||{};
+ return ids.length?ids.map(id=>authorLink(id,authors[id].name)).join(' · '):esc(credits);
 }
 function visibleAuthorWorks(a){
  return Array.isArray(a?.works)?a.works.filter(w=>w&&w.commercial===true):[];
@@ -499,6 +512,7 @@ function authorWorkRow(w,inCatalog){
 }
 function authorPage(){
  const a=data.authorData?.authors?.[name];
+ if(a&&!isPrimaryAuthor(name))return '<button class="text" onclick="go(\'home\')">Trang chủ</button><div class="box detail"><h2>Hồ sơ tác giả phụ</h2><p>MangaKệ hiện chỉ hiển thị hồ sơ tác giả chính của các bộ.</p></div>';
  if(!a)return '<button class="text" onclick="go(\'home\')">Trang chủ</button><div class="box detail"><h2>Không tìm thấy tác giả</h2><p>Hồ sơ chưa có hoặc đường dẫn không còn hợp lệ.</p></div>';
  const works=visibleAuthorWorks(a), reviewed=commercialReviewed(a);
  const linked=works.filter(w=>w.series&&info[w.series]), outside=works.filter(w=>!w.series||!info[w.series]);
@@ -506,8 +520,8 @@ function authorPage(){
  return '<div class="author-breadcrumb"><button class="text" onclick="go(\'home\')">Trang chủ</button> / Tác giả / '+esc(a.name)+'</div><section class="box detail author-hero"><small>Hồ sơ tác giả</small><h2>'+esc(a.name)+'</h2>'+(a.jp?'<p class="author-jp">'+esc(a.jp)+'</p>':'')+'<h3>Tiểu sử</h3><p>'+esc(a.bio||'Tiểu sử đang được đối chiếu.')+'</p><p class="author-sources">'+(a.sources||[]).map(x=>link(x.url,x.label)).join(' · ')+'</p></section><section class="box detail author-library"><div class="line"><h3>Tác phẩm manga &amp; light novel</h3><span class="badge">'+works.length+' mục đã xác minh</span></div><p class="author-note">'+authorReviewMessage(a)+'</p>'+(a.audit?.limitations?'<p class="author-note"><b>Giới hạn xác minh:</b> '+esc(a.audit.limitations)+'</p>':'')+'<p class="author-note">Chỉ liệt kê sách thương mại Nhật đã xác minh. Các mục đang chờ đối chiếu chưa được tính.</p><h4>Có trên MangaKệ ('+linked.length+')</h4>'+(linked.map(w=>authorWorkRow(w,true)).join('')||(reviewed?'<p>Chưa ghi nhận mục thương mại trong danh mục.</p>':'<p>Đang rà soát sách thương mại…</p>'))+'<h4>Ngoài danh mục ('+outside.length+')</h4>'+(outside.map(w=>authorWorkRow(w,false)).join('')||(reviewed?'<p>Chưa ghi nhận thêm mục thương mại.</p>':'<p>Đang rà soát sách thương mại…</p>'))+'</section>';
 }
 function authorPanel(n){
- const credits=info[n]?.[1]||'Chưa xác minh', ad=data.authorData||{}, ids=ad.bySeries?.[n]||[], authors=ad.authors||{};
- const credit=esc(credits);
+ const authorIds=primaryAuthorIds(n), ad=data.authorData||{}, ids=authorIds, authors=ad.authors||{};
+ const credit=authorCredits(n,info[n]?.[1]||'Chưa xác minh');
  let body=ids.filter(id=>authors[id]).map(id=>{
  const a=authors[id];const works=visibleAuthorWorks(a), reviewed=commercialReviewed(a);
  const cards=works.filter(w=>w.series&&info[w.series]).map(w=>authorWorkRow(w,true)).join('');
@@ -515,7 +529,7 @@ function authorPanel(n){
  return `<div class="box pad" style="margin:12px 0"><h3>${authorLink(id,a.name)}${a.jp?' · '+esc(a.jp):''}</h3><p>${esc(a.bio||'Tiểu sử đang được đối chiếu.')}</p><p>${(a.sources||[]).map(x=>link(x.url,x.label)).join(' · ')}</p><p class="author-note">${authorReviewMessage(a)} · ${works.length} mục đã xác minh</p><h4>Tác phẩm có trên MangaKệ</h4>${cards||(reviewed?'<p>Chưa ghi nhận mục thương mại trong danh mục.</p>':'<p>Đang rà soát sách thương mại…</p>')}${outside?'<h4>Tác phẩm liên quan ngoài danh mục</h4>'+outside:''}</div>`
  }).join('');
  if(!body)body='<p>Tiểu sử và thư mục chi tiết đang được đối chiếu. Đang rà soát sách thương mại… Nguồn hồ sơ bộ: '+link(info[n]?.[8]||'','Thông tin tác phẩm')+'</p>';
- return `<h3>Tác giả & tác phẩm</h3><p>Ghi công của bộ: ${credit}</p>${body}<button class="btn" onclick="setTab(3)">Xem toàn bộ ấn phẩm Nhật của bộ này</button>`;
+ return `<h3>Tác giả & tác phẩm</h3><p>Tác giả chính của bộ: ${credit}</p>${body}<button class="btn" onclick="setTab(3)">Xem toàn bộ ấn phẩm Nhật của bộ này</button>`;
 }
 
 function profile(){
