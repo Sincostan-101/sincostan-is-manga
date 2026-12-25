@@ -62887,9 +62887,18 @@
           "title": "86",
           "series": "86",
           "role": "Thiết kế cơ khí hư cấu",
-          "url": null
+          "url": null,
+          "commercial": false,
+          "notes": "Kadokawa xác định vai trò chính xác là thiết kế cơ khí; phần sáng tác văn bản thuộc Asato Asato, minh họa tiểu thuyết thuộc Shirabi. Nguồn chính thức: https://prtimes.jp/main/html/rd/p/000003040.000007006.html và https://www.kadokawa.co.jp/product/321611000297/ ."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu KADOKAWA, Hanmoto, danh mục light novel Kensbar, Aniplex, A-1 Pictures và các nguồn thư mục: không xác minh tác phẩm sách in thương mại do I-IV trực tiếp viết hoặc minh họa nội dung thực chất, ngoài vai trò thiết kế cơ khí. Các sách ALDNOAH.ZERO MATERIALS 1/2 và 2/2 ghi họa sĩ vẽ bìa, nội dung tập hợp thiết kế anime; ARCHIVEZ ghi bình luận về thiết kế, không tính. Các doujin của circle 放蕩オペラハウス tìm thấy thuộc thương hiệu Fate, Evangelion hoặc Nanoha, không phải sáng tác nguyên tác đủ điều kiện."
+      }
     },
     "hideaki-anno": {
       "name": "Hideaki Anno",
@@ -62903,12 +62912,478 @@
       ],
       "works": [
         {
+          "title": "EVANGELION ORIGINAL",
+          "type": "Tuyển tập kịch bản",
+          "role": "Đồng tác giả kịch bản và ghi chú dàn dựng, 3 tập",
+          "url": "https://www.kadokawa.co.jp/product/199998702058/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.suruga-ya.jp/database/pics/game/185009825.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/185009825",
+          "notes": "Bìa đại diện tập III, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "THE END OF EVANGELION 僕という記号",
+          "type": "Sách thơ",
+          "role": "Tác giả thơ; 野火ノビタ biên soạn",
+          "url": "https://www.gentosha.co.jp/book/detail/9784877281717/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://m.media-amazon.com/images/P/4877281711.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4877281711",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "シナリオ ラブ＆ポップ",
+          "type": "Tuyển tập kịch bản",
+          "role": "Đồng tác giả 薩川昭夫",
+          "url": "https://www.gentosha.co.jp/book/detail/9784877285647/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "notes": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "庵野秀明 スキゾ・エヴァンゲリオン",
+          "type": "Sách đối thoại",
+          "role": "Tác giả nội dung đối thoại dài; 大泉実成 biên tập",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002638977",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48723/4872333152.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784872333152",
+          "notes": "Bìa đúng ấn phẩm, HTTP 200/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "庵野秀明 パラノ・エヴァンゲリオン",
+          "type": "Sách đối thoại",
+          "role": "Tác giả nội dung đối thoại dài; 竹熊健太郎 biên tập",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002638978",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48723/4872333160.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784872333169",
+          "notes": "Bìa đúng ấn phẩm, HTTP 200/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "庵野秀明のフタリシバイ 孤掌鳴難",
+          "type": "Sách đối thoại",
+          "role": "Tác giả tập đối thoại; 木俣冬 biên soạn",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000003007364",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4198613753.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4198613753",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "新世紀エヴァンゲリオン絵コンテ集",
+          "type": "Sách storyboard",
+          "role": "Tác giả một phần storyboard; GAINAX biên tập 5 tập giấy năm 1997",
+          "url": "https://www.kadokawa.co.jp/product/199998702073/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.netoff.co.jp/ebimage/cmdty/0000400193.jpg",
+          "coverSource": "https://www.netoff.co.jp/detail/0000400193",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ヱヴァンゲリヲン新劇場版 画コンテ集",
+          "type": "Sách storyboard",
+          "role": "Đồng tác giả storyboard bộ 序・破・Q, giấy năm 2017",
+          "url": "https://www.evangelion.jp/news/eva_conte/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://m.media-amazon.com/images/P/4905033128.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4905033128",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ヱヴァンゲリヲン新劇場版 全記録全集",
+          "type": "Sách tư liệu và kịch bản",
+          "role": "Đóng góp nội dung kịch bản gốc, bản thảo, hội thoại; kiêm đề án/giám sát series; gộp bốn phim và các bản in lại",
+          "url": "https://www.evangelion.jp/news/zenkirokusoft0415/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://m.media-amazon.com/images/P/4905033187.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4905033187",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "新世紀エヴァンゲリオン原画集 Groundwork of EVANGELION",
+          "type": "Artbook",
+          "role": "Đóng góp bài viết và nguyên họa; giám sát",
+          "url": "https://www.evastore.jp/shop/g/gZ0000806/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://m.media-amazon.com/images/P/4903713024.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4903713024",
+          "notes": "Bìa đại diện Vol.3, trực tiếp có nguyên họa của Anno (HTTP 200/PIL/trực quan).",
+          "commercial": true
+        },
+        {
+          "title": "新世紀エヴァンゲリオン劇場版原画集 Groundwork of EVANGELION The Movie",
+          "type": "Artbook",
+          "role": "Đóng góp bài viết và nguyên họa, giám sát; tập 1–2",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009332882",
+          "series": "Neon Genesis Evangelion",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "notes": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "ジ・アート・オブ シン・ゴジラ",
+          "type": "Artbook / kịch bản",
+          "role": "Biên tập phụ trách, đề án và tác giả các bản kịch bản",
+          "url": "https://www.evastore.jp/shop/g/gZ0000901/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/490503308X.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/490503308X",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "安彦良和アニメーション原画集『機動戦士ガンダム』",
+          "type": "Artbook",
+          "role": "Biên tập phụ trách; nguyên họa 安彦良和, không phải tranh do Anno vẽ",
+          "url": "https://www.kadokawa.co.jp/product/201009000582/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4041100895.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4041100895",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "仮面ライダー 資料写真集 1971-1973",
+          "type": "Sách ảnh",
+          "role": "Biên tập phụ trách",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032660641",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4905033292.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4905033292",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "マイティジャック 資料写真集 1968",
+          "type": "Sách ảnh",
+          "role": "Biên tập phụ trách",
+          "url": "https://www.khara.co.jp/2024/01/31/240131/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4905033322.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4905033322",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "シン・ウルトラマン デザインワークス",
+          "type": "Artbook",
+          "role": "Tác giả bài ghi chép và giám sát",
+          "url": "https://www.eva-info.jp/khara_books/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4905033284.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4905033284",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "シン・仮面ライダー デザインワークス",
+          "type": "Artbook",
+          "role": "Đề án và đóng góp ý tưởng, bản vẽ thiết kế được in trong sách",
+          "url": "https://www.shin-kamen-rider.jp/news/943/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4905033306.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4905033306",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "映画『ローレライ』画コンテ集",
+          "type": "Sách storyboard",
+          "role": "Vẽ storyboard một phần sách, cùng 樋口真嗣",
+          "url": "https://ap2.honyaclub.com/shop/g/g12090247/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4063646378.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4063646378",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "トップをねらえ！画コンテ集",
+          "type": "Sách storyboard",
+          "role": "Đồng tác giả storyboard 6 tập và chữ storyboard sơ kỳ",
+          "url": "https://www.evastore.jp/shop/g/gZ0001305/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4909466118.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4909466118",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "トップをねらえ2！画コンテ集",
+          "type": "Sách storyboard",
+          "role": "Vẽ storyboard một phần tập 4/6; sách 2023",
+          "url": "https://www.neowing.co.jp/product/NEOBK-2921947",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4909466126.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4909466126",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ふしぎの海のナディア 絵コンテ全集",
+          "type": "Sách storyboard",
+          "role": "Đóng góp storyboard và bài viết ナディア懺悔話, bản giấy gốc 8 tập",
+          "url": "https://www.gamingalexandria.com/pc98/Princess%20Maker/Princess%20Maker%20-%20Catalog.pdf#page=2",
+          "series": null,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/185011974.jpg",
+          "coverSource": "https://www.suruga-ya.jp/kaitori/kaitori_detail/185011974",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ふしぎの海のナディア アニメーション原画集 RETURN OF NADIA",
+          "type": "Artbook",
+          "role": "Giám sát và đóng góp bài viết",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009332895",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4903713091.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4903713091",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "庵野秀明展 HIDEAKI ANNO EXHIBITION",
+          "type": "Sách triển lãm",
+          "role": "Tác giả phần tranh, kịch bản, storyboard và ghi chép sáng tác trong tuyển tập; không phải người biên soạn toàn sách",
+          "url": "https://www.nact.jp/exhibition_special/2021/annohideaki2021/",
+          "series": null,
+          "cover": "https://img04.shop-pro.jp/PA01012/303/product/172749202.jpg?cmsp_timestamp=20261110112213",
+          "coverSource": "https://northbookcenter.com/?pid=172749202",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "年鑑代表シナリオ集 ’16",
+          "type": "Tuyển tập kịch bản",
+          "role": "Tác giả kịch bản シン・ゴジラ được tuyển in năm 2017",
+          "url": "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1100001086922",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4907881061.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4907881061",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ガイア・ギア",
+          "type": "Light novel",
+          "role": "Đóng góp minh họa nội dung 口絵 tập 1 do 富野由悠季 viết",
+          "url": "https://www.kadokawa.co.jp/product/199999410123/",
+          "series": null,
+          "cover": "https://www.cc9.ne.jp/~gaiagear/img/novel1.jpg",
+          "coverSource": "https://www.cc9.ne.jp/~gaiagear/novel_bunko.html",
+          "notes": "Bìa tập 1 đúng ISBN; ảnh nhỏ nhưng HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "B-CLUB VISUAL COMIC 機動戦士ガンダム0080 ポケットの中の戦争",
+          "type": "Sách minh họa",
+          "role": "Đóng góp tiểu luận minh họa trong tập 2",
+          "url": "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=D1&refShinCode=0100000000000006367220",
+          "series": null,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/185032198.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/185032198",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ゴジラ怪獣全百科",
+          "type": "Sách minh họa",
+          "role": "Đóng góp tranh và tiểu luận minh họa",
+          "url": "https://books.rakuten.co.jp/rb/172083/",
+          "series": null,
+          "cover": "https://m.media-amazon.com/images/P/4092811047.09.L.jpg",
+          "coverSource": "https://www.amazon.co.jp/dp/4092811047",
+          "notes": "Bìa Nhật đúng ấn phẩm, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "オネアミスの翼 王立宇宙軍 COMPLETED FILE",
+          "type": "Sách tư liệu",
+          "role": "Đóng góp nguyên họa minh họa và bài viết",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001926812",
+          "series": null,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/185007739.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/185007739",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "MACROSS PERFECT MEMORY",
+          "type": "Sách tư liệu minh họa",
+          "role": "Đóng góp tranh bên trong; sách mook bán độc lập năm 1983",
+          "url": "https://www.suruga-ya.jp/product/detail/185009204",
+          "series": null,
+          "cover": "https://www.suruga-ya.jp/database/pics/game/185009204.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/185009204",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "それをなすもの 新世紀エヴァンゲリオン コンセプトデザインワークス",
+          "type": "Artbook",
+          "role": "Đóng góp bài viết, tác giả chính 山下いくと và きお誠児",
+          "url": "https://www.kadokawa.co.jp/product/199999852908/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40485/4048529080.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784048529082",
+          "notes": "Bìa đúng ấn phẩm, HTTP 200/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "いけ！いけ！ぼくらのＶガンダム！！",
+          "type": "Tuyển tập manga",
+          "role": "Đóng góp bài viết và minh họa cùng 鶴巻和哉; tác giả chính ことぶきつかさ",
+          "url": "https://www.kadokawa.co.jp/product/200203000918/",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "notes": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "コミックガンバスター",
+          "type": "Tuyển tập manga",
+          "role": "Đóng góp comic-comment 3 trang của tác giả",
+          "url": "https://mangal-db.com/manga/comic-gunbuster",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "notes": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "ヱヴァンゲリヲン新劇場版 アニメーション原画集",
+          "type": "Sách nguyên họa",
+          "role": "Tham gia vẽ nguyên họa; các sách nguyên họa của phim mới, gồm cả phần cuối",
+          "url": "https://www.evastore.jp/shop/g/gZ0000104/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.evastore.jp/img/goods/L/Z0000110.jpg",
+          "coverSource": "https://www.evastore.jp/shop/g/gZ0000110/",
+          "notes": "Bìa đại diện tập dưới của シン・エヴァンゲリオン劇場版, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "エヴァンゲリオンイラスト集 2007-2017",
+          "type": "Sách minh họa",
+          "role": "Một trong những họa sĩ có tranh in trong tuyển tập",
+          "url": "https://www.evastore.jp/shop/g/gZ0001101/",
+          "series": "Neon Genesis Evangelion",
+          "cover": "https://www.evastore.jp/img/goods/L/Z0001101_cc87db5c3abe46d2b5946a932dc510b8.jpg",
+          "coverSource": "https://www.evastore.jp/shop/g/gZ0001101/",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "声優 宮村優子 対談集 アスカライソジ",
+          "type": "Sách đối thoại",
+          "role": "Đóng góp bài viết đặc biệt",
+          "url": "https://www.kadokawa.co.jp/product/322202001018/",
+          "series": null,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40411/4041126185.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784041126189",
+          "notes": "Bìa đúng ấn phẩm, HTTP 200/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "ことのは",
+          "type": "Sách tiểu luận",
+          "role": "Đóng góp bài viết cho sách của 三石琴乃",
+          "url": "https://www.infos.inc/books/23400/",
+          "series": null,
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40745/4074535300.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784074535309",
+          "notes": "Bìa đúng ấn phẩm, HTTP 200/PIL và kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "水素 hydrogen",
+          "type": "Sách minh họa",
+          "role": "Đóng góp bài viết, sách tranh của 鶴田謙二",
+          "url": "https://www.kodansha.co.jp/comic/products/0000007881",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "notes": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "館長 庵野秀明 特撮博物館 ミニチュアで見る昭和平成の技",
+          "type": "Sách triển lãm",
+          "role": "Viết lời mở đầu; đối thoại với 古谷敏",
+          "series": null,
+          "url": "https://kinbi.pref.niigata.lg.jp/pdf/nenpo/an2013.pdf#page=31",
+          "cover": "https://img04.shop-pro.jp/PA01012/303/product/167971680.jpg?cmsp_timestamp=20260522162432",
+          "coverSource": "https://northbookcenter.com/?pid=167971680",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "機動戦士ガンダム 逆襲のシャア 友の会",
+          "type": "Sách nghiên cứu và đối thoại",
+          "role": "Biên soạn chịu trách nhiệm, viết lời đầu sách; bản thương mại phục dựng xuất bản năm 2023",
+          "url": "https://animestyle.jp/shop/archives/2752",
+          "series": null,
+          "cover": "https://animestyle.jp/shop/wp-content/uploads/2022/12/gs_h1-212x300.jpg",
+          "coverSource": "https://animestyle.jp/shop/archives/2752",
+          "notes": "Ảnh bìa giấy đúng đầu sách, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
+          "title": "謎の円盤UFO 完全資料集成",
+          "type": "Sách tư liệu",
+          "role": "Viết lời tựa",
+          "url": "https://www.hlj.co.jp/product/YSS31128",
+          "series": null,
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "notes": "Giữ thông tin sách đã xác minh; chưa tìm được bìa đúng ấn phẩm an toàn để hiển thị.",
+          "commercial": true
+        },
+        {
+          "title": "オネアミスの翼 王立宇宙軍 THIS IS ANIMATION ザ・セレクト12",
+          "type": "Sách tư liệu",
+          "role": "Vẽ minh họa cơ khí trong sách, đóng góp phỏng vấn; ISBN 4-09-101515-8",
+          "url": "https://jp.mercari.com/item/m19908775781",
+          "series": null,
+          "cover": "https://static.mercdn.net/item/detail/orig/photos/m19908775781_1.jpg",
+          "coverSource": "https://jp.mercari.com/item/m19908775781",
+          "notes": "Ảnh thực tế bìa trước đúng sách có obi, HTTP 200/PIL/kiểm trực quan.",
+          "commercial": true
+        },
+        {
           "title": "Neon Genesis Evangelion",
           "series": "Neon Genesis Evangelion",
           "role": "Đạo diễn anime",
-          "url": null
+          "url": null,
+          "commercial": false,
+          "notes": "Mục cũ ghi đạo diễn anime, không phải tác giả manga. Sách khác do ông trực tiếp viết/vẽ hoặc biên tập đủ điều kiện được liệt kê riêng."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu toàn bộ nhật ký công việc chính thức Khara https://www.khara.co.jp/hideakianno/works/, danh mục GroundWorks, NDL, CiNii, Kadokawa, Gentosha, các nhà sách và bảo tàng. Chỉ sách in giấy độc lập có vai trò sáng tác, minh họa nội dung, viết bài hoặc biên soạn thực chất; không tính vai trò đạo diễn, giám sát hoặc IP-only. Neon Genesis Evangelion manga do 貞本義行 thực hiện; Anno có đóng góp bài viết ở tập 1 nhưng mục cũ chỉ ghi đạo diễn, không gán ông là tác giả manga. Các sách film comic, SHOCKER SIDE, マイティジャック THE SHADOW FORCE (ấn bản do Anno đề án, công ty chịu trách nhiệm biên tập theo credit chính thức) và 宇宙戦艦ヤマト ấn bản sản xuất lại không được tính. Không tính truyện お風呂 chỉ xuất bản trong まんがアニメック tăng san, teaser manga 宇宙英雄物語 tập 5, sách tạp chí, phỏng vấn khách mời đơn thuần, lời giới thiệu obi, các phần bonus và ebook-only. Các sách doujin cổ 鶴田謙二作品全集, ダイコンフィルムの世界 đã tìm thấy chứng cứ xuất bản nhưng chưa xác lập bán bản giấy độc lập ban đầu và phạm vi phù hợp; không tính. Gすぽっと chưa đủ chứng cứ thư mục xác định ấn phẩm và phạm vi nội dung. Không gán credit cho tập II 2017–2025 của sách エヴァンゲリオンイラスト集 khi chưa xác minh có tranh của Anno. Không gắn bìa các mục có rủi ro hình ảnh không phù hợp hoặc chưa xác minh. Các dòng đóng góp bài viết/biên soạn phân biệt rõ không phải tác giả chính của truyện. Nguồn công khai đã rà rộng, không tuyên bố tuyệt đối không có ấn phẩm hiếm khác."
+      }
     },
     "osamu-takahashi": {
       "name": "Osamu Takahashi",
@@ -62922,13 +63397,84 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "Evangelion Shinji Ikari Raising Project",
+          "type": "Manga",
+          "role": "Vẽ manga chuyển thể",
           "series": "Neon Genesis Evangelion",
-          "role": "Họa sĩ manga Shinji Ikari Raising Project",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/200511000092/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "previousTitle": "Neon Genesis Evangelion",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "ISUCA",
+          "type": "Manga",
+          "role": "Sáng tác manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/201003000145/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "ラストギアス",
+          "type": "Manga",
+          "role": "Sáng tác manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321806000624/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "わからないです　吉田さん",
+          "type": "Manga",
+          "role": "Sáng tác manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322405000938/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322405/322405000938.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322405000938/",
+          "commercial": true
+        },
+        {
+          "title": "涼宮ハルヒの祝祭 ハルヒコミックアンソロジー",
+          "type": "Manga",
+          "role": "Đóng góp truyện tranh",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/200904000349/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "commercial": true
+        },
+        {
+          "title": "うお、でっっっか…ヒロインアンソロジー",
+          "type": "Manga",
+          "role": "Đóng góp truyện tranh",
+          "series": null,
+          "url": "https://www01.hanmoto.com/bd/isbn/9784041178423",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "notes": "Chỉ giữ thông tin thư mục; không gắn bìa do chưa xác minh được hình phù hợp.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu KADOKAWA, KadoComi, Hanmoto, MangaSeek, Manba, BookWalker, thư mục tác phẩm và tài khoản tác giả. Bốn bộ manga: Evangelion 18 tập, ISUCA 9 tập, Lust Geass 7 tập, Yoshida 2 tập. Tuyển tập Haruhi có truyện của 高橋脩 được mục lục xác nhận (https://w.atwiki.jp/haruhi-2ch/pages/39.html). Tuyển tập 2026 có ghi công trực tiếp trên KadoComi và thông tin bản in ISBN 9784041178423. Tuyển tập ウザ可愛い後輩とイチャイチャするだけのアンソロジーコミック chỉ tìm được bản điện tử ISBN 9784758068406 qua các nền tảng đọc số; chưa xác minh bán bản giấy độc lập, không tính. Loại 魔法少女しのぶくん và ちるぱに CHILDREN PANIC vì tạp chí, không có ấn bản giấy bán riêng được xác minh. Không xác minh doujin nguyên tác mọi lứa tuổi bán giấy gốc. NDL SRU trả 429, đã đối chiếu nguồn chính thức và thư mục thay thế. Bìa Yoshida HTTP 200, Pillow 681×1000 và kiểm trực quan; nhân vật là sinh viên đại học."
+      }
     },
     "minmin": {
       "name": "Min Min",
@@ -62942,12 +63488,24 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "新世紀エヴァンゲリオン 学園堕天録",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể (原作 GAINAX・カラー)",
           "series": "Neon Genesis Evangelion",
-          "role": "Họa sĩ Campus Apocalypse",
-          "url": null
+          "url": "https://www.kadokawa.co.jp/product/200711000023/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/200711/200711000023.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/200711000023/",
+          "previousTitle": "Neon Genesis Evangelion",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Chỉ xác minh được 学園堕天録 (4 tập, 2008–2009). Đối chiếu KADOKAWA, trang Evangelion chính thức https://www.evangelion.jp/1_0/news/det_10565.html, hồ sơ まんがseek https://mangaseek.net/person/15550.html, NDL. 足利義政 銀閣建立 là truyện trong 週刊マンガ日本史 số 15 / bản sửa đổi số 30, NDL https://ndlsearch.ndl.go.jp/books/R100000002-I000010674764, NXB https://publications.asahi.com/product/17352.html; loại đúng yêu cầu tạp chí, không có sách riêng thương mại xác minh. Không nhầm với circle 眠眠民/nemumi; chưa xác minh sách minh họa hoặc doujin gốc all-ages giấy bán độc lập khác."
+      }
     },
     "fumino-hayashi": {
       "name": "Fumino Hayashi",
@@ -62961,13 +63519,288 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "新世紀エヴァンゲリオン 鋼鉄のガールフレンド2nd",
+          "type": "Manga",
+          "role": "Tác giả manga chuyển thể (原作 GAINAX・カラー)",
           "series": "Neon Genesis Evangelion",
-          "role": "Họa sĩ manga Angelic Days",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/200312000024/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/200312/200312000024.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/200312000024/",
+          "previousTitle": "Neon Genesis Evangelion",
+          "commercial": true
+        },
+        {
+          "title": "マイスターダスト",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://jpsearch.go.jp/item/bibnl-20260540",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "東京流星",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.maruzenjunkudo.co.jp/products/9784757508910",
+          "cover": "https://cdn.suruga-ya.jp/database/pics_light/game/503048197.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503048197",
+          "commercial": true
+        },
+        {
+          "title": "天地の朱",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://mangaseek.net/work/25442.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "ヴァルキリープロファイル2～シルメリア",
+          "type": "Manga",
+          "role": "Tác giả manga chuyển thể",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757519510/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "地球へ・・・～青き光芒のキース～",
+          "type": "Manga",
+          "role": "Họa sĩ manga ngoại truyện (nguyên tác 竹宮惠子)",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757521193/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757521193.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757521193/",
+          "commercial": true
+        },
+        {
+          "title": "H＋P －ひめぱら－",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể (原作 風見周)",
+          "series": null,
+          "url": "https://dragonage-comic.com/product/himepara/201102000434.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "メテオ",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.bmshop.jp/comic/release/release_table_200912.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "神のDICE",
+          "type": "Tuyển tập manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://book.orimyu.com/title/235571/ox2Vl3DIRx",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47859/478593154X.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784785931544",
+          "commercial": true
+        },
+        {
+          "title": "Golden Ball 女子高生GM山岸四季の挑戦",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536272/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757536272.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757536272/",
+          "commercial": true
+        },
+        {
+          "title": "好角家 愛敬紗英 今日の一番",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.earthstar.co.jp/service/detail/item-5755/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48030/4803010129.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784803010121",
+          "commercial": true
+        },
+        {
+          "title": "異世界ちゃんこ ～横綱目前に召喚されたんだが～",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10048283.html",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "異世界ちゃんこ 横綱目前に召喚されたんだが 外伝・現代編",
+          "type": "Manga",
+          "role": "Tác giả manga ngoại truyện",
+          "series": null,
+          "url": "https://www.takeshobo.co.jp/book/b10080558.html",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48019/4801982921.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784801982925",
+          "commercial": true
+        },
+        {
+          "title": "名代辻そば異世界店",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể (原作 西村西)",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322310000625/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/322310/322310000625.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/322310000625/",
+          "commercial": true
+        },
+        {
+          "title": "異世界に行ったので手に職を持って生き延びます",
+          "type": "Manga",
+          "role": "Họa sĩ manga chuyển thể (原作 白露鶺鴒)",
+          "series": null,
+          "url": "https://www.hakusensha.co.jp/comicslist/78239/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45921/459216041X.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784592160410",
+          "commercial": true
+        },
+        {
+          "title": "魔法科高校の劣等生 入学編",
+          "type": "Manga",
+          "role": "Biên soạn cấu trúc manga (構成), không phải họa sĩ",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757537224/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757537224.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757537224/",
+          "commercial": true
+        },
+        {
+          "title": "魔法科高校の劣等生 九校戦編",
+          "type": "Manga",
+          "role": "Đồng biên soạn cấu trúc manga (構成), không phải họa sĩ",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757542723/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757542723.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757542723/",
+          "commercial": true
+        },
+        {
+          "title": "魔法科高校の劣等生 ダブルセブン編",
+          "type": "Manga",
+          "role": "Đồng biên soạn cấu trúc manga (構成), không phải họa sĩ",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554917/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757554917.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757554917/",
+          "commercial": true
+        },
+        {
+          "title": "魔法科高校の劣等生 四葉継承編",
+          "type": "Manga",
+          "role": "Đồng biên soạn cấu trúc manga (構成), không phải họa sĩ",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757568402/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757568402.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757568402/",
+          "commercial": true
+        },
+        {
+          "title": "魔法科高校の劣等生 孤立編",
+          "type": "Manga",
+          "role": "Đồng biên soạn cấu trúc manga (構成), không phải họa sĩ",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757589223/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757589223.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757589223/",
+          "commercial": true
+        },
+        {
+          "title": "魔法科高校の劣等生 急転編",
+          "type": "Manga",
+          "role": "Đồng biên soạn cấu trúc manga (構成), không phải họa sĩ",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784301006633/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784301006633.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784301006633/",
+          "commercial": true
+        },
+        {
+          "title": "私がモテないのはどう考えてもお前らが悪い！ アンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đóng góp manga 6 trang",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757539815/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757539815.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757539815/",
+          "commercial": true
+        },
+        {
+          "title": "おそ松さん 公式アンソロジーコミック こぼれ話集2",
+          "type": "Tuyển tập manga",
+          "role": "Đóng góp manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321706000052/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/321706/321706000052.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/321706000052/",
+          "commercial": true
+        },
+        {
+          "title": "新世紀エヴァンゲリオン エヴァ＆エヴァ2アンソロジー",
+          "type": "Tuyển tập manga",
+          "role": "Đóng góp manga ATレボリューション",
+          "series": "Neon Genesis Evangelion",
+          "url": "https://www.kadokawa.co.jp/product/200403000016/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "notes": "Đã xác minh ấn phẩm giấy; chưa xác nhận được hình bìa phù hợp để đăng.",
+          "commercial": true
+        },
+        {
+          "title": "オトシモノ ～stay with～",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/200606000238/",
+          "cover": "https://cdn.kdkw.jp/cover_1000/200606/200606000238.webp",
+          "coverSource": "https://www.kadokawa.co.jp/product/200606000238/",
+          "commercial": true
+        },
+        {
+          "title": "BAT×DRAGON",
+          "type": "Manga",
+          "role": "Tác giả manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757528949/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757528949.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757528949/",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đối chiếu hồ sơ tác giả https://mangaseek.net/person/8090.html, bút danh 匠龍啓 https://mangaseek.net/person/16927.html, danh mục tác giả https://mangal-db.com/author/hayashifumino, https://manba.co.jp/authors/1857/boards, https://www.mangaoh.co.jp/search?authors=%E6%9E%97%E3%81%B5%E3%81%AE và các NXB. Đã rà cả tác phẩm 2002–2026. Gộp tái bản コンビニコミックス 異世界ちゃんこ 最強力士、異世界に立つ; giữ 外伝・現代編 vì nội dung ngoại truyện bán riêng. Các arc 魔法科高校 là các series manga in độc lập (構成 trực tiếp, không phải họa sĩ): 入学編, 九校戦編, ダブルセブン編, 四葉継承編, 孤立編, 急転編. Credit 九校戦 và ダブルセブン kiểm qua https://w.atwiki.jp/mahouka/pages/1563.html và https://w.atwiki.jp/mahouka/pages/1577.html cùng hồ sơ author http://serpent.sub.jp/ (trang tác giả được lưu ở https://manba.co.jp/authors/1857/import_links); NXB xác nhận ISBN. Credit anthology Evangelion ATレボリューション theo mục lục bản giấy https://ganbutsusoushi.hatenablog.com/entry/2021/10/23/212828, WataMote 6p theo hồ sơ tác giả https://manba.co.jp/authors/1857/import_links; Osomatsu vol2 NXB credit. 神のDICE ISBN10 478593154X, bản giấy 2009 có xác nhận nhà sách cũ https://www.netoff.co.jp/cmdtyallsearch/?word=%E6%9E%97%E3%81%B5%E3%81%AE. メテオ bản giấy vol2 ISBN9784766334807, xác nhận nhà sách phát hành 2009. マイスターダスト chứa 自転車に乗って và 恋とピンクと観覧車, không đếm riêng. Loại 夢幻長夜, みん☆うた, アンケス～星の名前～, 三日月の寝台, POOLZ白書, TICK-SHOW, W・MARCH・TV・SHOW, 九龍蒼穹, オタフク!!, BoE-Brotherhood on the Edge〜毛利隆元戦記〜, 霧の行方 và ハウス オブ マザーグース (tạp chí/web/không xác minh sách riêng); không xác minh LN hay all-ages original doujin giấy độc lập. Bìa không phù hợp hoặc không tìm được thì để null."
+      }
     },
     "takumi-yoshimura": {
       "name": "Takumi Yoshimura",
@@ -62981,13 +63814,36 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "新世紀エヴァンゲリオン 碇シンジ探偵日記",
+          "type": "Manga",
+          "role": "Họa sĩ",
           "series": "Neon Genesis Evangelion",
-          "role": "Họa sĩ manga Detective Diary",
-          "url": null,
-          "type": "Manga"
+          "url": "https://www.kadokawa.co.jp/product/201004000062/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40485/4048544942.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784048544948",
+          "commercial": true,
+          "notes": "2 tập, hoàn thành; tập 2: https://www.kadokawa.co.jp/product/201010000298/ HTTP/PIL 702×1000; bìa sách Nhật chính xác, trực quan đối chiếu.",
+          "previousTitle": "Neon Genesis Evangelion"
+        },
+        {
+          "title": "神様ゲーム",
+          "type": "Manga",
+          "role": "Họa sĩ",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/200804000046/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40485/4048542036.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784048542036",
+          "commercial": true,
+          "notes": "3 tập giấy KADOKAWA, manga chuyển thể tiểu thuyết 宮崎柊羽. HTTP/PIL 302×422; bìa sách Nhật chính xác, trực quan đối chiếu."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "Đã đối chiếu KADOKAWA, Japan Search/NDL, MANGAL và các danh mục thương mại. Không thấy tác phẩm giấy khác đủ điều kiện hoặc doujin gốc mọi lứa tuổi có bằng chứng bán."
+      }
     },
     "ikuto-yamashita": {
       "name": "Ikuto Yamashita",
@@ -63001,12 +63857,80 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "エヴァンゲリオン ANIMA",
+          "type": "Tiểu thuyết",
+          "role": "Tác giả - minh họa",
           "series": "Neon Genesis Evangelion",
-          "role": "Tác giả ANIMA",
-          "url": null
+          "url": "https://www.kadokawa.co.jp/product/321706000104/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40489/4048933728.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784048933728",
+          "commercial": true,
+          "notes": "5 tập giấy. HTTP/PIL 720×1000; bìa sách Nhật chính xác, trực quan đối chiếu.",
+          "previousTitle": "Neon Genesis Evangelion"
+        },
+        {
+          "title": "ダークウィスパー",
+          "type": "Manga",
+          "role": "Tác giả - họa sĩ",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/199978021499/",
+          "cover": "https://images-na.ssl-images-amazon.com/images/P/4840214999.09.LZZZZZZZ.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784840214995",
+          "commercial": true,
+          "notes": "3 tập Dengeki Comics EX, gộp bản Bandai trước đó. Không tách ATTESA, truyện ngắn được gom trong cùng bộ. HTTP/PIL 350×500; bìa sách Nhật chính xác, trực quan đối chiếu."
+        },
+        {
+          "title": "それをなすもの 新世紀エヴァンゲリオン コンセプトデザインワークス",
+          "type": "Artbook",
+          "role": "Đồng tác giả - họa sĩ",
+          "series": "Neon Genesis Evangelion",
+          "url": "https://www.kadokawa.co.jp/product/199999852908/",
+          "cover": "https://www.netoff.co.jp/ebimage/cmdty/0000432474.jpg",
+          "coverSource": "https://www.netoff.co.jp/detail/0000432474/",
+          "commercial": true,
+          "notes": "1998, đồng tác giả きお誠児, sách thiết kế nghệ thuật. HTTP/PIL 190×300; bìa thật có nhan đề và artwork robot, đối chiếu trực quan; CDN NXB không trả ảnh."
+        },
+        {
+          "title": "新世紀エヴァンゲリオン ANIMA ヴィジュアルブック",
+          "type": "Artbook",
+          "role": "Tác giả - họa sĩ",
+          "series": "Neon Genesis Evangelion",
+          "url": "https://www.kadokawa.co.jp/product/201007000703/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40486/4048685260.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784048685269",
+          "commercial": true,
+          "notes": "Sách đồ họa/thiết kế và tranh minh họa, 2010, không phải tạp chí hoặc sản phẩm mô hình. HTTP/PIL 408×500; bìa sách Nhật chính xác, trực quan đối chiếu."
+        },
+        {
+          "title": "エヴァンゲリオンANIMA 山下いくと画集",
+          "type": "Artbook",
+          "role": "Tác giả - họa sĩ",
+          "series": "Neon Genesis Evangelion",
+          "url": "https://www.kadokawa.co.jp/product/322410000527/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40411/4041158842.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784041158845",
+          "commercial": true,
+          "notes": "2025, ISBN 9784041158845; có tranh và bản vẽ của chính tác giả. HTTP/PIL 709×1000; bìa sách Nhật chính xác, trực quan đối chiếu."
+        },
+        {
+          "title": "戦闘妖精雪風 デザイナーズノート",
+          "type": "Artbook",
+          "role": "Họa sĩ đóng góp tranh thiết kế",
+          "series": null,
+          "url": "https://www.sbcr.jp/product/4815619091/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48156/4815619093.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784815619091",
+          "commercial": true,
+          "notes": "GA Graphic biên tập, NXB xác nhận tuyển tập phần thiết kế nghệ thuật của 山下いくと, きお誠児, 竹内敦志. HTTP/PIL 706×1000; bìa sách Nhật chính xác, trực quan đối chiếu."
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "風の住処 銀河標準時 chưa tìm thấy tankobon (nguồn yêu cầu tái bản xác nhận chỉ đăng tạp chí); không tính. BP EMISSION, BP EMISSION ADVANCED, なをもつかぜのほん và 紙の上の記憶 có bằng chứng bản giấy/đồ cũ nhưng chưa đủ chứng minh nguyên tác độc lập mọi lứa tuổi và giá bán ban đầu; phần lớn dựa trên IP khác nên không thêm. Không tính hoạt họa, game, mô hình, animation guide chỉ credit thiết kế hoặc đóng góp phỏng vấn. Không tách tác phẩm 偶像戦域 được tuyển vào artbook ANIMA."
+      }
     },
     "yushi-kawata": {
       "name": "Yūshi Kawata",
@@ -63020,12 +63944,302 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "新世紀エヴァンゲリオン ピコピコ中学生伝説",
+          "type": "Manga",
           "series": "Neon Genesis Evangelion",
-          "role": "Đồng tác giả Pico Pico",
-          "url": null
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025904439",
+          "cover": "https://www.hanmoto.com/bd/img/9784041022856.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041022856",
+          "role": "Nguyên tác / kịch bản manga",
+          "previousTitle": "Neon Genesis Evangelion",
+          "commercial": true
+        },
+        {
+          "title": "学園革命伝ミツルギ",
+          "type": "Manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532441/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757532441.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532441/",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "学園革命伝ミツルギ なかよし",
+          "type": "Manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532434/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757532434.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532434/",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "島国ロマンス万力高校 吉原炎上!!暁の甲子園編",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007362726",
+          "cover": "https://navi-comi.com/comic_images/17/4253206417_sl180.jpg",
+          "coverSource": "https://navi-comi.com/9999/comics/detail/?isbn=4253206417U",
+          "role": "Tác giả manga",
+          "commercial": true
+        },
+        {
+          "title": "成りたがり",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002876564",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40634/4063460584.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784063460582",
+          "role": "Tác giả manga",
+          "commercial": true
+        },
+        {
+          "title": "WE ARE THE惨歌",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000003644093",
+          "cover": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1527/9784063461527.jpg?_ex=400x400",
+          "coverSource": "https://mangal-db.com/manga/we-are-the-sanka",
+          "role": "Tác giả manga",
+          "commercial": true
+        },
+        {
+          "title": "夢幻戦記",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008661405",
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/503046956.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503046956",
+          "role": "Chuyển thể / bố cục manga",
+          "commercial": true
+        },
+        {
+          "title": "ドン・キホーテ 憂い顔の騎士 その愛",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.shinchosha.co.jp/book/771717/",
+          "cover": "https://www.hanmoto.com/bd/img/9784107717177.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784107717177",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "ヴァン・ヘルシング―Darkness Blood―",
+          "type": "Manga",
+          "series": null,
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08879732879732315501",
+          "cover": "https://www.hanmoto.com/bd/img/9784088797328.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784088797328",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "北斗の拳 イチゴ味",
+          "type": "Manga",
+          "series": null,
+          "url": "https://catalog.coamix.co.jp/hokutoichigo/",
+          "cover": "https://www.hanmoto.com/bd/img/9784199801655.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784199801655",
+          "role": "Kịch bản manga parody",
+          "commercial": true
+        },
+        {
+          "title": "北斗の拳 BBQ味",
+          "type": "Manga",
+          "series": null,
+          "url": "https://catalog.coamix.co.jp/hokutobbq/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41998/4199805206.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784199805202",
+          "role": "Dịch chế, tái cấu trúc truyện hài (không phải dịch thông thường)",
+          "commercial": true
+        },
+        {
+          "title": "ねこがあらわれた！",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028106801",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41998/4199804080.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784199804083",
+          "role": "Bố cục và kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "スーパーのお兄さん",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321912000620/",
+          "cover": "https://www.hanmoto.com/bd/img/9784041093672.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041093672",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "神鏡アリスと美少年と美少年と美少年と美少年と美少年。 ～乙女ゲームロワイヤル～",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030298883",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864687072.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864687072",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "民子とヴィジュアル系と。",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030509429",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088915746/1200/9784088915746.jpg",
+          "coverSource": "https://ndlsearch.ndl.go.jp/books/R100000002-I030509429",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "刀剣乱舞-ONLINE-絆",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031701659",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864687943.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864687942",
+          "role": "Kịch bản manga trong tuyển tập",
+          "commercial": true
+        },
+        {
+          "title": "ロックマンさん",
+          "type": "Manga",
+          "series": null,
+          "url": "https://web-ace.jp/youngaceup/comic/1000169/322110000779.html",
+          "cover": "https://www.hanmoto.com/bd/img/9784041122747.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041122747",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "ロックマンちゃん",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322110000777/",
+          "cover": "https://www.hanmoto.com/bd/img/9784041122723.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041122723",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "タツノコ60thアンソロジー",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://www.dreamnews.jp/press/0000267821/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864681325.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864681322",
+          "role": "Đồng sáng tác truyện Casshern BURN trong tuyển tập",
+          "commercial": true
+        },
+        {
+          "title": "わけあって絶滅しました。ビューティフル",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032668493",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864681570.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864681575",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "誰が奥寺翔を殺したのか？",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032967649",
+          "cover": "https://www.hanmoto.com/bd/img/9784065327470.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784065327470",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "魔王様、世界が美味しすぎて滅ぼすのをやめる。",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034005795",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48680/4868050524.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784868050520",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "クローズ リスペクト",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://www.akitashoten.co.jp/comics/4253131751",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42531/4253131751.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784253131759",
+          "role": "Kịch bản truyện trong tập 1–2",
+          "commercial": true
+        },
+        {
+          "title": "新世紀エヴァンゲリオン コミックトリビュート",
+          "type": "Tuyển tập manga",
+          "series": "Neon Genesis Evangelion",
+          "url": "https://www.kadokawa.co.jp/product/200911000519/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "role": "Kịch bản truyện trong tuyển tập",
+          "notes": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "commercial": true
+        },
+        {
+          "title": "くのいち一年生",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575839111",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "role": "Nguyên tác / kịch bản manga",
+          "notes": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "commercial": true
+        },
+        {
+          "title": "もぎたて☆アイドル人間",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/201012000008/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "role": "Nguyên tác / kịch bản manga",
+          "notes": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "commercial": true
+        },
+        {
+          "title": "転生・暗黒騎士団 チェリー味",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034442850",
+          "cover": "https://www.hanmoto.com/bd/img/9784065418413.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784065418413",
+          "role": "Nguyên tác / kịch bản manga",
+          "commercial": true
+        },
+        {
+          "title": "堕天使学園デビパラ",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321308000057/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản manga giấy NXB xác nhận; không truy/gắn bìa vì mô tả chủ đề tuổi học sinh có yếu tố nhạy cảm.",
+          "role": "Nguyên tác / kịch bản manga",
+          "notes": "Bản manga giấy NXB xác nhận; không truy/gắn bìa vì mô tả chủ đề tuổi học sinh có yếu tố nhạy cảm.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL OpenSearch creator 河田 雄志 trả danh mục giấy thành công; truy vấn 行徒 bị 429, đối chiếu bổ sung bằng KADOKAWA/SE/Shueisha/Kodansha/HERO'S/Coamix/Shinchosha/Akita và danh mục Manba, Tower, Rakuten, Kinu/Suruga-ya. Không đếm các bản tái bản/nâng cấp 学園革命伝ミツルギ và các truyện ngắn nếu đã in trong tuyển tập; 夢幻戦記 chương đầu từng in trong 栗本薫 THE COMIC グイン・サーガ (ISBN 9784861763281) là nội dung trùng với bản riêng mở rộng, không đếm lại. 足かけ5年プラモデルのデザインをしてみました!!! chỉ có web comic/report, chưa có bằng chứng bán sách giấy riêng; đồ chơi FIORE và phụ kiện không thuộc phạm vi. Không thấy doujin nguyên tác giấy bán độc lập đủ chứng cứ. Bìa không đủ điều kiện được giữ null và ghi rõ; không truy/gắn ảnh nhạy cảm. 北斗の拳 BBQ味 (2018) gồm bản tái cấu trúc/dịch chế hài có ý đồ sáng tác của 河田雄志; giữ phân biệt với dịch thuật thuần. クローズ リスペクト gộp 1 nhóm tuyển tập, tác giả viết truyện trong tập 1–2."
+      }
     },
     "yukito": {
       "name": "Yukito",
@@ -63039,12 +64253,250 @@
       ],
       "works": [
         {
-          "title": "Neon Genesis Evangelion",
+          "title": "新世紀エヴァンゲリオン ピコピコ中学生伝説",
+          "type": "Manga",
           "series": "Neon Genesis Evangelion",
-          "role": "Đồng tác giả Pico Pico",
-          "url": null
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025904439",
+          "cover": "https://www.hanmoto.com/bd/img/9784041022856.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041022856",
+          "role": "Họa sĩ manga",
+          "previousTitle": "Neon Genesis Evangelion",
+          "commercial": true
+        },
+        {
+          "title": "学園革命伝ミツルギ",
+          "type": "Manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532441/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757532441.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532441/",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "学園革命伝ミツルギ なかよし",
+          "type": "Manga",
+          "series": null,
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532434/",
+          "cover": "https://magazine.jp.square-enix.com/top/shoei/9784757532434.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757532434/",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "夢幻戦記",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008661405",
+          "cover": "https://www.suruga-ya.jp/database/pics_light/game/503046956.jpg",
+          "coverSource": "https://www.suruga-ya.jp/product/detail/503046956",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "ドン・キホーテ 憂い顔の騎士 その愛",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.shinchosha.co.jp/book/771717/",
+          "cover": "https://www.hanmoto.com/bd/img/9784107717177.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784107717177",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "ヴァン・ヘルシング―Darkness Blood―",
+          "type": "Manga",
+          "series": null,
+          "url": "https://books.shueisha.co.jp/items/contents.html?jdcn=08879732879732315501",
+          "cover": "https://www.hanmoto.com/bd/img/9784088797328.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784088797328",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "北斗の拳 イチゴ味",
+          "type": "Manga",
+          "series": null,
+          "url": "https://catalog.coamix.co.jp/hokutoichigo/",
+          "cover": "https://www.hanmoto.com/bd/img/9784199801655.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784199801655",
+          "role": "Vẽ các truyện ngoại truyện in trong series (HEART of Meet và các ngoại đạo truyện), không phải họa sĩ chính",
+          "commercial": true
+        },
+        {
+          "title": "北斗の拳 BBQ味",
+          "type": "Manga",
+          "series": null,
+          "url": "https://catalog.coamix.co.jp/hokutobbq/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41998/4199805206.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784199805202",
+          "role": "Họa sĩ truyện vẽ mới và phần tái cấu trúc",
+          "commercial": true
+        },
+        {
+          "title": "ねこがあらわれた！",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028106801",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41998/4199804080.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784199804083",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "スーパーのお兄さん",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321912000620/",
+          "cover": "https://www.hanmoto.com/bd/img/9784041093672.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041093672",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "神鏡アリスと美少年と美少年と美少年と美少年と美少年。 ～乙女ゲームロワイヤル～",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030298883",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864687072.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864687072",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "民子とヴィジュアル系と。",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030509429",
+          "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088915746/1200/9784088915746.jpg",
+          "coverSource": "https://ndlsearch.ndl.go.jp/books/R100000002-I030509429",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "刀剣乱舞-ONLINE-絆",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031701659",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864687943.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864687942",
+          "role": "Họa sĩ truyện trong tuyển tập",
+          "commercial": true
+        },
+        {
+          "title": "ロックマンさん",
+          "type": "Manga",
+          "series": null,
+          "url": "https://web-ace.jp/youngaceup/comic/1000169/322110000779.html",
+          "cover": "https://www.hanmoto.com/bd/img/9784041122747.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041122747",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "ロックマンちゃん",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322110000777/",
+          "cover": "https://www.hanmoto.com/bd/img/9784041122723.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784041122723",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "タツノコ60thアンソロジー",
+          "type": "Tuyển tập manga",
+          "series": null,
+          "url": "https://www.dreamnews.jp/press/0000267821/",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864681325.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864681322",
+          "role": "Vẽ manga Casshern BURN trong tuyển tập",
+          "commercial": true
+        },
+        {
+          "title": "わけあって絶滅しました。ビューティフル",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032668493",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48646/4864681570.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784864681575",
+          "role": "Họa sĩ manga giáo dục",
+          "commercial": true
+        },
+        {
+          "title": "誰が奥寺翔を殺したのか？",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032967649",
+          "cover": "https://www.hanmoto.com/bd/img/9784065327470.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784065327470",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "魔王様、世界が美味しすぎて滅ぼすのをやめる。",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034005795",
+          "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48680/4868050524.jpg",
+          "coverSource": "https://www.kinokuniya.co.jp/f/dsg-01-9784868050520",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "新世紀エヴァンゲリオン コミックトリビュート",
+          "type": "Tuyển tập manga",
+          "series": "Neon Genesis Evangelion",
+          "url": "https://www.kadokawa.co.jp/product/200911000519/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "role": "Họa sĩ truyện trong tuyển tập",
+          "notes": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "commercial": true
+        },
+        {
+          "title": "もぎたて☆アイドル人間",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/201012000008/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "role": "Họa sĩ manga",
+          "notes": "Bản giấy xác minh; không gắn bìa do chưa xác minh được hình phù hợp an toàn.",
+          "commercial": true
+        },
+        {
+          "title": "転生・暗黒騎士団 チェリー味",
+          "type": "Manga",
+          "series": null,
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034442850",
+          "cover": "https://www.hanmoto.com/bd/img/9784065418413.jpg",
+          "coverSource": "https://www.hanmoto.com/bd/isbn/9784065418413",
+          "role": "Họa sĩ manga",
+          "commercial": true
+        },
+        {
+          "title": "堕天使学園デビパラ",
+          "type": "Manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321308000057/",
+          "cover": null,
+          "coverSource": null,
+          "coverNote": "Bản manga giấy NXB xác nhận; không truy/gắn bìa vì mô tả chủ đề tuổi học sinh có yếu tố nhạy cảm.",
+          "role": "Họa sĩ manga",
+          "notes": "Bản manga giấy NXB xác nhận; không truy/gắn bìa vì mô tả chủ đề tuổi học sinh có yếu tố nhạy cảm.",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL OpenSearch creator 河田 雄志 trả danh mục giấy thành công; truy vấn 行徒 bị 429, đối chiếu bổ sung bằng KADOKAWA/SE/Shueisha/Kodansha/HERO'S/Coamix/Shinchosha/Akita và danh mục Manba, Tower, Rakuten, Kinu/Suruga-ya. Không đếm các bản tái bản/nâng cấp 学園革命伝ミツルギ và các truyện ngắn nếu đã in trong tuyển tập; 夢幻戦記 chương đầu từng in trong 栗本薫 THE COMIC グイン・サーガ (ISBN 9784861763281) là nội dung trùng với bản riêng mở rộng, không đếm lại. 足かけ5年プラモデルのデザインをしてみました!!! chỉ có web comic/report, chưa có bằng chứng bán sách giấy riêng; đồ chơi FIORE và phụ kiện không thuộc phạm vi. Không thấy doujin nguyên tác giấy bán độc lập đủ chứng cứ. Bìa không đủ điều kiện được giữ null và ghi rõ; không truy/gắn ảnh nhạy cảm. Không nhầm 行徒 với em gái 行徒妹. くのいち一年生 là manga của 行徒妹, không giữ vì chưa có credit sáng tác họa sĩ nội dung riêng đủ rõ; クローズ リスペクト chỉ credit 協力 cho 行徒 nên loại. Bắc Đẩu イチゴ味 giữ riêng vì có các truyện in do chính 行徒 vẽ, không chỉ tên hỗ trợ."
+      }
     },
     "daichi-matsuse": {
       "name": "Daichi Matsuse",
@@ -63058,13 +64510,96 @@
       ],
       "works": [
         {
-          "title": "Re:Zero",
+          "title": "Re:ゼロから始める異世界生活 第一章 王都の一日編",
+          "type": "Manga (2 tập)",
+          "role": "Họa sĩ manga",
           "series": "Re:Zero",
-          "role": "Họa sĩ manga chương 1",
-          "url": null,
-          "type": "Manga"
+          "url": "https://store.kadokawa.co.jp/shop/g/g301408000855/",
+          "cover": "https://img.hanmoto.com/bd/img/9784040668758_600.jpg",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g301408000855/",
+          "previousTitle": "Re:Zero",
+          "commercial": true
+        },
+        {
+          "title": "Re:ゼロから始める異世界生活 第三章 Truth of Zero",
+          "type": "Manga (11 tập)",
+          "role": "Họa sĩ manga",
+          "series": "Re:Zero",
+          "url": "https://www.kadokawa.co.jp/product/321910000271/",
+          "cover": "https://img.hanmoto.com/bd/img/9784040643809_600.jpg",
+          "coverSource": "https://www.kadokawa.co.jp/product/321910000271/",
+          "notes": "Bìa tập 11, dùng thay bìa tập 1.",
+          "commercial": true
+        },
+        {
+          "title": "FULL SWING",
+          "type": "Manga (5 tập)",
+          "role": "Họa sĩ manga",
+          "series": null,
+          "url": "https://gekkansunday.net/work/430/",
+          "cover": "https://img.hanmoto.com/bd/img/9784091225764_600.jpg",
+          "coverSource": "https://gekkansunday.net/work/430/",
+          "commercial": true
+        },
+        {
+          "title": "君は月夜に光り輝く",
+          "type": "Manga (2 tập)",
+          "role": "Họa sĩ manga chuyển thể",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/321806000202/",
+          "cover": "https://img.hanmoto.com/bd/img/9784040651552_600.jpg",
+          "coverSource": "https://www.kadokawa.co.jp/product/321806000202/",
+          "commercial": true
+        },
+        {
+          "title": "あの花が咲く丘で、君とまた出会えたら。",
+          "type": "Manga (2 tập)",
+          "role": "Họa sĩ manga chuyển thể",
+          "series": null,
+          "url": "https://store.kadokawa.co.jp/shop/g/g322201000424/",
+          "cover": "https://img.hanmoto.com/bd/img/9784049144222_600.jpg",
+          "coverSource": "https://store.kadokawa.co.jp/shop/g/g322201000424/",
+          "commercial": true
+        },
+        {
+          "title": "ゴブリンスレイヤー：デイ・イン・ザ・ライフ",
+          "type": "Manga (3 tập)",
+          "role": "Họa sĩ manga chuyển thể",
+          "series": "Goblin Slayer",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757596962/",
+          "cover": "https://img.hanmoto.com/bd/img/9784757596962_600.jpg",
+          "coverSource": "https://magazine.jp.square-enix.com/top/comics/detail/9784757596962/",
+          "notes": "Bìa tập 3 hoàn kết, dùng thay bìa tập 1.",
+          "commercial": true
+        },
+        {
+          "title": "バスタード・ソードマン",
+          "type": "Light novel",
+          "role": "Minh họa light novel",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322301000093/",
+          "cover": "https://img.hanmoto.com/bd/img/9784047374416_600.jpg",
+          "coverSource": "https://www.kadokawa.co.jp/product/322301000093/",
+          "commercial": true
+        },
+        {
+          "title": "しのぶれど SHINOBI BLADE",
+          "type": "Manga",
+          "role": "Họa sĩ manga",
+          "series": null,
+          "url": "https://www.kadokawa.co.jp/product/322606000572/",
+          "cover": "https://img.hanmoto.com/bd/img/9784049722383_600.jpg",
+          "coverSource": "https://www.kadokawa.co.jp/product/322606000572/",
+          "commercial": true
         }
-      ]
+      ],
+      "audit": {
+        "date": "2026-12-25",
+        "status": "reviewed",
+        "commercialReviewed": true,
+        "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
+        "limitations": "NDL OpenSearch 429; bù KADOKAWA, Shogakukan/Gessan, Square Enix và danh mục manga. 8 bìa HTTP 200/PIL, kiểm trực quan đúng tên. Không cộng từng tập, reprint, ebook hay bonus riêng. バスタード・ソードマン manga 2024 do マスクザJ vẽ, Matsuse chỉ キャラクター原案, không tính riêng. Bản novel do Matsuse minh họa được tính. Tập sách phụ ビギンズ dự kiến 29/01/2027 chưa phát hành, không cộng. しのぶれど SHINOBI BLADE 1 phát hành 14/12/2026; tập 2 dự kiến 12/02/2027. ヤニ少女、月夜を翔る là tác phẩm dự thi; Smile đọc một kỳ trên Gessan, ストロベリー フィールズ フォーエバー phụ san tạp chí; không xác minh sách thương mại độc lập. STUDIO MEN có bản in mua lại nhưng nguồn phân loại 成年向け; không đáp ứng điều kiện doujin nguyên tác mọi lứa tuổi có bằng chứng bán gốc. Không tính."
+      }
     },
     "haruno-atori": {
       "name": "Haruno Atori",
