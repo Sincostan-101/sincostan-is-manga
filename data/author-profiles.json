@@ -38073,7 +38073,8 @@
           "url": "https://www.kadokawa.co.jp/product/321711001043/",
           "cover": "https://cdn.kdkw.jp/cover_1000/321711/321711001043.webp",
           "coverSource": "https://www.kadokawa.co.jp/product/321711001043/",
-          "commercial": true
+          "commercial": false,
+          "notes": "Thông tin chính thức ghi nguyên tác và giám sát. Chưa xác nhận đóng góp sáng tác riêng cho sách tư liệu. Giữ sách trong danh mục tác phẩm gốc."
         },
         {
           "title": "生まれてきたことが苦しいあなたに 最強のペシミスト・シオランの思想",
@@ -38100,7 +38101,7 @@
         "date": "2026-12-24",
         "status": "reviewed",
         "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã kiểm.",
-        "limitations": "8 sách/dòng sách. Giữ rõ vai trò minh họa, nguyên tác/giám sát. Loại 3 doujin tự xuất bản, chương trong anthology; tiền truyện chưa có sách riêng. NDL/CiNii, NXB, Rakuten, Bookwalker đối chiếu. Bổ sung 一九八四 từ CiNii/NXB.",
+        "limitations": "7 sách/dòng sách. Giữ rõ vai trò minh họa, nguyên tác/giám sát. Loại 3 doujin tự xuất bản, chương trong anthology; tiền truyện chưa có sách riêng. NDL/CiNii, NXB, Rakuten, Bookwalker đối chiếu. Bổ sung 一九八四 từ CiNii/NXB. Thông tin chính thức ghi nguyên tác và giám sát. Chưa xác nhận đóng góp sáng tác riêng cho sách tư liệu. Giữ sách trong danh mục tác phẩm gốc.",
         "commercialReviewed": true
       }
     },
