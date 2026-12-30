@@ -1402,9 +1402,10 @@
         "rank": 2,
         "imprint": "英和出版社"
       },
-      "cover": "https://gotofan.net/wp-content/uploads/2019/10/goto10-006.jpg",
-      "artSource": "https://gotofan.net/simogoto/fukuejima/fukuebook/",
-      "caption": "Ảnh chụp sách tham khảo, nguồn Gotofan © Jinichi Segawa."
+      "cover": "https://m.media-amazon.com/images/P/4865451811.01.L.jpg",
+      "artSource": "https://www.amazon.co.jp/dp/4865451811",
+      "caption": "Ảnh đúng bìa sách, ISBN đối chiếu NetOff.",
+      "coverNote": "Đã đối chiếu bìa trực quan với ảnh sách thực tế tại Gotofan."
     },
     {
       "series": "Barakamon",
@@ -1751,10 +1752,10 @@
       "vol": 1,
       "pages": 36,
       "url": "https://www.animatetimes.com/news/details.php?id=1489728455",
-      "cover": "https://img.animatetimes.com/news/visual/2017/1489728455_1_4_39d2bae6814f2f22585f5e1aa93475db.jpg",
+      "cover": "",
       "artSource": "https://www.animatetimes.com/news/details.php?id=1489728455",
       "id": "Barakamon|JP|Booklet|In|HANDA-BIRTHDAY-BOOK-20170416|",
-      "noCover": false,
+      "noCover": true,
       "collectionLine": {
         "key": "Barakamon|JP|Booklet · Handa-kun sinh nhật",
         "copy": "Barakamon|JP|Booklet|In|HANDA-BIRTHDAY-BOOK-20170416|",
@@ -1762,7 +1763,8 @@
         "vol": 1,
         "rank": 2,
         "imprint": "TBS · はんだくん製作委員会"
-      }
+      },
+      "coverNote": "Ảnh bìa chính xác xem trong bài AnimateTimes; ảnh trực tiếp không tải được trên MangaKệ (403)."
     },
     {
       "series": "Barakamon",
@@ -2005,7 +2007,7 @@
     "gaps": [
       "Không có bằng chứng ấn bản giấy omnibus, bản 20, tiểu thuyết hoặc catalog triển lãm độc lập; Handa-kun BD/DVD chỉ kèm đĩa/CD và thẻ, không có booklet được xác nhận. Tặng kèm sách HANDA BIRTHDAY BOOK được giữ riêng.",
       "Không tính lô cửa hàng tự ghép 1–19; hộp đựng tặng riêng của MangaZenkan, màu bìa phụ rời và sticker không phải ấn bản sách mới; Value Pack ISBN riêng được giữ.",
-      "Sách khảo cứu 9784865451818 dùng ảnh chụp đúng sách từ Gotofan. Booklet storyboard tập 1 nằm trong gói anime, không cộng giá riêng. Bìa gói BD/DVD là ảnh bao bì tham khảo."
+      "Sách khảo cứu dùng ảnh bìa ISBN10 chính xác đối chiếu NetOff và ảnh chụp Gotofan. HANDA BIRTHDAY BOOK ảnh bìa chính xác trong bài AnimateTimes nhưng CDN không cho nhúng (403), giữ liên kết nguồn. Booklet storyboard tập 1 thuộc gói đĩa, không cộng giá riêng."
     ],
     "blocked": [
       "CiNii chỉ trả bản Anh, NDL/Books.or.jp không có kết quả đúng ISBN trong lượt tìm; Amazon JP và Yodobashi không tìm được bản giấy chính xác qua truy vấn, thay bằng các nhà sách đã kiểm.",
