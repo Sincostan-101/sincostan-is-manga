@@ -1,0 +1,223 @@
+{
+  "series": "Bug Ego",
+  "rows": [
+    {
+      "series": "Bug Ego",
+      "market": "JP",
+      "publisher": "Shueisha · Young Jump Comics Ultra",
+      "kind": "Bản thường",
+      "title": "バグエゴ 1",
+      "vol": 1,
+      "format": "In",
+      "isbn": "9784088936109",
+      "date": "2025-02-18",
+      "price": "814 JPY",
+      "priceSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893610-9",
+      "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893610-9",
+      "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088936109/240/9784088936109.jpg",
+      "artSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893610-9",
+      "noFallback": true,
+      "spans": [
+        1
+      ],
+      "preorder": false,
+      "ref": 0,
+      "pages": 210,
+      "id": "Bug Ego|JP|Bản thường|In|9784088936109|"
+    },
+    {
+      "series": "Bug Ego",
+      "market": "JP",
+      "publisher": "Shueisha · Young Jump Comics Ultra",
+      "kind": "Bản thường",
+      "title": "バグエゴ 2",
+      "vol": 2,
+      "format": "In",
+      "isbn": "9784088936116",
+      "date": "2025-02-18",
+      "price": "792 JPY",
+      "priceSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893611-6",
+      "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893611-6",
+      "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088936116/240/9784088936116.jpg",
+      "artSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893611-6",
+      "noFallback": true,
+      "spans": [
+        2
+      ],
+      "preorder": false,
+      "ref": 0,
+      "pages": 216,
+      "id": "Bug Ego|JP|Bản thường|In|9784088936116|"
+    },
+    {
+      "series": "Bug Ego",
+      "market": "JP",
+      "publisher": "Shueisha · Young Jump Comics Ultra",
+      "kind": "Bản thường",
+      "title": "バグエゴ 3",
+      "vol": 3,
+      "format": "In",
+      "isbn": "9784088937885",
+      "date": "2025-11-19",
+      "price": "792 JPY",
+      "priceSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893788-5",
+      "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893788-5",
+      "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088937885/240/9784088937885.jpg",
+      "artSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893788-5",
+      "noFallback": true,
+      "spans": [
+        3
+      ],
+      "preorder": false,
+      "ref": 0,
+      "pages": 224,
+      "id": "Bug Ego|JP|Bản thường|In|9784088937885|"
+    },
+    {
+      "series": "Bug Ego",
+      "market": "JP",
+      "publisher": "Shueisha · Young Jump Comics Ultra",
+      "kind": "Bản thường",
+      "title": "バグエゴ 4",
+      "vol": 4,
+      "format": "In",
+      "isbn": "9784088942575",
+      "date": "2026-06-18",
+      "price": "792 JPY",
+      "priceSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-894257-5",
+      "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-894257-5",
+      "cover": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088942575/240/9784088942575.jpg",
+      "artSource": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-894257-5",
+      "noFallback": true,
+      "spans": [
+        4
+      ],
+      "preorder": false,
+      "ref": 0,
+      "pages": 208,
+      "id": "Bug Ego|JP|Bản thường|In|9784088942575|"
+    },
+    {
+      "series": "Bug Ego",
+      "market": "JP",
+      "publisher": "Shueisha · Young Jump Comics Ultra",
+      "kind": "Bản thường",
+      "title": "バグエゴ 5",
+      "vol": 5,
+      "format": "In",
+      "isbn": "9784088944265",
+      "date": "2026-12-17",
+      "price": "792 JPY",
+      "priceSource": "https://ultra.shueisha.co.jp/comics/comics-9398/",
+      "url": "https://ultra.shueisha.co.jp/comics/comics-9398/",
+      "cover": "https://ultra.shueisha.co.jp/wp-content/uploads/2026/11/f18ed289d1d1806806d2f7e15745f2e1-334x474.jpg",
+      "artSource": "https://ultra.shueisha.co.jp/comics/comics-9398/",
+      "noFallback": true,
+      "spans": [
+        5
+      ],
+      "preorder": false,
+      "ref": 0,
+      "pages": 208,
+      "id": "Bug Ego|JP|Bản thường|In|9784088944265|",
+      "released": true
+    }
+  ],
+  "sales": [],
+  "images": {},
+  "evidence": {
+    "information": [
+      "https://ultra.shueisha.co.jp/manga/manga-7504/",
+      "https://ndlsearch.ndl.go.jp/books/R100000137-I9784088936109",
+      "https://www.hanmoto.com/bd/isbn/9784088937885",
+      "https://bookmeter.com/books/22416436",
+      "https://mangaseek.net/work/100088.html",
+      "https://realsound.jp/book/2024/01/post-1548879.html",
+      "https://www.books.or.jp/book-details/9784088936109",
+      "https://download.booklog.jp/author/%E8%A8%AD%E6%A5%BD%E6%B8%85%E4%BA%BA?page=1&sort=release",
+      "https://booklive.jp/focus/author/a_id/135332",
+      "https://hon-hikidashi.jp/news/229226/"
+    ],
+    "newRetail": [
+      "https://books.rakuten.co.jp/rb/18381359/",
+      "https://www.animate-onlineshop.jp/pn/%E3%80%90%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%80%91%E3%83%90%E3%82%B0%E3%82%A8%E3%82%B4%282%29/pd/3027765/",
+      "https://www.maruzenjunkudo.co.jp/products/9784088944265",
+      "https://ec-api-v2.mangazenkan.com/items/12240186/",
+      "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=C0&refShinCode=0100000000000007567935",
+      "https://tower.jp/item/6727985",
+      "https://www.yodobashi.com/product/100000009004307085/",
+      "https://idol.neowing.co.jp/product/NEOBK-3264777",
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784088944265",
+      "https://store.shopping.yahoo.co.jp/bookfan/bk-4088936116.html"
+    ],
+    "secondhand": [
+      "https://jp.mercari.com/item/m38752604681",
+      "https://www.netoff.co.jp/detail/0014031483/",
+      "https://paypayfleamarket.yahoo.co.jp/item/z611166896",
+      "https://fril.jp/brand/4636/category/725?color_id=547",
+      "https://www.suruga-ya.jp/product/other/503162367"
+    ],
+    "gaps": [
+      "Natalie và Oricon không trả kết quả phù hợp. Chưa thấy ấn bản giấy Nhật riêng cho các quà tặng ngoài sách."
+    ],
+    "date": "2026-12-30",
+    "checked": [
+      "https://ultra.shueisha.co.jp/manga/manga-7504/",
+      "https://ndlsearch.ndl.go.jp/books/R100000137-I9784088936109",
+      "https://www.hanmoto.com/bd/isbn/9784088937885",
+      "https://bookmeter.com/books/22416436",
+      "https://mangaseek.net/work/100088.html",
+      "https://realsound.jp/book/2024/01/post-1548879.html",
+      "https://www.books.or.jp/book-details/9784088936109",
+      "https://download.booklog.jp/author/%E8%A8%AD%E6%A5%BD%E6%B8%85%E4%BA%BA?page=1&sort=release",
+      "https://booklive.jp/focus/author/a_id/135332",
+      "https://hon-hikidashi.jp/news/229226/",
+      "https://books.rakuten.co.jp/rb/18381359/",
+      "https://www.animate-onlineshop.jp/pn/%E3%80%90%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%80%91%E3%83%90%E3%82%B0%E3%82%A8%E3%82%B4%282%29/pd/3027765/",
+      "https://www.maruzenjunkudo.co.jp/products/9784088944265",
+      "https://ec-api-v2.mangazenkan.com/items/12240186/",
+      "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=C0&refShinCode=0100000000000007567935",
+      "https://tower.jp/item/6727985",
+      "https://www.yodobashi.com/product/100000009004307085/",
+      "https://idol.neowing.co.jp/product/NEOBK-3264777",
+      "https://www.kinokuniya.co.jp/f/dsg-01-9784088944265",
+      "https://store.shopping.yahoo.co.jp/bookfan/bk-4088936116.html",
+      "https://jp.mercari.com/item/m38752604681",
+      "https://www.netoff.co.jp/detail/0014031483/",
+      "https://paypayfleamarket.yahoo.co.jp/item/z611166896",
+      "https://fril.jp/brand/4636/category/725?color_id=547",
+      "https://www.suruga-ya.jp/product/other/503162367",
+      "https://tonarinoyj.jp/episode/12207421984642232513",
+      "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893610-9",
+      "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893611-6",
+      "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-893788-5",
+      "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-894257-5",
+      "https://ultra.shueisha.co.jp/comics/comics-9398/"
+    ],
+    "maintenance": [
+      {
+        "date": "2026-12-27",
+        "scope": "Sửa điểm phát hiện trong rà tuần; không phải rà toàn bộ mới",
+        "changes": [
+          "Đối chiếu trạng thái: バグエゴ 5. Ultra Jump xác nhận tập 5 có bán 17/12."
+        ],
+        "sources": [
+          "https://ultra.shueisha.co.jp/comics/comics-9398/",
+          "https://ultra.shueisha.co.jp/news/news-9500/",
+          "https://www.maruzenjunkudo.co.jp/products/9784088944265"
+        ]
+      }
+    ]
+  },
+  "profileNotes": {
+    "en": "Bug Ego",
+    "chap": "Nhật Bản đã phát hành 5 tập. Chương 26 phần đầu đăng trên Tonari no Young Jump ngày 25/12/2026.",
+    "genre": "Siêu nhiên, bí ẩn, kinh dị",
+    "circulation": "Không dùng số bản in để suy số ấn phẩm.",
+    "source": "https://tonarinoyj.jp/episode/12207421984642232513",
+    "credit": "Nguồn đối chiếu",
+    "anime": "Chưa thấy công bố anime; video quảng bá manga chính thức không phải anime chuyển thể.",
+    "collect": "Tách sách in, boxset, phụ bản và tin rao.",
+    "caveat": "Không tìm thấy bản in Việt trong tên Bug Ego/バグエゴ và tác giả; kết quả Shopee Thái không liên quan Việt Nam. Chưa thấy artbook/booklet có lưu hành riêng JP/EN. Tạp chí Young Jump Dai Ichiwa/Ultra Jump, extra pages trong ebook và tin bundle không đếm thêm. Set hộp Ý/Pháp, bản Trung/Thái/Hàn không thuộc JP/EN/VN."
+  }
+}
