@@ -54683,6 +54683,16 @@
           "url": "https://afternoon.kodansha.co.jp/a/ayatsujiyukito.html",
           "commercial": false,
           "notes": "Trùng nhóm 館シリーズ, giữ trong oldIndex 1; không phải phi thương mại."
+        },
+        {
+          "title": "意外な犯人　犯人当て小説傑作選",
+          "series": null,
+          "commercial": true,
+          "type": "Tuyển tập trinh thám",
+          "role": "Đồng tác giả tuyển tập · truyện 意外な犯人 (in lại)",
+          "url": "https://www.tsogen.co.jp/np/isbn/9784488400699",
+          "cover": "https://shop.r10s.jp/book/cabinet/0699/9784488400699_1_5.jpg?composite-to=%2A%2C%2A%7C560%3A400&fitin=560%3A400",
+          "coverSource": "https://books.rakuten.co.jp/rb/18492405/?l-id=search-c-item-text-30"
         }
       ],
       "audit": {
@@ -54690,7 +54700,7 @@
         "status": "reviewed",
         "commercialReviewed": true,
         "scope": "Manga/sách in thương mại Nhật; bìa đại diện đã đối chiếu.",
-        "limitations": "Rà thư mục tác giả và NDL/CiNii, Kodansha, KADOKAWA, Shogakukan, Tokyo Sogensha, PHP, Iwasaki, Shueisha. Chưa ghi nhận tác phẩm thứ 10 của 館 đã phát hành thành sách giấy; không đưa kế hoạch phát hành. Tuyển tập lựa chọn lại các truyện từng in trong sách tác giả (心の闇 2026; げんだいミステリーワールド6; các anthology tạp tuyển như 意外な犯人、大逆転、再生、影牢、京都迷宮小路) không đặt thành mục mới vì trùng nội dung; riêng 四〇九号室の患者 có giấy in thương mại riêng trước khi tuyển tập nên có mục độc lập. Các tuyển tập sáng tác nhiều tác giả chứa đóng góp gốc được ghi rõ vai trò. Không thêm manga chuyển thể chỉ nguyên tác tiểu thuyết (Another, 十角館、緋色の囁き、眼球綺譚) hoặc YAKATA manga theo game; khác với 月館の殺人 là nguyên tác manga do Ayatsuji sáng tác. Không thêm guide/phỏng vấn về tác giả (ミステリ作家徹底解剖, 綾辻行人殺人事件 主たちの館, 新本格謎夜会) hay tuyển chọn tác phẩm người khác (贈る物語、連城三紀彦レジェンド、楳図かずお怪奇幻想館). Các tiểu luận cá nhân đã bao phủ toàn bộ 4 tập biên niên; không tính lại sách nhiều tác giả chỉ tuyển lại tiểu luận (私がデビューしたころ, 推理作家謎友録) hoặc chưa xác minh đóng góp riêng biệt. Bìa đại diện là bìa giấy đúng đầu sách trong series; 四〇九号室の患者 chưa có hình đúng, null. Không gắn bìa điện tử, generic hoặc bìa thay thế khác nội dung."
+        "limitations": "Rà thư mục tác giả và NDL/CiNii, Kodansha, KADOKAWA, Shogakukan, Tokyo Sogensha, PHP, Iwasaki, Shueisha. Chưa ghi nhận tác phẩm thứ 10 của 館 đã phát hành thành sách giấy; không đưa kế hoạch phát hành. Tuyển tập lựa chọn lại các truyện từng in trong sách tác giả (心の闇 2026; げんだいミステリーワールド6; các anthology tạp tuyển như 大逆転、再生、影牢、京都迷宮小路) không đặt thành mục mới vì trùng nội dung; riêng 四〇九号室の患者 có giấy in thương mại riêng trước khi tuyển tập nên có mục độc lập. Các tuyển tập sáng tác nhiều tác giả chứa đóng góp gốc được ghi rõ vai trò. Không thêm manga chuyển thể chỉ nguyên tác tiểu thuyết (Another, 十角館、緋色の囁き、眼球綺譚) hoặc YAKATA manga theo game; khác với 月館の殺人 là nguyên tác manga do Ayatsuji sáng tác. Không thêm guide/phỏng vấn về tác giả (ミステリ作家徹底解剖, 綾辻行人殺人事件 主たちの館, 新本格謎夜会) hay tuyển chọn tác phẩm người khác (贈る物語、連城三紀彦レジェンド、楳図かずお怪奇幻想館). Các tiểu luận cá nhân đã bao phủ toàn bộ 4 tập biên niên; không tính lại sách nhiều tác giả chỉ tuyển lại tiểu luận (私がデビューしたころ, 推理作家謎友録) hoặc chưa xác minh đóng góp riêng biệt. Bìa đại diện là bìa giấy đúng đầu sách trong series; 四〇九号室の患者 chưa có hình đúng, null. Không gắn bìa điện tử, generic hoặc bìa thay thế khác nội dung. Đối chiếu 31/12/2026, ghi nhận tuyển tập in độc lập ISBN 9784488400699, không tách truyện in lại thành sách riêng."
       }
     },
     "hiro-kiyohara": {
