@@ -557,13 +557,16 @@
   ],
   "sales": [],
   "images": {},
-  "profileNotes": [
-    {
-      "en": "Skip and Loafer",
-      "chap": "Comic DAYS đăng chương 85.5 ngày 24/12/2026. Tập 14 phát hành ngày 20/11/2026.",
-      "source": "https://comic-days.com/episode/12207421984685886061"
-    }
-  ],
+  "profileNotes": {
+    "en": "Skip and Loafer",
+    "chap": "Comic DAYS đăng chương 85.5 ngày 24/12/2026. Tập 14 phát hành ngày 20/11/2026.",
+    "source": "https://comic-days.com/episode/12207421984685886061",
+    "genre": "Học đường, đời thường",
+    "team": "Misaki Takamatsu",
+    "credit": "Comic DAYS",
+    "anime": "Mùa 2 dự kiến phát sóng tháng 4/2027.",
+    "caveat": "Giá Blu-ray tính cho cả gói có sách kèm. Bản tập 10 ủng hộ Noto được giữ riêng."
+  },
   "evidence": {
     "date": "2026-12-30",
     "information": [
@@ -645,7 +648,8 @@
       "https://www.tc-ent.co.jp/products/tcbd-1950",
       "https://comic-days.com/episode/12207421984685886061",
       "https://www.marv.jp/special/skip-and-loafer/",
-      "https://books.rakuten.co.jp/rb/18557220/"
+      "https://books.rakuten.co.jp/rb/18557220/",
+      "https://skip-and-loafer.com/news.html"
     ],
     "gaps": [
       "Chưa xác định ngày mở bán riêng của chương trình in nhạc kịch."
