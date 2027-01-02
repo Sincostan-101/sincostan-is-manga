@@ -5,17 +5,30 @@ const baseURL=new URL('./',document.baseURI);
 const config={url:'https://soglypvtbspvdutyqqis.supabase.co',key:'sb_publishable_UKK06Ved3kqAA40-0yuWUw_M-Z5AWrk'};
 const el=id=>document.getElementById(id);
 const db=window.supabase.createClient(config.url,config.key,{auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true}});
-let session=null, catalogPromise=null, lastUser=null, claimChecked=false;
+let session=null, catalogPromise=null, lastUser=null, claimChecked=false, catalogManifest=null, authorPromise=null, evidencePromise=null;
 const checked=async p=>{const r=await p;if(r.error)throw new Error(r.error.message);return r.data;};
-const fetchJSON=async file=>{const r=await fetch(new URL(file,baseURL),{cache:'no-cache'});if(!r.ok)throw new Error('Cannot load '+file);const buf=new Uint8Array(await r.arrayBuffer());if(buf[0]===31&&buf[1]===139){return JSON.parse(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text());}return JSON.parse(new TextDecoder().decode(buf));};
+const fetchJSON=async file=>{const r=await fetch(new URL(file,baseURL),{cache:/^data\/fast\/[a-z0-9-]+-[0-9a-f]{20}\.json\.gz$/.test(file)?'force-cache':'no-cache'});if(!r.ok)throw new Error('Cannot load '+file);const buf=new Uint8Array(await r.arrayBuffer());if(buf[0]===31&&buf[1]===139){return JSON.parse(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text());}return JSON.parse(new TextDecoder().decode(buf));};
 const fetchJSONBatch=async files=>{const results=new Array(files.length);let next=0;await Promise.all(Array.from({length:Math.min(6,files.length)},async()=>{while(next<files.length){const index=next++;results[index]=await fetchJSON(files[index]);}}));return results;};
 const viewRows=rows=>rows.filter(r=>r.market==='JP').map(r=>typeof r.price==='number'?{...r,price:Number.isFinite(r.price)&&/^(JPY|USD|GBP|VND|CAD|AUD|NZD|EUR)$/.test(String(r.currency||r.priceCurrency||'').toUpperCase())?r.price+' '+String(r.currency||r.priceCurrency||'').toUpperCase():''}:r);
 async function loadCatalog(){
  if(catalogPromise)return catalogPromise;
  catalogPromise=(async()=>{
-  const manifest=await fetchJSON('data/manifest.json');
+  const manifest=await fetchJSON('data/manifest.json');catalogManifest=manifest;
   const loadOverlayGroup=async (files,bundles,count)=>{files=files||[];bundles=bundles||[];if(!bundles.length)return fetchJSONBatch(files);if(!Number.isInteger(count)||count<0||count>files.length)throw Error('Invalid overlay bundle count');const [packed,tail]=await Promise.all([fetchJSONBatch(bundles),fetchJSONBatch(files.slice(count))]);const prefix=packed.flat();if(prefix.length!==count)throw Error('Incomplete overlay bundle');return prefix.concat(tail);};
-  const [all,patches,coverPatches,authorData]=await Promise.all([fetchJSON(manifest.base),loadOverlayGroup(manifest.updates,manifest.updateBundles,manifest.bundledUpdateCount),loadOverlayGroup(manifest.coverUpdates,manifest.coverBundles,manifest.bundledCoverCount),manifest.authorProfiles?fetchJSON(manifest.authorProfiles).catch(()=>({authors:{},bySeries:{}})):Promise.resolve({authors:{},bySeries:{}})]);const profiles={},profileNotes={},evidence={};
+  const coverPromise=loadOverlayGroup(manifest.coverUpdates,manifest.coverBundles,manifest.bundledCoverCount);
+  const fast=manifest.fastCatalog;
+  const validFast=fast?.schema===1&&fast.base===manifest.base&&fast.baseSha256===manifest.baseSha256&&Number.isInteger(fast.updateCount)&&fast.updateCount>=0&&fast.updateCount<=manifest.updates.length&&Array.isArray(fast.updatesPrefix)&&fast.updatesPrefix.length===fast.updateCount&&fast.updatesPrefix.every((p,i)=>p===manifest.updates[i])&&Array.isArray(fast.rows)&&fast.rows.length&&fast.meta&&fast.evidence;
+  let all,patches,profiles={},profileNotes={},evidence={},authorData={},evidenceFile=null,authorReady=false;
+  if(validFast){
+   try{
+    const [parts,meta,tail]=await Promise.all([fetchJSONBatch(fast.rows),fetchJSON(fast.meta),fetchJSONBatch(manifest.updates.slice(fast.updateCount))]);
+    if(parts.some(x=>!Array.isArray(x))||!Array.isArray(meta.sales)||!meta.images||!meta.mal||!meta.authorIndex)throw Error('Invalid fast catalog');
+    all={seed:parts.flat(),sales:meta.sales,images:meta.images,mal:meta.mal};patches=tail;profiles=meta.profiles||{};profileNotes=meta.profileNotes||{};authorData=meta.authorIndex;evidenceFile=fast.evidence;
+   }catch(e){console.warn('Fast catalog unavailable; loading original catalog.',e);all=null;}
+  }
+  if(!all){
+   [all,patches,authorData]=await Promise.all([fetchJSON(manifest.base),loadOverlayGroup(manifest.updates,manifest.updateBundles,manifest.bundledUpdateCount),manifest.authorProfiles?fetchJSON(manifest.authorProfiles).catch(()=>({authors:{},bySeries:{}})):Promise.resolve({authors:{},bySeries:{}})]);profiles={};profileNotes={};evidence={};evidenceFile=null;authorReady=true;
+  }
   if(!Array.isArray(all.seed)||!Array.isArray(all.sales)||!all.images||!all.mal)throw Error('Invalid base catalog');
   for(const patch of patches){
    if(!patch.series||!Array.isArray(patch.rows)||!Array.isArray(patch.sales)||patch.rows.some(r=>r.series!==patch.series||r.market!=='JP')||patch.sales.some(r=>r.series!==patch.series||r.market!=='JP'))throw Error('Invalid title patch');
@@ -27,6 +40,7 @@ async function loadCatalog(){
    if(patch.profileNotes&&typeof patch.profileNotes==='object')profileNotes[patch.series]=patch.profileNotes;
    if(patch.evidence&&typeof patch.evidence==='object')evidence[patch.series]=patch.evidence;
   }
+  const coverPatches=await coverPromise;
   // Cover-only overlays retain catalogue IDs, prices and collection history.
   for(const patch of coverPatches){
    if(!Array.isArray(patch.covers)||patch.covers.some(r=>!r.id||!(r.isbn||(r.expectedTitle&&r.expectedKind&&r.expectedUrl))||!/^https:\/\//.test(r.cover)||!/^https:\/\//.test(r.artSource)))throw Error('Invalid cover patch');
@@ -40,10 +54,21 @@ async function loadCatalog(){
     row.cover=item.cover;row.artSource=item.artSource;row.noCover=false;row.noFallback=true;
    }
   }
-  return {catalog:viewRows(all.seed),sales:viewRows(all.sales),images:all.images,mal:all.mal,profiles,profileNotes,evidence,authorData};
+  return {catalog:viewRows(all.seed),sales:viewRows(all.sales),images:all.images,mal:all.mal,profiles,profileNotes,evidence,authorData,evidenceFile,authorReady};
  })().catch(e=>{catalogPromise=null;throw e});
  return catalogPromise;
 }
+window.mkLoadAuthors=async function(){
+ const d=await loadCatalog();if(d.authorReady)return d.authorData;
+ if(!authorPromise)authorPromise=(async()=>{const a=catalogManifest.authorProfiles?await fetchJSON(catalogManifest.authorProfiles):{authors:{},bySeries:{}};if(!a.authors||!a.bySeries)throw Error('Invalid author data');d.authorData=a;d.authorReady=true;return a;})().catch(e=>{authorPromise=null;throw e});
+ return authorPromise;
+};
+window.mkLoadEvidence=async function(){
+ const d=await loadCatalog();if(!d.evidenceFile)return d.evidence;
+ if(!evidencePromise)evidencePromise=(async()=>{const e=await fetchJSON(d.evidenceFile);d.evidence={...e,...d.evidence};d.evidenceFile=null;return d.evidence;})().catch(e=>{evidencePromise=null;throw e});
+ return evidencePromise;
+};
+window.mkHasSession=()=>!!session?.user;
 function status(t){const s=el('mk-sync-status');if(s)s.textContent=t;}
 function show(){el('mk-sync-modal').showModal()}
 function syncUI(){const connected=!!session?.user;el('mk-sync-open').textContent=connected?'✓ Đồng bộ':'Đăng nhập đồng bộ';el('mk-sync-signout').hidden=!connected;el('mk-sync-login').hidden=connected;status(connected?'Đang dùng tài khoản '+session.user.email:'Đăng nhập email để lưu và đồng bộ bộ sưu tập.');}
@@ -68,15 +93,17 @@ async function refreshSeries(id,d,old){
 }
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json'}});
 window.mkApi=async function(options={}){
- try{await initial;const data=await loadCatalog();const date=new Date().toISOString().slice(0,10);
+ try{const data=await loadCatalog();const date=new Date().toISOString().slice(0,10);if(!options.publicOnly||options.method==='POST')await initial;
  if(options.method==='POST'){if(!session?.user){show();return json({error:'Đăng nhập để lưu đồng bộ.'},401)}await ensureLegacy();const {act,id,value}=JSON.parse(options.body||'{}');if(typeof id!=='string'||id.length>2047)return json({error:'ID không hợp lệ'},400);
   if(act==='save'&&data.catalog.some(r=>r.id===id)&&['','Đã có','Muốn mua','Đang tìm'].includes(value)){await writeRecord('s'+id,value);return json({ok:true,message:'Đã lưu và đồng bộ'})}
   if(act==='follow'&&typeof value==='boolean'&&data.catalog.some(r=>r.series===id)){await writeRecord('f'+id,value);return json({ok:true,message:'Đã lưu và đồng bộ'})}
   if(act==='refresh'&&Object.hasOwn(data.mal,id)){const old=await checked(db.from('mangake_records').select('value').eq('owner_id',session.user.id).eq('record_id','r'+id).maybeSingle());return json({message:await refreshSeries(id,data,old?.value||{})})}
   return json({error:'Thao tác không hợp lệ'},400);
  }
+ if(options.publicOnly)return json({state:{catalog:data.catalog,sales:data.sales},images:data.images,profiles:data.profiles,profileNotes:data.profileNotes,evidence:data.evidence,authorData:data.authorData,authorReady:data.authorReady,evidenceReady:!data.evidenceFile,history:[],today:date});
  let saved={},history=[],syncError='';
  if(session?.user){try{await ensureLegacy();[saved,history]=await Promise.all([readAllRecords(),currentHistory()]);for(const d of data.catalog)if(d.legacyId&&!Object.hasOwn(saved,'s'+d.id)&&saved['s'+d.legacyId])saved['s'+d.id]=saved['s'+d.legacyId];}catch(e){syncError='Chưa kết nối được cơ sở dữ liệu đồng bộ.';status(syncError);}}
+ if(options.personalOnly)return json({state:saved,history,today:date,...(syncError?{error:syncError}:{})});
  return json({state:{...saved,catalog:data.catalog,sales:data.sales},images:data.images,profiles:data.profiles,profileNotes:data.profileNotes,evidence:data.evidence,authorData:data.authorData,history,today:date,...(syncError?{error:syncError}:{})});
  }catch(e){return json({error:e.message},503)}
 };
