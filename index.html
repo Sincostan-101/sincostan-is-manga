@@ -561,11 +561,28 @@ function authorPanel(n){
  return `<h3>Tác giả & tác phẩm</h3><p>Tác giả chính của bộ: ${credit}</p>${body}<button class="btn" onclick="setTab(3)">Xem toàn bộ ấn phẩm Nhật của bộ này</button>`;
 }
 
+function animeAvailability(f,note=''){
+ const meta=f?.[3]&&typeof f[3]==='object'&&!Array.isArray(f[3])?f[3]:{};
+ const desc=String(f?.[1]||'')+' '+String(note||'');
+ const release=meta.release||(/DVD PHÁT HÀNH RIÊNG|DVD riêng/i.test(desc)?'disc_separate':/THƯỞNG KÈM DVD|THƯỞNG KÈM BLU-RAY|bonus DVD|bonus Blu-ray|kèm Blu-ray\/DVD|kèm DVD\/Blu-ray|kèm DVD\/BD/i.test(desc)?'disc_bonus':'');
+ const online=meta.online||(/chưa tìm thấy streaming chính thức|chưa tìm thấy nguồn xem online|chưa xác minh hiện còn link phát chính thức/i.test(desc)?'not_found':/chưa xác minh streaming (?:chính thức |hiện hành )?(?:tại|ở) VN/i.test(desc)?'region_unverified':'');
+ const badges=[];
+ if(release==='disc_separate')badges.push(['💿','DVD/BD phát hành riêng']);
+ if(release==='disc_bonus')badges.push(['📀','Bonus DVD/BD']);
+ if(online==='not_released')badges.push(['🚫','Không phát online (đã xác nhận)']);
+ if(online==='not_found')badges.push(['🚫','Chưa tìm thấy nguồn online chính thức']);
+ if(online==='region_unverified')badges.push(['🌐','Chưa xác minh xem tại VN']);
+ const badgeHtml=badges.map(([symbol,label])=>`<span style="display:inline-flex;align-items:center;gap:4px;border:1px solid currentColor;border-radius:6px;padding:2px 6px;margin:3px 0 3px 6px;font-size:11px;font-weight:500;vertical-align:middle;white-space:normal" title="${esc(label)}"><span aria-hidden="true">${symbol}</span>${esc(label)}</span>`).join('');
+ const validLinks=Array.isArray(meta.links)?meta.links.filter(x=>x&&typeof x.url==='string'&&/^https:\/\//i.test(x.url)&&typeof x.label==='string'&&x.label.trim()):[];
+ const linksHtml=validLinks.length?`<small style="display:block;margin:4px 0">${validLinks.map(x=>link(x.url,x.label)).join(' · ')}</small>`:'';
+ return {badgeHtml,linksHtml};
+}
 function animePanel(n,films){
  const order=profileNotes[n]?.watchOrder;
  const list=profileNotes[n]?.animeParts|| (Array.isArray(films)?films:[]);
- const roadmap=order&&Array.isArray(order.groups)?`<section class="box" style="margin-top:0;margin-bottom:24px"><h3>Lộ trình xem đầy đủ</h3><p>${esc(order.intro)}</p>${order.groups.map(g=>`<h4>${esc(g.title)}</h4><ol style="padding-left:24px">${g.steps.map(([index,note])=>{const f=list[index];return f?`<li style="margin:8px 0"><a href="#anime-part-${index}" onclick="document.getElementById('anime-part-${index}').scrollIntoView({block:'center'});return false">${esc(f[0])}</a><small>${esc(note)}</small></li>`:''}).join('')}</ol>`).join('')}<small>${esc(order.note||'')}</small></section>`:'';
- return roadmap+`<h3>${order?'Chuyển thể anime &amp; tư liệu liên quan':'Chuyển thể anime'}</h3>${list.map(([t,v,u],i)=>`<div class="row" id="anime-part-${i}"><div>${link(u,t)}<p>${esc(v)}</p></div></div>`).join('')||'<p>Chưa tìm thấy bản chuyển thể anime chính thức.</p>'}${order?'<small>Danh sách trên gồm chính truyện và nội dung bổ sung; liên kết dẫn nguồn thông tin, không phải trang phát lậu.</small>':'<small>Phạm vi chuyển thể là ước tính. Danh sách OVA, ONA và tập đặc biệt còn cần đối chiếu.</small>'}`;
+ const legend='<small style="display:block;margin:0 0 12px">💿 DVD/BD riêng · 📀 bonus đĩa · 🚫 chưa có nguồn online chính thức xác minh được (hoặc không phát online nếu nguồn xác nhận) · 🌐 chưa xác minh khu vực Việt Nam. Các nguồn xem và nguồn phát hành đĩa được ghi riêng.</small>';
+ const roadmap=order&&Array.isArray(order.groups)?`<section class="box" style="margin-top:0;margin-bottom:24px"><h3>Lộ trình xem đầy đủ</h3><p>${esc(order.intro)}</p>${order.groups.map(g=>`<h4>${esc(g.title)}</h4><ol style="padding-left:24px">${g.steps.map(([index,note])=>{const f=list[index];if(!f)return '';const a=animeAvailability(f,note);return `<li style="margin:8px 0"><a href="#anime-part-${index}" onclick="document.getElementById('anime-part-${index}').scrollIntoView({block:'center'});return false">${esc(f[0])}</a>${a.badgeHtml}<small>${esc(note)}</small>${a.linksHtml}</li>`}).join('')}</ol>`).join('')}<small>${esc(order.note||'')}</small></section>`:'';
+ return legend+roadmap+`<h3>${order?'Chuyển thể anime &amp; tư liệu liên quan':'Chuyển thể anime'}</h3>${list.map((f,i)=>{const [t,v,u]=f,a=animeAvailability(f);return `<div class="row" id="anime-part-${i}"><div>${link(u,t)}${a.badgeHtml}<p>${esc(v)}</p>${a.linksHtml}</div></div>`}).join('')||'<p>Chưa tìm thấy bản chuyển thể anime chính thức.</p>'}${order?'<small>Liên kết tên phần dẫn nguồn thông tin; nguồn xem/phát hành đĩa được ghi riêng khi xác minh được.</small>':'<small>Phạm vi chuyển thể là ước tính. Danh sách OVA, ONA và tập đặc biệt còn cần đối chiếu.</small>'}`;
 }
 function profile(){
 if(tab===4||tab===5)tab=3;
